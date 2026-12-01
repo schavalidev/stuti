@@ -61,4 +61,15 @@ if (missing.length) {
   for (const m of missing) console.error(`  MISSING  design_handoff_stuti/app/${m}`);
   process.exit(1);
 }
+/* the chunk, a plain script, hands its entries to window.STUTI_PARVA_* —
+   but the port turned that global into a module export, so the chunk
+   found nothing and the page said "Opening the story…" for ever
+   (found 1 Dec 2026). The index must stand on window too. */
+for (const [file, name] of [["stuti-parva-stories.ts", "STUTI_PARVA_STORIES"], ["stuti-parva-kriya.ts", "STUTI_PARVA_KRIYA"]]) {
+  const fp = path.join(SRC, file);
+  let t = fs.readFileSync(fp, "utf8");
+  if (!t.includes(`export const ${name} =`)) { console.error(`copy-parva-chunks: ${file} no longer exports ${name}`); process.exit(1); }
+  const line = `Object.assign(window, { ${name} });`;
+  if (!t.includes(line)) { t = t.replace(/\s*$/, "\n" + line + "\n"); fs.writeFileSync(fp, t); }
+}
 console.log(`parva chunks: ${copied} month file(s) copied into public/, where the loaders fetch them`);

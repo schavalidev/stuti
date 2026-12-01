@@ -102,6 +102,18 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
   <div class="release-body">
     <h2 class="release-title">The text is data, so the engine may read it as data</h2>
     <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>A parva&rsquo;s story said &ldquo;Opening the story&hellip;&rdquo; and never opened</h3></div>
+      <p>The stories and the kriyā-mantras of the parva days are fetched a month at a time, and each month file hands its entries to the index on <code>window</code>. The port had turned that index into a module export, so the file found nothing on <code>window</code>, handed its entries to no one, and the page waited for ever on its quiet line. The index now stands on <code>window</code> as well, put there by the same step that copies the month files, which refuses to pass if the export it expects is gone. Kālabhairava Jayantī opens on its story in the built bundle.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>The &ldquo;Vidhānam · soon&rdquo; pill lay across a long title</h3></div>
+      <p>Beside a rite&rsquo;s name stood a pill that opens its vidhānam, and where none is written yet the pill stood anyway, marked as coming, across the second half of a name like Kālabhairava. The pill now stands only where the text is in the library; the card under the date already says the procedure is coming. Where it does stand and the title is long, it drops under the title instead of over it.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>The pinned tools bar&rsquo;s pin sat under the status bar</h3></div>
+      <p>On the phone the frame carries the status-bar inset, and the pin button is placed absolutely inside its bar. The bar was not a positioning parent, so the pin measured from the frame&rsquo;s top edge instead and drew in the status bar, beside the battery. The bar is now its own parent and the pin sits in its right end.</p>
+    </div>
+    <div class="entry">
       <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>In the śloka view a sahasranāma fills the screen</h3></div>
       <p>The śloka view shows one śloka at a time. In a sahasranāma a śloka is two short lines, four names, so the card filled less than half the screen and the rest was empty. On a phone the reciter saw four names a screen. The card is unchanged. The next eight ślokas are now set under it, in the same type, a shade lighter, so the screen holds what comes next. Tapping one moves the reading there, and the card follows. They fade while the recitation plays or Follow is listening. They are not shown in Memorise, where the next names are what is being learnt. This applies to the sahasranāmas and nāmāvaḷis only; other stotras keep one śloka to a screen. The component is <code>stuti-verse-ahead.tsx</code>, placed in the reader by a new port step, <code>fix-verse-ahead-seam.mjs</code>. The prototype does not have it yet.</p>
     </div>

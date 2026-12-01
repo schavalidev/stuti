@@ -12,7 +12,7 @@ import { STUTI_PROV } from "./stuti-provenance";
 import { STUTI_PURNIMA } from "./stuti-purnima-data";
 import { masaSys } from "./stuti-reckoning";
 import { STUTI_TRANSLIT } from "./stuti-translit";
-import { VidhiJump } from "./stuti-vidhi-jump";
+import { VidhiJump, vidhiReady } from "./stuti-vidhi-jump";
 import { VoiceButton } from "./stuti-voice";
 import { STUTI_VRATA } from "./stuti-vrata-data";
 
@@ -537,7 +537,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
               <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
             </div>
-            {VidhiJump && !isEk && !isPur && <VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
+            {VidhiJump && !isEk && !isPur && vidhiReady && vidhiReady(v.vidhiText) && <VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
           </div>
           <p className="deity-hero-line">{vp3(v.tagline, lang)}</p>
           {date && (

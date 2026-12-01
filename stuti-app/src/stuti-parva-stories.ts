@@ -102,3 +102,4 @@ export const STUTI_PARVA_STORIES = (function () {
 
   return { register, has, get, load };
 })();
+Object.assign(window, { STUTI_PARVA_STORIES });

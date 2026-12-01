@@ -519,7 +519,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
               <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
             </div>
-            {window.VidhiJump && !isEk && !isPur && <window.VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
+            {window.VidhiJump && !isEk && !isPur && window.vidhiReady && window.vidhiReady(v.vidhiText) && <window.VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
           </div>
           <p className="deity-hero-line">{vp3(v.tagline, lang)}</p>
           {date && (

@@ -19,4 +19,12 @@ function VidhiJump({ hymnId, deity, go, lang, label }) {
     </button>
   );
 }
-export { VidhiJump };
+/* true only when the rite's text is in the library — the hero shows the pill
+   only then; while it is still coming, the Vidhānam card below says so, and
+   the pill no longer sits across a long title. */
+function vidhiReady(hymnId) {
+  const S = STUTI;
+  const hymn = hymnId && S && S.hymnById ? S.hymnById(hymnId) : null;
+  return !!(hymn && hymn.verses && hymn.verses.length);
+}
+export { VidhiJump, vidhiReady };

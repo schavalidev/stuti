@@ -3283,7 +3283,7 @@ input:is([type="date"],[type="time"],[type="month"],[type="datetime-local"]) { a
    Until the texts are keyed they carry a soon tag and do not answer a press. */
 .vr-open{display:flex;flex-direction:column;gap:10px;margin-top:2px}
 /* the vidhi pill beside a rite's title */
-.deity-hero-row{align-items:center}
+.deity-hero-row{align-items:center;flex-wrap:wrap}
 .vidhi-jump{flex:none;margin-left:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:4px;min-height:42px;padding:0 10px 0 16px;border-radius:999px;border:1px solid color-mix(in oklab,var(--accent-ink) 45%,transparent);background:var(--surface);box-shadow:var(--shadow-sm);color:var(--accent-ink);font:inherit;font-size:1rem;cursor:pointer;white-space:nowrap}
 .vidhi-jump:hover{background:var(--accent-soft)}
 .vidhi-jump svg{flex:none;transform:rotate(-90deg)}

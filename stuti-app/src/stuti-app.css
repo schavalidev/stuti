@@ -124,6 +124,7 @@
 .app-gearrow { top: 6px; }
 .brandbar { padding-top: 14px; }
 .rd-toppanel.is-pinned { padding-top: 8px; }
+.app > .rd-toppanel.is-pinned { position: relative; } /* the pin is absolute: without this it measured from the frame, under the status bar */
 .app > .rd-toppanel.is-pinned .rd-pin-btn { top: 6px; }
 /* @design:begin — from here to the matching end is also carried by the design prototype (tools/mirror-to-design.mjs) */
 .gate-mail { display: block; margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--ink-faint); }

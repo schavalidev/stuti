@@ -74,3 +74,4 @@ export const STUTI_PARVA_KRIYA = (function () {
 
   return { register, has, get, load };
 })();
+Object.assign(window, { STUTI_PARVA_KRIYA });
