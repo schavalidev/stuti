@@ -578,6 +578,10 @@ function App() {
        arrow is itself a forward entry here, as a back link is on the website. */
     try { window.history.pushState({ __stuti: { route: next, libLens: nLens, libSub: nSub, libRet: nRet } }, ""); } catch (e) {}
   };
+  /* the screen-walker (stuti-app/tools/overlap-sweep.mjs) drives the app
+     through this; it is the same go, nothing else answers from outside */
+  globalThis.STUTI_NAV = go;
+  globalThis.STUTI_SWEEP = () => ({ S: window.STUTI, V: window.STUTI_VRATA, L: window.STUTI_LIB });
 
   const openToday = () => {
     const { deity, hymn } = window.todayInfo();

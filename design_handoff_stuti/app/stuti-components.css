@@ -4458,3 +4458,13 @@ button.set-row:active{transform:scale(.99)}
 .vr-patri-name{font-size:0.9375rem;line-height:1.5;color:var(--ink);text-wrap:pretty}
 .vr-patri-sub{margin:16px 0 6px;font-size:0.8125rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
 .vr-patri-sub:first-child{margin-top:4px}
+
+/* Rows that put a chip beside a name: a single long word (Sahasranāmāvali,
+   Subrahmaṇya in a narrow tile, a Telugu title) cannot shrink, so it ran under
+   the chip or past the tile's edge. These let the word break only when there
+   is no other way; a name that fits is untouched. Found by
+   stuti-app/tools/overlap-sweep.mjs, 1 Dec 2026. */
+.gtile-name, .japa-entry-name, .japa-entry-sub, .gs-d, .vr-row-name, .lens-row-name, .coll-title, .deity-hero-name { overflow-wrap: anywhere; }
+.gs-ti { flex: 1 1 auto; }
+/* the varṇa segment holds four words in a phone's width; the smallest needs the room the padding took */
+.sk-seg.fl-varna button { padding-inline: 2px; font-size: 0.8125rem; }
