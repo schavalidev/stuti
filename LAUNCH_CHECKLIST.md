@@ -599,3 +599,25 @@ than it wants more research.
       as of 13 September so they are not read as current
 - [ ] Nothing is instrumented until A1 lands, so day-seven return — the one number
       that decides whether this app is in anyone's practice — cannot yet be read
+
+---
+
+## G. Pārāyaṇa gaps (S108 audit, 5 Dec 2026; full findings in PARAYANA_AUDIT_S108.json)
+
+The cause: a pārāyaṇa page has no link to its own text. "To recite" opens the deity named
+on the entry, and the Vālmīki and Mānasa Sundarakāṇḍas sit on Viṣṇu, not Hanumān. Every
+page also shows a "Vidhānam — soon" pill because no entry sets `vidhiText`.
+
+- [ ] **Wiring: each pārāyaṇa page opens its text in order** (Sundarakāṇḍa 68 sargas, Mānasa
+      parts, Devī Māhātmyam kavaca → adhyāyas → sūktas → rahasyas, Bhāgavata 335 adhyāyas)
+- [ ] **Wiring: the Vidhānam pill** points at a real vidhi (Mānasa 00_parayana_vidhi,
+      Saptaśatī durga/38, VSN bundled) or is hidden
+- [ ] **Uttarakāṇḍa withheld** — 111 sargas lack `Published:`; mend 52 headers (+2 offset)
+      and 5 short verses first, then publish
+- [ ] **Upload the 10 Bhāgavata māhātmyas**
+- [ ] **Rudram** — finish the TITUS collation, upload, put it on Śiva's shelf
+- [ ] **Library cards** "Rāmāyaṇam" and "Purāṇas" still say Soon though the texts exist
+- [ ] **Data fixes**: Bhāgavata month schedule (one adhyāya a day cannot finish 335);
+      VSN "twice a fortnight" for Ekādaśī
+- [ ] **Rulings**: whether Rāmāyaṇa, Nārāyaṇīyam, Guru Caritra get pārāyaṇa entries;
+      phalaśruti niyama with no phalaśruti text; Mānasa order and which āratī

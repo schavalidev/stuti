@@ -1,0 +1,955 @@
+{
+  "summary": "Check every pārāyaṇa (and long works with none) for what must be built before a reciter can undertake it",
+  "agentCount": 9,
+  "logs": [
+    "15 entries checked; 21 claims overturned by the refuters"
+  ],
+  "result": {
+    "entries": [
+      {
+        "parayana_id": "sundarakanda",
+        "name": "Vālmīki Sundarakāṇḍa Pārāyaṇa",
+        "components": [
+          {
+            "what": "Sargas 1–68",
+            "status": "live",
+            "evidence": "stotras/rama/valmiki_sundarakanda has 68 sarga files (01–68); live index carries rama/valmiki_sundarakanda/01–68, Published 2026-10-20, lang sa; 2,824 verses plus 68 colophons.",
+            "shelf": "vishnu (form rama). Page sends to hanuman: mismatch"
+          },
+          {
+            "what": "Vidhānam promised by the hero pill",
+            "status": "missing",
+            "evidence": "Entry at stuti-parayana-data.ts:19 has no vidhiText; no Vālmīki pārāyaṇa-vidhi file under stotras/rama.",
+            "shelf": "none"
+          },
+          {
+            "what": "Phalaśruti (niyama 5)",
+            "status": "unclear",
+            "evidence": "No separate phalaśruti file; grep 'phala' hits are inside sarga files, not a closing phalaśruti.",
+            "shelf": "none"
+          }
+        ],
+        "reachable_from_page": "No. The page always shows the Vidhānam pill, and with no vidhiText it reads 'Soon'. The 'To recite' link opens the Hanumān shelf, which holds none of the sargas. The sargas are only on the Viṣṇu shelf.",
+        "schedule_followable": "Nine days: yes, every cut ends on a sarga file. Five days: the entry gives no cut. Sixty-eight days: yes, one sarga a day.",
+        "needs_building": [
+          {
+            "item": "Make the 68 sargas reachable from the page. Today it links to the Hanumān shelf.",
+            "kind": "wiring",
+            "evidence": "build_corpus.py maps rama to vishnu; the entry has deity hanuman (stuti-parayana-data.ts:19)."
+          },
+          {
+            "item": "Rule whether this pārāyaṇa has a vidhānam. If it does not, hide the pill.",
+            "kind": "ruling",
+            "evidence": "stuti-parayana.tsx:97 renders the pill whether or not a vidhānam exists."
+          },
+          {
+            "item": "Rule on niyama 5 (close with the phalaśruti), because no phalaśruti text exists.",
+            "kind": "ruling",
+            "evidence": "The niyama is shared in stuti-parayana-data.ts; no phalaśruti file is in rama/valmiki_sundarakanda."
+          }
+        ]
+      },
+      {
+        "parayana_id": "manasa-sundarkand",
+        "name": "Mānasa Sundarkāṇḍ Pārāyaṇa",
+        "components": [
+          {
+            "what": "Dohās 1–60",
+            "status": "live",
+            "evidence": "stotras/rama/sundarkand/01–12 (five dohās each); live ids rama/sundarkand/01–12 present.",
+            "shelf": "vishnu. Mismatch with hanuman"
+          },
+          {
+            "what": "Opening maṅgalācaraṇa and the GP run-up",
+            "status": "live",
+            "evidence": "The opening ślokas are in part 01. The run-up is rama/sundarkand/00 (00_kishkindhakanda_doha_29_30.txt), and it is live.",
+            "shelf": "vishnu"
+          },
+          {
+            "what": "Śrī Rāma Stuti",
+            "status": "live",
+            "evidence": "rama/19 and rama/27 (per prior audit)",
+            "shelf": "vishnu"
+          },
+          {
+            "what": "Hanumān Cālīsā",
+            "status": "live",
+            "evidence": "Bundled tile; hanuman/02 and hanuman/32",
+            "shelf": "hanuman (matches)"
+          },
+          {
+            "what": "Āratī",
+            "status": "live",
+            "evidence": "hanuman/30 is the Hanumān āratī and rama/24 is the Rāmāyaṇa āratī. The entry does not say which one.",
+            "shelf": "hanuman / vishnu"
+          },
+          {
+            "what": "GP pārāyaṇa-vidhi",
+            "status": "live",
+            "evidence": "stotras/rama/sundarkand/00_parayana_vidhi.txt; live id rama/sundarkand/00_parayana_vidhi",
+            "shelf": "vishnu"
+          }
+        ],
+        "reachable_from_page": "Partly. The Cālīsā and the Hanumān āratī are on the Hanumān shelf. The kāṇḍa, the opening, the Rāma Stuti and the vidhi are only on Viṣṇu. The pill shows 'Soon' although the vidhi is live.",
+        "schedule_followable": "One sitting: yes. Nine days: the entry gives no cuts, and with five dohās per part a day ends inside a part. Forty days: yes, but the reciter keeps the count.",
+        "needs_building": [
+          {
+            "item": "Make the kāṇḍa, the opening and the Rāma Stuti reachable from the page.",
+            "kind": "wiring",
+            "evidence": "rama maps to vishnu; the entry's deity is hanuman (stuti-parayana-data.ts:36)."
+          },
+          {
+            "item": "Make the parts read as one sequence under the Rāma filter. /04 and both 00 files are assigned form narayana.",
+            "kind": "wiring",
+            "evidence": "Form assignment by title (prior audit); none of these files has a Form: header."
+          },
+          {
+            "item": "Point the Vidhānam pill at the live 00_parayana_vidhi.",
+            "kind": "wiring",
+            "evidence": "The entry has no vidhiText; the corpus row is live."
+          },
+          {
+            "item": "Remove the sourcing notes from the meaning lines of 00_parayana_vidhi.",
+            "kind": "text",
+            "evidence": "Reported by the prior audit; the standing rule is that the reader never sees sources."
+          },
+          {
+            "item": "Rule on the order of the texts, which Rāma Stuti file (rama/19 or rama/27) and which āratī to use.",
+            "kind": "ruling",
+            "evidence": "The gist at stuti-parayana-data.ts:43 against the GP 1349 page order."
+          }
+        ]
+      },
+      {
+        "parayana_id": "hanuman-chalisa-mandala",
+        "name": "Hanumān Cālīsā",
+        "components": [
+          {
+            "what": "Hanumān Cālīsā",
+            "status": "live",
+            "evidence": "Bundled tile (44 units); hanuman/02 and hanuman/32",
+            "shelf": "hanuman (matches)"
+          },
+          {
+            "what": "Vidhānam promised by the hero pill",
+            "status": "missing",
+            "evidence": "The entry at stuti-parayana-data.ts:116 has no vidhiText.",
+            "shelf": "none"
+          }
+        ],
+        "reachable_from_page": "Yes, in two taps: 'To recite' opens the Hanumān shelf, then the Cālīsā tile. The pill shows 'Soon'.",
+        "schedule_followable": "Yes. It is one whole text, and the reciter keeps the count.",
+        "needs_building": [
+          {
+            "item": "Rule whether the maṇḍala has a vidhānam. If it does not, hide the pill.",
+            "kind": "ruling",
+            "evidence": "stuti-parayana.tsx:97 renders the pill whether or not a vidhānam exists."
+          }
+        ]
+      },
+      {
+        "parayana_id": "devi-mahatmyam",
+        "name": "Devī Māhātmyam (Durgā Saptaśatī)",
+        "components": [
+          {
+            "what": "13 adhyāyas",
+            "status": "live",
+            "evidence": "devi/durga_saptashati/01-13 live, hashes match; 104+69+44+42+129+24+27+63+41+32+55+41+29=700, contiguous, dhyāna in every adhyāya",
+            "shelf": "devi (Durgā form), Devī page rows 75-87"
+          },
+          {
+            "what": "Kavaca, Argalā, Kīlaka (pūrvāṅga)",
+            "status": "live",
+            "evidence": "devi/durga/05 Kavaca 56v; 03 Argalā 27v (bridges the STOTRA_INDEX stub); 04 Kīlaka 16v",
+            "shelf": "devi; Kavaca Kavaca 14/39 form Others; Argalā Stotra 4 Durgā; Kīlaka row 44 Others"
+          },
+          {
+            "what": "Navārṇa nyāsa / Pāṭhavidhi",
+            "status": "live",
+            "evidence": "devi/durga/41 combined nyāsa (24 units); devi/durga/38 Pāṭhavidhi live",
+            "shelf": "devi rows 67, 69"
+          },
+          {
+            "what": "Devī Sūktas (Vedic ṚV 10.125 and Tantrokta)",
+            "status": "live",
+            "evidence": "durga/42 unaccented ṚV 10.125; veda/rigveda/03 accented (itara); durga/43 Tantrokta 30v",
+            "shelf": "devi Sūkta 5-6 Others; accented copy on itara"
+          },
+          {
+            "what": "Three rahasyas",
+            "status": "live",
+            "evidence": "durga_saptashati/14-16",
+            "shelf": "devi"
+          },
+          {
+            "what": "Name stub 'Devī Mahātmyam (Durgā Saptaśatī)'",
+            "status": "unclear",
+            "evidence": "Catalogue stub stays SOON (Stotra 240/240); searching the Devī page for Māhātmya/माहात्म्य/మాహాత్మ్య matches only this stub",
+            "shelf": "devi"
+          },
+          {
+            "what": "Vidhānam pill",
+            "status": "missing",
+            "evidence": "stuti-parayana.tsx:97 renders VidhiJump(hymnId=p.vidhiText) unconditionally; no entry sets vidhiText, so the pill shows disabled 'soon'",
+            "shelf": "n/a"
+          }
+        ],
+        "reachable_from_page": "Only through the To-recite deity link (stuti-parayana.tsx:149) to the Devī page (365 rows, form 'all'). The 17 parts lie scattered across the Kavaca, Stotra and Sūkta groups. The Durgā form chip hides Kavaca, Kīlaka and the Sūktas. A search for the work's name finds only the SOON stub.",
+        "schedule_followable": "Text is complete for any schedule. Nothing gathers one day's portion, and no row is labelled with the day it belongs to. The reciter must put them in order by hand. The only chaining is the Home daily list (favourites plus Begin auto-advance).",
+        "needs_building": [
+          {
+            "item": "Point the stub, or the page, at an ordered sequence: Kavaca, Argalā, Kīlaka, nyāsa, 13 adhyāyas, Sūktas, rahasyas",
+            "kind": "wiring",
+            "evidence": "place() has no set/siblings on Saptaśatī rows; siblingsOf uses h.set"
+          },
+          {
+            "item": "Set vidhiText to devi/durga/38 and make VidhiJump fetch corpus verses",
+            "kind": "wiring",
+            "evidence": "VidhiJump needs hymn.verses; corpus rows get verses only through useCorpusText in the reader"
+          },
+          {
+            "item": "Retire or bridge the SOON stub so the name search finds the real text",
+            "kind": "wiring",
+            "evidence": "normTitle key does not match any corpus row title"
+          }
+        ]
+      },
+      {
+        "parayana_id": "lalita-parayana",
+        "name": "Lalitā pārāyaṇa (Sahasranāma)",
+        "components": [
+          {
+            "what": "Sahasranāma stotram with pūrva/uttara bhāga",
+            "status": "live",
+            "evidence": "corpus devi/lalita/36 (377 verses + 1000 names, live bd5f4603) is bridged to the bundled tile. Because installCorpus runs before installBundled (main.tsx:49/51), the reader normally sees the bundled text: 20 verses plus generated name-ślokas, a 13-verse phalaśruti and no pūrvapīṭhikā",
+            "shelf": "devi Sahasranāma 2/10"
+          },
+          {
+            "what": "Nāmāvali (dative names, for arcana)",
+            "status": "live",
+            "evidence": "The Nāmalu tab (stuti-reader.tsx 292-330) builds datives by rule and gets at least 323 wrong: 302 ī-stems, 7 ū-stems, 4 consonant stems, six -mātā names, Ātmā, Mahimā, Jyotiḥ. The Deva/Telugu output is broken for 9 ḥ-final stems. The bundled Sahasranāmāvali (1/10) has no parts, so it has no Nāmalu tab",
+            "shelf": "devi Sahasranāma 1/10 and 2/10"
+          },
+          {
+            "what": "Printed dative table in devi/lalita/36",
+            "status": "live",
+            "evidence": "It is not shown to the reader, and it has transcription errors, e.g. 31 मुजान्वितायै, 64 वैभायै, 487 दंष्ट्रोज्वलायै, 520 निलायै, 615 आदिशक्तयै, 680 विर्जितायै",
+            "shelf": "devi"
+          },
+          {
+            "what": "Aṣṭottara",
+            "status": "live",
+            "evidence": "devi/lalita/37 shows only its colophon verse; its 108 names are never shown. puja/smarta/38 sends the arcana to it",
+            "shelf": "devi"
+          },
+          {
+            "what": "Lalitā vidhānam",
+            "status": "missing",
+            "evidence": "No vidhānam text exists; the pill shows disabled 'soon'",
+            "shelf": "n/a"
+          }
+        ],
+        "reachable_from_page": "Through the deity link to the Devī page, form 'all'. The Sahasranāma group's first two rows are this work.",
+        "schedule_followable": "Yes for daily or Friday recitation of the stotram. The arcana use cannot be followed correctly, because the name list is generated wrong.",
+        "needs_building": [
+          {
+            "item": "Show the printed dative table from 36 in the Nāmalu tab, instead of the generated one, once the table is proofed",
+            "kind": "wiring",
+            "evidence": "toDativeIast/Deva produces at least 323 wrong datives"
+          },
+          {
+            "item": "Proof the printed table's errors in 36. It is another session's file, so the user must agree first",
+            "kind": "ruling",
+            "evidence": "8 or more listed slips"
+          },
+          {
+            "item": "Show 37's 108 names",
+            "kind": "wiring",
+            "evidence": "Only the colophon is displayed"
+          },
+          {
+            "item": "Write a Lalitā vidhānam, or hide the pill",
+            "kind": "ruling",
+            "evidence": "No text exists; vidhiText is unset"
+          }
+        ]
+      },
+      {
+        "parayana_id": "rudram-ekadasini",
+        "name": "Rudra Ekādaśinī",
+        "components": [
+          {
+            "what": "Namakam (TS 4.5), accented",
+            "status": "built_not_uploaded",
+            "evidence": "veda/taittiriya/08, committed f4b2c2e1 (hash ceb3bbe6). The working copy was edited by a parallel session and is uncommitted (7071e851). 11 units; all 218 deva lines accented. Not in the live index or in corpus/index.json",
+            "shelf": "itara (deity itara, so the Śiva page does not show it)"
+          },
+          {
+            "what": "Camakam (TS 4.7), accented",
+            "status": "built_not_uploaded",
+            "evidence": "veda/taittiriya/09, committed (4cae0cff), working copy uncommitted (eaff74b8); 11 units, 111 accented lines. The untracked bin/rudram_collate_titus.py, made at 22:27, shows the text is still being collated",
+            "shelf": "itara"
+          },
+          {
+            "what": "Mahānyāsa (pūrvāṅga)",
+            "status": "live",
+            "evidence": "vidhi/taittiriya/04, live fb774a50, accented, 166 units; its blurb says it is recited before the Śrī Rudram",
+            "shelf": "itara"
+          },
+          {
+            "what": "Abhiṣeka setting",
+            "status": "live",
+            "evidence": "puja/smarta/17 unit 17 and puja/smarta/50 are live on itara. puja/smarta/05 unit 57 wrongly says the corpus carries the Rudram under ../../shiva/",
+            "shelf": "itara"
+          },
+          {
+            "what": "Śiva-page stub 'Śrī Rudram (Namakam · Camakam)'",
+            "status": "unclear",
+            "evidence": "Stotra 18/18, SOON. Even with Shelves: shiva, the keys rudramnamakam/rudramcamakam do not bridge to the stub's key rudram",
+            "shelf": "shiva"
+          },
+          {
+            "what": "~/Downloads drafts",
+            "status": "draft_unpublishable",
+            "evidence": "Standing ruling of 23 Oct: they may not be published",
+            "shelf": "n/a"
+          }
+        ],
+        "reachable_from_page": "No. The deity link goes to the Śiva page, where only the SOON stub stands. The texts are not uploaded, and they would land on itara.",
+        "schedule_followable": "No. The text is not live. Eleven recitations of the Namakam with the Camakam anuvākas interleaved cannot be gathered or sequenced.",
+        "needs_building": [
+          {
+            "item": "Finish the parallel session's TITUS collation, commit, and upload 08/09",
+            "kind": "upload",
+            "evidence": "Working copy uncommitted; files absent from live index"
+          },
+          {
+            "item": "Add Shelves: shiva and bridge the stub (or retitle) so the Śiva page opens the text",
+            "kind": "wiring",
+            "evidence": "deity itara; key mismatch with stub"
+          },
+          {
+            "item": "Correct the false cross-reference in puja/smarta/05 unit 57",
+            "kind": "text",
+            "evidence": "Points to ../../shiva/, where no Rudram exists"
+          },
+          {
+            "item": "Decide whether the vidhānam pill points to the Mahānyāsa (vidhi/taittiriya/04)",
+            "kind": "ruling",
+            "evidence": "The entry names no vidhi text; the Mahānyāsa is the natural pūrvāṅga"
+          },
+          {
+            "item": "Build the ekādaśinī order (Namakam ×11, with one Camakam anuvāka after each)",
+            "kind": "wiring",
+            "evidence": "Nothing in the app sequences rows except the Home daily list"
+          }
+        ]
+      },
+      {
+        "parayana_id": "bhagavad-gita",
+        "name": "Bhagavad Gītā Pārāyaṇa",
+        "components": [
+          {
+            "what": "Adhyāyas 1–18 (all three schedules need all 18)",
+            "status": "live",
+            "evidence": "Live index bhagavadgita/01–18: 18 of 18, deity [vishnu], genre Gītā, published 2026-10-20; units 48,73,44,43,30,48,31,29,35,43,56,21,36,28,21,25,29,79 = 701 verses + 18 colophons. corpus/index.json identical to live (same built stamp 2026-10-31T17:07:31Z, 0 id or hash differences). 701 vs 700 turns on 13.1, recorded in the file (stotras/CLAUDE.md).",
+            "shelf": "vishnu (build_corpus.py SHELF bhagavadgita→vishnu), Gītā genre group. Matches page deity vishnu."
+          },
+          {
+            "what": "Gītā Dhyānam at the head of each sitting",
+            "status": "live",
+            "evidence": "Corpus bhagavadgita/19 'Śrī Gītā Dhyānam', 9 units, published 2026-10-20; bundled 'Bhagavad Gītā (Dhyānam)' in stotra-index-data.ts. Two tiles.",
+            "shelf": "vishnu, Gītā group. Matches."
+          }
+        ],
+        "reachable_from_page": "ParayanaDetail (stuti-parayana.tsx) renders VidhiJump with p.vidhiText, which no pārāyaṇa entry sets (only stuti-vrata-data.ts:211 sets vidhiText), so the pill is disabled 'Vidhānam' + 'SOON' (comingSoon redefined at stuti-i18n.ts:994 as 'Soon', CSS uppercases). Unlike stuti-vrata.tsx:540, the pārāyaṇa page does not guard it with vidhiReady. 'To recite' is DeityLink to the whole Viṣṇu shelf; the reciter opens each adhyāya tile separately.",
+        "schedule_followable": "Yes: every cut of the 18-day, 7-day and one-day schedules falls on an adhyāya tile boundary; the dhyānam is its own tile.",
+        "needs_building": [
+          {
+            "item": "Decide what the 'Vidhānam' pill on this page should open, or hide it (it shows SOON for a text nothing provides)",
+            "kind": "ruling",
+            "evidence": "stuti-parayana.tsx:97 and design stuti-parayana.jsx:88 render it unguarded; vidhiText absent from stuti-parayana-data.ts and design stuti-parayana-data.js."
+          }
+        ]
+      },
+      {
+        "parayana_id": "bhagavata-saptaha",
+        "name": "Bhāgavata Saptāha",
+        "components": [
+          {
+            "what": "All 12 skandhas, 335 adhyāyas",
+            "status": "live",
+            "evidence": "Live vishnu/bhagavata: 335 rows, per skandha 19,10,33,31,26,19,15,24,24,90,31,13, each numbered contiguously with no gaps, title numbering matches id; 14,434 units; published 2026-10-20.",
+            "shelf": "vishnu; 331 in Stotra group, 10.21/10.31/10.35/10.47 in Gītā group (genre_of 'gita'). Matches page deity."
+          },
+          {
+            "what": "Śuka–Parīkṣit parting closing day 7",
+            "status": "live",
+            "evidence": "vishnu/bhagavata/1205 (14 units) and 1206 live.",
+            "shelf": "vishnu. Matches."
+          },
+          {
+            "what": "Hāratī closing day 7",
+            "status": "missing",
+            "evidence": "Title search of stotras/ finds āratīs only for Hanumān (hanuman/30), Rāmāyaṇa (rama/24), Jānakīnātha (rama/25), Devī (devi/durga/47), Lalitā Nīrājanam (devi/lalita/22); no 'Jagadīśa Hare' or Bhāgavata āratī in stotras/, stuti-app/src or design app.",
+            "shelf": "none"
+          },
+          {
+            "what": "Bhāgavata Māhātmya, Padma 1–6 and Skanda 1–4 (not named by the entry)",
+            "status": "built_not_uploaded",
+            "evidence": "0001–0006, 1301–1304 all 'Published: 2026-11-14', 703 verses (504 + 199); absent from live index (no skandha 00 or 13 ids). 0006 is 'The procedure of the seven-day reading'.",
+            "shelf": "vishnu once uploaded. Matches."
+          }
+        ],
+        "reachable_from_page": "Same two controls: disabled 'Vidhānam' SOON pill (vidhiText unset) and DeityLink to the whole Viṣṇu shelf; 335 adhyāyas opened one tile at a time, four of them filed in the Gītā group; nothing on the page lists a day's portion.",
+        "schedule_followable": "7 days: yes at file level; every cut is a skandha/adhyāya boundary, but '10 (pūrva)/(uttara)' is shown in no title (colophons put the split at 10.49/10.50). One month: no as written; 'roughly one adhyāya a day' covers about 30 of 335.",
+        "needs_building": [
+          {
+            "item": "A way to reach the 335 adhyāyas in order from the page",
+            "kind": "wiring",
+            "evidence": "stuti-parayana.tsx:97,149; 1.1 sits deep in the Viṣṇu Stotra group; deliberate deity-page design (stuti-i18n.ts:985), so designer's call."
+          },
+          {
+            "item": "Keep 10.21, 10.31, 10.35, 10.47 in the adhyāya run (now genre Gītā)",
+            "kind": "wiring",
+            "evidence": "build_corpus.py genre_of line 155; live rows 1021/1031/1035/1047 genre 'Gītā'."
+          },
+          {
+            "item": "Month schedule: 'one adhyāya a day' cannot finish 335 adhyāyas (about 11 a day needed), all three languages",
+            "kind": "data",
+            "evidence": "stuti-parayana-data.ts:96, from design stuti-parayana-data.js:96."
+          },
+          {
+            "item": "State where 10 pūrva ends (10.1–49 / 10.50–90)",
+            "kind": "data",
+            "evidence": "stuti-parayana-data.ts:95; only colophons of 1049/1050 mark it."
+          },
+          {
+            "item": "Decide whether a hāratī text is carried, and which",
+            "kind": "ruling",
+            "evidence": "No Viṣṇu/Bhāgavata āratī anywhere in stotras/, app or design."
+          },
+          {
+            "item": "Decide whether the saptāha includes the Māhātmya; if yes, upload the 10 built files and name them in day 1",
+            "kind": "ruling",
+            "evidence": "Files Published 2026-11-14, not in live index built 2026-10-31."
+          }
+        ]
+      },
+      {
+        "parayana_id": "vishnu-sahasranama-parayana",
+        "name": "Viṣṇu Sahasranāma Pārāyaṇa",
+        "components": [
+          {
+            "what": "Viṣṇu Sahasranāma Stotram whole, with pūrva/uttarapīṭhikā",
+            "status": "live",
+            "evidence": "Bundled hymn vishnu-visnu-sahasranama-stotram (stuti-body-main.ts index 3, 176 verses) and corpus vishnu/25 (1238 units, published 2026-10-20); place() keeps the bundled seed's verses when present (stuti-corpus.ts:112–118).",
+            "shelf": "vishnu, Sahasranāma group. Matches."
+          }
+        ],
+        "reachable_from_page": "'To recite' opens the Viṣṇu shelf; the Sahasranāma group is first and the stotram is near its top. The 'Vidhānam' pill is disabled SOON because vidhiText is unset.",
+        "schedule_followable": "Yes; no cuts, whole text daily or on Ekādaśī/Saturday.",
+        "needs_building": [
+          {
+            "item": "Point the pill's vidhiText at the complete bundled stotram, or hide the pill; it shows SOON for a text that is live",
+            "kind": "wiring",
+            "evidence": "stuti-parayana.tsx:97; vidhiText absent from entry and design source."
+          },
+          {
+            "item": "'twice a fortnight' for Ekādaśī: it falls once per pakṣa (twice a month); same in deva and tel",
+            "kind": "data",
+            "evidence": "stuti-parayana-data.ts:111 from design stuti-parayana-data.js:111."
+          }
+        ]
+      },
+      {
+        "parayana_id": "none:valmiki-ramayana",
+        "name": "Vālmīki Rāmāyaṇa (whole, navāha)",
+        "components": [
+          {
+            "what": "Bāla 77, Ayodhyā 119, Araṇya 75, Kiṣkindhā 67, Sundara 68, Yuddha 128 sargas, glossed",
+            "status": "live",
+            "evidence": "live index rows match disk hashes; Published 2026-10-20",
+            "shelf": "vishnu (rama form)"
+          },
+          {
+            "what": "Ayodhyā 61.26-27 and Yuddha 79.41, 89.53, 94.41, 104.27, 114.36 carry only 2 of 4 quarters",
+            "status": "live",
+            "evidence": "GP OCR gp1 ~39159-39169; gp2 48791, 51537, 53306, 56260, 59492",
+            "shelf": "vishnu"
+          },
+          {
+            "what": "Uttara 111 + prakṣipta 2, glossed",
+            "status": "draft_unpublishable",
+            "evidence": "no Published header; Uttara 060-111 Titles/colophons run +2 (bf8e90d4); 4.32, 8.28, 8.29, 40.31, 56.29 are half-verses (gp2 64542...78499)",
+            "shelf": "vishnu"
+          },
+          {
+            "what": "Navāha vidhi set (kavaca, book-pūjā, maṅgalāśāsana, viniyoga)",
+            "status": "missing",
+            "evidence": "gp1_djvu 2947-3158; only scattered verses in rama/01, rama/28, hanuman/17",
+            "shelf": "none"
+          },
+          {
+            "what": "Pārāyaṇa entry in stuti-parayana-data",
+            "status": "missing",
+            "evidence": "9 entries, none Rāmāyaṇa",
+            "shelf": "none"
+          }
+        ],
+        "reachable_from_page": "No page. Sargas reachable via Viṣṇu shelf (all/Rāma), Type lens, search; order sorted by path, kāṇḍas interleave alphabetically (Araṇya before Bāla).",
+        "schedule_followable": "Only by hand; no next-sarga advance. Day 9 re-read can use rama/31 (stotranidhi copy of Yuddha last sarga). GP's Yuddha 50/99 stops assume another division; unverified.",
+        "needs_building": [
+          {
+            "item": "Restore missing quarters of 12 verses (7 live, 5 Uttara)",
+            "kind": "text",
+            "evidence": "GP OCR lines cited"
+          },
+          {
+            "item": "Mend 52 Uttara sarga Titles/headers/colophons (+2 offset)",
+            "kind": "text",
+            "evidence": "060 says Sarga 62; 111 says 113"
+          },
+          {
+            "item": "Publish Uttara after mends (--write-ids, sync) on user's yes",
+            "kind": "upload",
+            "evidence": "0 Published; absent from corpus-ids.json"
+          },
+          {
+            "item": "Rule whether a Rāmāyaṇa pārāyaṇa entry exists and on whose schedule (GP navāha, with/without Uttara)",
+            "kind": "ruling",
+            "evidence": "no entry; GP gives two tables"
+          },
+          {
+            "item": "Sort: headers so kāṇḍas read in order",
+            "kind": "data",
+            "evidence": "0 rows carry sort"
+          },
+          {
+            "item": "Uttara 072 Form: rama (madhura regex sends it to Kṛṣṇa)",
+            "kind": "data",
+            "evidence": "FORM_RULES vishnu krishna regex"
+          },
+          {
+            "item": "GP navāha vidhi pieces, if on GP's terms",
+            "kind": "text",
+            "evidence": "gp1 2947-3158"
+          }
+        ]
+      },
+      {
+        "parayana_id": "none:narayaniyam",
+        "name": "Nārāyaṇīyam",
+        "components": [
+          {
+            "what": "100 daśakas, 1,136 units, glossed",
+            "status": "live",
+            "evidence": "Published 2026-10-20",
+            "shelf": "vishnu (narayana form, some krishna/rama/narasimha)"
+          },
+          {
+            "what": "Pārāyaṇa schedule",
+            "status": "missing",
+            "evidence": "README 'Pārāyaṇa apparatus' open; LAUNCH_CHECKLIST F line 573",
+            "shelf": "none"
+          }
+        ],
+        "reachable_from_page": "No page; Viṣṇu shelf opens on 'all' so all 100 visible (rows 951-1050).",
+        "schedule_followable": "No schedule exists.",
+        "needs_building": [
+          {
+            "item": "Rule the pārāyaṇa schedule and whether it gets an entry",
+            "kind": "ruling",
+            "evidence": "narayaniyam-open-decisions; checklist F"
+          }
+        ]
+      },
+      {
+        "parayana_id": "none:gurucaritra-dvisahasri",
+        "name": "Gurucaritra (Dvisāhasrī, saptāha)",
+        "components": [
+          {
+            "what": "27 rows: paddhati, 00a, adhyāyas 01-25, 2,017 units glossed",
+            "status": "live",
+            "evidence": "Published 2026-10-20",
+            "shelf": "guru"
+          },
+          {
+            "what": "Seven-day paddhati (stops 4, 9, 14, 17, 19, 21, 23)",
+            "status": "live",
+            "evidence": "00 paddhati, 5 units",
+            "shelf": "guru"
+          },
+          {
+            "what": "Apology stotra as a section",
+            "status": "unclear",
+            "evidence": "units 44-53, header says 43-52; no section tags, so reader shows none and search misses it",
+            "shelf": "guru"
+          }
+        ],
+        "reachable_from_page": "No page; guru shelf rows 16-42.",
+        "schedule_followable": "Yes by hand from the paddhati text; no app wiring.",
+        "needs_building": [
+          {
+            "item": "Rule whether it gets a pārāyaṇa entry",
+            "kind": "ruling",
+            "evidence": "none of 9 entries"
+          },
+          {
+            "item": "Fix header Sections/Metre to 44-53 and tag the apology section",
+            "kind": "text",
+            "evidence": "units 43 śayana, 44 'Here begins', 53 'closes'"
+          }
+        ]
+      },
+      {
+        "parayana_id": "none:ashtavakra-gita",
+        "name": "Aṣṭāvakra Gītā",
+        "components": [
+          {
+            "what": "21 prakaraṇas, 304 units",
+            "status": "live",
+            "evidence": "live index; itara shelf, Gītā genre",
+            "shelf": "itara"
+          }
+        ],
+        "reachable_from_page": "No page; itara is a deity id so a page could link it.",
+        "schedule_followable": "No schedule; no pārāyaṇa tradition cited.",
+        "needs_building": [
+          {
+            "item": "Rule whether it is a pārāyaṇa at all",
+            "kind": "ruling",
+            "evidence": "no source mentions one"
+          }
+        ]
+      },
+      {
+        "parayana_id": "shelf:ramayanam",
+        "name": "Library 'Rāmāyaṇam' collection card",
+        "components": [
+          {
+            "what": "Coming-soon card",
+            "status": "live",
+            "evidence": "stuti-library.tsx 127-138 hard-coded coll-card-soon, no handler",
+            "shelf": "library"
+          },
+          {
+            "what": "Six kāṇḍas",
+            "status": "live",
+            "evidence": "as above",
+            "shelf": "vishnu"
+          },
+          {
+            "what": "Uttara",
+            "status": "draft_unpublishable",
+            "evidence": "title offset + half-verses",
+            "shelf": "vishnu"
+          }
+        ],
+        "reachable_from_page": "Card not clickable.",
+        "schedule_followable": "n/a",
+        "needs_building": [
+          {
+            "item": "Destination for the card (design file stuti-library.jsx 114-125)",
+            "kind": "wiring",
+            "evidence": "no handler"
+          },
+          {
+            "item": "Uttara upload after mends",
+            "kind": "upload",
+            "evidence": "see Rāmāyaṇa entry"
+          },
+          {
+            "item": "Kāṇḍa order (Sort:)",
+            "kind": "data",
+            "evidence": "0 sort rows"
+          }
+        ]
+      },
+      {
+        "parayana_id": "shelf:puranas",
+        "name": "Library 'Purāṇas' collection card",
+        "components": [
+          {
+            "what": "Coming-soon card",
+            "status": "live",
+            "evidence": "stuti-library.tsx hard-coded",
+            "shelf": "library"
+          },
+          {
+            "what": "Bhāgavata 335 skandha files",
+            "status": "live",
+            "evidence": "live index",
+            "shelf": "bhagavata"
+          },
+          {
+            "what": "10 Bhāgavata māhātmyas",
+            "status": "built_not_uploaded",
+            "evidence": "Published 2026-11-14, not in live index or corpus-ids.json",
+            "shelf": "bhagavata"
+          },
+          {
+            "what": "Devī Māhātmya 16",
+            "status": "live",
+            "evidence": "devi/durga_saptashati",
+            "shelf": "devi"
+          }
+        ],
+        "reachable_from_page": "Card not clickable.",
+        "schedule_followable": "n/a",
+        "needs_building": [
+          {
+            "item": "Rule what the card holds",
+            "kind": "ruling",
+            "evidence": "only Bhāgavata and Devī Māhātmya exist"
+          },
+          {
+            "item": "Card destination",
+            "kind": "wiring",
+            "evidence": "no handler"
+          },
+          {
+            "item": "Upload 10 māhātmyas (--write-ids, sync) on yes",
+            "kind": "upload",
+            "evidence": "listed-not-live 12"
+          }
+        ]
+      }
+    ],
+    "overturned": [
+      "None overturned. Spot-checked: 68 sarga files and 14 rama/sundarkand ids (00, 00_parayana_vidhi, 01–12) are live, and the three entries have no vidhiText.",
+      "Lalitā Nāmalu: the earlier audit counted 318 wrong datives. There are at least 323: 302 ī-stems, 7 ū-stems, 4 consonant stems, 6 -mātā names (not 5, because the capitalised Mātā 456 was missed), Ātmā, Mahimā, Jyotiḥ and Gatiḥ. There are also 49 optional -aye forms.",
+      "Lalitā printed dative table: the earlier audit called it error-free. It has transcription errors, including 31, 64, 66, 487, 496, 520, 615 and 680.",
+      "Rudram line counts: the earlier audit counted 219 and 112 accented lines, which included a header line. The correct counts are 218 and 111.",
+      "Rudram hashes: the committed hashes are out of date. A parallel session has edited the working copy, which is uncommitted, and is collating it against TITUS.",
+      "Rudram unaccented IAST is not a fault specific to Rudram. It is the convention across the corpus (Puruṣa, Durgā, Devī Sūktas, Mahānyāsa).",
+      "Rudram: the earlier audit missed that the Mahānyāsa (vidhi/taittiriya/04) is live and is the natural pūrvāṅga.",
+      "Devī Māhātmyam: added that a search by the work's name finds only the SOON stub, and that the Durgā form chip hides Kavaca, Kīlaka and the Sūktas.",
+      "The Vidhānam pill is not blocking for any of the three works. It renders disabled because vidhiText is unset everywhere.",
+      "None overturned. Every missing, withheld and live claim held up when I searched again (āratī titles, vidhiText in src and design, the live index against corpus/index.json, the adhyāya gaps). I trimmed some unverified tile-position counts.",
+      "Uttara is not publishable as is: 52 Titles +2 and 5 half-verses",
+      "Ayodhyā and Yuddha are not complete: 2 and 5 half-verses live",
+      "Uttara 072 would file under Kṛṣṇa",
+      "Two rows do carry set (hanuman/02, 32)",
+      "Kāṇḍas reachable also via 'all', Type lens, search, not only Viṣṇu→Rāma",
+      "Nārāyaṇīyam needs no Form fix; shelf opens on 'all'; checklist is line 573",
+      "Gurucaritra apology is 44-53 and not a reader section",
+      "VidhiJump stays disabled for corpus texts",
+      "Aṣṭāvakra: itara is a deity id",
+      "Listed count is 2,027, not 2,025",
+      "Navāha day 9 can use rama/31; Yuddha 50/99 division unverified"
+    ],
+    "critic": {
+      "entries": [],
+      "overturned": []
+    }
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Check"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Refute"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 3,
+      "title": "Critic"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "check:hanuman",
+      "phaseIndex": 1,
+      "phaseTitle": "Check",
+      "agentId": "a44b022ed84fe45cb",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796488016567,
+      "queuedAt": 1796488016243,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796489106189,
+      "tokens": 86633,
+      "toolCalls": 103,
+      "durationMs": 1089621,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"sundarakanda\",\"name\":\"Vālmīki Sundarakāṇḍa Pārāyaṇa\",\"components\":[{\"what\":\"Sargas 1–68\",\"status\":\"live\",\"evidence\":\"68/68 rows rama/valmiki_sundarakanda/01–68 in the live index (built 2026-10-31), Published 2026-10-20, lang sa. 2,892 units: 2,824 verses plus 68 colophons. Rebuilt in memory, hashes identical to live. Critical-edition gap accepted 2026-09-13 (README).\",\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "check:devi-shiva",
+      "phaseIndex": 1,
+      "phaseTitle": "Check",
+      "agentId": "aaeb40ae6e4314209",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796488016567,
+      "queuedAt": 1796488016243,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796489020647,
+      "tokens": 308769,
+      "toolCalls": 93,
+      "durationMs": 1002884,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"devi-mahatmyam\",\"name\":\"Devī Māhātmyam Pārāyaṇa\",\"components\":[{\"what\":\"Devī Kavacam — precedes\",\"status\":\"live\",\"evidence\":\"devi/durga/05 'Śrī Devī Kavacam' is the GP Saptaśatī kavaca: it opens 'oṁ namaś-caṇḍikāyai' and closes with the Vārāha Purāṇa colophon. 56 numbered verses, 60 units, Published 2026-10-20. The current source rebuilds to the live hash 49a0a1a3.\",\"sh…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "check:vishnu",
+      "phaseIndex": 1,
+      "phaseTitle": "Check",
+      "agentId": "acd67b5b8c8fe59a5",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796488016568,
+      "queuedAt": 1796488016243,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796488989799,
+      "tokens": 345697,
+      "toolCalls": 93,
+      "durationMs": 972034,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"bhagavad-gita\",\"name\":\"Bhagavad Gītā Pārāyaṇa\",\"components\":[{\"what\":\"Adhyāyas 1–18, the whole text. All three schedules (18 days, 7 days, Gītā Jayantī) need all 18.\",\"status\":\"live\",\"evidence\":\"Live index bhagavadgita/01–18: 18 of 18, deity [vishnu], genre Gītā, published 2026-10-20. The index was built 2026-10-31 and corpus/index.json is identical to it. Sources stotr…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "check:no-entry",
+      "phaseIndex": 1,
+      "phaseTitle": "Check",
+      "agentId": "a14b6ad8975cd3296",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796488016568,
+      "queuedAt": 1796488016243,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796488947715,
+      "tokens": 346175,
+      "toolCalls": 96,
+      "durationMs": 929948,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"none:valmiki-ramayana\",\"name\":\"Vālmīki Rāmāyaṇa — all seven kāṇḍas (no entry)\",\"components\":[{\"what\":\"Bālakāṇḍa — 77 sargas\",\"status\":\"live\",\"evidence\":\"77/77 rows rama/valmiki_balakanda/01–77 in the live index (built 2026-10-31; corpus/index.json byte-identical); every live hash matches disk; Published: 2026-10-20; 2,347 units, all with deva+en/tel/hi\",\"shelf\":\"vishnu,…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "refute:no-entry",
+      "phaseIndex": 2,
+      "phaseTitle": "Refute",
+      "agentId": "ad45d47b11079a03a",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796488947802,
+      "queuedAt": 1796488947791,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796490133973,
+      "tokens": 91487,
+      "toolCalls": 141,
+      "durationMs": 1186170,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"none:valmiki-ramayana\",\"name\":\"Vālmīki Rāmāyaṇa (whole, navāha)\",\"components\":[{\"what\":\"Bāla 77, Ayodhyā 119, Araṇya 75, Kiṣkindhā 67, Sundara 68, Yuddha 128 sargas, glossed\",\"status\":\"live\",\"evidence\":\"live index rows match disk hashes; Published 2026-10-20\",\"shelf\":\"vishnu (rama form)\"},{\"what\":\"Ayodhyā 61.26-27 and Yuddha 79.41, 89.53, 94.41, 104.27, 114.36 carry onl…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "refute:vishnu",
+      "phaseIndex": 2,
+      "phaseTitle": "Refute",
+      "agentId": "a2d7533123896f4e9",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796488989811,
+      "queuedAt": 1796488989805,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796489128609,
+      "tokens": 166131,
+      "toolCalls": 24,
+      "durationMs": 138798,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"bhagavad-gita\",\"name\":\"Bhagavad Gītā Pārāyaṇa\",\"components\":[{\"what\":\"Adhyāyas 1–18 (all three schedules need all 18)\",\"status\":\"live\",\"evidence\":\"Live index bhagavadgita/01–18: 18 of 18, deity [vishnu], genre Gītā, published 2026-10-20; units 48,73,44,43,30,48,31,29,35,43,56,21,36,28,21,25,29,79 = 701 verses + 18 colophons. corpus/index.json identical to live (same bui…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "refute:devi-shiva",
+      "phaseIndex": 2,
+      "phaseTitle": "Refute",
+      "agentId": "afdd551504f1d8e07",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796489020653,
+      "queuedAt": 1796489020650,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796489932936,
+      "tokens": 89089,
+      "toolCalls": 121,
+      "durationMs": 912283,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"devi-mahatmyam\",\"name\":\"Devī Māhātmyam (Durgā Saptaśatī)\",\"components\":[{\"what\":\"13 adhyāyas\",\"status\":\"live\",\"evidence\":\"devi/durga_saptashati/01-13 live, hashes match; 104+69+44+42+129+24+27+63+41+32+55+41+29=700, contiguous, dhyāna in every adhyāya\",\"shelf\":\"devi (Durgā form), Devī page rows 75-87\"},{\"what\":\"Kavaca, Argalā, Kīlaka (pūrvāṅga)\",\"status\":\"live\",\"evidenc…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "refute:hanuman",
+      "phaseIndex": 2,
+      "phaseTitle": "Refute",
+      "agentId": "a787f54ce4152d9c9",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796489106198,
+      "queuedAt": 1796489106194,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796489129443,
+      "tokens": 82567,
+      "toolCalls": 2,
+      "durationMs": 23244,
+      "resultPreview": "{\"entries\":[{\"parayana_id\":\"sundarakanda\",\"name\":\"Vālmīki Sundarakāṇḍa Pārāyaṇa\",\"components\":[{\"what\":\"Sargas 1–68\",\"status\":\"live\",\"evidence\":\"stotras/rama/valmiki_sundarakanda has 68 sarga files (01–68); live index carries rama/valmiki_sundarakanda/01–68, Published 2026-10-20, lang sa; 2,824 verses plus 68 colophons.\",\"shelf\":\"vishnu (form rama). Page sends to hanuman: mismatch\"},{\"what\":\"Vidhā…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "critic",
+      "phaseIndex": 3,
+      "phaseTitle": "Critic",
+      "agentId": "ab222be7f923958a1",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796490133983,
+      "queuedAt": 1796490133979,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are auditing the Anushtaanam (Stuti) app at /Users/bhavanisrikrishna/Documents/Stuti. READ-ONLY: do not edit, create, move or delete any file in the repo, do not commit, and do NOT use any browser tool (the browser pane is shared and in use). Bash, Read and Grep are fine; write scratch files only under /private/tmp/claude-501/s/567433888881/scratchpad/.\n\nHow the app works (verified by the main…",
+      "promptFramed": true,
+      "lastProgressAt": 1796490139712,
+      "tokens": 91410,
+      "toolCalls": 2,
+      "durationMs": 5729,
+      "resultPreview": "{\"entries\":[],\"overturned\":[]}"
+    }
+  ],
+  "totalTokens": 1607958,
+  "totalToolCalls": 675
+}
