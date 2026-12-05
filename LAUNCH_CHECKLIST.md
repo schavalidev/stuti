@@ -439,6 +439,8 @@ is bought.
       box, the same way, returns 297 records for "namaste", and a first attempt
       driven by a URL returned "no results" for *everything*, including the
       control — so a bare zero from that page means nothing until the control is run
+- [ ] **The visible name is now Anushtaanam (27 Nov 2026)**, so every search here
+      must be run again for that name before launch
 - [ ] **India: not searched, and it is the one that matters**, since both products
       are Indian. `tmrsearch.ipindia.gov.in` could not be reached from here, and
       its public search is behind a captcha that is not mine to complete. It is
@@ -554,6 +556,13 @@ than it wants more research.
 - [ ] **Is there a paid tier, ever?** The print meter and the dāna screen hold two
       philosophies at once. The standing recommendation is dāna only, and delete the
       meter
+- [ ] **Apparatus on vrata pages** (S102 audit, 5 Dec 2026). "Awaiting verification",
+      "Sampradāya publication" and Purāṇa chapter citations are shown to the reciter.
+      Is a Purāṇa reference under a story a source, or part of the story?
+- [ ] **Cream discs and deity tiles stay bright at night** (S102) — keep, or dim?
+- [ ] **Telugu bold** (S102) — the interface uses the `'Surasans02 Regular'` alias, so
+      Telugu headings render at body weight. Switch to `'Surasans02'`, or accept it?
+- [ ] **Śītalā Saptamī's day** — the print says Śrāvaṇa kṛṣṇa, the calendar śukla
 - [ ] **Which surface is the front door** — one installable web app, with the site's
       only job being to get people to install it
 
