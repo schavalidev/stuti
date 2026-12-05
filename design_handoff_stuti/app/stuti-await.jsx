@@ -23,7 +23,7 @@ function AwaitingText({ hymn, deity, go, lang = "deva", theme, toggleTheme, back
         <button className="icon-btn" onClick={() => go(backView, { deity: deity.id, from: retView })} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
         <div className="reader-topbar-title">
           <div className="reader-topbar-name display" style={{ fontFamily: font }}>{L.hymnTitle(hymn, lang)}</div>
-          <div className="reader-topbar-by">{hymn.by}</div>
+          <div className="reader-topbar-by">{L.author(hymn.by, lang)}</div>
         </div>
         <div className="reader-topbar-actions">
           <button className="icon-btn" onClick={toggleTheme} aria-label={window.STUTI_L.a("dayNight")}>
@@ -37,7 +37,7 @@ function AwaitingText({ hymn, deity, go, lang = "deva", theme, toggleTheme, back
           <Seal d={deity} size={72} />
           <h1 className="aw-name display" style={{ fontFamily: font }}>{L.hymnTitle(hymn, lang)}</h1>
           <div className="aw-meta">
-            <span>{L.name(deity, lang)}</span><span className="dot" /><span>{hymn.type}</span>
+            <span>{L.name(deity, lang)}</span><span className="dot" /><span>{window.STUTI_LIB.typeLabel(hymn.type, lang)}</span>
           </div>
           <div className="aw-badge"><Icon name="clock" size={15} /> {L.t("awaitingTitle", lang)}</div>
           <p className="aw-body">{L.t("awaitingBody", lang)}</p>
@@ -57,7 +57,7 @@ function AwaitingText({ hymn, deity, go, lang = "deva", theme, toggleTheme, back
                     <button className="hymn-card-main" onClick={() => go("reader", { hymn: h.id, deity: deity.id, from: "deity", ret: backView })}>
                       <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 21, color: "var(--accent-ink)", lineHeight: 1.25 }}>{L.hymnTitle(h, lang)}</div>
                       <div className="hymn-card-meta">
-                        <span>{h.type}</span><span className="dot" /><span>{L.versesCount(h.verses.length, lang)}</span>
+                        <span>{window.STUTI_LIB.typeLabel(h.type, lang)}</span><span className="dot" /><span>{L.versesCount(h.verses.length, lang)}</span>
                       </div>
                     </button>
                   </div>

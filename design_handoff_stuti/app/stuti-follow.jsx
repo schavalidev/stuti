@@ -563,7 +563,7 @@ function FollowButton({ follow, lang }) {
         held.current = false;
         return;
     } follow.toggle(); };
-    return (<button type="button" className={"icon-btn rd-follow-btn" + (follow.on ? " is-on" : "") + (follow.status === "lost" ? " is-lost" : "")} onClick={click} onPointerDown={down} onPointerUp={up} onPointerCancel={up} onPointerLeave={up} onContextMenu={(e) => { e.preventDefault(); }} aria-pressed={follow.on} aria-label={label} title={label}>
+    return (<button type="button" className={"icon-btn rd-follow-btn" + (follow.on ? " is-on" : "") + (follow.status === "lost" ? " is-lost" : "")} onClick={click} onPointerDown={down} onPointerUp={up} onPointerCancel={up} onPointerLeave={up} onContextMenu={(e) => { e.preventDefault(); }} aria-pressed={follow.on} aria-label={label}>
       <Icon name="mic" size={20}/>
     </button>);
 }
@@ -629,7 +629,7 @@ function FollowChip({ follow, lang }) {
         </button>)}
       {follow.on && (st === "listening" || st === "lost" || st === "done") && (follow.recOn
             ? <button type="button" className="rd-follow-act rec on" onClick={() => follow.stop()} aria-label={t("stopRec", lang)}>■ {t("stopRec", lang)}</button>
-            : <button type="button" className="rd-follow-act rec" onClick={follow.record} aria-label={t("recordTitle", lang)} title={t("recordTitle", lang)}>● {t("record", lang)}</button>)}
+            : <button type="button" className="rd-follow-act rec" onClick={follow.record} aria-label={t("recordTitle", lang)}>● {t("record", lang)}</button>)}
     </div>
     {follow.shelf && <RecitationsSheet follow={follow} lang={lang}/>}
     </React.Fragment>);
@@ -639,7 +639,7 @@ function RecordChip({ follow, lang }) {
     if (!follow.supported)
         return null;
     const on = follow.recOn;
-    return (<button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={on ? () => follow.stop() : follow.record} aria-pressed={on} title={t("recordTitle", lang)}>
+    return (<button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={on ? () => follow.stop() : follow.record} aria-pressed={on} aria-label={t("recordTitle", lang)}>
       {on ? "■ " + t("stopRec", lang) : "● " + t("record", lang)}
     </button>);
 }
@@ -649,7 +649,7 @@ function RecitationsButton({ follow, lang }) {
     if (!follow.recs.length)
         return null;
     const label = t("openShelf", lang, { n: follow.recs.length });
-    return (<button type="button" className="icon-btn rd-rec-btn" onClick={follow.openShelf} aria-label={label} title={label}>
+    return (<button type="button" className="icon-btn rd-rec-btn" onClick={follow.openShelf} aria-label={label}>
       <span aria-hidden="true">●</span><span className="rd-rec-count">{follow.recs.length}</span>
     </button>);
 }

@@ -532,7 +532,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <div className={"gs-wm gs-wm-d-" + deity.id}><Emblem d={deity} variant="ink" /></div>
       <header className="gs-head gs-head-nb">
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
-        <div className="gs-rom">{L.name(deity, "roman")} — {L.epithet(deity, "roman")}<span className="gs-count">– {allHymns.length}</span></div>
+        <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">· {L.hymnsCount(allHymns.length)}</span></div>
         <div className="gs-rule" />
       </header>
 
@@ -680,7 +680,7 @@ function RdScriptSeg({ lang, setLang }) {
     <div className="scriptseg" role="group" aria-label={STUTI_L.t("readIn", lang)}>
       {RD_SCRIPTS.map(o => (
         <button key={o.k} className={lang === o.k ? "on" : ""} style={{ fontFamily: o.font }}
-          aria-pressed={lang === o.k} title={o.name} onClick={() => setLang(o.k)}>{o.glyph}</button>
+          aria-pressed={lang === o.k} aria-label={o.name} onClick={() => setLang(o.k)}>{o.glyph}</button>
       ))}
     </div>
   );
@@ -1466,23 +1466,23 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
   const panelBody = (
     <React.Fragment>
       <button className="icon-btn" onClick={() => { panelDismiss(); go("settings", { from: "reader" }); }}
-        aria-label={STUTI_L.t("settings", lang)} title={STUTI_L.t("settings", lang)}>
+        aria-label={STUTI_L.t("settings", lang)}>
         <Icon name="cog" size={20} />
       </button>
       <RdScriptSeg lang={lang} setLang={setLang} />
       <SizePicker dec={() => bumpSize(-1)} inc={() => bumpSize(1)} atMin={fontScale <= SIZES[0]} atMax={fontScale >= SIZES[SIZES.length - 1]} />
       <span className="rd-toppanel-gap" />
-      <button className={"icon-btn" + (shareLeft <= 0 ? " is-locked" : "")} title={limTitle(shareLeft, "share")} aria-label={STUTI_L.t("share", lang)}
+      <button className={"icon-btn" + (shareLeft <= 0 ? " is-locked" : "")} aria-label={STUTI_L.t("share", lang)}
         onClick={() => { panelDismiss(); gated("share", () => setShareOpen(true))(); }}>
         <Icon name="share" size={20} />
         {shareLeft <= 0 && <span className="lock-dot"><Icon name="lock" size={9} /></span>}
       </button>
-      <button className={"icon-btn" + (printLeft <= 0 ? " is-locked" : "")} title={limTitle(printLeft, "printIt")} aria-label={STUTI_L.t("printIt", lang)}
+      <button className={"icon-btn" + (printLeft <= 0 ? " is-locked" : "")} aria-label={STUTI_L.t("printIt", lang)}
         onClick={() => { panelDismiss(); gated("print", () => printStotra(hymn, lang, showMeaning))(); }}>
         <Icon name="print" size={20} />
         {printLeft <= 0 && <span className="lock-dot"><Icon name="lock" size={9} /></span>}
       </button>
-      <button className="icon-btn" onClick={toggleTheme} aria-label={STUTI_L.t("dayNight", lang)} title={STUTI_L.t("dayNight", lang)}>
+      <button className="icon-btn" onClick={toggleTheme} aria-label={STUTI_L.t("dayNight", lang)}>
         <Icon name={theme === "night" ? "sun" : "moon"} size={20} />
       </button>
       <button className={"icon-btn rd-pin-btn" + (panelPin ? " is-on" : "")} onClick={togglePanelPin} aria-pressed={panelPin}
@@ -1507,7 +1507,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
         </button>}
         {/* settings in the corner; when the panel is pinned it carries its own gear */}
         {!panelPin ? <button className="icon-btn" onClick={() => setPanelOpen(v => !v)} aria-expanded={panelOpen}
-          aria-label={STUTI_L.t("readAs", lang)} title={STUTI_L.t("readAs", lang)}>
+          aria-label={STUTI_L.t("readAs", lang)}>
           <Icon name="pin" size={19} />
         </button> : <span className="rd-topbar-pad" aria-hidden="true" />}
       </div>
@@ -1518,18 +1518,18 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
          views share one glyph pair and only the chosen one says its name. */}
       <div className="reader-layers tight" hidden={learnOpen && (playing || (recordOn && (!!rec.take || rec.recording)))}>
         {hymn.about && (
-          <button className="icon-btn" onClick={() => setStoryOpen(true)} aria-label={STUTI_L.t("story", lang)} title={STUTI_L.t("story", lang)}>
+          <button className="icon-btn" onClick={() => setStoryOpen(true)} aria-label={STUTI_L.t("story", lang)}>
             <Icon name="book" size={19} />
           </button>
         )}
         {!namavaliOnly && <div className="rd-view" role="tablist" aria-label={STUTI_L.t("readAs", lang)}>
           <button className={"rd-view-btn" + (!flow ? " on" : "")} role="tab" aria-selected={!flow}
-            aria-label={STUTI_L.t("viewVerse", lang)} title={STUTI_L.t("viewVerse", lang)}
+            aria-label={STUTI_L.t("viewVerse", lang)}
             onClick={() => toRecite(flow ? flowAt.current : null)}>
             <span>{STUTI_L.t("viewVerse", lang)}</span>
           </button>
           <button className={"rd-view-btn" + (flow ? " on" : "")} role="tab" aria-selected={flow}
-            aria-label={STUTI_L.t("viewFlow", lang)} title={STUTI_L.t("viewFlow", lang)}
+            aria-label={STUTI_L.t("viewFlow", lang)}
             onClick={toFlow}>
             <span>{STUTI_L.t("viewFlow", lang)}</span>
           </button>
@@ -1543,7 +1543,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
         <RecordChip follow={follow} lang={lang} />
         {/* how the page moves — two named stops, only where there is a page to move */}
         {flow && !learnOpen && !namaluOpen && (
-          <div className="rd-view rd-pace" role="tablist" aria-label={STUTI_L.t("paceLbl", lang)} title={STUTI_L.t(drift ? "driftNote" : "pointerNote", lang)}>
+          <div className="rd-view rd-pace" role="tablist" aria-label={STUTI_L.t("paceLbl", lang)}>
             <button className={"rd-view-btn" + (!drift ? " on" : "")} role="tab" aria-selected={!drift} onClick={() => setPace(false)}
               style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : lang === "deva" ? { fontFamily: "var(--font-deva)" } : null}>
               <span>{STUTI_L.t("pacePointer", lang)}</span>
@@ -1565,7 +1565,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
       {hasRitual && !parts && (
         <div className="reader-layers tight rd-nyasa" hidden={learnOpen && (playing || (recordOn && (!!rec.take || rec.recording)))}>
           <button className={"chip" + (ritualOn ? " chip-on" : "")} onClick={toggleRitual}
-            title={STUTI_L.t("ritualNote", lang)}
+            aria-label={STUTI_L.t("ritualNote", lang)}
             style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : lang === "deva" ? { fontFamily: "var(--font-deva)" } : null}>
             {STUTI_L.t("ritualChip", lang)}
           </button>
@@ -1584,12 +1584,12 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
               return (
                 <div key={p.key} className="rd-part-seg" role="presentation">
                   <button className={"rd-seg-opt" + (on && !namaluOpen ? " on" : "")} role="tab" aria-selected={on && !namaluOpen}
-                    onClick={() => { setNamaluOpen(false); goVerse(p.at); }} aria-label={STUTI_L.t("tabNamavali", lang)} title={STUTI_L.t("tabNamavali", lang)}
+                    onClick={() => { setNamaluOpen(false); goVerse(p.at); }} aria-label={STUTI_L.t("tabNamavali", lang)}
                     style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : null}>
                     {STUTI_L.t("tabNamavali", lang)}
                   </button>
                   <button className={"rd-seg-opt" + (namaluOpen ? " on" : "")} role="tab" aria-selected={namaluOpen}
-                    onClick={() => setNamaluOpen(true)} aria-label={STUTI_L.t("tabNamalu", lang)} title={STUTI_L.t("tabNamalu", lang)}
+                    onClick={() => setNamaluOpen(true)} aria-label={STUTI_L.t("tabNamalu", lang)}
                     style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : null}>
                     {STUTI_L.t("tabNamalu", lang)}
                   </button>
@@ -1598,7 +1598,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
             }
             return (
               <button key={p.key} className={"rd-part" + (on ? " on" : "")} role="tab" aria-selected={on}
-                onClick={() => goVerse(p.at)} aria-label={label} title={label}
+                onClick={() => goVerse(p.at)} aria-label={label}
                 style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : null}>
                 {partIcon ? <Icon name={partIcon} size={18} /> : (p.key === "stotram" ? STUTI_L.t("gsNamavali", lang) : label)}
               </button>
@@ -1607,7 +1607,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
           {/* the names glossary rides at the end of the parts row on a sahasranāma —
              in the control row it pushed the search glyph out of sight */}
           {hymn.namesKey && (
-            <button className="icon-btn rd-parts-end" onClick={() => setNamesOpen(true)} aria-label={STUTI_L.t("namesLbl", lang)} title={STUTI_L.t("namesLbl", lang)}>
+            <button className="icon-btn rd-parts-end" onClick={() => setNamesOpen(true)} aria-label={STUTI_L.t("namesLbl", lang)}>
               <Icon name="list" size={19} />
             </button>
           )}
@@ -1632,13 +1632,13 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
             {/* the take toggle rides in the same row — a second band would eat the verse */}
             {learnMode === "repeat" && (
               <button className="rd-seg-rec rd-seg-repcount" onClick={cycleRepeatCount}
-                aria-label={STUTI_L.a("aRepeatCount")} title={STUTI_L.a("aRepeatCount")}>
+                aria-label={STUTI_L.a("aRepeatCount")}>
                 <Icon name="repeat" size={17} /><span>×{repeatCount}</span>
               </button>
             )}
             {learnMode === "repeat" && (
               <button className={"rd-seg-rec" + ((follow.supported ? follow.recOn : recordOn) ? " on" : "")} onClick={() => { if (!follow.supported) { setRecordOn(v => !v); return; } if (follow.recOn) { follow.stop(); return; } setLearnOpen(false); setPlaying(false); follow.record(); }}
-                aria-pressed={follow.supported ? follow.recOn : recordOn} aria-label={STUTI_L.t("recordTurn", lang)} title={STUTI_L.t("recordTurn", lang)}>
+                aria-pressed={follow.supported ? follow.recOn : recordOn} aria-label={STUTI_L.t("recordTurn", lang)}>
                 <Icon name="mic" size={17} /><span className="rd-seg-rec-lbl">{STUTI_L.t("recordTurn", lang)}</span>
               </button>
             )}
@@ -1649,7 +1649,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
             {/* always-available exit — while playing or holding a take the chip
                row above is hidden, and Learn could not be switched off at all */}
             <button className="rd-seg-exit" onClick={() => { setLearnOpen(false); setLearnMode(hasAudio ? "listen" : "repeat"); setPlaying(false); }}
-              aria-label={STUTI_L.t("close", lang)} title={STUTI_L.t("close", lang)}>
+              aria-label={STUTI_L.t("close", lang)}>
               <Icon name="close" size={17} />
             </button>
           </div>

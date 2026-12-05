@@ -18,7 +18,7 @@ function useMasaSys() {
   useEffectV2(() => window.STUTI_PREFS.subscribe(() => setS(window.masaSys())), []);
   return s;
 }
-const vp3 = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.tel || o.roman) : o.roman);
+const vp3 = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman || o.tel) : o.roman);
 const vLocale = (lang) => (lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : undefined);
 const vFont = (lang) => window.STUTI_L.font(lang);
 
@@ -568,8 +568,8 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
 
         {isEk && <EkadashiNamed v={v} lang={lang} font={font} />}
         {isPur && <PurnimaNamed v={v} lang={lang} font={font} />}
-        {!isEk && !isPur && <ParvaStory v={v} lang={lang} font={font} />}
-        <ParvaKriya v={v} lang={lang} font={font} />
+        {!isEk && !isPur && <ParvaStory key={"story-" + v.id} v={v} lang={lang} font={font} />}
+        <ParvaKriya key={"kriya-" + v.id} v={v} lang={lang} font={font} />
 
         {v.brief && !isEk && !isPur && !(window.STUTI_PARVA_STORIES && window.STUTI_PARVA_STORIES.has(v.id)) && <div className="vr-brief">{L.t("vrataBrief", lang)}</div>}
 

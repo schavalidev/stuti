@@ -29,6 +29,11 @@ const lgLoc = (lang) => (lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN"
    `read(date)` returns { v: 0 | 0.5 | 1 | 2 | 3, title } — 0 a break, 0.5 a
    hollow bead, 1 a bead, 2 and 3 heavier beads (japa). `onDay` makes the
    beads tappable; `size` is the bead radius. */
+/* a bead is named by its date as a person says it, not by its ISO key */
+function lgSpoken(key) {
+  const ui = document.documentElement.getAttribute("data-ui-lang");
+  try { return new Date(key + "T12:00:00").toLocaleDateString(ui === "telugu" ? "te-IN" : ui === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "long" }); } catch (e) { return key; }
+}
 function Thread({ read, onDay, size = 5, span = LG_SPAN, sel, days: given }) {
   const L = LG(), days = given || L.lastDays(span), today = L.dkey(new Date());
   span = days.length;
@@ -50,8 +55,8 @@ function Thread({ read, onDay, size = 5, span = LG_SPAN, sel, days: given }) {
           const cls = "lg-bead" + (x.future ? " future" : x.v === 0 ? " miss" : x.v === 0.5 ? " half" : " on") + (x.v >= 2 ? " w" + Math.floor(x.v) : "") + (x.key === today ? " today" : "") + (sel === x.key ? " sel" : "");
           const style = { left: (i * step) + "%", width: r * 2, height: r * 2 };
           return onDay
-            ? <button key={x.key} type="button" className={cls} style={style} title={x.title || ""} aria-label={x.key} onClick={() => onDay(x)} />
-            : <span key={x.key} className={cls} style={style} title={x.title || ""} />;
+            ? <button key={x.key} type="button" className={cls} style={style} aria-label={lgSpoken(x.key) + (x.title ? ", " + x.title : "")} onClick={() => onDay(x)} />
+            : <span key={x.key} className={cls} style={style} aria-label={x.title || ""} />;
         })}
       </div>
     </div>

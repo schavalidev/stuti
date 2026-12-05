@@ -106,8 +106,9 @@ window.STUTI_GRAHA_JANMA_EXTRA = (function () {
     name: { roman: r.graha.roman + " " + G.T.janma.roman, deva: r.graha.deva + " " + G.T.janma.deva, tel: r.graha.tel + " " + G.T.janma.tel },
     rule: r.tithi,
     find: (y) => (lunar ? lunar(y, r.masa, r.ti) : null),
-    duration: { roman: "Forenoon", tel: "పూర్వాహ్ణం" },
+    duration: { roman: "Forenoon", deva: "पूर्वाह्ण", tel: "పూర్వాహ్ణం" },
     tagline: { roman: r.rishi.roman + " gotra · " + r.naks.roman + " nakṣatra · " + r.samv.roman + " saṁvatsara.",
+               deva: r.rishi.deva + " गोत्र · " + r.naks.deva + " नक्षत्र · " + r.samv.deva + " संवत्सर।",
                tel: r.rishi.tel + " గోత్రం · " + r.naks.tel + " నక్షత్రం · " + r.samv.tel + " సంవత్సరం." },
     stotras: [{ deity: "navagraha", m: "navagraha" }],
   }));

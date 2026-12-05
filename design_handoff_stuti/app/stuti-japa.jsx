@@ -45,7 +45,7 @@ function ThreadCard({ lang = "deva" }) {
         </div>
       </div>
       <div className="thread-grid" aria-label={L.t("thread", lang)}>
-        {cells.map(c => <span key={c.key} className={"thread-cell l" + c.level + (c.today ? " today" : "")} title={c.key}></span>)}
+        {cells.map(c => <span key={c.key} className={"thread-cell l" + c.level + (c.today ? " today" : "")} aria-label={c.key}></span>)}
       </div>
     </div>
   );
@@ -428,7 +428,7 @@ function JapaHistory({ mid, lang, vertical = false }) {
         <span className="japa-hist-v-n">{weekMalas}<i>7d</i></span>
         <div className="japa-hist-v-bars">
           {days.slice().reverse().map((d) => (
-            <span key={d.key} className={"japa-vbar" + (d.today ? " today" : "") + (d.n ? " on" : "")} title={label(d.key) + " · " + d.n}>
+            <span key={d.key} className={"japa-vbar" + (d.today ? " today" : "") + (d.n ? " on" : "")} aria-label={label(d.key) + " · " + d.n}>
               <i style={{ width: peak ? Math.max(d.n ? 22 : 8, Math.round((d.n / peak) * 100)) + "%" : "8%" }} />
             </span>
           ))}
@@ -446,7 +446,7 @@ function JapaHistory({ mid, lang, vertical = false }) {
       <div className="japa-hist-bars">
         {days.map((d) => (
           <span key={d.key} className={"japa-bar" + (d.today ? " today" : "")}
-            title={label(d.key) + " · " + d.n}>
+            aria-label={label(d.key) + " · " + d.n}>
             <i style={{ height: Math.max(d.n ? 8 : 2, Math.round((d.n / peak) * 100)) + "%" }} />
           </span>
         ))}

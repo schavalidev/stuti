@@ -137,7 +137,7 @@ function PracticeCard({ p, go, lang, from = "daily" }) {
         {done > 0 && <div className="practice-card-track"><span style={{ width: Math.max(6, pct) + "%" }} /></div>}
       </div>
       {p.id === "sandhya-vandanam" && (
-        <button className="icon-btn" aria-label="How to perform sandhyā by your own sampradāya" title="How to perform sandhyā by your own sampradāya"
+        <button className="icon-btn" aria-label="How to perform sandhyā by your own sampradāya"
           style={{ flex: "none", width: 26, height: 26, minWidth: 26, borderRadius: "50%", background: "var(--surface-2)", border: "1px solid var(--line)", color: "var(--ink-soft)", fontSize: "0.8125rem", fontWeight: 700, display: "grid", placeItems: "center" }}
           onClick={(e) => { e.stopPropagation(); go("sandhyaNote", { from }); }}>?</button>
       )}
@@ -262,7 +262,7 @@ function PracticesView({ go, lang = "deva" }) {
     <div className="view libhub scroll">
       <div className="topbar">
         <button className="icon-btn" onClick={() => go("browse")} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
-        <div className="topbar-title display">{L.t("practices", lang)}</div>
+        <div className="topbar-title display">{L.t("nityaAnushtana", lang)}</div>
         <button className="icon-btn" onClick={() => go("search", { from: "practices" })} aria-label={L.t("search", lang)}><Icon name="search" /></button>
       </div>
       <div className="lens-pad">

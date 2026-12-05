@@ -93,4 +93,10 @@
 [data-palette="unified"][data-theme="night"] :is(.fsel-pills .fsel-item.on,.lens-pill.on,.rd-view-btn.on,.rd-seg-btn.on,.sk-seg button.on,.rm-time.on){background:color-mix(in oklab,var(--accent) 19%,var(--surface-2))}
 /* gold is light enough that white on it is thin; the app's own dark ink reads
    better on a filled gold button in both themes */
-[data-palette="unified"][data-theme="night"] :is(.btn-primary,.sk-copy,.fsel-pills .fsel-item.on,.sk-seg button.on){color:#1B150D}
+/* (the chosen chip and segment are not here: at night their fill is a dark
+   tint, line above, so dark ink on them read 1.6:1 — S102) */
+[data-palette="unified"][data-theme="night"] :is(.btn-primary,.sk-copy){color:#1B150D}
+/* the chosen chip and segment at night sit on a dark tint of the accent, so
+   they take the page's own light ink (stuti-components.css forces dark ink
+   on .fsel-item.on for the older filled pill) — S102 */
+[data-palette="unified"][data-theme="night"] :is(.fsel-pills .fsel-item.on,.sk-seg button.on){color:var(--ink)}

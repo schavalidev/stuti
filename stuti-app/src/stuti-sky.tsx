@@ -213,7 +213,7 @@ function SkyHeader({ lang = "deva", greeting, go }) {
 
       {st.current ? (
         <div className="sky-plate" style={{ position: "relative" }}>
-          <div className="sky-plate-cap">{L.t("sandhya", lang)}<button className={"sky-plate-bell" + (bellOn ? " on" : "")} aria-pressed={bellOn} aria-expanded={bellOpen} title="Sandhyā reminders" aria-label="Sandhyā reminders" onClick={toggleSandhyaNotifs}><Icon key={bellOn ? "on" : "off"} name="bell" size={13} /></button></div>
+          <div className="sky-plate-cap">{L.t("sandhya", lang)}<button className={"sky-plate-bell" + (bellOn ? " on" : "")} aria-pressed={bellOn} aria-expanded={bellOpen} aria-label="Sandhyā reminders" onClick={toggleSandhyaNotifs}><Icon key={bellOn ? "on" : "off"} name="bell" size={13} /></button></div>
           <div className="sky-plate-head">
             <b style={{ fontFamily: titleFont }}>{nm(st.current.label)}</b>
             <span className="sky-plate-till" style={{ fontFamily: titleFont }}>{L.t("juncTill", lang).replace("{t}", clock(st.current.end))}</span>
@@ -243,13 +243,13 @@ function SkyHeader({ lang = "deva", greeting, go }) {
           {/* the prāyaścitta stands alone only where there is no hinge line to
               carry it — otherwise the two lines argue over the same arghya */}
           {st.prayaschitta && !st.rite && <div className="sky-plate-note" style={{ width: "calc(100% - 44px)" }}>{L.t("prayaschitta", lang)}</div>}
-          <button className="icon-btn" aria-label="How to perform sandhyā by your own sampradayā" title="How to perform sandhyā by your own sampradayā"
+          <button className="icon-btn" aria-label="How to perform sandhyā by your own sampradāya"
             style={{ position: "absolute", right: 10, bottom: 10, width: 26, height: 26, minWidth: 26, borderRadius: "50%", background: "var(--surface-2)", border: "1px solid var(--line)", color: "var(--ink-soft)", fontSize: "0.8125rem", fontWeight: 700, display: "grid", placeItems: "center" }}
             onClick={(e) => { e.stopPropagation(); if (go) go("sandhyaNote", { from: "home" }); }}>?</button>
         </div>
       ) : ahead ? (
         <div className="sky-plate sky-plate-ahead" style={{ position: "relative" }}>
-          <div className="sky-plate-cap">{L.t("juncNext", lang)}<button className={"sky-plate-bell" + (bellOn ? " on" : "")} aria-pressed={bellOn} aria-expanded={bellOpen} title="Sandhyā reminders" aria-label="Sandhyā reminders" onClick={toggleSandhyaNotifs}><Icon key={bellOn ? "on" : "off"} name="bell" size={13} /></button></div>
+          <div className="sky-plate-cap">{L.t("juncNext", lang)}<button className={"sky-plate-bell" + (bellOn ? " on" : "")} aria-pressed={bellOn} aria-expanded={bellOpen} aria-label="Sandhyā reminders" onClick={toggleSandhyaNotifs}><Icon key={bellOn ? "on" : "off"} name="bell" size={13} /></button></div>
           <div className="sky-plate-head">
             <b style={{ fontFamily: titleFont }}>{nm(ahead.kala.label)}</b>
             <span className="sky-plate-till" style={{ fontFamily: titleFont }}>{clock(ahead.kala.start)}</span>
@@ -257,7 +257,7 @@ function SkyHeader({ lang = "deva", greeting, go }) {
           <div className="sky-plate-foot sky-plate-foot-solo">
             <span>{L.t("sandhyaIn", lang).replace("{t}", syDur(ahead.at, lang, L))}</span>
           </div>
-          <button className="icon-btn" aria-label="How to perform sandhyā by your own sampradayā" title="How to perform sandhyā by your own sampradayā"
+          <button className="icon-btn" aria-label="How to perform sandhyā by your own sampradāya"
             style={{ position: "absolute", right: 10, bottom: 10, width: 26, height: 26, minWidth: 26, borderRadius: "50%", background: "var(--surface-2)", border: "1px solid var(--line)", color: "var(--ink-soft)", fontSize: "0.8125rem", fontWeight: 700, display: "grid", placeItems: "center" }}
             onClick={(e) => { e.stopPropagation(); if (go) go("sandhyaNote", { from: "home" }); }}>?</button>
         </div>

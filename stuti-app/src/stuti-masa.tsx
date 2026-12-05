@@ -14,7 +14,7 @@ import { RtuGlyph, SeasonAmbient } from "./stuti-panchanga";
    whatever else already carries that month: vratas, nomulu and
    pārāyaṇas are read off their own data, not re-typed here.
    ============================================================ */
-const maP = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.tel || o.roman) : o.roman);
+const maP = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman || o.tel) : o.roman);
 const maFont = (lang) => STUTI_L.font(lang);
 const maLocale = (lang) => (lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : undefined);
 /* the six ṛtus, in the sidereal order the lunar months fall into — two months

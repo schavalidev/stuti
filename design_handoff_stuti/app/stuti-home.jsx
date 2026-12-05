@@ -24,7 +24,7 @@ function HomeSearchBar({ go, lang = "deva" }) {
         <span>{L.t("searchHint", lang)}</span>
       </button>
       {window.STUTI_VOICE && window.STUTI_VOICE.supported && (
-        <button type="button" className="voice-btn" onClick={() => go("search", { from: "home", voice: true })} aria-label={L.t("aVoice", lang)} title={L.t("aVoice", lang)}><Icon name="mic" size={19} /></button>
+        <button type="button" className="voice-btn" onClick={() => go("search", { from: "home", voice: true })} aria-label={L.t("aVoice", lang)}><Icon name="mic" size={19} /></button>
       )}
     </div>
   );
@@ -434,7 +434,7 @@ function ParvaOne({ hit, go, lang, onDismiss }) {
     const dl = v.dayLines[hit.dayNo - 1]; sub = dl[T] || dl.roman;
   }
   if (hit.dayNo && hit.days > 1) {
-    const dayOf = L === "telugu" ? `${hit.dayNo}వ రోజు / ${hit.days}` : L === "deva" ? `दिन ${hit.dayNo} / ${hit.days}` : `Day ${hit.dayNo} of ${hit.days}`;
+    const dayOf = window.STUTI_L.t("vrataDayOf", L).replace("{n}", hit.dayNo).replace("{d}", hit.days);
     sub = `${dayOf} · ${sub}`;
   }
   const openVrata = () => go("browse", { libSub: { kind: "vrata", key: v.id, returnTo: "home" } });
@@ -469,7 +469,7 @@ function ParvaOne({ hit, go, lang, onDismiss }) {
           pill read as a second action beside the card's own. */}
       {v.kind === "tarpana" && !hit.eve && window.TarpanaWhy && (
         <button className="icon-btn parva-why" aria-label={window.piT ? window.piT("why", L) : "Why this date?"}
-          title={window.piT ? window.piT("why", L) : "Why this date?"}
+         
           style={{ position: "absolute", right: 10, top: 10, width: 26, height: 26, minWidth: 26, borderRadius: "50%", background: "var(--surface-2)", border: "1px solid var(--line)", color: "var(--ink-soft)", fontSize: "0.8125rem", fontWeight: 600, zIndex: 3 }}
           onClick={(e) => { e.stopPropagation(); setWhy(true); }}>?</button>
       )}
@@ -652,13 +652,13 @@ function HomeA({ go, lang, overlayEl }) {
         <div className="eyebrow rhb-eyebrow" style={{ color: "var(--accent-ink)" }}>
           <span>{t("todaysPanchanga")}</span>
           <button className={"eyebrow-bell" + (panchangaBellOn ? " on" : "")} aria-pressed={panchangaBellOn}
-            title={panchangaBellOn ? "Stop pañcāṅga notifications" : "Notify me with the pañcāṅga"}
+           
             aria-label={panchangaBellOn ? "Stop pañcāṅga notifications" : "Notify me with the pañcāṅga"} onClick={togglePanchangaNotif}>
             <Icon key={panchangaBellOn ? "on" : "off"} name="bell" size={14} />
           </button>
           {vm.muNow && (
             <button className={"rhb-muhurta-badge" + (vm.muNow.kind === "good" ? " good" : " avoid")}
-              title={vm.muNow.label[L === "telugu" ? "tel" : L === "roman" ? "roman" : "deva"]} onClick={explainMu}>
+              aria-label={vm.muNow.label[L === "telugu" ? "tel" : L === "roman" ? "roman" : "deva"]} onClick={explainMu}>
               <Icon name={vm.muNow.kind === "good" ? "spark" : "warn"} size={14} />
             </button>
           )}

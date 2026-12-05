@@ -102,11 +102,11 @@ function PrepSheet({ occ, lang, onClose }) {
               <div className="prep-copy-row prep-opts">
                 <button className="prep-copy" onClick={copy}><Icon name="copy" size={16} />{L.t(copied ? "prepCopied" : "prepCopy", lang)}</button>
                 <button className={"prep-copy" + (shareLeft <= 0 ? " is-locked" : "")} onClick={gated("share", share)}
-                  title={shareLeft > 0 ? L.t("prepShare", lang) + " · " + L.t("limFreeOne", lang) : L.t("limCap", lang)}>
+                  aria-label={shareLeft > 0 ? L.t("prepShare", lang) + " · " + L.t("limFreeOne", lang) : L.t("limCap", lang)}>
                   <Icon name="share" size={16} />{L.t("prepShare", lang)}{shareLeft <= 0 && <LimitLock size={12} />}
                 </button>
                 <button className={"prep-copy" + (packLeft <= 0 ? " is-locked" : "")} onClick={gated("pack", printPack)}
-                  title={packLeft > 0 ? L.t("prepPrint", lang) + " · " + L.t("limFreeOne", lang) : L.t("limCap", lang)}>
+                  aria-label={packLeft > 0 ? L.t("prepPrint", lang) + " · " + L.t("limFreeOne", lang) : L.t("limCap", lang)}>
                   <Icon name="print" size={16} />{L.t("prepPrint", lang)}{packLeft <= 0 && <LimitLock size={12} />}
                 </button>
               </div>

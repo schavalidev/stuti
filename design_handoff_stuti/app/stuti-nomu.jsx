@@ -11,7 +11,7 @@
    The guide reuses the vrata guide's own classes so the two read as
    one book with two chapters, and adds nothing to the stylesheet.
    ============================================================ */
-const nomP = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.tel || o.roman) : o.roman);
+const nomP = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman || o.tel) : o.roman);
 const nomFont = (lang) => window.STUTI_L.font(lang);
 
 /* the classifier lives in STUTI_KEEP so the bell and these chips agree */

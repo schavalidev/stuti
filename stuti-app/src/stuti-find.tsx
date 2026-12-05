@@ -85,7 +85,7 @@ function FindStrip({ lines, hymn, lang, active, onPick, onClose }) {
           style={font ? { fontFamily: font } : null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
           onKeyDown={e => { if (e.key === "Enter" && hits.length) onPick(hits[0].i); if (e.key === "Escape") onClose(); }} />
         <VoiceButton lang={lang} size={17} onInterim={setQ} onResult={setQ} />
-        {canHear && <button className={"rd-find-mic" + (hearing ? " on" : "")} onClick={listen} aria-pressed={hearing} aria-label={L.t("findSay", lang)} title={L.t("findSay", lang)}><Icon name="mic" size={18} /></button>}
+        {canHear && <button className={"rd-find-mic" + (hearing ? " on" : "")} onClick={listen} aria-pressed={hearing} aria-label={L.t("findSay", lang)}><Icon name="mic" size={18} /></button>}
         <button className="rd-find-x" onClick={onClose} aria-label={L.t("close", lang)}><Icon name="close" size={17} /></button>
       </div>
       {hearing && <div className="rd-peekhint rd-find-note">{L.t("findListening", lang)}</div>}

@@ -220,10 +220,10 @@ function RecordStrip({ rec, expectedMs, beats, lang, onAgain }) {
         <TakeTrace env={take.env} beats={beats} playedFrac={frac} />
         <div className={"rt-verdict " + v.tone}>{L.t(v.key, lang)}</div>
       </div>
-      <button className="rt-again" onClick={onAgain} aria-label={L.t("recordAgain", lang)} title={L.t("recordAgain", lang)}>
+      <button className="rt-again" onClick={onAgain} aria-label={L.t("recordAgain", lang)}>
         <Icon name="repeat" size={16} />
       </button>
-      <button className="rt-x" onClick={rec.clear} aria-label={L.t("discardTake", lang)} title={L.t("discardTake", lang)}>×</button>
+      <button className="rt-x" onClick={rec.clear} aria-label={L.t("discardTake", lang)}>×</button>
       {take.url && <audio ref={audio} src={take.url} preload="auto" />}
     </div>
   );

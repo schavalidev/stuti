@@ -984,12 +984,12 @@ export const AKSHARA_PANCHANGA = (function () {
 
     // derived observances (from tithi)
     const observances = [];
-    if (tIndex === 10)      observances.push({ id: "ekadashi-s", name: "Ekādaśī", deva: "एकादशी", kind: "vrata", note: "Śukla Ekādaśī — a fasting day sacred to Viṣṇu." });
-    else if (tIndex === 25) observances.push({ id: "ekadashi-k", name: "Ekādaśī", deva: "एकादशी", kind: "vrata", note: "Kṛṣṇa Ekādaśī — a fasting day sacred to Viṣṇu." });
-    if (isFull)             observances.push({ id: "purnima", name: "Pūrṇimā", deva: "पूर्णिमा", kind: "observance", note: "Full moon — auspicious for worship and charity." });
-    if (isNew)              observances.push({ id: "amavasya", name: "Amāvāsyā", deva: "अमावस्या", kind: "observance", note: "New moon — a day for remembrance of ancestors (pitṛ)." });
-    if (tIndex === 18)      observances.push({ id: "sankashti", name: "Saṅkaṣṭī Caturthī", deva: "सङ्कष्टी", kind: "vrata", note: "Kṛṣṇa Caturthī — fasting to Gaṇeśa, broken at moonrise." });
-    if (tIndex === 3)       observances.push({ id: "vinayaka", name: "Vināyaka Caturthī", deva: "विनायक", kind: "observance", note: "Śukla Caturthī — sacred to Gaṇeśa." });
+    if (tIndex === 10)      observances.push({ id: "ekadashi-s", name: "Ekādaśī", deva: "एकादशी", tel: "ఏకాదశి", kind: "vrata", note: "Śukla Ekādaśī — a fasting day sacred to Viṣṇu.", noteDeva: "शुक्ल एकादशी। विष्णु को प्रिय उपवास का दिन।", noteTel: "శుక్ల ఏకాదశి. విష్ణువుకు ప్రీతికరమైన ఉపవాస దినం." });
+    else if (tIndex === 25) observances.push({ id: "ekadashi-k", name: "Ekādaśī", deva: "एकादशी", tel: "ఏకాదశి", kind: "vrata", note: "Kṛṣṇa Ekādaśī — a fasting day sacred to Viṣṇu.", noteDeva: "कृष्ण एकादशी। विष्णु को प्रिय उपवास का दिन।", noteTel: "కృష్ణ ఏకాదశి. విష్ణువుకు ప్రీతికరమైన ఉపవాస దినం." });
+    if (isFull)             observances.push({ id: "purnima", name: "Pūrṇimā", deva: "पूर्णिमा", tel: "పూర్ణిమ", kind: "observance", note: "Full moon — auspicious for worship and charity.", noteDeva: "पूर्णिमा। पूजा और दान के लिए शुभ दिन।", noteTel: "పౌర్ణమి. పూజకు, దానానికి శుభ దినం." });
+    if (isNew)              observances.push({ id: "amavasya", name: "Amāvāsyā", deva: "अमावस्या", tel: "అమావాస్య", kind: "observance", note: "New moon — a day for remembrance of ancestors (pitṛ).", noteDeva: "अमावस्या। पितरों के स्मरण का दिन।", noteTel: "అమావాస్య. పితృదేవతలను స్మరించే దినం." });
+    if (tIndex === 18)      observances.push({ id: "sankashti", name: "Saṅkaṣṭī Caturthī", deva: "सङ्कष्टी", tel: "సంకష్టహర చతుర్థి", kind: "vrata", note: "Kṛṣṇa Caturthī — fasting to Gaṇeśa, broken at moonrise.", noteDeva: "कृष्ण चतुर्थी। गणेश के लिए उपवास, जो चन्द्रोदय के बाद खोला जाता है।", noteTel: "కృష్ణ చతుర్థి. గణేశునికి ఉపవాసం; చంద్రోదయం తరువాత విరమిస్తారు." });
+    if (tIndex === 3)       observances.push({ id: "vinayaka", name: "Vināyaka Caturthī", deva: "विनायक", tel: "వినాయక చతుర్థి", kind: "observance", note: "Śukla Caturthī — sacred to Gaṇeśa.", noteDeva: "शुक्ल चतुर्थी। गणेश को प्रिय दिन।", noteTel: "శుక్ల చతుర్థి. గణేశునికి ప్రీతికరమైన దినం." });
 
     /* grahaṇa. An eclipse can only stand at a conjunction or an opposition,
        so the engine is asked on the four tithis that can hold one and on no
@@ -1004,7 +1004,13 @@ export const AKSHARA_PANCHANGA = (function () {
         const nm2 = EC.NAME[grahana.kind], ty = EC.TYPE[grahana.type];
         grahana.name = nm2; grahana.typeName = ty;
         observances.push({
-          id: "grahana", name: ty.iast.charAt(0).toUpperCase() + ty.iast.slice(1) + " " + nm2.iast, deva: nm2.deva, kind: "grahana",
+          id: "grahana", name: ty.iast.charAt(0).toUpperCase() + ty.iast.slice(1) + " " + nm2.iast, deva: nm2.deva, tel: ty.tel + " " + nm2.tel, kind: "grahana",
+          noteDeva: grahana.visible
+            ? `${ty.deva} ${nm2.deva}, यहाँ दिखाई देगा। ग्रहण काल में भोजन और पूजा नहीं होते; स्नान और जप इसी काल के हैं।`
+            : `${ty.deva} ${nm2.deva} पृथ्वी पर कहीं और है। यहाँ के आकाश में नहीं दिखेगा, इसलिए कोई व्रत नहीं।`,
+          noteTel: grahana.visible
+            ? `${ty.tel} ${nm2.tel}, ఇక్కడ కనిపిస్తుంది. గ్రహణ కాలంలో భోజనం, పూజ చేయరు; స్నానం, జపం ఈ కాలంలోనే చేస్తారు.`
+            : `${ty.tel} ${nm2.tel} భూమి మీద వేరే చోట ఉంది. ఇక్కడి ఆకాశంలో కనిపించదు, కాబట్టి వ్రతం లేదు.`,
           note: grahana.visible
             ? `A ${ty.en} ${grahana.kind} eclipse, visible here — food and worship are set aside for its span; the bath and japa belong to it.`
             : `A ${ty.en} ${grahana.kind} eclipse elsewhere on the earth; nothing of it stands above this horizon, so no vrata falls due.`,

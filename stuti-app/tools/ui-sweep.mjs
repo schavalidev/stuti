@@ -126,6 +126,10 @@ const PROBE = (uiLang) => {
       const words = t.match(/[A-Za-zĀāĪīŪūṚṛṜṝḶḷṄṅÑñṬṭḌḍṆṇŚśṢṣḤḥṀṁṂṃ]{3,}/g) || [];
       const real = words.filter((w) => !/^(am|pm|AM|PM)$/.test(w));
       if (real.length) flags.push({ rule: "latin-in-" + uiLang, text: t.slice(0, 60), sel: sel(el) });
+      /* the other Indic script: Telugu under a Hindi interface is the fault the
+         Latin check could not see (S102: vrata lines fell back to Telugu) */
+      const other = uiLang === "deva" ? /[\u0C00-\u0C7F]/ : /[\u0900-\u0963\u0966-\u097F]/; /* the dandas ।॥ are shared by both scripts */
+      if (other.test(t)) flags.push({ rule: (uiLang === "deva" ? "telugu" : "deva") + "-in-" + uiLang, text: t.slice(0, 60), sel: sel(el) });
     }
     const m = cs.color.match(/\d+(\.\d+)?/g);
     if (m) { const [r, g, b] = m.map(Number); if (b > 180 && r < 90 && g > 80 && g < 170) flags.push({ rule: "system-blue-text", text: t.slice(0, 40), sel: sel(el), color: cs.color }); }

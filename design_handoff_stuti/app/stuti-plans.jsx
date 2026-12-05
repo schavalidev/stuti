@@ -219,7 +219,7 @@ function LearnButton({ id, size = 22, go, from }) {
   const on = !!P.get(id);
   const label = L.t("learnByHeart", "roman");
   return (
-    <button className={"learn-btn" + (on ? " on" : "")} title={label} aria-label={label} aria-pressed={on}
+    <button className={"learn-btn" + (on ? " on" : "")} aria-label={label} aria-pressed={on}
       onClick={(e) => { e.stopPropagation(); if (!on) P.start(id); if (go) go("plan", { plan: id, from }); }}>
       {/* a book is the story, and the library tab, and the कथा tab — three things
          this is not. Learning by heart is a commitment you take on and tick off,

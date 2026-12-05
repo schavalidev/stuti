@@ -456,7 +456,7 @@ export function FollowButton({ follow, lang }: { follow: ReturnType<typeof useFo
     <button type="button" className={"icon-btn rd-follow-btn" + (follow.on ? " is-on" : "") + (follow.status === "lost" ? " is-lost" : "")}
       onClick={click} onPointerDown={down} onPointerUp={up} onPointerCancel={up} onPointerLeave={up}
       onContextMenu={(e) => { e.preventDefault(); }}
-      aria-pressed={follow.on} aria-label={label} title={label}>
+      aria-pressed={follow.on} aria-label={label}>
       <Icon name="mic" size={20} />
     </button>
   );
@@ -538,7 +538,7 @@ export function FollowChip({ follow, lang }: { follow: ReturnType<typeof useFoll
       {follow.on && (st === "listening" || st === "lost" || st === "done") && (
         follow.recOn
           ? <button type="button" className="rd-follow-act rec on" onClick={() => follow.stop()} aria-label={t("stopRec", lang)}>■ {t("stopRec", lang)}</button>
-          : <button type="button" className="rd-follow-act rec" onClick={follow.record} aria-label={t("recordTitle", lang)} title={t("recordTitle", lang)}>● {t("record", lang)}</button>
+          : <button type="button" className="rd-follow-act rec" onClick={follow.record} aria-label={t("recordTitle", lang)}>● {t("record", lang)}</button>
       )}
     </div>
     {follow.shelf && <RecitationsSheet follow={follow} lang={lang} />}
@@ -552,7 +552,7 @@ export function RecordChip({ follow, lang }: { follow: ReturnType<typeof useFoll
   const on = follow.recOn;
   return (
     <button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={on ? () => follow.stop() : follow.record}
-      aria-pressed={on} title={t("recordTitle", lang)}>
+      aria-pressed={on} aria-label={t("recordTitle", lang)}>
       {on ? "■ " + t("stopRec", lang) : "● " + t("record", lang)}
     </button>
   );
@@ -564,7 +564,7 @@ export function RecitationsButton({ follow, lang }: { follow: ReturnType<typeof 
   if (!follow.recs.length) return null;
   const label = t("openShelf", lang, { n: follow.recs.length });
   return (
-    <button type="button" className="icon-btn rd-rec-btn" onClick={follow.openShelf} aria-label={label} title={label}>
+    <button type="button" className="icon-btn rd-rec-btn" onClick={follow.openShelf} aria-label={label}>
       <span aria-hidden="true">●</span><span className="rd-rec-count">{follow.recs.length}</span>
     </button>
   );

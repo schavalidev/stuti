@@ -11,7 +11,7 @@
    Layout is the vrata guide's, as the nomu guide is, so the three
    read as chapters of one book and the stylesheet gains nothing.
    ============================================================ */
-const parP = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.tel || o.roman) : o.roman);
+const parP = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman || o.tel) : o.roman);
 const parFont = (lang) => window.STUTI_L.font(lang);
 
 function ParayanaRow({ p, lang, onOpen, no }) {

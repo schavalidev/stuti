@@ -7,7 +7,7 @@
    ============================================================ */
 const { useState: useStateK, useEffect: useEffectK } = React;
 
-const kpPick = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.tel || o.roman) : o.roman);
+const kpPick = (o, lang) => (!o ? "" : lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman || o.tel) : o.roman);
 const kpMasaName = (m, lang) => m === "any" ? window.STUTI_L.t("keepAnyMonth", lang) : kpPick(m.name, lang);
 function kpDate(d, lang) {
   return d.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { weekday: "short", day: "numeric", month: "short" });
@@ -301,7 +301,7 @@ function NomuTrackerRow({ k, lang, go, K, eng }) {
           <div className="vow-next">{status}</div>
         </div>
         <div className="vow-tools">
-          <button className={"vow-x nt-reset" + (armed === "reset" ? " arm" : "")} aria-label={L.t("startOver", lang)} title={L.t("startOver", lang)}
+          <button className={"vow-x nt-reset" + (armed === "reset" ? " arm" : "")} aria-label={L.t("startOver", lang)}
             onClick={() => arm("reset", () => K.reset(k.id))}>{armed === "reset" ? L.t("startOver", lang) : <Icon name="repeat" size={14} />}</button>
           <button className={"vow-x" + (armed === "rm" ? " arm" : "")} aria-label={L.t("removePlan", lang)}
             onClick={() => arm("rm", () => K.remove(k.id))}>{armed === "rm" ? L.t("removePlan", lang) : "×"}</button>

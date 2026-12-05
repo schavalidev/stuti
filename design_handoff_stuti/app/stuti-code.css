@@ -46,7 +46,7 @@
 .rd-follow-chip.is-needs-model { flex-direction: column; align-items: stretch; gap: 10px; width: auto; max-width: calc(100% - 24px); padding: 12px 14px; border-radius: 14px; color: var(--ink); text-wrap: pretty; }
 .rd-follow-actions { display: flex; gap: 8px; justify-content: flex-end; }
 .rd-follow-act { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-soft); font: inherit; font-size: 13px; font-weight: 600; }
-.rd-follow-act.primary { background: var(--gold-deep); border-color: var(--gold-deep); color: #fff; }
+.rd-follow-act.primary { background: var(--gold-deep); border-color: var(--gold-deep); color: var(--bg); } /* not #fff: at night --gold-deep is white */
 
 /* (A phone-width rule that moved the tools panels to the bottom of the
    screen lived here briefly and was reverted at the user's request; the
@@ -54,7 +54,7 @@
 
 /* ---- recording a recitation (hand-authored, see stuti-follow.tsx) ---- */
 .rd-follow-act.rec { margin-left: 4px; white-space: nowrap; }
-.rd-follow-act.rec.on { background: color-mix(in oklab, #c0392b 18%, var(--surface)); color: #a5281c; border-color: color-mix(in oklab, #c0392b 40%, var(--line)); }
+.rd-follow-act.rec.on { background: color-mix(in oklab, var(--caution) 18%, var(--surface)); color: color-mix(in oklab, var(--caution) 82%, var(--ink)); border-color: color-mix(in oklab, var(--caution) 40%, var(--line)); }
 /* the face-down hold: its switch reads as off until it is asked for, and the
    chip while the phone lies on its face is quiet, not lost and not failed —
    the recitation is waiting, which is a different thing from having gone wrong */
@@ -62,11 +62,11 @@
 .rd-follow-act.face-down.on { background: var(--accent-soft); border-color: transparent; color: var(--accent-ink); }
 .rd-follow-chip.is-held .rd-follow-dot { background: var(--gold); animation: none; }
 .rd-follow-chip.is-held .rd-follow-text { color: var(--ink-soft); }
-.rd-follow-chip.is-recording .rd-follow-dot { background: #c0392b; }
+.rd-follow-chip.is-recording .rd-follow-dot { background: var(--caution); }
 .rd-follow-chip.is-keep { gap: 6px; }
 .rd-follow-where { font-size: 12px; color: var(--ink-faint); }
 .rd-follow-chip.is-kept { cursor: pointer; }
-.rd-follow-act.danger { background: color-mix(in oklab, #c0392b 18%, var(--surface)); color: #a5281c; }
+.rd-follow-act.danger { background: color-mix(in oklab, var(--caution) 18%, var(--surface)); color: color-mix(in oklab, var(--caution) 82%, var(--ink)); }
 .reader-topbar-name .rd-rec-btn { display: inline-flex; align-items: center; gap: 3px; height: 30px; padding: 0 9px; margin-left: 2px; border-radius: 999px; color: var(--accent-ink); background: var(--accent-soft); font-size: 12px; line-height: 1; }
 .rd-rec-count { font-weight: 700; }
 /* absolute, not fixed: the sheet is mounted in .app-overlay, which is the app
@@ -88,12 +88,12 @@
 
 /* ---- Record & compare, repaired (see tools/codemod/fix-record-seam.mjs) ---- */
 .rd-seg-rec:not(.rd-seg-repcount) { width: auto; display: inline-flex; align-items: center; gap: 5px; padding: 0 10px; font-size: 0.8125rem; font-weight: 600; }
-.rd-seg-rec.on { color: #a5281c; background: color-mix(in oklab, #c0392b 16%, var(--surface)); }
-.rd-seg-rec.on .rd-seg-rec-lbl::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #c0392b; margin-right: 5px; vertical-align: 1px; animation: voice-pulse 1.1s ease-in-out infinite; }
+.rd-seg-rec.on { color: color-mix(in oklab, var(--caution) 82%, var(--ink)); background: color-mix(in oklab, var(--caution) 16%, var(--surface)); }
+.rd-seg-rec.on .rd-seg-rec-lbl::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--caution); margin-right: 5px; vertical-align: 1px; animation: voice-pulse 1.1s ease-in-out infinite; }
 .reader.is-following .rd-speak, .reader.is-following .rt-strip { display: none; }
 
-.chip-record { color: #a5281c; border-color: color-mix(in oklab, #c0392b 40%, var(--line)); }
-.chip-record.chip-on { background: color-mix(in oklab, #c0392b 18%, var(--surface)); }
+.chip-record { color: color-mix(in oklab, var(--caution) 82%, var(--ink)); border-color: color-mix(in oklab, var(--caution) 40%, var(--line)); }
+.chip-record.chip-on { background: color-mix(in oklab, var(--caution) 18%, var(--surface)); }
 .rd-follow-chip.is-kept { flex-wrap: wrap; }
 /* the Record chip must never shrink or wrap inside the scrolling chip row */
 .reader-layers.tight .chip-record, .reader-layers.tight .chip-learn { flex: none; white-space: nowrap; }
@@ -157,6 +157,10 @@
    to carry, no ground of its own, and nothing behind it to blur */
 .sr-sheet .topbar { position: static; padding: 12px 12px 8px; background: none;
   backdrop-filter: none; }
+/* the floating gear's slot (.app:has(> .app-gearrow) .topbar) is for a
+   screen's own bar, not this one in mid-screen; without this the field
+   between Back and Done shrank to one letter */
+.app:has(> .app-gearrow) .sr-sheet .topbar { padding-right: 12px; }
 /* Content on glass is content, not more glass: the field the reciter types
    into and the names she is reading keep their own ground entirely. The
    seeing-through happens once, at the window, and never twice. */
@@ -253,12 +257,12 @@
 /* the chips and the parts: the same controls, less ground around them */
 .reader-layers.tight { min-height: 42px; padding: 0 10px; }
 .reader-layers.tight > .icon-btn { width: 36px; min-width: 36px; height: 40px; }
-.reader-layers.tight .chip, .reader-layers.tight .rd-view-btn { font-size: calc(0.9375rem * var(--rd-fit, 1) * min(var(--rd-scale, 1), 1.15)); }
+.reader-layers.tight .chip, .reader-layers.tight .rd-view-btn { font-size: max(0.8125rem, calc(0.9375rem * var(--rd-fit, 1) * min(var(--rd-scale, 1), 1.15))); }
 .rd-parts { min-height: 42px; padding: 0 12px; }
 .rd-parts:has(.rd-parts-end) { padding: 0 48px; }
 .rd-parts .icon-btn.rd-parts-end { right: 6px; }
-.rd-part { font-size: calc(0.8125rem * var(--rd-fit, 1) * min(var(--rd-scale, 1), 1.15)); }
-.rd-seg-opt { font-size: calc(1.0313rem * var(--rd-fit, 1) * min(var(--rd-scale, 1), 1.15)); padding: 4px 12px; }
+.rd-part { font-size: max(0.8125rem, calc(0.8125rem * var(--rd-fit, 1) * min(var(--rd-scale, 1), 1.15))); }
+.rd-seg-opt { font-size: max(0.8125rem, calc(1.0313rem * var(--rd-fit, 1) * min(var(--rd-scale, 1), 1.15))); padding: 4px 12px; }
 
 /* the player: a phone's play button */
 .reciter { padding-bottom: 4px; }

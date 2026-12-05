@@ -281,7 +281,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
                             <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{L.hymnTitle(h, lang)}</div>
                             <div className="hymn-card-meta">
                               {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
-                              <span>{h.type}</span>
+                              <span>{STUTI_LIB.typeLabel(h.type, lang)}</span>
                               {h.sakha && <React.Fragment><span className="dot" /><span>{L.sakha(h.sakha, lang)}</span></React.Fragment>}
                               {h.lang && h.lang !== "sa" && <React.Fragment><span className="dot" /><span>{L.langName(h.lang, lang)}</span></React.Fragment>}
                               {h.catalog && <React.Fragment><span className="dot" /><span style={{ fontStyle: "normal" }}>{L.t("textComingSoon", lang)}</span></React.Fragment>}
@@ -372,7 +372,7 @@ function ScriptSeg({ lang, setLang }) {
     <div className="scriptseg" role="group" aria-label={L.t("readIn", lang)}>
       {opts.map(o => (
         <button key={o.k} className={lang === o.k ? "on" : ""} style={{ fontFamily: o.font }}
-          aria-pressed={lang === o.k} title={o.name} onClick={() => setLang(o.k)}>{o.glyph}</button>
+          aria-pressed={lang === o.k} aria-label={o.name} onClick={() => setLang(o.k)}>{o.glyph}</button>
       ))}
     </div>
   );
@@ -394,7 +394,7 @@ function UiLangBtn({ lang, uiLang, setUiLang }) {
   const label = L.t("uiLangLabel", uiLang) + " \u2014 " + (custom ? (eff === "telugu" ? "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41" : eff === "deva" ? "\u0926\u0947\u0935\u0928\u093e\u0917\u0930\u0940" : "English") : L.t("uiLangMatch", uiLang));
   return (
     <button className={"uilangbtn" + (custom ? " is-set" : "")} onClick={() => { setUiLang(next); setCustom(next !== "match"); }}
-      aria-label={label} title={label}>
+      aria-label={label}>
       <Icon name="globe" size={15} />
       <span className="uilangbtn-g" style={{ fontFamily: font }}>{UI_LANG_GLYPH[eff] || "A"}</span>
     </button>
@@ -771,7 +771,7 @@ function App() {
         {appPanel && !panelPin && (
           <div className="app-gearrow">
             <button className="icon-btn" onClick={() => setPanelOpen(v => !v)} aria-expanded={panelOpen}
-              aria-label={STUTI_L.t("readAs", lang)} title={STUTI_L.t("readAs", lang)}>
+              aria-label={STUTI_L.t("readAs", lang)}>
               <Icon name="pin" size={19} />
             </button>
           </div>
@@ -832,7 +832,7 @@ class StutiBoundary extends React.Component {
           <div style={{maxWidth:"30ch"}}>
             <h1 style={{fontFamily:"var(--font-display)",fontWeight:400,fontSize:"26px",lineHeight:1.2,margin:"0 0 10px"}}>This screen stopped</h1>
             <p style={{color:"var(--ink-soft)",fontSize:"16px",lineHeight:1.6,margin:"0 0 22px",textWrap:"pretty"}}>Open Anushtaanam again to come back to where you were. Your place and your practice are kept.</p>
-            <button onClick={()=>location.reload()} style={{font:"inherit",fontSize:"15px",fontWeight:600,padding:"12px 24px",borderRadius:"999px",border:"none",background:"var(--accent)",color:"#fff",cursor:"pointer"}}>Open again</button>
+            <button onClick={()=>location.reload()} style={{font:"inherit",fontSize:"15px",fontWeight:600,padding:"12px 24px",borderRadius:"999px",border:"none",background:"var(--accent)",color:"var(--bg)",cursor:"pointer"}}>Open again</button>
           </div>
         </div>
       );

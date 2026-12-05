@@ -1,10 +1,12 @@
 # S102 — full UI consistency pass (4 Dec 2026)
 
-Built bundle from `main` at f5014675, phone width 360 px. Every one of the 198 screens was photographed and measured in five slices: roman, Telugu and Hindi by day, and roman and Telugu at night. Five agents audited the evidence, one per slice plus one for the stylesheets. Their full reports are in this folder (`roman-day.md`, `telugu-day.md`, `deva-day.md`, `night.md`, `styles.md`), each finding with its screen, screenshot and source line. This page merges them and removes the duplicates. Nothing in the app was changed.
+Built bundle from `main` at f5014675, phone width 360 px. Every one of the 198 screens was photographed and measured in five slices: roman, Telugu and Hindi by day, and roman and Telugu at night. Five agents audited the evidence, one per slice plus one for the stylesheets. Their full reports are in this folder (`roman-day.md`, `telugu-day.md`, `deva-day.md`, `night.md`, `styles.md`), each finding with its screen, screenshot and source line. This page merges them and removes the duplicates. Nothing in the app was changed by the audit itself. The fixes followed the same day; see the status line under each heading.
 
 Items marked "confirmed" were checked by hand on the screenshot or in the code, not only reported by an agent.
 
 ## Fix first
+
+Status: all six fixed in S102 (4–5 Dec 2026). The Hindi vrata lines now fall back to roman until the Hindi is written.
 
 1. **A vrata page can tell another vrata's story.** Varalakṣmī shows Gaṇeśa's birth story when it is opened after Gaṇeśa Caturthī. This happens in every language. Three auditors found it independently; confirmed. Cause: `ParvaStory` (`design_handoff_stuti/app/stuti-vrata.jsx:431`) sets its state once and returns early when a story is already held. Fix: key the component on `v.id` at line 571.
 2. **The Hindi interface shows Telugu on vrata pages.** Confirmed on Varalakṣmī: the tagline, time and who-keeps-it lines are in Telugu under a Hindi heading. Cause: `vp3` (`stuti-vrata.jsx:21`) falls back from Hindi to Telugu, and most vrata records have no Hindi. Two builders, `stuti-graha-janma.js:110` and `stuti-deity-janma.js:197`, drop Hindi that already exists; each is a one-line fix. Until the Hindi is written, Hindi should fall back to nothing, not to Telugu.
@@ -26,6 +28,8 @@ Items marked "confirmed" were checked by hand on the screenshot or in the code, 
 - **Telugu bold.** The rule that sets weight 600 on the whole Telugu interface does nothing under the `'Surasans02 Regular'` alias, so Telugu headings render at body weight. Switch the interface to the `'Surasans02'` family, which has real weights, or accept the flat look?
 
 ## Worth fixing (medium)
+
+Status: fixed in S102 except the second month grid in japa, the five native time inputs, "am/pm" and "Tirupati" in Latin, and the ekādaśī spellings (content work).
 
 - Small labels in three styles ("Tomorrow" against the other eyebrows; "Soon" set three ways), and steps numbered two ways in practices and vratas.
 - Reader chips and the author line shrink to 11.7 px and 10.1 px on phones. Tap targets are too small, worst the 4 px day beads in the tracker.

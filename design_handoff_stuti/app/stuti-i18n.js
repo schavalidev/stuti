@@ -36,7 +36,7 @@ window.STUTI_L = (function () {
 
     /* sādhanā — thread + japa */
     thread:      { roman: "Unbroken thread",  deva: "अखण्ड धारा",   telugu: "అఖండ ధార" },
-    threadHeading: { roman: "Tracker", deva: "अनुश्रवण", telugu: "ట్రాకర్" },
+    threadHeading: { roman: "Tracker", deva: "अनुश्रवण", telugu: "నమోదు పట్టిక" },
     threadSub:   { roman: "Tap a bead to see that day's sādhana.", deva: "उस दिन का पाठ देखने के लिए मनके पर टैप करें।", telugu: "ఆ రోజు సాధన చూడటానికి పూసను నొక్కండి." },
     threadDay:   { roman: "day",              deva: "दिन",          telugu: "రోజు" },
     threadDays:  { roman: "days",             deva: "दिन",          telugu: "రోజులు" },
@@ -470,7 +470,7 @@ window.STUTI_L = (function () {
     tellMe:        { roman: "Tell me when it’s ready", deva: "तैयार होने पर बताइये", telugu: "సిద్ధమయినప్పుడు చెప్పండి" },
     willTell:      { roman: "You’ll be told", deva: "सूचित करेंगे", telugu: "తెలియజేస్తాం" },
     willTellNote:  { roman: "It will appear in Sādhana, under Awaiting text.", deva: "यह साधना में ‘पाठ की प्रतीक्षा’ में दिखेगा।", telugu: "ఇది సాధనలో ‘పాఠ్యం కోసం ఎదురుచూస్తున్నవి’ లో కనపడుతుంది." },
-    meanwhile:     { roman: "Meanwhile, from this Deva", deva: "इसी देव के लिए, अब", telugu: "ఇప్పటికి, ఈ దేవతకు" },
+    meanwhile:     { roman: "Meanwhile, from this Deva", deva: "तब तक, इसी देवता के पाठ", telugu: "ఇప్పటికి, ఈ దేవతకు" },
     watching:      { roman: "Awaiting text", deva: "पाठ की प्रतीक्षा", telugu: "పాఠ్యం కోసం" },
     watchingSub:   { roman: "you’ll be told as each arrives", deva: "हर पाठ आने पर सूचना", telugu: "ప్రతి పాఠ్యం వచ్చినప్పుడు తెలియజేస్తాం" },
     removeWatch:   { roman: "Remove", deva: "हटाना", telugu: "తీసేయి" },
@@ -1129,7 +1129,7 @@ window.STUTI_L = (function () {
     lgThisYear:  { roman: "This year", deva: "इस वर्ष", telugu: "ఈ సంవత్సరం" },
     lgDaysMonth: { roman: "days this month", deva: "दिन · इस मास", telugu: "రోజులు · ఈ నెల" },
     lgMalasMonth:{ roman: "mālās this month", deva: "मालाएँ · इस मास", telugu: "మాలలు · ఈ నెల" },
-    lgTracker:   { roman: "Tracker", deva: "ट्रैकर", telugu: "ట్రాకర్" },
+    lgTracker:   { roman: "Tracker", deva: "अनुश्रवण", telugu: "నమోదు పట్టిక" },
     lgTapDay:    { roman: "Tap any day to see everything kept that day", deva: "किसी दिन को छूकर उस दिन का पूरा लेखा देखें", telugu: "ఏ రోజునైనా తాకితే ఆ రోజు చేసినవన్నీ కనబడతాయి" },
     lgTapMonth:  { roman: "Tap any month to see everything kept that month", deva: "किसी मास को छूकर उस मास का पूरा लेखा देखें", telugu: "ఏ నెలనైనా తాకితే ఆ నెల చేసినవన్నీ కనబడతాయి" },
     lgTapBead:   { roman: "tap a day to see it", deva: "किसी दिन पर टैप करें", telugu: "ఏ రోజైనా టాప్ చేసి చూడండి" },
@@ -1476,6 +1476,36 @@ const SEC_DEVA = {
   "bestower of liberation, beyond all principles": "मोक्षप्रदा — तत्त्वों से परे",
   "the eternal, and the upholder of dharma": "शाश्वत और धर्म की धारिका",
   "the supreme reality and the srichakra": "परम तत्त्व — श्रीचक्रराज निलय",
+  /* S102: headings that fell through to English under the Hindi interface.
+     Most are the Sanskrit term itself; "the fruit of recitation" missed
+     "the fruits of recitation" above by one letter, 28 times over. */
+  "the fruit of recitation": "फलश्रुतिः", "the fruit of study": "फलश्रुतिः", "phalaśrutiḥ": "फलश्रुतिः",
+  "the eight verses": "अष्टकम्", "the six verses": "षट्कम्", "the five verses": "पञ्चकम्",
+  "the twelve verses": "स्तोत्रम्", "the hymn": "स्तोत्रम्", "the serpent metre": "स्तोत्रम्",
+  "the five jewels": "पञ्चरत्नम्", "the eight blessings": "मङ्गलाष्टकम्", "the eight benedictions": "मङ्गलाष्टकम्",
+  "maṅgalācaraṇam": "मङ्गलाचरणम्", "maṅgaḷācaraṇam, in telugu": "विनायक मङ्गलाचरणम् (तेलुगु)",
+  "the armour": "कवचम्", "nūl — the armour": "नूल् — कवच", "kāppu — the guard": "काप्पु — रक्षा", "kuṟaḷ veṇbā": "कुरळ् वेण्बा",
+  "the hundred and eight names": "अष्टोत्तरशतनामावलिः", "the twelve names": "द्वादश नाम",
+  "the twenty-eight names": "अष्टाविंशति नाम", "the divine names": "दिव्य नाम",
+  "pallavi": "पल्लवी", "anupallavi": "अनुपल्लवी", "caraṇam": "चरणम्", "samaṣṭi caraṇam": "समष्टि चरणम्",
+  "jati — the drum-syllables": "जति",
+  "nyāsaḥ": "न्यासः", "uttaranyāsaḥ": "उत्तरन्यासः", "pañcapūjā": "पञ्चपूजा",
+  "śānti pāṭha": "शान्तिपाठः", "the upaniṣad": "उपनिषद्", "the gaṇeśa vidyā": "गणेशविद्या",
+  "gaurī and the sage": "संवादः", "the speakers' frame": "उवाच", "praise": "स्तुतिः", "the praise": "स्तुतिः",
+  "the worship in the mind": "मानसपूजा", "the asking of pardon": "क्षमाप्रार्थना",
+  "the twelve": "द्वादश ज्योतिर्लिङ्ग", "the mṛtyuñjaya mantra": "मृत्युञ्जय मन्त्र",
+  "the invocation": "आवाहनम्", "the daṇḍakam": "दण्डकम्", "the concluding verse": "समापन श्लोक", "the close": "उपसंहारः",
+  "pitṛ sūktam": "पितृसूक्तम्",
+  "namasye'ham — the worshippers of the forefathers": "नमस्येऽहम् — पितरों के उपासक",
+  "pitṛnnamasye — the forefathers and their offerings": "पितॄन्नमस्ये — पितर और उनकी हवि",
+  "pitṛgaṇāḥ — the guardians and the thirty-one companies": "पितृगणाः — दिक्पाल और इकतीस गण",
+  "ācamanam & the preliminaries": "आचमन और पूर्वाङ्ग", "saṅkalpam — one for each occasion": "सङ्कल्प — अवसर के अनुसार",
+  "prācīnāvīti & āvāhanam": "प्राचीनावीती और आवाहन", "tarpaṇam — the thirty-three": "तर्पण — तैंतीस",
+  "samāpanam": "समापनम्", "opening verses": "प्रार्थना", "ṣoḍaśanāma stotram — the sixteen names": "षोडशनाम स्तोत्रम्",
+  "salutation to the deities": "देवता नमस्कार", "purification of the body": "शरीर शुद्धि", "ācamanam": "आचमनम्",
+  "dispelling the bhūtas": "भूतोच्चाटन", "prāṇāyāma": "प्राणायाम", "saṅkalpam": "सङ्कल्पः", "kalaśa pūjā": "कलश पूजा",
+  "prāṇapratiṣṭhā": "प्राणप्रतिष्ठा", "ṣoḍaśopacāra — the sixteen services": "षोडशोपचार पूजा", "udvāsanam": "उद्वासनम्",
+  "saṅkaṭanāśana gaṇeśa stotram": "सङ्कटनाशन गणेश स्तोत्रम्", "vighneśvara kathā": "विघ्नेश्वर कथा",
 };
 window.STUTI_SEC = function (sec, lang) {
   if (!sec) return null;

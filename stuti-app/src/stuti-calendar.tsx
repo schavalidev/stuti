@@ -130,7 +130,7 @@ function CalendarView({ go, lang = "deva" }) {
       for (let i = 0; i < 400; i++) {
         const date = new Date(today); date.setDate(today.getDate() + i);
         let p; try { p = P.forDay(date, loc); } catch (e) { continue; }
-        const obs = p.observances.map((o) => [o.name, o.deva].join(" ")).join(" ");
+        const obs = p.observances.map((o) => [o.name, o.deva, o.tel].join(" ")).join(" ");
         const masa = p.masa ? [p.masa.iast, p.masa.deva, p.masa.tel].join(" ") : "";
         const hay = calFold([p.tithiName, p.tithiDeva, p.tithiTel, p.paksha, p.pakshaDeva, p.pakshaTel, obs, masa,
           date.toLocaleDateString("en-IN", enFmt), date.toLocaleDateString(dateLocale, enFmt), date.toLocaleDateString("en-IN", { day: "numeric", month: "short" })].join(" "));
@@ -394,7 +394,7 @@ function CalendarView({ go, lang = "deva" }) {
                   <div className="cal-fest-card" style={{ margin: 0 }}>
                     {dayHits.map(({ date, p, away }) => {
                       const tp = pick({ iast: p.tithiName, deva: p.tithiDeva, tel: p.tithiTel, telIast: p.tithiTelIast }), pp = pick({ iast: p.paksha, deva: p.pakshaDeva, tel: p.pakshaTel });
-                      const obs = p.observances.map((o) => (lang === "deva" ? (o.deva || o.name) : o.name)).join(" · ");
+                      const obs = p.observances.map((o) => (lang === "deva" ? (o.deva || o.name) : lang === "telugu" ? (o.tel || o.name) : o.name)).join(" · ");
                       return (
                         <button key={date.toDateString()} className="cal-sr-day" onClick={() => jumpTo(date)}>
                           <MoonPhase phase={p.phase} size={26} />
@@ -500,7 +500,7 @@ function CalendarView({ go, lang = "deva" }) {
               <span className="cal-fest-dot" aria-hidden="true" />
               <span className="cal-fest-body">
                 <span className="cal-fest-name" style={{ fontFamily: calFont(lang) }}>{nameOf(v.name)}</span>
-                {v.dayNo && <span className="cal-fest-sub">{(lang === "telugu" ? v.dayNo + "వ రోజు / " + v.days : lang === "deva" ? "दिन " + v.dayNo + " / " + v.days : "Day " + v.dayNo + " of " + v.days) + (v.dayLines && v.dayLines[v.dayNo - 1] ? " · " + nameOf(v.dayLines[v.dayNo - 1]) : "")}</span>}
+                {v.dayNo && <span className="cal-fest-sub">{STUTI_L.t("vrataDayOf", lang).replace("{n}", v.dayNo).replace("{d}", v.days) + (v.dayLines && v.dayLines[v.dayNo - 1] ? " · " + nameOf(v.dayLines[v.dayNo - 1]) : "")}</span>}
               </span>
               <Icon name="next" size={15} />
             </button>
@@ -557,7 +557,7 @@ function CalendarView({ go, lang = "deva" }) {
         {pa.observances.length > 0 ? (
           <div className="cal-obs">
             {pa.observances.map(o => (
-              <div className="pd-obs" key={o.id}><b>{lang === "deva" ? (o.deva || o.name) : o.name}</b> — {o.note}</div>
+              <div className="pd-obs" key={o.id}><b>{lang === "deva" ? (o.deva || o.name) : lang === "telugu" ? (o.tel || o.name) : o.name}</b> — {lang === "deva" ? (o.noteDeva || o.note) : lang === "telugu" ? (o.noteTel || o.note) : o.note}</div>
             ))}
           </div>
         ) : detailOpen ? (

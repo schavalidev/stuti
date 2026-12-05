@@ -343,7 +343,7 @@
    Dark ink in both themes: the tile is a lit painting, not part of the wall. */
 .niche-name { position: absolute; left: var(--frame); right: var(--frame); bottom: var(--frame); margin: 0; padding: 22px 8px 8px; text-align: center; color: #2B2017; border-radius: 0 0 calc(var(--rad) - var(--frame)) calc(var(--rad) - var(--frame)); background: linear-gradient(to top, #F7EADC 38%, color-mix(in oklab, #F7EADC 70%, transparent) 70%, transparent); pointer-events: none; }
 .niche-count { display: block; margin-top: 2px; font-family: var(--font-ui); font-size: 0.6875rem; letter-spacing: 0.02em; color: #584B3E; }
-.lib-deity-grid .gtile-niche .gtile-name { font-size: 1.1875rem; line-height: 1.2; }
+.lib-deity-grid .gtile-niche .gtile-name { font-size: clamp(0.9375rem, 4.4vw, 1.1875rem); line-height: 1.2; } /* a three-across tile at 360 px is about 100 px wide: "Subrahmaṇya" fits whole */
 [data-theme] .lib-deity-grid .gtile-niche .gtile-name.niche-name { color: #2B2017; }
 .lib-deity-grid-2 .gtile-niche .gtile-name { font-size: 1.375rem; padding-bottom: 12px; }
 .lib-deity-grid-4 .gtile-niche .gtile-name { font-size: 0.9375rem; padding: 18px 4px 6px; }
@@ -538,7 +538,9 @@
 .masa-nishta-detail { font-size: 0.875rem; line-height: 1.55; color: var(--ink-soft); margin-top: 5px; font-style: normal; }
 .coll-title { font-size: 1.1875rem; color: var(--ink); line-height: 1.15; }
 .coll-sub { font-size: 0.8125rem; color: var(--ink-faint); margin-top: 3px; }
-.coll-soon { flex: none; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold-deep); background: color-mix(in oklab, var(--gold) 16%, transparent); padding: 4px 10px; border-radius: 999px; }
+/* the same "soon" pill as the vrata page's (.vr-open-soon) — S102 */
+.coll-soon { flex: none; font-size: 0.75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-deep); background: var(--surface); border: 1px solid var(--line); padding: 5px 10px; border-radius: 999px; }
+[data-theme="night"] .coll-soon { color: var(--gold); }
 
 /* ---------- Browse ---------- */
 .browse { padding: 0 18px; }
@@ -689,7 +691,7 @@
    clipped their tops against the title's overflow. Give those scripts room. */
 [data-lang="telugu"] .reader-topbar-name, [data-lang="deva"] .reader-topbar-name { line-height: 1.4; }
 .reader-topbar-name .fav-btn { display: inline-flex; vertical-align: middle; margin-left: 2px; width: 34px; height: 34px; min-width: 34px; }
-.reader-topbar-by { font-size: calc(0.8125rem * var(--rd-scale, 1) * var(--rd-fit, 1)); color: var(--ink-faint); margin-top: 1px; }
+.reader-topbar-by { font-size: max(0.8125rem, calc(0.8125rem * var(--rd-scale, 1) * var(--rd-fit, 1))); color: var(--ink-faint); margin-top: 1px; }
 .reader-topbar-actions { display: flex; align-items: center; gap: 2px; }
 
 .reader-layers { display: flex; gap: 6px; justify-content: flex-start; padding: 4px 12px 10px; flex: none; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -699,7 +701,7 @@
 .chip {
   display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px;
   border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface);
-  color: var(--ink-soft); font-weight: 600; font-size: calc(0.875rem * var(--rd-scale, 1) * var(--rd-fit, 1)); transition: all var(--fast);
+  color: var(--ink-soft); font-weight: 600; font-size: max(0.8125rem, calc(0.875rem * var(--rd-scale, 1) * var(--rd-fit, 1))); transition: all var(--fast);
 }
 .chip-ico { width: 44px; min-width: 44px; padding: 0; justify-content: center; }
 .chip-sep { flex: none; align-self: center; width: 1px; height: 24px; background: var(--line); margin: 0 3px; }
@@ -1301,8 +1303,9 @@ select.sk-input {
 .parva-card.is-eve .parva-n{font-size:1.125rem}
 .parva-card .parva-chev{color:var(--ink-faint);flex:none;display:flex}
 .parva-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
-.parva-k{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--accent-ink)}
-[data-ui-lang="telugu"] .parva-k,[data-ui-lang="deva"] .parva-k{letter-spacing:0;font-size:.9rem}
+/* set as the house eyebrow (stuti.css .eyebrow) so "Tomorrow" reads as the same kind of label as "Sandhyāvandanam" above it — S102; the colour stays the card's own */
+.parva-k{font-size:0.8438rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
+[data-ui-lang="telugu"] .parva-k,[data-ui-lang="deva"] .parva-k{letter-spacing:0;font-size:calc(0.8438rem + 3pt)}
 .parva-n{font-size:1.375rem;line-height:1.15;color:var(--ink);font-weight:400}
 .parva-s{font-size:.875rem;color:var(--ink-soft);line-height:1.4;text-wrap:pretty}
 .parva-chips{display:flex;gap:8px;padding:0 14px 14px 18px;overflow-x:auto;scrollbar-width:none}
@@ -1471,11 +1474,11 @@ select.sk-input {
 .rhb-vrata b{color:var(--ink);font-weight:500}
 .rhb-row-btn{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;cursor:pointer;font:inherit;color:inherit;text-align:left}
 .rhb-muhurta-badge{all:unset;position:absolute;top:16px;right:16px;display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;flex:none;cursor:pointer;box-sizing:border-box}
-.rhb-muhurta-badge.avoid{background:color-mix(in oklab,var(--warn,#b5462a) 16%,transparent);color:var(--warn,#b5462a)}
+.rhb-muhurta-badge.avoid{background:color-mix(in oklab,var(--caution) 16%,transparent);color:var(--caution)}
 .rhb-muhurta-badge.good{background:color-mix(in oklab,var(--accent) 18%,transparent);color:var(--accent-ink)}
 .rhb-muhurta-badge.avoid{animation:rhb-mu-pulse-warn 2.4s ease-in-out infinite}
 .rhb-muhurta-badge.good{animation:rhb-mu-pulse-good 2.4s ease-in-out infinite}
-@keyframes rhb-mu-pulse-warn{0%,100%{box-shadow:0 0 0 0 color-mix(in oklab,var(--warn,#b5462a) 35%,transparent)}50%{box-shadow:0 0 0 7px color-mix(in oklab,var(--warn,#b5462a) 0%,transparent)}}
+@keyframes rhb-mu-pulse-warn{0%,100%{box-shadow:0 0 0 0 color-mix(in oklab,var(--caution) 35%,transparent)}50%{box-shadow:0 0 0 7px color-mix(in oklab,var(--caution) 0%,transparent)}}
 @keyframes rhb-mu-pulse-good{0%,100%{box-shadow:0 0 0 0 color-mix(in oklab,var(--accent) 40%,transparent)}50%{box-shadow:0 0 0 7px color-mix(in oklab,var(--accent) 0%,transparent)}}
 @media (prefers-reduced-motion:reduce){.rhb-muhurta-badge.avoid,.rhb-muhurta-badge.good{animation:none}}
 .rhb-date { font-size: calc(1.2rem + 1pt); color: var(--ink-soft); margin-top: 4px; font-family: var(--font-ui); font-weight: 400; }
@@ -1651,7 +1654,7 @@ select.sk-input {
 .gs-head > *:not(.gs-wm) { position: relative; z-index: 1; }
 .gs-head-nb { padding-top: 14px; margin-top: 0; }
 .gs-back { position: absolute; top: 2px; left: 0; z-index: 20; }
-.gs-count { font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; color: var(--gold-deep); margin-left: 8px; }
+.gs-count { font-family: var(--font-ui); font-size: 0.8rem; font-weight: 700; color: var(--gold-deep); margin-left: 8px; }
 [data-theme="night"] .gs-count { color: var(--gold); }
 .gs-wm { position: absolute; top: 10px; right: -48px; width: 196px; opacity: 0.16; pointer-events: none; user-select: none; z-index: 0; }
 /* the night plates are white line on black, and at day-strength opacity a
@@ -1947,7 +1950,7 @@ select.sk-input {
 /* :not, because the full-picture tile is deliberately padding-free — a
    descendant selector here outranks .gtile-full and would inset the artwork */
 .lib-deity-grid .gtile:not(.gtile-full) { padding: 9px 5px 11px; gap: 5px; }
-.lib-deity-grid .gtile:not(.gtile-full) .gtile-name { font-size: 1.1875rem; line-height: 1.25; }
+.lib-deity-grid .gtile:not(.gtile-full) .gtile-name { font-size: clamp(0.9375rem, 4.4vw, 1.1875rem); line-height: 1.25; } /* see .lib-deity-grid .gtile-niche .gtile-name: names fit a 100 px tile whole */
 /* the plate's fade was sized for a two-up tile; at three-up it covered half of
    the picture it was meant to sit under */
 .lib-deity-grid .gtile-full .gtile-name { padding: 20px 8px 9px; font-size: 0.9688rem; }
@@ -2124,12 +2127,12 @@ select.sk-input {
 
 /* ---------- sahasranāma part tabs: story · pūrva · nāmāvali · uttara ---------- */
 .rd-parts { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; padding: 0 16px; flex: none; position: relative; border-bottom: 1px solid var(--line-2); min-height: 0; }
-.rd-part { display: inline-flex; align-items: center; gap: 6px; height: auto; padding: 7px 14px; border-radius: 999px; font-size: calc(1.0625rem * var(--rd-scale, 1) * var(--rd-fit, 1)); font-weight: 600; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); box-shadow: none; transition: color var(--fast), border-color var(--fast), background var(--fast); }
+.rd-part { display: inline-flex; align-items: center; gap: 6px; height: auto; padding: 7px 14px; border-radius: 999px; font-size: max(0.8125rem, calc(1.0625rem * var(--rd-scale, 1) * var(--rd-fit, 1))); font-weight: 600; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); box-shadow: none; transition: color var(--fast), border-color var(--fast), background var(--fast); }
 .rd-part:hover { color: var(--ink); border-color: color-mix(in oklab, var(--accent) 35%, var(--line)); }
 .rd-part.on { background: color-mix(in oklab, var(--accent) 16%, var(--surface)); border-color: var(--accent); color: var(--ink); box-shadow: none; }
 [data-theme="night"] .rd-part.on { color: var(--ink); }
 .rd-part-seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; }
-.rd-seg-opt { border: 0; background: none; padding: 5px 12px; border-radius: 7px; font-size: calc(1.0313rem * var(--rd-scale, 1) * var(--rd-fit, 1)); font-weight: 600; color: var(--ink-soft); cursor: pointer; }
+.rd-seg-opt { border: 0; background: none; padding: 5px 12px; border-radius: 7px; font-size: max(0.8125rem, calc(1.0313rem * var(--rd-scale, 1) * var(--rd-fit, 1))); font-weight: 600; color: var(--ink-soft); cursor: pointer; }
 .rd-seg-opt.on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(43,32,23,0.16), 0 0 0 1px var(--line); }
 
 /* ---------- Sādhanā: the unbroken thread ---------- */
@@ -2421,7 +2424,7 @@ select.sk-input {
 .lg-bead.today{box-shadow:0 0 0 2px var(--surface-2),0 0 0 3.5px var(--accent)}
 .lg-bead.today.miss{background:var(--surface-2);border:1.5px solid color-mix(in oklab, var(--ink) 35%, transparent);box-shadow:none;width:9px!important;height:9px!important}
 .lg-thread.tap .lg-bead{cursor:pointer}
-.lg-thread.tap .lg-bead::after{content:"";position:absolute;inset:-9px}
+.lg-thread.tap .lg-bead::after{content:"";position:absolute;inset:-16px -5px} /* as tall as a finger; as wide as the gap to the next bead allows */
 .lg-bead.sel{box-shadow:0 0 0 2px var(--surface-2),0 0 0 3.5px var(--ink)}
 .lg-sheet-body{padding-top:4px;padding-bottom:22px}
 .lg-sheet-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
@@ -3161,7 +3164,7 @@ input:is([type="date"],[type="time"],[type="month"],[type="datetime-local"]) { a
 .vr-row:active{transform:scale(.99)}
 .vr-row-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
 .vr-row-name{font-size: 1.1875rem;line-height:1.2;color:var(--accent-ink)}
-.vr-row-rule{font-size: 0.8125rem;color:var(--ink-soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vr-row-rule{font-size: 0.8125rem;color:var(--ink-soft);text-wrap:pretty} /* the sentence is read whole, not cut at "lives o…" — S102 */
 .vr-row-when{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right}
 .vr-row-when b{font-family:var(--font-display);font-size: 1rem;font-weight:400;color:var(--ink);white-space:nowrap}
 .vr-row-when i{font-style:normal;font-size: 0.75rem;color:var(--ink-soft);white-space:nowrap}
@@ -3283,7 +3286,7 @@ input:is([type="date"],[type="time"],[type="month"],[type="datetime-local"]) { a
    Until the texts are keyed they carry a soon tag and do not answer a press. */
 .vr-open{display:flex;flex-direction:column;gap:10px;margin-top:2px}
 /* the vidhi pill beside a rite's title */
-.deity-hero-row{align-items:center;flex-wrap:wrap}
+.deity-hero-row{align-items:center;flex-wrap:nowrap} .deity-hero-row .deity-hero-text{flex:1 1 0} /* one layout whatever the subtitle's length — S102 */
 .vidhi-jump{flex:none;margin-left:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:4px;min-height:42px;padding:0 10px 0 16px;border-radius:999px;border:1px solid color-mix(in oklab,var(--accent-ink) 45%,transparent);background:var(--surface);box-shadow:var(--shadow-sm);color:var(--accent-ink);font:inherit;font-size:1rem;cursor:pointer;white-space:nowrap}
 .vidhi-jump:hover{background:var(--accent-soft)}
 .vidhi-jump svg{flex:none;transform:rotate(-90deg)}
@@ -3354,6 +3357,8 @@ input:is([type="date"],[type="time"],[type="month"],[type="datetime-local"]) { a
 .dana-acts{display:flex;flex-direction:column;gap:8px;margin-top:18px}
 .dana-cta{min-height:52px;border-radius:999px;border:1px solid transparent;background:var(--accent);color:#fff;font-family:var(--font-ui);font-size: 1rem;font-weight:600;cursor:pointer}
 .dana-cta:disabled{background:var(--accent-soft);color:var(--accent-ink);cursor:default}
+/* like every other filled accent button: dark ink at night, where the accent is light */
+[data-theme="night"] .dana-cta:not(:disabled){color:#1b150d}
 .dana-later{min-height:46px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);font-family:var(--font-ui);font-size: 0.9063rem;cursor:pointer}
 .dana-free{margin:22px 0 8px;padding:14px 16px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--line-2)}
 .dana-free p{margin:8px 0 0;font-size: 0.875rem;line-height:1.55;color:var(--ink-soft);text-wrap:pretty}
@@ -3922,7 +3927,7 @@ button.set-row:active{transform:scale(.99)}
 
 /* the verse-by-verse / full-text switch, first in the layers row */
 .rd-view { display: flex; gap: 3px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
-.rd-view-btn { display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 11px; border-radius: 999px; font-weight: 600; font-size: calc(0.8438rem * var(--rd-scale, 1) * var(--rd-fit, 1)); color: var(--ink-soft); white-space: nowrap; transition: background var(--fast), color var(--fast); }
+.rd-view-btn { display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 11px; border-radius: 999px; font-weight: 600; font-size: max(0.8125rem, calc(0.8438rem * var(--rd-scale, 1) * var(--rd-fit, 1))); color: var(--ink-soft); white-space: nowrap; transition: background var(--fast), color var(--fast); }
 .rd-view-btn.on { background: var(--accent); color: #fff; box-shadow: var(--shadow-sm); }
 
 /* ---------- the reader's four lines ----------
@@ -3975,12 +3980,12 @@ button.set-row:active{transform:scale(.99)}
 /* line three — how it reads. Three controls, so the row can be centred and
    never needs to scroll. */
 .reader-layers.tight { justify-content: flex-start; padding: 6px 12px 8px; gap: 4px; background: var(--bg-warm); border-bottom: 1px solid var(--line-2); }
-.reader-layers.tight .chip { min-height: 30px; padding: 0 11px; font-size: calc(0.9375rem * var(--rd-scale, 1) * var(--rd-fit, 1)); gap: 5px; }
+.reader-layers.tight .chip { min-height: 30px; padding: 0 11px; font-size: max(0.8125rem, calc(0.9375rem * var(--rd-scale, 1) * var(--rd-fit, 1))); gap: 5px; }
 .reader-layers.tight .rd-view { padding: 2px; gap: 2px; }
 .rd-story-end { margin-left: auto; }
 /* the collapsed half is a glyph alone, so nothing but a floor keeps it a
    fingertip wide — its row has ~180px spare */
-.reader-layers.tight .rd-view-btn { height: 26px; min-width: 36px; padding: 0 9px; font-size: calc(0.9375rem * var(--rd-scale, 1) * var(--rd-fit, 1)); gap: 4px; justify-content: center; }
+.reader-layers.tight .rd-view-btn { height: 26px; min-width: 36px; padding: 0 9px; font-size: max(0.8125rem, calc(0.9375rem * var(--rd-scale, 1) * var(--rd-fit, 1))); gap: 4px; justify-content: center; }
 /* Both halves say their name. Hiding the unchosen one saved 39px of a row with
    144px to spare, and bought a wordless control on a header where three other
    glyphs are also wordless — the book already meant Learn one row up and कथा one
@@ -3990,7 +3995,7 @@ button.set-row:active{transform:scale(.99)}
 /* line four — where you are. Tighter pills; the long pīṭhikā names are already
    shortened in the data, so 12.5px holds them without wrapping. */
 .rd-parts { padding: 4px 14px 5px; gap: 8px; }
-.rd-part { height: auto; min-width: 0; padding: 6px 12px; font-size: calc(0.8125rem * var(--rd-scale, 1) * var(--rd-fit, 1)); gap: 5px; justify-content: center; }
+.rd-part { height: auto; min-width: 0; padding: 6px 12px; font-size: max(0.8125rem, calc(0.8125rem * var(--rd-scale, 1) * var(--rd-fit, 1))); gap: 5px; justify-content: center; }
 .rd-part svg { width: 15px; height: 15px; }
 
 /* The four lines are drawn tight; the hands using them are not. Each row is a
@@ -4464,7 +4469,34 @@ button.set-row:active{transform:scale(.99)}
    the chip or past the tile's edge. These let the word break only when there
    is no other way; a name that fits is untouched. Found by
    stuti-app/tools/overlap-sweep.mjs, 1 Dec 2026. */
-.gtile-name, .japa-entry-name, .japa-entry-sub, .gs-d, .vr-row-name, .lens-row-name, .coll-title, .deity-hero-name { overflow-wrap: anywhere; }
+/* break-word, not anywhere: anywhere lets the row shrink a name to one
+   letter's width, so "Subrahm/aṇya" broke mid-word wherever a chip or a
+   leader wanted room (S102). break-word keeps each word whole and breaks
+   one only when it cannot fit on a line by itself. */
+.gtile-name, .japa-entry-name, .japa-entry-sub, .gs-d, .vr-row-name, .lens-row-name, .coll-title, .deity-hero-name { overflow-wrap: break-word; }
 .gs-ti { flex: 1 1 auto; }
 /* the varṇa segment holds four words in a phone's width; the smallest needs the room the padding took */
 .sk-seg.fl-varna button { padding-inline: 2px; font-size: 0.8125rem; }
+/* a niche with no painting keeps a dark headword at night: the tile stays
+   cream in both themes, and the light night accent-ink read 1.8:1 on it — S102 */
+[data-theme="night"] .niche-pic .niche-word { color: color-mix(in oklab, var(--accent) 45%, #2B2017); }
+
+/* S102: controls drawn smaller than a finger keep their look but take a
+   larger tap: an invisible area around each, about 44 px across. Each of
+   these is positioned statically and has no ::after of its own. */
+:is(.voice-btn, .sky-plate-bell, .eyebrow-bell, .fsel-item, .learn-btn, .plan-check, .fav-btn) { position: relative; }
+:is(.voice-btn, .sky-plate-bell, .eyebrow-bell, .learn-btn, .plan-check, .fav-btn)::after { content: ""; position: absolute; inset: -8px; }
+.fsel-item::after { content: ""; position: absolute; inset: -6px -4px; }
+
+/* a plan's name keeps its words whole (S102), so when a long name and the
+   Begin badge cannot share a line the badge goes under the name instead of
+   lying across it */
+.plan-card-main { flex-wrap: wrap; row-gap: 8px; }
+.plan-card-main .japa-entry-body { flex: 1 1 11em; }
+.plan-card-main .plan-badge { margin-left: auto; }
+/* Telugu numerals stand taller than their line at this size: give the count
+   room so "/ 108" sits under it, not on it */
+[data-ui-lang="telugu"] .japa-count { line-height: 1.25; }
+/* three across at phone width the name plate gives its side padding to the
+   name, so the longest deity names (Subrahmaṇya, Navagrahas) sit whole */
+@media (max-width: 420px) { .lib-deity-grid-3 .gtile:not(.gtile-full) .gtile-name.niche-name { padding-left: 2px; padding-right: 2px; font-size: clamp(0.8125rem, 4vw, 1.1875rem); letter-spacing: 0; hyphens: auto; } }

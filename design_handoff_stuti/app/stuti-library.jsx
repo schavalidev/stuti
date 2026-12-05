@@ -30,7 +30,7 @@ function HymnRow({ h, go, lang, showSeal = true, i = 0, from = "browse" }) {
           <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{L.hymnTitle(h, lang)}</div>
           <div className="hymn-card-meta">
             {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
-            <span>{h.type}</span>
+            <span>{window.STUTI_LIB.typeLabel(h.type, lang)}</span>
             {h.sakha && <React.Fragment><span className="dot" /><span>{L.sakha(h.sakha, lang)}</span></React.Fragment>}
             {h.lang && h.lang !== "sa" && <React.Fragment><span className="dot" /><span>{L.langName(h.lang, lang)}</span></React.Fragment>}
             {h.catalog && <React.Fragment><span className="dot" /><span style={{ fontStyle: "normal" }}>{L.t("textComingSoon", lang)}</span></React.Fragment>}
@@ -492,7 +492,7 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
       {order.join(",") !== ids.join(",") && (
         <button className={"lens-arrange-reset" + (resetHold ? " holding" : "")}
           onPointerDown={beginHold} onPointerUp={endHold} onPointerLeave={endHold} onPointerCancel={endHold}
-          title={L.t("lensArrResetHold", lang)}>{L.t(resetHold ? "lensArrResetHold" : "lensArrReset", lang)}</button>
+          aria-label={L.t("lensArrResetHold", lang)}>{L.t(resetHold ? "lensArrResetHold" : "lensArrReset", lang)}</button>
       )}
       <button className="lens-arrange-done" data-arrange="done" onClick={exit}>{L.t("lensArrDone", lang)}</button>
     </div>

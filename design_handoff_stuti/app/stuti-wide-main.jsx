@@ -198,7 +198,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
                             <div className="hymn-card-meta">
                               <span>{L.name(d, lang)}</span>
                               <span className="dot" />
-                              <span>{h.type}</span>
+                              <span>{window.STUTI_LIB.typeLabel(h.type, lang)}</span>
                               {h.catalog && <React.Fragment><span className="dot" /><span style={{ fontStyle: "normal" }}>{L.t("textComingSoon", lang)}</span></React.Fragment>}
                             </div>
                           </div>

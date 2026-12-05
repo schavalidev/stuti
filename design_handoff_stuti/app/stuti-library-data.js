@@ -152,10 +152,12 @@ window.STUTI_LIB = (function () {
     },
   ];
   const practiceById = (id) => practices.find((p) => p.id === id) || null;
+  /* a text's type in the reader's script; the roman label is the IAST word itself */
+  const typeLabel = (t, lang) => { const lab = TYPE_LABELS[t]; return !lab ? t : lang === "telugu" ? lab.tel : lang === "deva" ? lab.deva : t; };
 
   return {
     // type
-    typeList, hymnsOfType, siblingsOf, TYPE_LABELS,
+    typeList, hymnsOfType, siblingsOf, TYPE_LABELS, typeLabel,
     // author
     authorList, hymnsByAuthor, primaryAuthor,
     // weekday plan (still used by the deity-of-the-day reference)

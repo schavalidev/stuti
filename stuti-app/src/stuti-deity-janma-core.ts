@@ -194,8 +194,8 @@ export const STUTI_DEITY_JANMA_EXTRA = (function () {
     id: G.vratId(r), deity: r.deity, brief: true, quiet: true,
     name: r.name, rule: r.tithi,
     find: (y) => (lunar ? lunar(y, r.masa, r.ti) : null),
-    duration: { roman: "One day", tel: "ఒక రోజు" },
-    tagline: { roman: r.tithi.roman, tel: r.tithi.tel },
+    duration: { roman: "One day", deva: "एक दिन", tel: "ఒక రోజు" },
+    tagline: r.tithi,
   }));
   return { entries, bind: (fns) => { lunar = fns.lunar; } };
 })();

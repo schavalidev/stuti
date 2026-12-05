@@ -46,7 +46,7 @@ function VoiceButton({ lang = "deva", onResult, onInterim, onStart, onNothing, a
   const label = state === "listening" ? L.t("voiceListening", lang) : L.t("aVoice", lang);
   return (
     <button type="button" className={"voice-btn" + (state === "listening" ? " is-listening" : "") + (state === "error" ? " is-error" : "") + (className ? " " + className : "")}
-      onClick={() => (state === "listening" ? stop() : start())} aria-label={label} aria-pressed={state === "listening"} title={label}>
+      onClick={() => (state === "listening" ? stop() : start())} aria-label={label} aria-pressed={state === "listening"}>
       <Icon name="mic" size={size} />
     </button>
   );
