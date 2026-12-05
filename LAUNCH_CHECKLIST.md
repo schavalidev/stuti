@@ -259,6 +259,29 @@ exists to prevent. Leave it unpublished and do not raise it again.
 - [ ] Minor deities absent from Gītā Press 1594 (Subrahmaṇya among them) need a
       printed edition found before their texts can be collated
 
+### The 5 December audit's open rulings
+
+The report is `stotras/CORPUS_AUDIT_2026-12-05.md`, the evidence `stotras/audit_s106/`.
+Read those rather than re-surveying. Nothing in them is a launch blocker.
+
+- [ ] **May a one-letter slip be fixed without a printed witness?** §2 lists 27 findings
+      where the file contradicts itself — a word that is not a word, or the file's own
+      meanings translating a different word. Each is one letter. The standing rule is that
+      another session's file is reported, not edited, so they wait on you.
+- [ ] **`devi/goda/04_naacciyar_tirumozhi.txt`** — the Tamil in `deva` is broken in all 143
+      units (vowel signs before their consonant ~1,600 times, ி missing ~800). Needs
+      re-transcribing from a Tamil source, not a fix.
+- [ ] **`devi/lakshmi/18_lakshmi_gadyam.txt`, passage 10** — the middle of the passage is
+      missing and an English placeholder stands in `deva` and `iast`.
+- [ ] **The Telugu name tables' sunna before న and మ** — 296 rows in 21 files write
+      అంనపూర్ణా, జగంనాథః. Is that wrong, or the Telugu print's own habit? One ruling
+      settles all 296.
+- [ ] **11 Telugu words with a Devanāgarī letter inside them** (§6) — certain, one letter
+      each, same ruling as the first item.
+- [ ] The second-reader pass over §2 never ran: the model limit was reached at the stop
+      hour. 161 serious findings are each one reader's judgement. Re-run it before acting
+      on anything in §2 that is not marked certain.
+
 ### Near-duplicate pairs awaiting a ruling
 
 `python3 stotras/bin/variant_sweep.py` now reports **9 pairs**, up from the four
