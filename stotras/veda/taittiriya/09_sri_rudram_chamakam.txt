@@ -8,28 +8,28 @@ Recension / śākhā: **Kṛṣṇa-Yajurveda, Taittirīya śākhā.** Per the �
 
 Source / recension: Base text: **stotranidhi.com**, `https://stotranidhi.com/hi/sri-rudra-prashna-chamakam-in-sanskrit/` (accented Devanāgarī), lifted by script, not typed. Independent collation: **vignanam.org**, accented Taittirīya Saṁhitā pāṭha, `https://vignanam.org/devanagari/kyts-4.7-agnavishnoo-sajoshasemaa-vardhantu-krishna-yajurveda-taittiriya-samhita-patha.html`, a separate editorial lineage in the same śākhā. The two were diffed akṣara by akṣara with accents kept, after levelling each site's spelling conventions (visarga before a sibilant, parasavarṇa nasals, vignanam's anunāsika marks and consonant doubling, daṇḍas and spacing). Collation script: `bin/rudram_collate.py`, S109, 5 Dec 2026.
 
-Recension note: Five corrections were made where the Saṁhitā witness and the sense agree against the base: `चत्वरि॒ग्ं॒शच्च॑` → `चत्वारि॒ग्ं॒शच्च॑` (anuvāka 11); `श्या॒मका᳚श्च` → `श्या॒माका᳚श्च` (anuvāka 4); `क्लु॒प्तं`, `क्लुप्ति॑श्च` → `क्लृ॒प्तं`, `क्लृप्ति॑श्च` (anuvāka 3; vignanam writes the vocalic ḷ, `कॢ॒प्तं`); and the missing udātta in `वि॒त्तं च॑ मे` (anuvāka 9). stotranidhi's ASCII colon is written as the visarga throughout. **Kept against the witness, for the user's review:** the accent at `वर्म॑ च मे॒ऽङ्गा॑नि` (anuvāka 1; vignanam `वर्म॑ च॒ मे ऽङ्गा॑नि`). vignanam's `ग्र्मा॒याः` and `व्यश्ञि॑यः` are its own slips; the base's `ग्रा॒म्याः` and `व्यश्नि॑यः` are kept. **In the `iast:` field accent marks are omitted.** Meanings are not yet written; they belong to the gloss pass. **Cross-references:** `veda/taittiriya/08_sri_rudram_namakam.txt` and `09_sri_rudram_chamakam.txt` are recited together; `vidhi/taittiriya/04_mahanyasa_vidhi.txt` names the recitation.
+Recension note: Six corrections were made, each where both witnesses agree against the base: `चत्वरि॒ग्ं॒शच्च॑` → `चत्वारि॒ग्ं॒शच्च॑` (anuvāka 11); `श्या॒मका᳚श्च` → `श्या॒माका᳚श्च` (anuvāka 4); `क्लु॒प्तं`, `क्लुप्ति॑श्च` → `कॢ॒प्तं`, `कॢप्ति॑श्च`, with the vocalic ḷ that vignanam and Weber both print (anuvāka 3); the missing udātta in `वि॒त्तं च॑ मे` (anuvāka 9, Weber `vittáṃ ca me`); and the accent at `वर्म॑ च मे॒ऽङ्गा॑नि` → `वर्म॑ च॒ मेऽङ्गा॑नि` (anuvāka 1), because Weber marks मे as the udātta (`várma ca mé 'ṅgāni`), which in this notation leaves मे unmarked and puts the anudātta on च, as vignanam prints it. stotranidhi's ASCII colon is written as the visarga throughout. vignanam's `ग्र्मा॒याः` and `व्यश्ञि॑यः` are its own slips; the base's `ग्रा॒म्याः` and `व्यश्नि॑यः` are kept. **Scholarly edition.** Weber's edition of the Taittirīya Saṁhitā, as digitised by TITUS (TS 4.7.1–11, read and not reproduced, since TITUS does not permit republication), was collated word for word with the accents stripped (`bin/rudram_collate_titus.py`), and its accents were read at each place the two Devanāgarī witnesses differed. It agrees with the text above in every word apart from sandhi and spelling conventions and a few places where it alone differs from both Devanāgarī witnesses (`महेन्द्रः`, `पचन्ताः`, `शपीतिः`, `क्षिष्टपच्यम्`), which look like slips in the digital text; there the two witnesses are followed. The conventions include the doubled consonant of `शक्क्व॑रीः`, which Weber never prints, and `पष्ठ॒वाट्च॑`, which he and vignanam write `पष्ठ॒वाच्च॑`. **In the `iast:` field accent marks are omitted.** Meanings are not yet written; they belong to the gloss pass. **Cross-references:** `veda/taittiriya/08_sri_rudram_namakam.txt` and `09_sri_rudram_chamakam.txt` are recited together; `vidhi/taittiriya/04_mahanyasa_vidhi.txt` names the recitation.
 
 Verse count: 11 — one unit per anuvāka.
 
 Sections:
-प्रथमोऽनुवाकः — anuvāka 1
-द्वितीयोऽनुवाकः — anuvāka 2
-तृतीयोऽनुवाकः — anuvāka 3
-चतुर्थोऽनुवाकः — anuvāka 4
-पञ्चमोऽनुवाकः — anuvāka 5
-षष्ठोऽनुवाकः — anuvāka 6
-सप्तमोऽनुवाकः — anuvāka 7
-अष्टमोऽनुवाकः — anuvāka 8
-नवमोऽनुवाकः — anuvāka 9
-दशमोऽनुवाकः — anuvāka 10
-एकादशोऽनुवाकः — anuvāka 11
+प्रथमोऽनुवाकः — Anuvāka 1
+द्वितीयोऽनुवाकः — Anuvāka 2
+तृतीयोऽनुवाकः — Anuvāka 3
+चतुर्थोऽनुवाकः — Anuvāka 4
+पञ्चमोऽनुवाकः — Anuvāka 5
+षष्ठोऽनुवाकः — Anuvāka 6
+सप्तमोऽनुवाकः — Anuvāka 7
+अष्टमोऽनुवाकः — Anuvāka 8
+नवमोऽनुवाकः — Anuvāka 9
+दशमोऽनुवाकः — Anuvāka 10
+एकादशोऽनुवाकः — Anuvāka 11
 
 Blurb: The Camakam is the seventh praśna of the fourth kāṇḍa of the Taittirīya Saṁhitā, recited after the Namakam. In eleven anuvākas it asks, item by item, for everything a life and a sacrifice need, each followed by “and to me” (ca me), and ends with the odd and even numbers and the names of the year.
 
 Published: 2026-12-05
 
---- verse 1 | section: anuvāka 1 ---
+--- verse 1 | section: Anuvāka 1 ---
 deva:
 ओं अग्ना॑विष्णू स॒जोष॑से॒मा व॑र्धन्तु वां॒ गिरः॑ ।
 द्यु॒म्नैर्वाजे॑भि॒राग॑तम् ।
@@ -40,8 +40,8 @@ deva:
 चि॒त्तं च॑ म॒ आधी॑तं च मे॒ वाक्च॑ मे॒ मन॑श्च मे॒
 चक्षु॑श्च मे॒ श्रोत्रं॑ च मे॒ दक्ष॑श्च मे॒ बलं॑ च म॒
 ओज॑श्च मे॒ सह॑श्च म॒ आयु॑श्च मे ज॒रा च॑ म
-आ॒त्मा च॑ मे त॒नूश्च॑ मे॒ शर्म॑ च मे॒ वर्म॑ च
-मे॒ऽङ्गा॑नि च मे॒ऽस्थानि॑ च मे॒ परूग्ं॑षि च मे॒
+आ॒त्मा च॑ मे त॒नूश्च॑ मे॒ शर्म॑ च मे॒ वर्म॑ च॒
+मेऽङ्गा॑नि च मे॒ऽस्थानि॑ च मे॒ परूग्ं॑षि च मे॒
 शरी॑राणि च मे ॥ १ ॥
 iast:
 oṁ agnāviṣṇū sajoṣasemā vardhantu vāṁ giraḥ |
@@ -56,7 +56,7 @@ ojaśca me sahaśca ma āyuśca me jarā ca ma
 ātmā ca me tanūśca me śarma ca me varma ca
 me'ṅgāni ca me'sthāni ca me parūgṁṣi ca me
 śarīrāṇi ca me || 1 ||
---- verse 2 | section: anuvāka 2 ---
+--- verse 2 | section: Anuvāka 2 ---
 deva:
 ज्यैष्ठ्यं॑ च म॒ आधि॑पत्यं च मे म॒न्युश्च॑ मे॒
 भाम॑श्च॒ मेऽम॑श्च॒ मेऽम्भ॑श्च मे जे॒मा च॑ मे
@@ -68,7 +68,7 @@ deva:
 सू॒क्तं च॑ मे सुकृ॒तं च॑ मे वि॒त्तं च॑ मे॒
 वेद्यं॑ च मे भू॒तं च॑ मे भवि॒ष्यच्च॑ मे
 सु॒गं च॑ मे सु॒पथं॑ च म ऋ॒द्धं च॑ म॒
-ऋद्धि॑श्च मे क्लृ॒प्तं च॑ मे॒ क्लृप्ति॑श्च मे
+ऋद्धि॑श्च मे कॢ॒प्तं च॑ मे॒ कॢप्ति॑श्च मे
 म॒तिश्च॑ मे सुम॒तिश्च॑ मे ॥ २ ॥
 iast:
 jyaiṣṭhyaṁ ca ma ādhipatyaṁ ca me manyuśca me
@@ -81,9 +81,9 @@ modaśca me jātaṁ ca me janiṣyamāṇaṁ ca me
 sūktaṁ ca me sukṛtaṁ ca me vittaṁ ca me
 vedyaṁ ca me bhūtaṁ ca me bhaviṣyacca me
 sugaṁ ca me supathaṁ ca ma ṛddhaṁ ca ma
-ṛddhiśca me klṛptaṁ ca me klṛptiśca me
+ṛddhiśca me kḷptaṁ ca me kḷptiśca me
 matiśca me sumatiśca me || 2 ||
---- verse 3 | section: anuvāka 3 ---
+--- verse 3 | section: Anuvāka 3 ---
 deva:
 शं च॑ मे॒ मय॑श्च मे प्रि॒यं च॑ मेऽनुका॒मश्च॑ मे॒
 काम॑श्च मे सौमन॒सश्च॑ मे भ॒द्रं च॑ मे॒ श्रेय॑श्च मे॒
@@ -106,7 +106,7 @@ sūśca me prasūśca me sīraṁ ca me layaśca ma
 me'nāmayacca me jīvātuśca me dīrghāyutvaṁ ca
 me'namitraṁ ca me'bhayaṁ ca me sugaṁ ca me
 śayanaṁ ca me sūṣā ca me sudinaṁ ca me || 3 ||
---- verse 4 | section: anuvāka 4 ---
+--- verse 4 | section: Anuvāka 4 ---
 deva:
 ऊर्क्च॑ मे सू॒नृता॑ च मे॒ पय॑श्च मे॒ रस॑श्च मे
 घृ॒तं च॑ मे॒ मधु॑ च मे॒ सग्धि॑श्च मे॒ सपी॑तिश्च मे
@@ -131,7 +131,7 @@ yavāśca me māṣāśca me tilāśca me mudgāśca me
 khalvāśca me godhūmāśca me masurāśca me
 priyaṅgavaśca me'ṇavaśca me śyāmākāśca me
 nīvārāśca me || 4 ||
---- verse 5 | section: anuvāka 5 ---
+--- verse 5 | section: Anuvāka 5 ---
 deva:
 अश्मा॑ च मे॒ मृत्ति॑का च मे गि॒रय॑श्च मे॒ पर्व॑ताश्च मे॒
 सिक॑ताश्च मे॒ वन॒स्पत॑यश्च मे॒ हिर॑ण्यं च॒
@@ -152,7 +152,7 @@ grāmyāśca me paśava āraṇyāśca yajñena kalpantāṁ
 vittaṁ ca me vittiśca me bhūtaṁ ca me bhūtiśca me
 vasu ca me vasatiśca me karma ca me śaktiśca
 me'rthaśca ma emaśca ma itiśca me gatiśca me || 5 ||
---- verse 6 | section: anuvāka 6 ---
+--- verse 6 | section: Anuvāka 6 ---
 deva:
 अ॒ग्निश्च॑ म॒ इन्द्र॑श्च मे॒ सोम॑श्च म॒ इन्द्र॑श्च मे
 सवि॒ता च॑ म॒ इन्द्र॑श्च मे॒ सर॑स्वती च म॒ इन्द्र॑श्च मे
@@ -175,7 +175,7 @@ marutaśca ma indraśca me viśve ca me devā indraśca me
 pṛthivī ca ma indraśca me'ntarikṣaṁ ca ma indraśca me
 dyauśca ma indraśca me diśaśca ma indraśca me
 mūrdhā ca ma indraśca me prajāpatiśca ma indraśca me || 6 ||
---- verse 7 | section: anuvāka 7 ---
+--- verse 7 | section: Anuvāka 7 ---
 deva:
 अ॒ग्ं॒शुश्च॑ मे र॒श्मिश्च॒ मेऽदा᳚भ्यश्च॒ मेऽधि॑पतिश्च म
 उपा॒ग्ं॒शुश्च॑ मेऽन्तर्या॒मश्च॑ म ऐन्द्रवाय॒वश्च॑ मे
@@ -196,7 +196,7 @@ me'tigrāhyāśca ma aindrāgnaśca me vaiśvadevaśca me
 marutvatīyāśca me māhendraśca ma ādityaśca me
 sāvitraśca me sārasvataśca me pauṣṇaśca me
 pātnīvataśca me hāriyojanaśca me || 7 ||
---- verse 8 | section: anuvāka 8 ---
+--- verse 8 | section: Anuvāka 8 ---
 deva:
 इ॒ध्मश्च॑ मे ब॒र्हिश्च॑ मे॒ वेदि॑श्च मे॒ धिष्णि॑याश्च मे॒
 स्रुच॑श्च मे चम॒साश्च॑ मे॒ ग्रावा॑णश्च मे॒ स्वर॑वश्च म
@@ -213,7 +213,7 @@ vāyavyāni ca me pūtabhṛcca ma ādhavanīyaśca ma
 āgnīdhraṁ ca me havirdhānaṁ ca me gṛhāśca me
 sadaśca me puroḍāśāśca me pacatāśca
 me'vabhṛthaśca me svagākāraśca me || 8 ||
---- verse 9 | section: anuvāka 9 ---
+--- verse 9 | section: Anuvāka 9 ---
 deva:
 अ॒ग्निश्च॑ मे घ॒र्मश्च॑ मे॒ऽर्कश्च॑ मे॒ सूर्य॑श्च मे
 प्रा॒णश्च॑ मेऽश्वमे॒धश्च॑ मे पृथि॒वी च॒ मेऽदि॑तिश्च मे॒
@@ -230,7 +230,7 @@ yajñena kalpantāmṛkca me sāma ca me stomaśca me
 yajuśca me dīkṣā ca me tapaśca ma ṛtuśca me
 vrataṁ ca me'horātrayorvṛṣṭyā bṛhadrathantare ca me
 yajñena kalpetām || 9 ||
---- verse 10 | section: anuvāka 10 ---
+--- verse 10 | section: Anuvāka 10 ---
 deva:
 गर्भा᳚श्च मे व॒त्साश्च॑ मे॒ त्र्यवि॑श्च मे त्र्य॒वी च॑ मे
 दित्य॒वाट् च॑ मे दित्यौ॒ही च॑ मे॒ पञ्चा॑विश्च मे
@@ -255,7 +255,7 @@ yajñena kalpatāṁ vyāno yajñena kalpatāṁ
 cakṣuryajñena kalpatāg śrotraṁ yajñena kalpatāṁ
 mano yajñena kalpatāṁ vāgyajñena kalpatāmātmā
 yajñena kalpatāṁ yajño yajñena kalpatām || 10 ||
---- verse 11 | section: anuvāka 11 ---
+--- verse 11 | section: Anuvāka 11 ---
 deva:
 एका॑ च मे ति॒स्रश्च॑ मे॒ पञ्च॑ च मे स॒प्त च॑ मे॒
 नव॑ च म॒ एका॑दश च मे॒ त्रयो॑दश च मे॒

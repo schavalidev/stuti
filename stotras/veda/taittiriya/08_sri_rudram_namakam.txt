@@ -8,28 +8,28 @@ Recension / śākhā: **Kṛṣṇa-Yajurveda, Taittirīya śākhā.** Per the �
 
 Source / recension: Base text: **stotranidhi.com**, `https://stotranidhi.com/hi/sri-rudra-prashna-namakam-in-sanskrit/` (accented Devanāgarī), lifted by script, not typed. Independent collation: **vignanam.org**, accented Taittirīya Saṁhitā pāṭha, `https://vignanam.org/devanagari/kyts-4.5-namaste-rudra-manyava-krishna-yajurveda-taittiriya-samhita-patha.html`, a separate editorial lineage in the same śākhā. The two were diffed akṣara by akṣara with accents kept, after levelling each site's spelling conventions (visarga before a sibilant, parasavarṇa nasals, vignanam's anunāsika marks and consonant doubling, daṇḍas and spacing). Collation script: `bin/rudram_collate.py`, S109, 5 Dec 2026.
 
-Recension note: Three corrections were made, each where the Saṁhitā witness and the sense agree against the base: (1) anuvāka 1, `धनु॒स्तवग्ं` → `धनु॒स्त्वग्ं` ("your bow"); (2) anuvāka 4, the accent of `नमस्ति॒ष्ठ॑द्भ्यो` → `नम॒स्तिष्ठ॑द्भ्यो`, matching every other `नम॒` before an udātta in that anuvāka; (3) anuvāka 9, an ITRANS underscore removed from `आनिर्_ह॒तेभ्यो`. stotranidhi's ASCII colon is written as the visarga throughout. **Kept against the witness, for the user's review:** `सत्त्वा॑नो` (anuvāka 1; vignanam `सत्वा॑नो`), `आख्खिद॒ते` (anuvāka 9; vignanam `आक्खिद॒ते`), and the recitational addition `नम॑स्ते अस्तु भगवन् विश्वेश्व॒राय॑ …` closing anuvāka 1, which the base prints and the Saṁhitā does not carry. **In the `iast:` field accent marks are omitted.** Meanings are not yet written; they belong to the gloss pass. **Cross-references:** `veda/taittiriya/08_sri_rudram_namakam.txt` and `09_sri_rudram_chamakam.txt` are recited together; `vidhi/taittiriya/04_mahanyasa_vidhi.txt` names the recitation.
+Recension note: Four corrections were made, each where both witnesses and the sense agree against the base: (1) anuvāka 1, `धनु॒स्तवग्ं` → `धनु॒स्त्वग्ं` ("your bow"; Weber `dʰánus tváṁ`); (2) anuvāka 4, the accent of `नमस्ति॒ष्ठ॑द्भ्यो` → `नम॒स्तिष्ठ॑द्भ्यो` (Weber `námas tíṣṭhadbʰyo`); (3) anuvāka 9, `आख्खिद॒ते`, `प्रख्खिद॒ते` → `आक्खिद॒ते`, `प्रक्खिद॒ते`, a doubled aspirate being written with its unaspirated letter first, as vignanam prints it and Weber reads it (`ākkʰidaté`); (4) anuvāka 9, an ITRANS underscore removed from `आनिर्_ह॒तेभ्यो`. stotranidhi's ASCII colon is written as the visarga throughout. **Scholarly edition.** Weber's edition of the Taittirīya Saṁhitā, as digitised by TITUS (TS 4.5, read and not reproduced, since TITUS does not permit republication), was collated word for word with the accents stripped (`bin/rudram_collate_titus.py`), and its accents were read at each place the two Devanāgarī witnesses differed. It agrees with the text above in every word apart from sandhi and spelling conventions and a few places where it alone differs from both Devanāgarī witnesses (`अयक्षमया`, `ञक्तं`, `आहनव्याय`, `आवार्त्याय`, `आलाट्याय`, `निवेष्य्याय`, `प्रातीचीः`), which look like slips in the digital text; there the two witnesses are followed. Weber and vignanam print `सत्वा॑नो` and `सत्व॑नां` with one t: the base's `सत्त्वा॑नो` and `सत्त्व॑नां` show the doubling of a consonant that Taittirīya recitation texts write and Weber never prints, so they are spellings, not readings, and stand. **Open for ruling:** the recited closing `नम॑स्ते अस्तु भगवन् विश्वेश्व॒राय॑ …` at the end of anuvāka 1 is printed by the base and by recitation books but is not part of the Saṁhitā; it is kept, in its place, until that is decided. **In the `iast:` field accent marks are omitted.** Meanings are not yet written; they belong to the gloss pass. **Cross-references:** `veda/taittiriya/08_sri_rudram_namakam.txt` and `09_sri_rudram_chamakam.txt` are recited together; `vidhi/taittiriya/04_mahanyasa_vidhi.txt` names the recitation.
 
 Verse count: 11 — one unit per anuvāka.
 
 Sections:
-प्रथमोऽनुवाकः — anuvāka 1
-द्वितीयोऽनुवाकः — anuvāka 2
-तृतीयोऽनुवाकः — anuvāka 3
-चतुर्थोऽनुवाकः — anuvāka 4
-पञ्चमोऽनुवाकः — anuvāka 5
-षष्ठोऽनुवाकः — anuvāka 6
-सप्तमोऽनुवाकः — anuvāka 7
-अष्टमोऽनुवाकः — anuvāka 8
-नवमोऽनुवाकः — anuvāka 9
-दशमोऽनुवाकः — anuvāka 10
-एकादशोऽनुवाकः — anuvāka 11
+प्रथमोऽनुवाकः — Anuvāka 1
+द्वितीयोऽनुवाकः — Anuvāka 2
+तृतीयोऽनुवाकः — Anuvāka 3
+चतुर्थोऽनुवाकः — Anuvāka 4
+पञ्चमोऽनुवाकः — Anuvāka 5
+षष्ठोऽनुवाकः — Anuvāka 6
+सप्तमोऽनुवाकः — Anuvāka 7
+अष्टमोऽनुवाकः — Anuvāka 8
+नवमोऽनुवाकः — Anuvāka 9
+दशमोऽनुवाकः — Anuvāka 10
+एकादशोऽनुवाकः — Anuvāka 11
 
 Blurb: The Namakam is the fifth praśna of the fourth kāṇḍa of the Taittirīya Saṁhitā, eleven anuvākas of salutation to Rudra. It asks him to lay down his bow and arrows and be gracious, and then salutes him in every form: in the forest and the village, in thieves and in kings, in the river, the cloud and the grass.
 
 Published: 2026-12-05
 
---- verse 1 | section: anuvāka 1 ---
+--- verse 1 | section: Anuvāka 1 ---
 deva:
 ओं नम॑स्ते रुद्र म॒न्यव॑ उ॒तोत॒ इष॑वे॒ नमः॑ ।
 नम॑स्ते अस्तु॒ धन्व॑ने बा॒हुभ्या॑मु॒त ते॒ नमः॑ ।
@@ -104,7 +104,7 @@ namaste astu bhagavanviśveśvarāya mahādevāya
 tryambakāya tripurāntakāya trikāgnikālāya
 kālāgnirudrāya nīlakaṇṭhāya mṛtyuñjayāya
 sarveśvarāya sadāśivāya śrīmanmahādevāya namaḥ || 1 ||
---- verse 2 | section: anuvāka 2 ---
+--- verse 2 | section: Anuvāka 2 ---
 deva:
 नमो॒ हिर॑ण्यबाहवे सेना॒न्ये॑ दि॒शां च॒ पत॑ये॒ नमो॒
 नमो॑ वृ॒क्षेभ्यो॒ हरि॑केशेभ्यः पशू॒नां पत॑ये॒ नमो॒
@@ -133,7 +133,7 @@ namo mantriṇe vāṇijāya kakṣāṇāṁ pataye namo
 namo bhuvantaye vārivaskṛtāyauṣadhīnāṁ pataye namo
 nama uccairghoṣāyākrandayate pattīnāṁ pataye namo
 namaḥ kṛtsnavītāya dhāvate sattvanāṁ pataye namaḥ || 2 ||
---- verse 3 | section: anuvāka 3 ---
+--- verse 3 | section: Anuvāka 3 ---
 deva:
 नमः॒ सह॑मानाय निव्या॒धिन॑ आव्या॒धिनी॑नां॒ पत॑ये॒ नमो॒
 नमः॑ ककु॒भाय॑ निष॒ङ्गिणे᳚ स्ते॒नानां॒ पत॑ये॒ नमो॒
@@ -170,7 +170,7 @@ namaḥ svapadbhyo jāgradbhyaśca vo namo
 namastiṣṭhadbhyo dhāvadbhyaśca vo namo
 namaḥ sabhābhyaḥ sabhāpatibhyaśca vo namo
 namo aśvebhyo'śvapatibhyaśca vo namaḥ || 3 ||
---- verse 4 | section: anuvāka 4 ---
+--- verse 4 | section: Anuvāka 4 ---
 deva:
 नम॑ आव्या॒धिनी᳚भ्यो वि॒विध्य॑न्तीभ्यश्च वो॒ नमो॒
 नम॒ उग॑णाभ्यस्तृग्ंह॒तीभ्य॑श्च वो॒ नमो॒
@@ -207,7 +207,7 @@ namaḥ puñjiṣṭebhyo niṣādebhyaśca vo namo
 nama iṣukṛdbhyo dhanvakṛdbhyaśca vo namo
 namo mṛgayubhyaḥ śvanibhyaśca vo namo
 namaḥ śvabhyaḥ śvapatibhyaśca vo namaḥ || 4 ||
---- verse 5 | section: anuvāka 5 ---
+--- verse 5 | section: Anuvāka 5 ---
 deva:
 नमो॑ भ॒वाय॑ च रु॒द्राय॑ च॒ नमः॑ श॒र्वाय॑ च
 पशु॒पत॑ये च॒ नमो॒ नील॑ग्रीवाय च शिति॒कण्ठा॑य च॒
@@ -238,7 +238,7 @@ nama āśave cājirāya ca
 namaḥ śīghriyāya ca śībhyāya ca
 nama ūrmyāya cāvasvanyāya ca
 namaḥ srotasyāya ca dvīpyāya ca || 5 ||
---- verse 6 | section: anuvāka 6 ---
+--- verse 6 | section: Anuvāka 6 ---
 deva:
 नमो᳚ ज्ये॒ष्ठाय॑ च कनि॒ष्ठाय॑ च॒
 नमः॑ पूर्व॒जाय॑ चापर॒जाय॑ च॒
@@ -271,7 +271,7 @@ namaḥ śūrāya cāvabhindate ca
 namo varmiṇe ca varūthine ca
 namo bilmine ca kavacine ca
 namaḥ śrutāya ca śrutasenāya ca || 6 ||
---- verse 7 | section: anuvāka 7 ---
+--- verse 7 | section: Anuvāka 7 ---
 deva:
 नमो॑ दुन्दु॒भ्या॑य चाहन॒न्या॑य च॒
 नमो॑ धृ॒ष्णवे॑ च प्रमृ॒शाय॑ च॒
@@ -306,7 +306,7 @@ namo meghyāya ca vidyutyāya ca
 nama īdhriyāya cātapyāya ca
 namo vātyāya ca reṣmiyāya ca
 namo vāstavyāya ca vāstu pāya ca || 7 ||
---- verse 8 | section: anuvāka 8 ---
+--- verse 8 | section: Anuvāka 8 ---
 deva:
 नमः॒ सोमा॑य च रु॒द्राय॑ च॒
 नम॑स्ता॒म्राय॑ चारु॒णाय॑ च॒
@@ -341,7 +341,7 @@ namaḥ prataraṇāya cottaraṇāya ca
 nama ātāryāya cālādyāya ca
 namaḥ śaṣpyāya ca phenyāya ca
 namaḥ sikatyāya ca pravāhyāya ca || 8 ||
---- verse 9 | section: anuvāka 9 ---
+--- verse 9 | section: Anuvāka 9 ---
 deva:
 नम॑ इरि॒ण्या॑य च प्रप॒थ्या॑य च॒
 नमः॑ किग्ंशि॒लाय॑ च॒ क्षय॑णाय च॒
@@ -356,7 +356,7 @@ deva:
 नम॑ ऊ॒र्व्या॑य च सू॒र्म्या॑य च॒
 नमः॑ प॒र्ण्या॑य च पर्णश॒द्या॑य च॒
 नमो॑ऽपगु॒रमा॑णाय चाभिघ्न॒ते च॒
-नम॑ आख्खिद॒ते च॑ प्रख्खिद॒ते च॒
+नम॑ आक्खिद॒ते च॑ प्रक्खिद॒ते च॒
 नमो॑ वः किरि॒केभ्यो॑ दे॒वाना॒ग्ं॒ हृद॑येभ्यो॒
 नमो॑ विक्षीण॒केभ्यो॒ नमो॑ विचिन्व॒त्केभ्यो॒
 नम॑ आनिर्ह॒तेभ्यो॒ नम॑ आमीव॒त्केभ्यः॑ ॥ ९ ॥
@@ -374,11 +374,11 @@ namo lopyāya colapyāya ca
 nama ūrvyāya ca sūrmyāya ca
 namaḥ parṇyāya ca parṇaśadyāya ca
 namo'paguramāṇāya cābhighnate ca
-nama ākhkhidate ca prakhkhidate ca
+nama ākkhidate ca prakkhidate ca
 namo vaḥ kirikebhyo devānāgṁ hṛdayebhyo
 namo vikṣīṇakebhyo namo vicinvatkebhyo
 nama ānirhatebhyo nama āmīvatkebhyaḥ || 9 ||
---- verse 10 | section: anuvāka 10 ---
+--- verse 10 | section: Anuvāka 10 ---
 deva:
 द्रापे॒ अन्ध॑सस्पते॒ दरि॑द्र॒न्नील॑लोहित ।
 ए॒षां पुरु॑षाणामे॒षां प॑शू॒नां मा भेर्माऽरो॒
@@ -461,7 +461,7 @@ vikirida vilohita namaste astu bhagavaḥ |
 yāste sahasragṁ hetayonyamasmannivapantu tāḥ |
 sahasrāṇi sahasradhā bāhuvostava hetayaḥ |
 tāsāmīśāno bhagavaḥ parācīnā mukhā kṛdhi || 10 ||
---- verse 11 | section: anuvāka 11 ---
+--- verse 11 | section: Anuvāka 11 ---
 deva:
 स॒हस्रा॑णि सहस्र॒शो ये रु॒द्रा अधि॒ भूम्या᳚म् ।
 तेषाग्ं॑ सहस्रयोज॒नेऽव॒धन्वा॑नि तन्मसि ।
