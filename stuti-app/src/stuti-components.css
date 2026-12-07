@@ -3614,6 +3614,18 @@ button.set-row:active{transform:scale(.99)}
 .set-ch-top svg{transform:rotate(180deg)}
 .set-ch-top:active{background:var(--accent-soft)}
 .set-page .set-sub-cap{margin:20px 4px 9px;font-size:var(--set-md);font-weight:500;color:var(--ink)}
+/* Contrast. The chapter titles take the accent ink, so they read as
+   landmarks rather than as one more row; the lineage caption follows them.
+   The small explanations under each setting were the soft ink at its full
+   softness, and with most of the page being those notes, the page read pale.
+   They now sit a third of the way from the soft ink to the full ink. The mix
+   runs toward --ink in both themes, so at night they get lighter, which is
+   the same gain in contrast. */
+.set-page :is(.set-ch-title,.set-sub-cap){color:var(--accent-ink)}
+/* at night --accent-ink is white, which would put the titles back among the
+   rows; the lamp gold is the night's accent and reads well on the dark ground */
+[data-theme="night"] .set-page :is(.set-ch-title,.set-sub-cap){color:var(--gold)}
+.set-page :is(.set-block-note,.set-field-note,.set-row-sub,.set-toc-sum,.set-about,.sk-hint,.set-carry-note){color:color-mix(in oklab,var(--ink-soft) 65%,var(--ink))}
 
 /* ---------- Windows of the day, folded into the day's own list ----------
    A quiet caption divides the five limbs from the kālas; the name carries the
