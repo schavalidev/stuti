@@ -586,6 +586,13 @@ than it wants more research.
 - [ ] **Telugu bold** (S102) — the interface uses the `'Surasans02 Regular'` alias, so
       Telugu headings render at body weight. Switch to `'Surasans02'`, or accept it?
 - [ ] **Śītalā Saptamī's day** — the print says Śrāvaṇa kṛṣṇa, the calendar śukla
+- [ ] **Android backs the app's data up to the user's Google account** (found 7 Dec
+      2026). `AndroidManifest.xml` has `allowBackup="true"` and no backup rules, so
+      an uninstall and reinstall of v64 came back in Telugu, past the beta gate and
+      onboarding. Good for a reciter who changes phones, but Settings says "unless
+      you sign in, all your data stays on this phone". Either keep the backup and
+      change that line and the privacy policy, or exclude the data with
+      `dataExtractionRules`
 - [ ] **Which surface is the front door** — one installable web app, with the site's
       only job being to get people to install it
 
