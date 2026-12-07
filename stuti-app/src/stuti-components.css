@@ -3588,6 +3588,32 @@ button.set-row:active{transform:scale(.99)}
 .set-page .sk-seg{min-height:52px}
 .set-page .sk-seg button{min-height:46px;line-height:1.3;padding:6px 10px}
 @media (max-width:400px){.set-page .set-field-ctl{max-width:58%}}
+/* Finding a chapter. The chapter titles sat a few points above the rows under
+   them, in the same ink, with a pale disc, so on a six-screen page nothing
+   stood out as a landmark. Now the page opens with a list of the six chapters,
+   each saying what it holds; every chapter title is a full step larger than
+   any row, its disc is filled, and a small button beside it goes back to the
+   list. The lineage fields have their own sheet under a caption, out of the
+   middle of the calendar's choices. */
+.set-page .set-toc{margin-top:16px}
+.set-toc-row{display:flex;align-items:center;gap:14px;width:100%;padding:13px 16px 13px 14px;background:transparent;border:0;text-align:left;color:var(--ink);cursor:pointer;transition:background var(--fast) var(--ease)}
+.set-toc>.set-toc-row:first-child{border-radius:var(--r-lg) var(--r-lg) 0 0}
+.set-toc>.set-toc-row:last-child{border-radius:0 0 var(--r-lg) var(--r-lg)}
+.set-toc-row:hover{background:var(--surface-2)}
+.set-toc-row:active{background:var(--accent-soft)}
+.set-toc-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.set-page .set-toc-title{font-size:var(--set-lg);font-weight:500;color:var(--ink);line-height:1.3}
+.set-page .set-toc-sum{font-size:var(--set-sm);color:var(--ink-soft);line-height:1.4}
+.set-toc-row>svg{flex:none;color:var(--accent-ink);opacity:.7;transform:rotate(-90deg)}
+.set-page .set-ch{margin-top:46px;scroll-margin-top:72px}
+.set-page .set-toc+.set-ch{margin-top:40px}
+.set-page .set-ch-head{margin-bottom:15px}
+.set-page .set-ch-title{font-size:calc(1.1875rem + 6pt);line-height:1.2}
+.set-page .set-ch-mark{width:40px;height:40px;color:var(--accent-ink);background:var(--accent-soft);border-color:color-mix(in oklab,var(--accent) 34%,transparent)}
+.set-ch-top{order:1;flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-right:-6px;border-radius:50%;background:transparent;border:0;color:var(--ink-soft);cursor:pointer}
+.set-ch-top svg{transform:rotate(180deg)}
+.set-ch-top:active{background:var(--accent-soft)}
+.set-page .set-sub-cap{margin:20px 4px 9px;font-size:var(--set-md);font-weight:500;color:var(--ink)}
 
 /* ---------- Windows of the day, folded into the day's own list ----------
    A quiet caption divides the five limbs from the kālas; the name carries the

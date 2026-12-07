@@ -47,15 +47,58 @@ function SetRow({ label, sub, children, onClick, as }) {
    pañcāṅga's five choices, which cost eleven full-width option cards, are
    value pills that open on demand — the answer is visible, the arguing for it
    sits underneath in small type. */
-function SetChapter({ icon, title, children }) {
+function SetChapter({ id, icon, title, children }) {
+  /* the page is six screens long, so every chapter carries a way back to the
+     list of chapters at the top rather than a long scroll up */
+  const toTop = (e) => {
+    const sc = e.currentTarget.closest(".scroll");
+    if (sc) sc.scrollTo({ top: 0, behavior: "smooth" });
+  };
   return (
-    <section className="set-ch">
+    <section className="set-ch" id={"set-ch-" + id}>
       <div className="set-ch-head">
-        <span className="set-ch-mark"><Icon name={icon} size={18} stroke={1.8} /></span>
+        <span className="set-ch-mark"><Icon name={icon} size={20} stroke={1.8} /></span>
         <h2 className="set-ch-title display">{title}</h2>
+        <button className="set-ch-top" onClick={toTop} aria-label={window.STUTI_L.a("aSetTop")}>
+          <Icon name="chev" size={18} />
+        </button>
       </div>
       {children}
     </section>
+  );
+}
+
+/* ---- the list of chapters ----
+   Settings is long, and its six chapters sat one under another with nothing
+   to say what was further down. The page now opens with the six as a list:
+   each names what it holds, and a tap goes straight to it. */
+const SET_CHAPTERS = [
+  { id: "reciter",   icon: "pray",     title: "setChReciter",   sum: "setSumReciter" },
+  { id: "reading",   icon: "text",     title: "setChReading",   sum: "setSumReading" },
+  { id: "place",     icon: "locate",   title: "setChPlace",     sum: "setSumPlace" },
+  { id: "panchanga", icon: "calendar", title: "panchangaLabel", sum: "setSumPanchanga" },
+  { id: "device",    icon: "phone",    title: "setChDevice",    sum: "setSumDevice" },
+  { id: "help",      icon: "spark",    title: "setChHelp",      sum: "setSumHelp" },
+];
+function SetContents({ uiLang }) {
+  const L = window.STUTI_L;
+  const jump = (id) => {
+    const el = document.getElementById("set-ch-" + id);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  return (
+    <nav className="set-toc set-panel" aria-label={L.t("settings", uiLang)}>
+      {SET_CHAPTERS.map((c) => (
+        <button key={c.id} className="set-toc-row" onClick={() => jump(c.id)}>
+          <span className="set-ch-mark"><Icon name={c.icon} size={20} stroke={1.8} /></span>
+          <span className="set-toc-body">
+            <span className="set-toc-title">{L.t(c.title, uiLang)}</span>
+            <span className="set-toc-sum">{L.t(c.sum, uiLang)}</span>
+          </span>
+          <Icon name="chev" size={18} />
+        </button>
+      ))}
+    </nav>
   );
 }
 
@@ -333,7 +376,9 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
       <div className="lens-pad">
        <div className="set-page">
 
-        <SetChapter icon="pray" title={L.t("setChReciter", uiLang)}>
+        <SetContents uiLang={uiLang} />
+
+        <SetChapter id="reciter" icon="pray" title={L.t("setChReciter", uiLang)}>
           <SetPanel>
             <FlyleafBlock lang={uiLang} />
             {/* honest about the account: none exists yet, and the row says so
@@ -347,7 +392,7 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
           </SetPanel>
         </SetChapter>
 
-        <SetChapter icon="text" title={L.t("setChReading", uiLang)}>
+        <SetChapter id="reading" icon="text" title={L.t("setChReading", uiLang)}>
           <SetPanel>
             <SetField label={L.t("readIn", uiLang)}>
               <SetChoice value={lang} options={scripts} onChange={setLang} dropdown />
@@ -361,7 +406,7 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
           </SetPanel>
         </SetChapter>
 
-        <SetChapter icon="locate" title={L.t("setChPlace", uiLang)}>
+        <SetChapter id="place" icon="locate" title={L.t("setChPlace", uiLang)}>
           <SetPanel>
             <SetBlock note={L.t("placeNote", uiLang)}>
               <div className="set-block-cap">{L.t("placeLabel", uiLang)}</div>
@@ -376,7 +421,7 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
           </SetPanel>
         </SetChapter>
 
-        <SetChapter icon="calendar" title={L.t("panchangaLabel", uiLang)}>
+        <SetChapter id="panchanga" icon="calendar" title={L.t("panchangaLabel", uiLang)}>
           <SetPanel>
             <SetField label={L.t("setMasa", uiLang)} note={L.t("masaNote", uiLang)}>
               <SetChoice value={masaSystem} options={masaOptions} dropdown
@@ -399,10 +444,6 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
               <SetChoice value={reckoning} options={reckoningOptions} dropdown
                 onChange={(k) => PR.set({ reckoning: k })} />
             </SetField>
-            {/* the ritual profile. Every field optional — unset means the app
-                assumes nothing and says so on the card, rather than guessing a
-                śākhā's day or a gotra's name. */}
-            <RitualProfile uiLang={uiLang} />
             <SetField label={L.t("setAyanamsa", uiLang)}
               note={L.t(reckoning === "vakya" ? "ayanamsaVakya" : "ayanamsaNote", uiLang)}>
               <SetChoice value={prefs.ayanamsa || "lahiri"} options={ayanOptions} dropdown
@@ -416,9 +457,17 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
               </SetField>
             )}
           </SetPanel>
+          {/* the ritual profile, in a sheet of its own so it is found by name
+              rather than met halfway down the calendar's choices. Every field
+              optional — unset means the app assumes nothing and says so on the
+              card, rather than guessing a śākhā's day or a gotra's name. */}
+          <div className="set-sub-cap">{L.t("setSubLineage", uiLang)}</div>
+          <SetPanel>
+            <RitualProfile uiLang={uiLang} />
+          </SetPanel>
         </SetChapter>
 
-        <SetChapter icon="phone" title={L.t("setChDevice", uiLang)}>
+        <SetChapter id="device" icon="phone" title={L.t("setChDevice", uiLang)}>
           <SetPanel>
             <SetField label={L.t("dlAll", uiLang)} note={L.t("dlNote", uiLang)}>
               <span className="set-field-val">{L.t("dlZero", uiLang)}</span>
@@ -434,7 +483,7 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
           </SetPanel>
         </SetChapter>
 
-        <SetChapter icon="spark" title={L.t("setChHelp", uiLang)}>
+        <SetChapter id="help" icon="spark" title={L.t("setChHelp", uiLang)}>
           <SetPanel>
             <SetRow label={L.t("fbSettings", uiLang)} sub={L.t("fbLede", uiLang)} onClick={() => setFbOpen(true)}>
               <Icon name="chev" size={18} />
@@ -473,4 +522,4 @@ function NotifPermRow({ lang: uiLang }) {
   );
 }
 
-Object.assign(window, { SettingsView, SetSection, SetRow, SetChoice, SetChapter, SetPanel, SetField, SetBlock, CarrySection, NotifPermRow, FlyleafBlock });
+Object.assign(window, { SettingsView, SetContents, SetSection, SetRow, SetChoice, SetChapter, SetPanel, SetField, SetBlock, CarrySection, NotifPermRow, FlyleafBlock });

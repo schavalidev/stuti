@@ -477,6 +477,7 @@ export const STUTI_L = (function () {
 
     /* spoken labels — chrome a screen reader speaks; a() reads the stored script */
     aBack:      { roman: "Back",            deva: "पीछे",              telugu: "వెనక్కి" },
+    aSetTop:    { roman: "Back to the list of sections", deva: "विभागों की सूची पर लौटें", telugu: "విభాగాల జాబితాకు తిరిగి" },
     aClose:     { roman: "Close",           deva: "बंद करें",           telugu: "మూసేయి" },
     aSearch:    { roman: "Search",          deva: "खोजें",              telugu: "వెతకండి" },
     aHome:      { roman: "Home",            deva: "मुखपृष्ठ",           telugu: "మొదటి పేజీ" },
@@ -865,6 +866,14 @@ export const STUTI_L = (function () {
     setChPlace:      { roman: "Place & time", deva: "स्थान व समय", telugu: "స్థలం & సమయం" },
     setChDevice:     { roman: "This device", deva: "यह उपकरण", telugu: "ఈ ఫోన్" },
     setChHelp:       { roman: "Help & about", deva: "सहायता व परिचय", telugu: "సహాయం & పరిచయం" },
+    /* what each chapter holds, under its name in the list at the top */
+    setSumReciter:   { roman: "Gotra and name, sign in, support", deva: "गोत्र और नाम, साइन इन, सहयोग", telugu: "గోత్రం, పేరు, సైన్ ఇన్, సహాయం" },
+    setSumReading:   { roman: "Script, interface language, night", deva: "पठन-लिपि, अंतरफलक भाषा, रात्रि", telugu: "పఠన లిపి, ఇంటర్ఫేస్ భాష, రాత్రి" },
+    setSumPlace:     { roman: "Place, daily reminder", deva: "स्थान, नित्य स्मरण", telugu: "స్థలం, నిత్య స్మరణ" },
+    setSumPanchanga: { roman: "Month names, vrata days, Veda and śākhā", deva: "मासों के नाम, व्रत-दिन, वेद और शाखा", telugu: "మాసాల పేర్లు, వ్రత దినాలు, వేదం, శాఖ" },
+    setSumDevice:    { roman: "Downloads, a saved copy, your data", deva: "डाउनलोड, सहेजी प्रति, आपका डेटा", telugu: "డౌన్‌లోడ్‌లు, భద్రపరచిన ప్రతి, మీ సమాచారం" },
+    setSumHelp:      { roman: "Feedback, about the app, privacy policy", deva: "प्रतिक्रिया, ऐप का परिचय, गोपनीयता नीति", telugu: "అభిప్రాయం, యాప్ పరిచయం, గోప్యతా విధానం" },
+    setSubLineage:   { roman: "Veda, śākhā and pravara", deva: "वेद, शाखा और प्रवर", telugu: "వేదం, శాఖ, ప్రవర" },
     aboutLabel:      { roman: "About",      deva: "परिचय",       telugu: "పరిచయం" },
     aboutTexts:      { roman: "All texts are traditional. Vidhi and sāmagrī follow common household practice and differ by family and region. Follow your elders.",
                        deva: "सभी पाठ पारंपरिक हैं। विधि और सामग्री सामान्य घरेलू परंपरा के अनुसार हैं; परिवार और क्षेत्र से अलग हो सकती हैं। अपने बड़ों की बात मानें।",
