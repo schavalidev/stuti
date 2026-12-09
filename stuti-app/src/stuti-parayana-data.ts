@@ -93,7 +93,7 @@ export const STUTI_PARAYANA = (function () {
       ],
       schedules: [
         { span: { roman: "Seven days", deva: "सात दिन", tel: "ఏడు రోజులు" }, how: { roman: "Skandhas 1–2 · 3 · 4–5 · 6–7 · 8–9 · 10 (pūrva) · 10 (uttara)–12.", deva: "स्कन्ध १–२ · ३ · ४–५ · ६–७ · ८–९ · १० (पूर्व) · १० (उत्तर)–१२।", tel: "స్కంధాలు 1–2 · 3 · 4–5 · 6–7 · 8–9 · 10 (పూర్వ) · 10 (ఉత్తర)–12." } },
-        { span: { roman: "One month", deva: "एक मास", tel: "ఒక నెల" }, how: { roman: "Māsa pārāyaṇa — roughly one adhyāya a day through Kārtika or Śrāvaṇa.", deva: "मास-पारायण — कार्तिक या श्रावण भर प्रतिदिन लगभग एक अध्याय।", tel: "మాస పారాయణం — కార్తికం లేదా శ్రావణం అంతా రోజుకు సుమారు ఒక అధ్యాయం." } },
+        { span: { roman: "One month", deva: "एक मास", tel: "ఒక నెల" }, how: { roman: "Māsa pārāyaṇa — about eleven adhyāyas a day through Kārtika or Śrāvaṇa, so that all 335 are read within the month.", deva: "मास-पारायण — कार्तिक या श्रावण भर प्रतिदिन लगभग ग्यारह अध्याय, जिससे मास भर में सभी ३३५ अध्याय पूरे हों।", tel: "మాస పారాయణం — కార్తికం లేదా శ్రావణం అంతా రోజుకు సుమారు పదకొండు అధ్యాయాలు; ఇలా నెలలోగా మొత్తం 335 అధ్యాయాలు పూర్తవుతాయి." } },
       ],
       when: { roman: "Kārtika and Śrāvaṇa above all; also in the days after a death in the house.", deva: "कार्तिक और श्रावण; गृह में मृत्यु के बाद भी।", tel: "కార్తికం, శ్రావణం ముఖ్యం; ఇంట్లో మరణం జరిగిన తర్వాత కూడా." },
     },
@@ -108,7 +108,7 @@ export const STUTI_PARAYANA = (function () {
       ],
       schedules: [
         { span: { roman: "A maṇḍala — 48 days", deva: "मण्डल — ४८ दिन", tel: "మండలం — 48 రోజులు" }, how: { roman: "Once a day without a break; a missed day restarts the count in strict houses.", deva: "प्रतिदिन एक बार, बिना नागा; कठोर परम्परा में नागा होने पर गणना पुनः आरम्भ।", tel: "రోజుకు ఒకసారి, ఆపకుండా; కఠినంగా పాటించే ఇళ్లలో ఒక రోజు తప్పితే లెక్క మళ్లీ మొదటి నుంచి." } },
-        { span: { roman: "Ekādaśī and Saturday", deva: "एकादशी और शनिवार", tel: "ఏకాదశి, శనివారం" }, how: { roman: "The lighter keeping — twice a fortnight and once a week.", deva: "सरल रीति — पक्ष में दो बार, सप्ताह में एक बार।", tel: "తేలికైన పద్ధతి — పక్షానికి రెండుసార్లు, వారానికి ఒకసారి." } },
+        { span: { roman: "Ekādaśī and Saturday", deva: "एकादशी और शनिवार", tel: "ఏకాదశి, శనివారం" }, how: { roman: "The lighter keeping — once each fortnight, on Ekādaśī, and once each week, on Saturday.", deva: "सरल रीति — प्रत्येक पक्ष में एक बार, एकादशी को; और प्रत्येक सप्ताह में एक बार, शनिवार को।", tel: "తేలికైన పద్ధతి — ప్రతి పక్షంలో ఒకసారి, ఏకాదశి నాడు; ప్రతి వారం ఒకసారి, శనివారం నాడు." } },
       ],
       when: { roman: "Begun on Ekādaśī, Vaikuṇṭha Ekādaśī above all.", deva: "एकादशी से आरम्भ, विशेषतः वैकुण्ठ एकादशी।", tel: "ఏకాదశి నాడు ప్రారంభం, ముఖ్యంగా వైకుంఠ ఏకాదశి." },
     },

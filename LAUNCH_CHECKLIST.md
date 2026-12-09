@@ -615,16 +615,18 @@ The cause: a pārāyaṇa page has no link to its own text. "To recite" opens th
 on the entry, and the Vālmīki and Mānasa Sundarakāṇḍas sit on Viṣṇu, not Hanumān. Every
 page also shows a "Vidhānam — soon" pill because no entry sets `vidhiText`.
 
-- [ ] **Wiring: each pārāyaṇa page opens its text in order** (Sundarakāṇḍa 68 sargas, Mānasa
+- [x] **Wiring: each pārāyaṇa page opens its text in order** (Sundarakāṇḍa 68 sargas, Mānasa
       parts, Devī Māhātmyam kavaca → adhyāyas → sūktas → rahasyas, Bhāgavata 335 adhyāyas)
-- [ ] **Wiring: the Vidhānam pill** points at a real vidhi (Mānasa 00_parayana_vidhi,
+- [x] **Wiring: the Vidhānam pill** points at a real vidhi (Mānasa 00_parayana_vidhi,
       Saptaśatī durga/38, VSN bundled) or is hidden
-- [ ] **Uttarakāṇḍa withheld** — 111 sargas lack `Published:`; mend 52 headers (+2 offset)
+- [x] **Uttarakāṇḍa withheld** (mended and dated 9 Dec; upload pending) — 111 sargas lack `Published:`; mend 52 headers (+2 offset)
       and 5 short verses first, then publish
-- [ ] **Upload the 10 Bhāgavata māhātmyas**
+- [ ] **Upload the 10 Bhāgavata māhātmyas** (user said yes 9 Dec; with Uttara and Rudram, one sync)
 - [ ] **Rudram** — finish the TITUS collation, upload, put it on Śiva's shelf
-- [ ] **Library cards** "Rāmāyaṇam" and "Purāṇas" still say Soon though the texts exist
-- [ ] **Data fixes**: Bhāgavata month schedule (one adhyāya a day cannot finish 335);
+- [x] **Library cards** "Rāmāyaṇam" and "Purāṇas" still say Soon though the texts exist
+- [x] **Data fixes**: Bhāgavata month schedule (one adhyāya a day cannot finish 335);
       VSN "twice a fortnight" for Ekādaśī
 - [ ] **Rulings**: whether Rāmāyaṇa, Nārāyaṇīyam, Guru Caritra get pārāyaṇa entries;
       phalaśruti niyama with no phalaśruti text; Mānasa order and which āratī
+- [ ] **Tell the designer** two text fixes now carried by fix-parayana-seam.mjs: Bhāgavata month
+      "about eleven adhyāyas a day", VSN Ekādaśī "once each fortnight"

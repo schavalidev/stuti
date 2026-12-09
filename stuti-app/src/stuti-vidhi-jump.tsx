@@ -10,7 +10,7 @@ import { Icon } from "./stuti-icons";
 function VidhiJump({ hymnId, deity, go, lang, label }) {
   const L = STUTI_L, S = STUTI;
   const hymn = hymnId && S && S.hymnById ? S.hymnById(hymnId) : null;
-  const ready = !!(hymn && hymn.verses && hymn.verses.length);
+  const ready = !!(hymn && ((hymn.verses && hymn.verses.length) || hymn.corpus));
   const open = () => { if (ready && go) go("reader", { hymn: hymn.id, deity: deity || hymn.deity, from: "browse" }); };
   return (
     <button className={"vidhi-jump" + (ready ? "" : " is-soon")} onClick={open} aria-disabled={!ready} disabled={!ready}>
@@ -25,6 +25,6 @@ function VidhiJump({ hymnId, deity, go, lang, label }) {
 function vidhiReady(hymnId) {
   const S = STUTI;
   const hymn = hymnId && S && S.hymnById ? S.hymnById(hymnId) : null;
-  return !!(hymn && hymn.verses && hymn.verses.length);
+  return !!(hymn && ((hymn.verses && hymn.verses.length) || hymn.corpus));
 }
 export { VidhiJump, vidhiReady };

@@ -15,6 +15,8 @@ const TPL = join(HERE, "templates");
 mkdirSync(join(OUT, "fonts"), { recursive: true });
 
 copyFileSync(join(TPL, "main.tsx"), join(OUT, "main.tsx"));
+// the pārāyaṇa reading order and the Library collections (fix-parayana-seam.mjs)
+copyFileSync(join(TPL, "stuti-parayana-texts.tsx"), join(OUT, "stuti-parayana-texts.tsx"));
 writeFileSync(join(OUT, "vite-env.d.ts"), `/// <reference types="vite/client" />\n`);
 
 const CSS = ["stuti.css", "stuti-components.css", "stuti-palette.css", "stuti-pigment.css"];

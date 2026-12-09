@@ -7,6 +7,7 @@ import { STUTI_LIB } from "./stuti-library-data";
 import { MasaDetail, MasaLens } from "./stuti-masa";
 import { NomuDetail, NomuLens } from "./stuti-nomu";
 import { ParayanaDetail, ParayanaLens } from "./stuti-parayana";
+import { CollectionDetail, collSub } from "./stuti-parayana-texts";
 import { LearnButton } from "./stuti-plans";
 import { STUTI_PREFS } from "./stuti-prefs";
 import { FestivalLens, VrataDetail, VrataLens } from "./stuti-vrata";
@@ -126,7 +127,17 @@ function DeityLens({ go, lang, tileMode = "seal", onOpenType }) {
         </button>
         {/* the three long corpora. The rows stand now because a reciter looks
             for them here; each says plainly that the text is not in yet. */}
-        {["puranas", "ramayanam", "mahabharatam"].map((k) => (
+        {["puranas", "ramayanam"].map((k) => (
+          <button key={k} className="coll-card" onClick={() => onOpenType && onOpenType("coll:" + k)}>
+            <span className="coll-ico"><Icon name="book" size={24} filled={true} /></span>
+            <div className="coll-body">
+              <div className="coll-title display" style={{ fontFamily: L.font(lang) }}>{L.t(k, lang)}</div>
+              <div className="coll-sub">{collSub(k, lang)}</div>
+            </div>
+            <span className="lens-row-chev"><Icon name="chev" size={18} /></span>
+          </button>
+        ))}
+        {["mahabharatam"].map((k) => (
           <div key={k} className="coll-card coll-card-soon" aria-disabled="true">
             <span className="coll-ico"><Icon name="book" size={24} filled={true} /></span>
             <div className="coll-body">
@@ -533,6 +544,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
     const back = () => sub.returnTo ? (typeof sub.returnTo === "object" ? go(sub.returnTo.view, Object.assign({ reset: true }, sub.returnTo.params)) : go(sub.returnTo, { reset: true })) : setSub(null);
     if (sub.kind === "type") return <TypeDetail typeKey={sub.key} go={go} lang={lang} onBack={back} />;
     if (sub.kind === "parayana") return <ParayanaDetail parayanaId={sub.key} go={go} lang={lang} onBack={back} />;
+    if (sub.kind === "coll") return <CollectionDetail collKey={sub.key} go={go} lang={lang} onBack={sub.key.indexOf("/") !== -1 ? () => setSub({ kind: "coll", key: sub.key.split("/")[0] }) : back} onOpen={(k) => setSub({ kind: "coll", key: k })} />;
     if (sub.kind === "vrata") return <VrataDetail vrataId={sub.key} go={go} lang={lang} onBack={back} />;
     if (sub.kind === "nomu") return <NomuDetail nomuId={sub.key} go={go} lang={lang} onBack={back} />;
     if (sub.kind === "masa") return <MasaDetail masaId={sub.key} go={go} lang={lang} onBack={back} onOpen={(kind, key) => setSub({ kind, key })} />;
@@ -549,7 +561,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
   else if (lens === "masa") body = <MasaLens go={go} lang={lang} onOpen={(k) => setSub({ kind: "masa", key: k })} />;
   /* deity is the default and the fallback — an unrecognised lens must still
      render a library rather than an empty screen */
-  else body = <DeityLens go={go} lang={lang} tileMode={tileMode} onOpenType={(k) => setSub({ kind: "type", key: k })} />;
+  else body = <DeityLens go={go} lang={lang} tileMode={tileMode} onOpenType={(k) => setSub(String(k).indexOf("coll:") === 0 ? { kind: "coll", key: String(k).slice(5) } : { kind: "type", key: k })} />;
 
   return (
     <div className="view libhub scroll" ref={viewRef}>

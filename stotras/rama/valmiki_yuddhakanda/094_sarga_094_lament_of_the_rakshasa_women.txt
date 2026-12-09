@@ -6,10 +6,11 @@ Author: Vālmīki
 
 Language: Sanskrit
 Type: Epic narrative (a sarga of the Rāmāyaṇa)
+Sort: 6094
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Śrīmad Vālmīkīya Rāmāyaṇa with Hindi translation, Part 2 (Sundarakāṇḍa to Uttarakāṇḍa). No clean digital copy of this edition's Sanskrit exists, so the text was established from the scans of it on archive.org, independent copies scanned by different people; the primary scan is item `WTRU_srimad-valmiki-ramayana-of-maharshi-valmiki-with-hindi-trans.-part-2-sundara-khn`. Each scan's OCR was aligned half-line by half-line and the print's reading voted across the scans. A half-line was taken without further reading only where two scans reproduced the IITK digital text exactly. Every other half-line was read off the primary scan's page image, and taken where that reading agreed with a scan or with the IITK text; where it agreed with neither, it was settled by reading the page again with every witness in view. The sarga division and the verse numbering are the print's own, checked against Gītā Press's ebook of the Hindi translation (archive.org `wg966`). Witnesses compared by machine: the IITK digital text (GitHub Ashutosh-Vijay/Valmiki_Ramayan_Dataset), which follows the Southern vulgate; the Southern-lineage text of valmikiramayan.net as served at sanskritdocuments.org, used as an aid to reading the page; and the Baroda critical edition (GRETIL `sa_rAmAyaNa.xml`, read from the TEI XML). The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/valmiki_ramayana/`.
 
-Recension note: Text-only file, written 3 Oct 2026: the witnesses' differences listed here were found by machine and have not been adjudicated or bracketed into the line. The print numbers 41 verses, as the Gītā Press ebook does. Of the 83 half-lines, 46 were confirmed by the scans and the IITK text together, 32 were read off the page and confirmed by a scan or by the IITK text, and 5 were settled against the page by reading it again with every witness in view. 2 lines that the machine had taken for verse were left out after checking the page. As a check on the first group, 6 of its half-lines were also read blind off the page; 6 agreed. Compared with the IITK text, the print differs in wording, beyond spelling and spacing, at verses 1, 3–7, 11, 13–16, 19, 23, 25–26, 28, 30–34, 36–37, 39–40. The Southern text of valmikiramayan.net prints each word separately with the sandhi undone, so it was used as an aid to reading the page and not compared by machine. The critical edition carries 79 of these half-lines in recognisable form and differs from the print at verses 1, 3, 6, 9, 11–12, 16–18, 20, 22–23, 26–30, 32–34, 36, 40–41; its absence elsewhere is not evidence against the print. At 94.3a the print reads शरैर्दीप्तैः (the reph and दी are clear on the page); the Baroda critical edition reads śarais tīkṣṇais, a genuine recension variant not adopted here. The packet carried one extra verse (आर्तानां राक्षसीनां तु...) after the colophon. The page numbers it १ and it stands under the sarga 95 heading, so it is dropped; it is the first verse of sarga 95.
+Recension note: Text-only file, written 3 Oct 2026: the witnesses' differences listed here were found by machine and have not been adjudicated or bracketed into the line. The print numbers 41 verses, as the Gītā Press ebook does. Of the 83 half-lines, 46 were confirmed by the scans and the IITK text together, 32 were read off the page and confirmed by a scan or by the IITK text, and 5 were settled against the page by reading it again with every witness in view. 2 lines that the machine had taken for verse were left out after checking the page. As a check on the first group, 6 of its half-lines were also read blind off the page; 6 agreed. Compared with the IITK text, the print differs in wording, beyond spelling and spacing, at verses 1, 3–7, 11, 13–16, 19, 23, 25–26, 28, 30–34, 36–37, 39–40. The Southern text of valmikiramayan.net prints each word separately with the sandhi undone, so it was used as an aid to reading the page and not compared by machine. The critical edition carries 79 of these half-lines in recognisable form and differs from the print at verses 1, 3, 6, 9, 11–12, 16–18, 20, 22–23, 26–30, 32–34, 36, 40–41; its absence elsewhere is not evidence against the print. At 94.3a the print reads शरैर्दीप्तैः (the reph and दी are clear on the page); the Baroda critical edition reads śarais tīkṣṇais, a genuine recension variant not adopted here. The packet carried one extra verse (आर्तानां राक्षसीनां तु...) after the colophon. The page numbers it १ and it stands under the sarga 95 heading, so it is dropped; it is the first verse of sarga 95. Added 9 Dec 2026: verse 41 had carried only two of the four quarters, because the scans' alignment missed the first and third quarter of each four-line triṣṭubh or jagatī stanza. The missing quarters were read off the Gītā Press page image and added; the meanings were widened to cover the whole verse.
 
 Verse count: 41, plus the closing colophon printed unnumbered.
 
@@ -459,14 +460,18 @@ hi: उस महात्मा पुलस्त्यवंशी विभ�
 
 --- verse 41 ---
 deva:
+इतीव सर्वा रजनी-चर-स्त्रियः
 परस्परं सम्परिरभ्य बाहुभिः ।
+विषेदुरार्तातिभयाभिपीडिता
 विनेदुरुच्चैश्च तदा सुदारुणम् ॥
 iast:
+itīva sarvā rajanī-cara-striyaḥ
 parasparaṁ samparirabhya bāhubhiḥ |
+viṣedur-ārtātibhayābhipīḍitā
 vinedur-uccaiś-ca tadā sudāruṇam ||
-en: The rākṣasa women, embracing one another with their arms, then cried out aloud, most piteously.
-tel: రాక్షస స్త్రీలు ఒకరినొకరు చేతులతో కౌగిలించుకొని, అప్పుడు మిక్కిలి దారుణంగా బిగ్గరగా రోదించారు.
-hi: राक्षसियाँ एक-दूसरे को भुजाओं से आलिंगन करके, तब अत्यन्त दारुण स्वर में ऊँचे स्वर से चीख उठीं।
+en: Speaking in this way, all the rākṣasa women embraced one another with their arms. Distressed and tormented by great fear, they grieved, and then cried out aloud, most piteously.
+tel: ఇట్లు పలుకుచు రాక్షస స్త్రీలందరును ఒకరినొకరు చేతులతో కౌగిలించుకొనిరి. ఆర్తితో, మిక్కిలి భయముచే పీడింపబడి వారు దుఃఖించిరి. అప్పుడు మిక్కిలి దారుణంగా బిగ్గరగా రోదించిరి.
+hi: इस प्रकार कहती हुई सब राक्षसियाँ एक-दूसरे को भुजाओं से आलिंगन करके, दुःख और अत्यन्त भय से पीड़ित होकर विषाद करने लगीं और तब बहुत दारुण स्वर में ऊँचे से रोने लगीं।
 
 --- verse none ---
 deva:

@@ -4,7 +4,7 @@ import { STUTI_L } from "./stuti-i18n";
 import { DeityLink, Icon, Seal, deityStyle } from "./stuti-icons";
 import { STUTI_PARAYANA } from "./stuti-parayana-data";
 import { STUTI_TRANSLIT } from "./stuti-translit";
-import { VidhiJump } from "./stuti-vidhi-jump";
+import { ParayanaTexts, ParayanaVidhi } from "./stuti-parayana-texts";
 import { VoiceButton } from "./stuti-voice";
 
 /* ============================================================
@@ -94,7 +94,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
               <div className="deity-hero-epithet">{parP(p.source, lang)}</div>
             </div>
-            {VidhiJump && <VidhiJump hymnId={p.vidhiText} deity={p.deity} go={go} lang={lang} />}
+            <ParayanaVidhi p={p} go={go} lang={lang} />
           </div>
           <p className="deity-hero-line">{parP(p.tagline, lang)}</p>
           <div className="vr-meta">
@@ -143,6 +143,8 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
             ))}
           </ol>
         </div>
+
+        <ParayanaTexts p={p} go={go} lang={lang} />
 
         <div className="vr-sect">
           <div className="eyebrow">{L.t("toRecite", lang)}</div>
