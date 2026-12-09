@@ -380,7 +380,7 @@ window.STUTI_CUES = (function () {
       engines: {
         panchanga: PA, sandhya: window.STUTI_SANDHYA,
         plans: window.STUTI_PLANS,
-        vows: window.STUTI_VOWS ? { occ: window.STUTI_VOWS.occ, term: window.STUTI_VOWS.term } : null,
+        vows: window.STUTI_VOWS ? { occ: window.STUTI_VOWS.occ, term: window.STUTI_VOWS.term, spanDays: window.STUTI_VOWS.spanDays } : null,
         keep: window.STUTI_KEEP || null, vrata: window.STUTI_VRATA || null,
         ledger: window.STUTI_LEDGER || null,
       },

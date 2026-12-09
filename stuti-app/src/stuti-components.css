@@ -2,6 +2,11 @@
    STUTI — component styles
    ============================================================ */
 
+/* ---------- no italics, anywhere (house rule) ----------
+   The browser slants i, em, cite, var, dfn and address by default; the app
+   uses <i> as a small label in many places, so the default is cancelled once. */
+i, em, cite, var, dfn, address { font-style: normal; }
+
 /* ---------- viewport + directional route transition ---------- */
 .viewport { flex: 1; display: flex; flex-direction: column; min-height: 0; position: relative; }
 .viewport > .view { flex: 1; display: flex; flex-direction: column; min-height: 0; }
@@ -1446,7 +1451,7 @@ select.sk-input {
 .pit-note{margin:0 0 10px;font-size:.875rem;line-height:1.6;color:var(--ink-soft);text-wrap:pretty}
 .pit-days{display:flex;flex-wrap:wrap;gap:6px}
 .pit-day{display:flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line-2);font-size:.8125rem;color:var(--ink);font-variant-numeric:tabular-nums}
-.pit-day i{color:var(--ink-faint);font-size:.75rem}
+.pit-day i{color:var(--ink-faint);font-size:.75rem;font-style:normal}
 .pit-empty{padding:14px 0;font-size:.875rem;color:var(--ink-faint)}
 .pit-door{display:flex;align-items:center;justify-content:space-between;gap:12px;width:calc(100% - 32px);margin:18px 16px 0;padding:16px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);color:var(--ink-faint);text-align:left}
 .pit-door>svg{transform:rotate(-90deg)}
@@ -4414,6 +4419,9 @@ button.set-row:active{transform:scale(.99)}
 .rg-nrow .rg-name{flex:1;min-width:0}
 .rg-del{flex:none;display:grid;place-items:center;width:38px;height:38px;background:none;border:0;border-radius:999px;color:var(--ink-faint);cursor:pointer}
 .rg-del:hover{background:var(--accent-soft);color:var(--accent-ink)}
+/* armed: the second tap removes; same red pill as .vow-x.arm */
+.rg-del.arm,.rg-btn.is-drop.arm,.dana-later.arm{background:oklch(0.45 0.12 25);color:var(--surface);border-color:transparent;font-weight:600}
+.rg-del.arm{width:auto;padding:0 12px;font-size:.75rem;letter-spacing:.03em}
 .rg-name-txt{font-size:1.0625rem;line-height:1.5;min-width:0;color:var(--ink)}
 .rg-name>svg{flex:none;color:var(--ink-faint);transform:rotate(-90deg)}
 .rg-add{flex:none;margin:0;padding:6px 0;background:none;border:0;font:inherit;font-size:1rem;color:var(--accent-ink);cursor:pointer;min-height:44px}

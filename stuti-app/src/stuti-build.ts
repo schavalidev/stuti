@@ -71,7 +71,7 @@ export const STUTI_BUILD = (function () {
      the library, settings and saved stotras survive — the shape a reciter
      wants when starting a fresh saṅkalpa. "Everything" is the tester's
      first-run button. Neither touches keys we did not write. */
-  const PRACTICE_KEYS = ["stuti-thread", "stuti-japa", "stuti-japa-last", "stuti-plans", "stuti-vows"];
+  const PRACTICE_KEYS = ["stuti-thread", "stuti-japa", "stuti-japa-last", "stuti-plans", "stuti-vows", "stuti-keep"];
   const PRACTICE_PREFIX = ["stuti-practice-"];
   /* Named one by one, not by prefix: other documents in this project
      (the font comparer, the changelog) also write "stuti-" keys, and
@@ -82,8 +82,16 @@ export const STUTI_BUILD = (function () {
     "stuti-pada-seen", "stuti-fontscale", "stuti-flyleaf", "stuti-gotra",
     "stuti-nama", "stuti-gender", "stuti-karma", "stuti-home",
     "stuti-keep", "stuti-ledger", "stuti-recite-cfg", "stuti-session", "stuti-ui-lang", "stuti-ui-lang-custom", "stuti-uiscale",
+    /* what the reciter keeps or sets: the weekday lists, personal tithis,
+       the pitṛ register, dāna, temples and the reading choices */
+    "stuti-favs-week", "stuti-my-tithis", "stuti-pitru-register", "stuti-dana", "stuti-temples",
+    "stuti-readmode", "stuti-fontscale2", "stuti-frame", "stuti-ritual", "stuti-desa", "stuti-tirtha",
+    "stuti-compass", "stuti-pradakshina", "stuti-repeat-count", "stuti-tarpana-occasion",
+    "stuti-abdikam-prep", "stuti-mokku", "stuti-parva-hidden", "stuti-pin-here", "stuti-rdbar-pin",
+    "stuti-cal-detail", "stuti-ledger-span", "stuti-library-lens-order", "stuti-nitya-lens-order",
+    "stuti.deityCols", "stuti.follow.faceDown", "stuti.rg.open",
   ]);
-  const APP_PREFIX = PRACTICE_PREFIX.concat(["stuti-pos-"]);
+  const APP_PREFIX = PRACTICE_PREFIX.concat(["stuti-pos-", "stuti-fold-", "stuti-samagri-"]);
 
   function keysMatching(exact, prefixes) {
     const out = [];

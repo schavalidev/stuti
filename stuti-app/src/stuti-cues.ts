@@ -392,7 +392,7 @@ export const STUTI_CUES = (function () {
       engines: {
         panchanga: PA, sandhya: STUTI_SANDHYA,
         plans: STUTI_PLANS,
-        vows: STUTI_VOWS ? { occ: STUTI_VOWS.occ, term: STUTI_VOWS.term } : null,
+        vows: STUTI_VOWS ? { occ: STUTI_VOWS.occ, term: STUTI_VOWS.term, spanDays: STUTI_VOWS.spanDays } : null,
         keep: STUTI_KEEP || null, vrata: STUTI_VRATA || null,
         ledger: STUTI_LEDGER || null,
       },

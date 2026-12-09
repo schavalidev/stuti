@@ -24,7 +24,9 @@ Every open item was read again against the code at 8fb4a2e8. Line numbers below 
 
 **Partly fixed:** `NOMU_MASA` still names six nomu ids that do not exist, so Kārtika and Śrāvaṇa list no nomulu; `BYVRATA` still has twelve dead keys, though Lakṣmī, Kūrma and Annapūrṇā Jayantī now resolve. The getting-ready card still shows the start date's weekday for a running parva.
 
-**Still present, worth fixing before launch:**
+**Fixed later the same day (S102, 9 Dec 2026):** all six items below. Vow bells now receive `spanDays`; the register and personal tithis carry `data-private` and the journal logs only a class inside them; the reset and copy key list names the newer keys; register and tithi deletes take a second tap; a corpus text keeps its place while it loads; a global rule keeps `i` and `em` upright.
+
+**Still present, worth fixing before launch (now fixed, see above):**
 - 1.6 vow bells: `stuti-cues.ts:395` still passes only `{occ, term}`.
 - 2 privacy: the journal logs the deceased's name from the register's `.rg-name` button (`stuti-pitru-register.tsx:322`, no aria-label); the reset and "Save a copy" key list (`stuti-build.ts:74-86`) still misses the register, weekday lists, my-tithis and the rest.
 - Deletes without arming in the register and tithi sheet (`stuti-pitru-register.tsx:209, 326`, `stuti-tithis.tsx:292`).

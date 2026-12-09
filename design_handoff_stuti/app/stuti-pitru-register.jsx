@@ -92,6 +92,9 @@ function RgEntry({ entry, slot, lang, onDone }) {
     ? Object.assign({}, entry)
     : { id: null, slot: slot.id, nd: "", nr: "", gotra: P.gotraDefault(slot.id), declD: "", declR: "", note: "", death: null, tithiId: null });
   const [corr, setCorr] = useRgS(!!(entry && (entry.declD || entry.declR)));
+  /* a name is removed on the second tap, as every other removal in the app */
+  const [dropArm, setDropArm] = useRgS(false);
+  const drop = () => { if (dropArm) { P.remove(e.id); onDone(); return; } setDropArm(true); setTimeout(() => setDropArm(false), 4000); };
   const set = (k) => (v) => setE((x) => Object.assign({}, x, { [k]: v }));
   const scriptField = lang !== "roman";
   /* The two name fields are one name in two hands, not two names. The Roman
@@ -196,7 +199,7 @@ function RgEntry({ entry, slot, lang, onDone }) {
       )}
       <div className="rg-edit-acts">
         <button className="rg-btn is-keep" onClick={commit}>{rgT("save", lang)}</button>
-        {e.id && <button className="rg-btn is-drop" onClick={() => { P.remove(e.id); onDone(); }}>{rgT("removeE", lang)}</button>}
+        {e.id && <button className={"rg-btn is-drop" + (dropArm ? " arm" : "")} onClick={drop}>{dropArm ? L.t("resetSure", lang) : rgT("removeE", lang)}</button>}
       </div>
     </div>
   );
@@ -218,7 +221,7 @@ function RgSlotSheet({ slot, lang = "deva", onClose, onOpenAll }) {
     <window.OverlayPortal>
       <div className="pd-wrap">
         <div className="pd-scrim" onClick={onClose} />
-        <div className="pd-sheet rg-sheet" role="dialog" aria-label={rgPick(s.rel, lang)}>
+        <div className="pd-sheet rg-sheet" data-private role="dialog" aria-label={rgPick(s.rel, lang)}>
           <div className="pd-grip" />
           <button className="pd-x" onClick={onClose} aria-label={L.t("close", lang)}><window.Icon name="close" size={18} /></button>
           <div className="pd-body scroll">
@@ -245,6 +248,8 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
   const P = useRegister();
   const L = window.STUTI_L;
   const [editing, setEditing] = useRgS(null);
+  const [armed, setArmed] = useRgS(null);   // the name whose × was tapped once
+  const arm = (id) => { if (armed === id) { P.remove(id); setArmed(null); return; } setArmed(id); setTimeout(() => setArmed((a) => (a === id ? null : a)), 4000); };
   /* a line folds away once it is read; the count stays on the folded head */
   const [open, setOpen] = useRgS(() => { try { return JSON.parse(localStorage.getItem("stuti.rg.open") || "null"); } catch (e) { return null; } });
   const isOpen = (id) => !open || open[id] !== false;
@@ -258,7 +263,7 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
     return txt || (e.nr || e.nd || "");
   };
   return (
-    <div className="view rg-view scroll">
+    <div className="view rg-view scroll" data-private>
       <div className="topbar">
         <button className="icon-btn" onClick={() => go(backView || "calendar")} aria-label={L.a("aBack")}><window.Icon name="back" /></button>
         <div className="topbar-title display" style={{ fontFamily: font }}>{rgT("openReg", lang)}</div>
@@ -313,8 +318,8 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
                           <span className="rg-name-txt" style={{ fontFamily: font }}>{entryFor(e)}</span>
                           <window.Icon name="chev" size={14} />
                         </button>
-                        <button className="rg-del" aria-label={rgT("removeE", lang)} onClick={() => P.remove(e.id)}>
-                          <window.Icon name="close" size={15} />
+                        <button className={"rg-del" + (armed === e.id ? " arm" : "")} aria-label={rgT("removeE", lang)} onClick={() => arm(e.id)}>
+                          {armed === e.id ? L.t("resetSure", lang) : <window.Icon name="close" size={15} />}
                         </button>
                       </div>
                     ))}
@@ -339,7 +344,7 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
         <window.OverlayPortal>
           <div className="pd-wrap">
             <div className="pd-scrim" onClick={() => setEditing(null)} />
-            <div className="pd-sheet rg-sheet" role="dialog" aria-label={rgT("add", lang)}>
+            <div className="pd-sheet rg-sheet" data-private role="dialog" aria-label={rgT("add", lang)}>
               <div className="pd-grip" />
               <button className="pd-x" onClick={() => setEditing(null)} aria-label={L.t("close", lang)}><window.Icon name="close" size={18} /></button>
               <div className="pd-body scroll">

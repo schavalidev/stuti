@@ -808,6 +808,9 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
     const s = parseInt(localStorage.getItem("stuti-pos-" + hymn.id), 10);
     /* a place saved on the last line means the recitation was finished, not
        left half-said — reopening starts it again from the top */
+    /* a text still on its way from the corpus has no lines yet: keep the
+       saved place for when it arrives, never judge it against nothing */
+    if (Number.isFinite(s) && s >= 0 && total === 0) return s;
     if (Number.isFinite(s) && s >= 0 && s < total - 1) return s;
     if (Number.isFinite(s) && s >= total - 1) { try { localStorage.removeItem("stuti-pos-" + hymn.id); } catch (e) {} }
     /* no saved place — a customised recitation (Nitya's builder) starts at its

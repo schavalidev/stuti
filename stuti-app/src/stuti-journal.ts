@@ -38,6 +38,9 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ t0, lines 
 function labelOf(el: Element): string {
   const a = el.getAttribute("aria-label") || el.getAttribute("title");
   if (a) return a;
+  /* inside a [data-private] block (the pitṛ register, personal tithis) a
+     control's own text is a person's name: log only what kind of control it was */
+  if (el.closest("[data-private]")) { const c = (el.getAttribute("class") || "").split(/\s+/)[0]; return c ? "." + c : el.tagName.toLowerCase(); }
   const t = (el.textContent || "").trim();
   if (t) return t.slice(0, 40);
   const c = (el.getAttribute("class") || "").split(/\s+/)[0];

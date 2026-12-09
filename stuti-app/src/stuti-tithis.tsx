@@ -289,7 +289,9 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
     try { kpArmReminders && kpArmReminders(); } catch (e) {}
     onClose();
   };
-  const del = () => { T.remove(rec.id); onClose(); };
+  /* removed on the second tap, as every other removal in the app */
+  const [delArm, setDelArm] = useStateTT(false);
+  const del = () => { if (delArm) { T.remove(rec.id); onClose(); return; } setDelArm(true); setTimeout(() => setDelArm(false), 4000); };
   /* Amāvāsyā and Pūrṇimā are not tithis inside a pakṣa — they close one.
      Naming a pakṣa beside them reads as a question with no answer, so the
      field steps aside once the fifteenth is chosen, and the pakṣa is set by
@@ -299,7 +301,7 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
     <OverlayPortal>
       <div className="pd-wrap">
         <div className="pd-scrim" onClick={onClose} />
-        <div className="pd-sheet" role="dialog" aria-label={ttT(editing ? "edit" : "add", lang)}>
+        <div className="pd-sheet" data-private role="dialog" aria-label={ttT(editing ? "edit" : "add", lang)}>
           <div className="pd-grip" />
           <button className="pd-x" onClick={onClose} aria-label={L.t("close", lang)}><Icon name="close" size={18} /></button>
           <div className="rm-head">
@@ -395,7 +397,7 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
             </div>
             <p className="fb-hint" style={{ margin: "8px 2px 0" }}>{ttT("noticeNote", lang)}</p>
             <div className="tt-actions">
-              {editing && <button className="dana-later" onClick={del}>{ttT("del", lang)}</button>}
+              {editing && <button className={"dana-later" + (delArm ? " arm" : "")} onClick={del}>{delArm ? L.t("resetSure", lang) : ttT("del", lang)}</button>}
               <button className="dana-cta" onClick={save} disabled={!nameText}>{ttT("save", lang)}</button>
             </div>
           </div>
@@ -412,7 +414,7 @@ function MyTithisCard({ lang = "deva", onJump }) {
   const font = ttFont(lang);
   const rows = T.list().map((r) => { const v = T.asVrata(r); let d = null; try { d = V.nextDate(v); } catch (e) {} return { r, v, d, away: d ? V.daysAway(d) : null }; }).sort((a, b) => (a.d || 0) - (b.d || 0));
   return (
-    <section className="tt-card">
+    <section className="tt-card" data-private>
       <div className="tt-head">
         <div className="eyebrow" style={{ color: "var(--accent-ink)" }}>{ttT("cap", lang)}</div>
         <button className="tt-add" onClick={() => setSheet({})}><Icon name="plus" size={15} />{ttT("add", lang)}</button>
