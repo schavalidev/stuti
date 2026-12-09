@@ -16,6 +16,30 @@ obvious, but no fix was applied.
 
 ---
 
+## Re-check, S102, 9 December 2026
+
+Every open item was read again against the code at 8fb4a2e8. Line numbers below are current.
+
+**Fixed since the audit:** 1.5 and 1.7 (907e7ac4; the design still has the old calls and the codemod patches them), 1.9 (the live site is today's build), the pitṛ register off the sync list (37e60399), the Follow chip now says a copy goes to the makers (419025e3), the legal pages ship and are linked, the vrata page's "in -6 days" now reads "day N of M" (0f86f031), and the italic Kanaka font is out of the bundle.
+
+**Partly fixed:** `NOMU_MASA` still names six nomu ids that do not exist, so Kārtika and Śrāvaṇa list no nomulu; `BYVRATA` still has twelve dead keys, though Lakṣmī, Kūrma and Annapūrṇā Jayantī now resolve. The getting-ready card still shows the start date's weekday for a running parva.
+
+**Still present, worth fixing before launch:**
+- 1.6 vow bells: `stuti-cues.ts:395` still passes only `{occ, term}`.
+- 2 privacy: the journal logs the deceased's name from the register's `.rg-name` button (`stuti-pitru-register.tsx:322`, no aria-label); the reset and "Save a copy" key list (`stuti-build.ts:74-86`) still misses the register, weekday lists, my-tithis and the rest.
+- Deletes without arming in the register and tithi sheet (`stuti-pitru-register.tsx:209, 326`, `stuti-tithis.tsx:292`).
+- The corpus text's saved place is deleted on first open (`stuti-reader.tsx:849-854`); live now that the corpus host is set.
+- Pitṛ bells on eclipse and saṅkrānti rows record ids nothing resolves (`stuti-pitru.tsx:189`).
+- `.pit-day i` still lacks `font-style: normal` (`stuti-components.css:1449`), the one italic in the app.
+
+**Still present, the rest:** every other bullet in sections 2 and 3 stands as written, with these line moves: 502 replay (`stuti-relay.ts` `post()`), Rāhu-kāla on the phone clock (`stuti-home.tsx:231`), fixed-offset GPS place (`stuti-store.ts:104`), Tirupati default (`:91`), pañcāṅga bell `new Notification` (`stuti-home.tsx:666`), the permission row (`stuti-settings.tsx:437`), unknown views and the sticky hash (`stuti-main.tsx:719`), onboarding "Hindi" (`stuti-onboard.tsx:31`), search Back, Settings-from-reader Back, scroll saves no place, nyāsa offset, Learn "Record" (label now just "Record"), Follow's one-time line table, japa thread and Back, share PNG only, HTML5-only drag, one-way weekday exclusivity, the digest-only bells, Android cue wording, practice tick and un-mark, the unsent getting-ready preview, Māsa Back, gazetteer retry, compass refusal placement, English strings in the sky bell sheet.
+
+**New:** `stuti-reader.tsx:444` passes `jump: Date.now()` to force a fresh reader, but `go()` never copies `jump` into the route, so the remount never happens.
+
+**Unclear, needs a tap in the built app:** the first-run saṅkalpa sheet (no trigger found in code), accessible names on tabs and calendar cells, and the sandhyā practice's two "open text" buttons now the corpus is live.
+
+---
+
 ## 1. Stop the line — fix before anything is published again
 
 _S77, 17 Oct 2026: 1.1, 1.2, 1.3, 1.4 and 1.8 are fixed and verified in the built bundle; 1.5, 1.6, 1.7 and 1.9 stand._
