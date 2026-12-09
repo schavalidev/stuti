@@ -95,7 +95,8 @@ function CalendarView({ go, lang = "deva" }) {
       if (!d) continue;
       /* a many-day parva marks each of its days; Dīpāvalī's span opens
          before its own pūjā day, which is what `lead` says */
-      const days = v.days || 1, lead = v.lead || 0;
+      const lead = v.lead || 0;
+      const days = V.spanDays ? V.spanDays(v, new Date(d.getFullYear(), d.getMonth(), d.getDate() - lead)) : (v.days || 1);
       for (let i = 0; i < days; i++) {
         const day = new Date(d.getFullYear(), d.getMonth(), d.getDate() - lead + i);
         const key = V.dayKey(day);

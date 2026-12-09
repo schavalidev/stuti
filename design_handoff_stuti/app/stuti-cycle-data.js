@@ -89,7 +89,7 @@ window.STUTI_CYCLE_EXTRA = (function () {
       id: "kartika-dipa-damodara", masa: MASA.kartika, deity: "vishnu", brief: true, type: "seasonal", quiet: true,
       name: { roman: "Kārtika Dīpam · Dāmodara Māsa", deva: "कार्तिक दीप · दामोदर मास", tel: "కార్తిక దీపం · దామోదర మాసం" },
       rule: { roman: "Every day of Kārtika, from Pratipadā to Pūrṇimā and on.", deva: "कार्तिक के प्रत्येक दिन, प्रतिपदा से पूर्णिमा तक और आगे।", tel: "కార్తికమాసంలో ప్రతి రోజు, పాడ్యమి నుంచి పౌర్ణమి దాకా, ఆపైన." },
-      find: (y) => (monthStart ? monthStart(y, MASA.kartika) : null), days: 30,
+      find: (y) => (monthStart ? monthStart(y, MASA.kartika) : null), days: 30, wholeMonth: true,
       tagline: { roman: "A lamp at dawn and at dusk through the month, at the door, at the tulasī, and at the temple. Vaiṣṇavas offer it to Dāmodara; Śaivas keep the same lamp for Śiva.",
                  tel: "నెలంతా ఉదయం, సాయంత్రం దీపం — గుమ్మంలో, తులసి దగ్గర, గుడిలో. వైష్ణవులు దామోదరునికి; శైవులు అదే దీపం శివునికి." },
     },

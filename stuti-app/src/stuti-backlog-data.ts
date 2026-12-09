@@ -133,7 +133,7 @@ export const STUTI_BACKLOG_EXTRA = (function () {
     R("shakambhari-purnima", PU, 14, "devi", "parva", "Pauṣa Pūrṇimā · Śākambharī Jayantī", "पौष पूर्णिमा · शाकम्भरी जयन्ती", "పుష్య పౌర్ణమి · శాకంభరీ జయంతి"),
     R("sakata-caturthi", PU, 18, "ganesha", "vratam", "Sakaṭa Caturthī", "सकट चौथ", "సకట చతుర్థి"),
     /* Māgha */
-    R("magha-snana", MG, 0, "vishnu", "seasonal", "Māgha Snāna", "माघ स्नान", "మాఘ స్నానం", { days: 30, quiet: true,
+    R("magha-snana", MG, 0, "vishnu", "seasonal", "Māgha Snāna", "माघ स्नान", "మాఘ స్నానం", { days: 30, wholeMonth: true, quiet: true,
       rule: { roman: "Every dawn of Māgha", deva: "माघ के प्रत्येक प्रातः", tel: "మాఘమాసంలో ప్రతి వేకువ" },
       find: (y) => (monthStart ? monthStart(y, MG) : null) }),
     R("bhishmashtami", MG, 7, "vishnu", "parva", "Bhīṣmāṣṭamī", "भीष्माष्टमी", "భీష్మాష్టమి"),

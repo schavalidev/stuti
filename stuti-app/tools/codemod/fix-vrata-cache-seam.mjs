@@ -43,8 +43,8 @@ const api = patcher(SEAM, readFileSync(p, "utf8"));
 
 /* the module's own fingerprint, so the cache can be keyed on it from outside */
 api.patch(
-  `  return { vratas, byId, lookup, all, nextDate, daysAway, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };`,
-  `  return { vratas, byId, lookup, all, nextDate, daysAway, upFingerprint, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };`,
+  `  return { vratas, byId, lookup, all, nextDate, spanDays, daysAway, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };`,
+  `  return { vratas, byId, lookup, all, nextDate, spanDays, daysAway, upFingerprint, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };`,
   "upFingerprint on the public surface",
 );
 

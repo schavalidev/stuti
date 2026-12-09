@@ -1357,7 +1357,8 @@ export const STUTI_VRATA = (function () {
      until its last day has passed */
   function nextDate(v, from) {
     const base = from || today();
-    const span = (v.days || 1) - 1, lead = v.lead || 0;
+    const lead = v.lead || 0;
+    const lastDay = (d) => { const s = addDays(d, -lead); return addDays(s, spanDays(v, s) - 1); };
     const t0 = new Date(base.getFullYear(), base.getMonth(), base.getDate());
     /* a weekly vrata: the next matching weekday still inside this year's
        window, else the first of next year's */
@@ -1376,15 +1377,31 @@ export const STUTI_VRATA = (function () {
       try { d = v.everyMonth ? v.find(probe.getFullYear(), probe.getMonth()) : v.find(probe.getFullYear()); }
       catch (e) { return null; }
       if (!d) continue;
-      if (addDays(d, span - lead) >= t0) return d;
+      if (lastDay(d) >= t0) return d;
       if (!v.everyMonth) { // try next year once we have passed this year's
-        try { const nd = v.find(t0.getFullYear() + 1); if (nd && addDays(nd, span - lead) >= t0) return nd; } catch (e) {}
+        try { const nd = v.find(t0.getFullYear() + 1); if (nd && lastDay(nd) >= t0) return nd; } catch (e) {}
       }
     }
     return null;
   }
 
   const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  /* How many days a span runs from its first day. Most spans are a fixed
+     count. A vow kept on every day of a lunar month (`wholeMonth`) runs as
+     long as that month does: it ends the day before the next bright
+     fortnight opens. A lunar month is 29 days in some years and 30 in
+     others; Kārtika 2026 had 29, and a fixed 30 kept the Kārtika lamp
+     showing on Mārgaśīrṣa Pratipadā. `days` stays as the fallback. */
+  function spanDays(v, start) {
+    const n = v.days || 1;
+    if (!v.wholeMonth || !start) return n;
+    try {
+      const s = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+      const nx = nextMonthStart(addDays(s, 20));
+      if (!nx) return n;
+      return Math.round((new Date(nx.getFullYear(), nx.getMonth(), nx.getDate()) - s) / 86400000);
+    } catch (e) { return n; }
+  }
   const daysAway = (d) => {
     const t = today(); t.setHours(0, 0, 0, 0);
     return Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - t) / 86400000);
@@ -1426,7 +1443,7 @@ export const STUTI_VRATA = (function () {
       if (restored) { upCache = restored; return limit ? upCache.slice(0, limit) : upCache.slice(); }
       upCache = all().map((v) => {
         const d = nextDate(v); if (!d) return null;
-        const lead = v.lead || 0, days = v.days || 1, start = addDays(d, -lead);
+        const lead = v.lead || 0, start = addDays(d, -lead), days = spanDays(v, start);
         const raw = daysAway(start);
         const running = raw <= 0 && -raw < days;
         return { v, date: d, start, away: running ? 0 : raw, dayNo: running ? 1 - raw : null, days };
@@ -1482,5 +1499,5 @@ export const STUTI_VRATA = (function () {
     return upcoming().filter((x) => x.date.getFullYear() === y && x.date.getMonth() === m);
   }
 
-  return { vratas, byId, lookup, all, nextDate, daysAway, upFingerprint, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };
+  return { vratas, byId, lookup, all, nextDate, spanDays, daysAway, upFingerprint, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };
 })();

@@ -147,7 +147,8 @@ function maDateIn(v, rng) {
     if (!d) continue;
     d = day(d);
     const s = new Date(d.getFullYear(), d.getMonth(), d.getDate() - (v.lead || 0));
-    const e = new Date(s.getFullYear(), s.getMonth(), s.getDate() + (v.days || 1) - 1);
+    const span = typeof STUTI_VRATA !== "undefined" && STUTI_VRATA.spanDays ? STUTI_VRATA.spanDays(v, s) : (v.days || 1);
+    const e = new Date(s.getFullYear(), s.getMonth(), s.getDate() + span - 1);
     if (s >= r0 && s <= r1) return s;
     /* a span that began before this month opened and is still running: its
        start is the date that answers "when", so that is what is shown */
