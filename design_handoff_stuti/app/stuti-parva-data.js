@@ -13,11 +13,11 @@ window.STUTI_PARVA_EXTRA = (function () {
   const P = () => window.AKSHARA_PANCHANGA;
   const MASA = { caitra: 0, vaisakha: 1, jyeshtha: 2, ashadha: 3, shravana: 4, bhadrapada: 5, ashvina: 6, kartika: 7, margashirsha: 8, pausha: 9, magha: 10, phalguna: 11 };
   /* `lunar` and `monthStart` are lent by stuti-vrata-data.js at join time */
-  let lunar = null, monthStart = null;
+  let lunar = null, monthStart = null, monthEnd = null;
   const L = (m, ti, rule) => (y) => (lunar ? lunar(y, m, ti, rule) : null);
   const weeklyIn = (m, wd) => ({
     weekly: wd,
-    window: (y) => { const s = monthStart(y, m); if (!s) return null; const e = new Date(s); e.setDate(e.getDate() + 29); return [s, e]; },
+    window: (y) => { const s = monthStart(y, m); if (!s) return null; return [s, (monthEnd && monthEnd(y, m)) || new Date(s.getFullYear(), s.getMonth(), s.getDate() + 29)]; },
     find: (y) => { const d = monthStart(y, m); if (!d) return null; while (d.getDay() !== wd) d.setDate(d.getDate() + 1); return d; },
   });
 
@@ -180,7 +180,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Dhanurmāsa", deva: "धनुर्मास", tel: "ధనుర్మాసం" },
       rule: { roman: "The sun in Dhanu — mid-December to Makara Saṅkrānti", deva: "सूर्य धनु राशि में — मध्य दिसम्बर से मकर सङ्क्रान्ति", tel: "సూర్యుడు ధనుస్సులో — డిసెంబరు మధ్య నుండి మకర సంక్రాంతి వరకు" },
       find: (y) => { try { return P().sankrantiDay(y - 1, 8) || P().sankrantiDay(y, 8); } catch (e) { return null; } },
-      days: 30,
+      days: 30, wholeSolarMonth: true,
       tagline: { roman: "The month of the dawn pūjā — Tiruppāvai one verse a day, the temple doors open before the stars go.", tel: "ఉషఃకాల పూజల మాసం — రోజుకో తిరుప్పావై పాశురం, నక్షత్రాలు ఉండగానే గుడి తలుపులు." },
       stotras: [{ deity: "vishnu", m: "venkatesvara suprabhata" }, { deity: "vishnu", m: "visnu sahasra" }],
     },
@@ -215,6 +215,6 @@ window.STUTI_PARVA_EXTRA = (function () {
   return {
     entries,
     /* the vrata module hands over its finders once it has built them */
-    bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; },
+    bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; },
   };
 })();

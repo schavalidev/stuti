@@ -13,7 +13,7 @@ import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
 export const STUTI_CYCLE_EXTRA = (function () {
   const P = () => AKSHARA_PANCHANGA;
   const MASA = { shravana: 4, bhadrapada: 5, ashvina: 6, kartika: 7 };
-  let lunar = null, monthStart = null;
+  let lunar = null, monthStart = null, monthEnd = null;
   const L = (m, ti, rule) => (y) => (lunar ? lunar(y, m, ti, rule) : null);
   /* any week of the year: the next such weekday is a day one could begin.
      `floating` marks a vow bound to no month: the lens lists it apart, and
@@ -25,7 +25,7 @@ export const STUTI_CYCLE_EXTRA = (function () {
   });
   const weeklyIn = (m, wd) => ({
     weekly: wd,
-    window: (y) => { const s = monthStart(y, m); if (!s) return null; const e = new Date(s); e.setDate(e.getDate() + 29); return [s, e]; },
+    window: (y) => { const s = monthStart(y, m); if (!s) return null; return [s, (monthEnd && monthEnd(y, m)) || new Date(s.getFullYear(), s.getMonth(), s.getDate() + 29)]; },
     find: (y) => { const d = monthStart(y, m); if (!d) return null; while (d.getDay() !== wd) d.setDate(d.getDate() + 1); return d; },
   });
 
@@ -97,5 +97,5 @@ export const STUTI_CYCLE_EXTRA = (function () {
     },
   ];
 
-  return { entries, bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; } };
+  return { entries, bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; } };
 })();

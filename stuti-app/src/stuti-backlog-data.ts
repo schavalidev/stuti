@@ -13,7 +13,7 @@ import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
    ============================================================ */
 export const STUTI_BACKLOG_EXTRA = (function () {
   const P = () => AKSHARA_PANCHANGA;
-  let lunar = null, monthStart = null;
+  let lunar = null, monthStart = null, monthEnd = null;
   const L = (m, ti, rule) => (y) => (lunar ? lunar(y, m, ti, rule) : null);
   const MN = {
     roman: ["Caitra", "Vaiśākha", "Jyeṣṭha", "Āṣāḍha", "Śrāvaṇa", "Bhādrapada", "Āśvayuja", "Kārtika", "Mārgaśīrṣa", "Pauṣa", "Māgha", "Phālguna"],
@@ -118,7 +118,7 @@ export const STUTI_BACKLOG_EXTRA = (function () {
     Object.assign(R("margashira-lakshmi", MA, 0, "devi", "vratam", "Mārgaśira Lakṣmī Vāram", "मार्गशीर्ष लक्ष्मी गुरुवार", "మార్గశిర లక్ష్మీవారం", {
       rule: { roman: "Every Thursday of Mārgaśīrṣa", deva: "मार्गशीर्ष के प्रत्येक गुरुवार", tel: "మార్గశిర మాసంలోని ప్రతి గురువారం" } }), {
       weekly: 4,
-      window: (y) => { const s = monthStart(y, MA); if (!s) return null; const e = new Date(s); e.setDate(e.getDate() + 29); return [s, e]; },
+      window: (y) => { const s = monthStart(y, MA); if (!s) return null; return [s, (monthEnd && monthEnd(y, MA)) || new Date(s.getFullYear(), s.getMonth(), s.getDate() + 29)]; },
       find: (y) => { const d = monthStart(y, MA); if (!d) return null; while (d.getDay() !== 4) d.setDate(d.getDate() + 1); return d; },
     }),
     R("mitra-saptami", MA, 6, "surya", "parva", "Mitra Saptamī", "मित्र सप्तमी", "మిత్ర సప్తమి"),
@@ -149,5 +149,5 @@ export const STUTI_BACKLOG_EXTRA = (function () {
   /* every backlog record is published as such: grade Q, status backlog */
   entries.forEach((e) => { e.prov = { type: e.type, grade: "Q", status: "backlog", tags: [], region: null }; });
 
-  return { entries, bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; } };
+  return { entries, bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; } };
 })();

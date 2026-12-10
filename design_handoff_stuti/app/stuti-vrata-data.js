@@ -84,6 +84,16 @@ window.STUTI_VRATA = (function () {
     return new Date(pick.start);
   }
 
+  /* last day of that same month: the day before the next lunation opens.
+     A lunar month is 29 or 30 days; 2026 to 2035 has 58 of 29 and 65 of 30
+     at Ujjain, so the length is read from the sky, never assumed. */
+  function monthEnd(y, n) {
+    const s = monthStart(y, n);
+    if (!s) return null;
+    const nx = nextMonthStart(new Date(s.getFullYear(), s.getMonth(), s.getDate() + 20));
+    return nx ? new Date(nx.getFullYear(), nx.getMonth(), nx.getDate() - 1) : null;
+  }
+
   /* The day carrying a given tithi inside a named lunar month. An elided
      tithi has no sunrise of its own, so the first day at or past it is
      taken — which is where the observance moves to in practice. */
@@ -528,7 +538,7 @@ window.STUTI_VRATA = (function () {
       /* recurs weekly inside the month, so the next Tuesday still standing
          in Śrāvaṇa is the answer — not next year's first one */
       weekly: 2,
-      window: (y) => { const s = monthStart(y, MASA.shravana); const e = new Date(s); e.setDate(e.getDate() + 29); return [s, e]; },
+      window: (y) => { const s = monthStart(y, MASA.shravana); return s ? [s, monthEnd(y, MASA.shravana) || new Date(s.getFullYear(), s.getMonth(), s.getDate() + 29)] : null; },
       find: (y) => { const d = monthStart(y, MASA.shravana); if (!d) return null; while (d.getDay() !== 2) d.setDate(d.getDate() + 1); return d; },
       duration: { roman: "Forenoon, on each Tuesday of the month", tel: "మాసంలోని ప్రతి మంగళవారం పూర్వాహ్ణం" },
       tagline: { roman: "Gaurī on Tuesdays — kept by newly married women for the long life of the husband.",
@@ -717,7 +727,7 @@ window.STUTI_VRATA = (function () {
       name: { roman: "Śrāvaṇa Ravivāram", deva: "श्रावण रविवारम्", tel: "శ్రావణ ఆదివారం" },
       rule: { roman: "Every Sunday of Śrāvaṇa", deva: "श्रावण के प्रत्येक रविवार", tel: "శ్రావణ మాసంలోని ప్రతి ఆదివారం" },
       weekly: 0,
-      window: (y) => { const s = monthStart(y, MASA.shravana); const e = new Date(s); e.setDate(e.getDate() + 29); return [s, e]; },
+      window: (y) => { const s = monthStart(y, MASA.shravana); return s ? [s, monthEnd(y, MASA.shravana) || new Date(s.getFullYear(), s.getMonth(), s.getDate() + 29)] : null; },
       find: (y) => { const d = monthStart(y, MASA.shravana); if (!d) return null; while (d.getDay() !== 0) d.setDate(d.getDate() + 1); return d; },
       duration: { roman: "Dawn to the forenoon arghya", tel: "ప్రాతఃకాలం నుండి పూర్వాహ్ణ అర్ఘ్యం వరకు" },
       tagline: { roman: "Sūrya drawn in red sandal on a betel leaf, and given arghya twelve times.", tel: "తమలపాకుపై ఎర్రచందనంతో గీసిన సూర్యుడు — పన్నెండు అర్ఘ్యాలు." },
@@ -778,7 +788,7 @@ window.STUTI_VRATA = (function () {
       name: { roman: "Śrāvaṇa Somavāram", deva: "श्रावण सोमवारम्", tel: "శ్రావణ సోమవారం" },
       rule: { roman: "Every Monday of Śrāvaṇa", deva: "श्रावण के प्रत्येक सोमवार", tel: "శ్రావణ మాసంలోని ప్రతి సోమవారం" },
       weekly: 1,
-      window: (y) => { const s = monthStart(y, MASA.shravana); const e = new Date(s); e.setDate(e.getDate() + 29); return [s, e]; },
+      window: (y) => { const s = monthStart(y, MASA.shravana); return s ? [s, monthEnd(y, MASA.shravana) || new Date(s.getFullYear(), s.getMonth(), s.getDate() + 29)] : null; },
       find: (y) => { const d = monthStart(y, MASA.shravana); if (!d) return null; while (d.getDay() !== 1) d.setDate(d.getDate() + 1); return d; },
       duration: { roman: "A single evening meal — the nakta vrata", tel: "సాయంత్రం ఒంటిపూట భోజనం — నక్తవ్రతం" },
       tagline: { roman: "Every Somavāra vratam of the year, gathered into Śrāvaṇa's own.", tel: "సంవత్సరమంతటి సోమవార వ్రతాల ఫలం — శ్రావణంలోనే." },
@@ -1232,14 +1242,14 @@ window.STUTI_VRATA = (function () {
      tithi finders from here, then join the list the same way */
   if (window.STUTI_PARVA_EXTRA) {
     lunar.viddha = viddhaShift;
-    window.STUTI_PARVA_EXTRA.bind({ lunar, monthStart });
+    window.STUTI_PARVA_EXTRA.bind({ lunar, monthStart, monthEnd });
     window.STUTI_PARVA_EXTRA.entries.forEach((e) => vratas.push(e));
   }
 
   /* fixed-count vows, dīkṣās, and the calendar backlog join the same way */
   [window.STUTI_CYCLE_EXTRA, window.STUTI_DIKSHA_EXTRA, window.STUTI_BACKLOG_EXTRA].forEach((mod) => {
     if (!mod) return;
-    mod.bind({ lunar, monthStart });
+    mod.bind({ lunar, monthStart, monthEnd });
     mod.entries.forEach((e) => vratas.push(e));
   });
 
@@ -1374,12 +1384,26 @@ window.STUTI_VRATA = (function () {
      long as that month does: it ends the day before the next bright
      fortnight opens. A lunar month is 29 days in some years and 30 in
      others; Kārtika 2026 had 29, and a fixed 30 kept the Kārtika lamp
-     showing on Mārgaśīrṣa Pratipadā. `days` stays as the fallback. */
+     showing on Mārgaśīrṣa Pratipadā. A solar month (`wholeSolarMonth`)
+     ends the day before the next saṅkrānti is kept: Dhanurmāsa is 29 days
+     in five of the years 2026 to 2035 and 30 in the other five, and Bhogi
+     is its last day. `days` stays as the fallback. */
   function spanDays(v, start) {
     const n = v.days || 1;
-    if (!v.wholeMonth || !start) return n;
+    if (!(v.wholeMonth || v.wholeSolarMonth) || !start) return n;
     try {
       const s = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+      if (v.wholeSolarMonth) {
+        const sd = P().solarDate(s);
+        if (!sd) return n;
+        const next = (sd.rashi + 1) % 12;
+        let end = null;
+        for (const yy of [s.getFullYear(), s.getFullYear() + 1]) {
+          const k = P().sankrantiDay(yy, next);
+          if (k && k > s && (!end || k < end)) end = k;
+        }
+        return end ? Math.round((new Date(end.getFullYear(), end.getMonth(), end.getDate()) - s) / 86400000) : n;
+      }
       const nx = nextMonthStart(addDays(s, 20));
       if (!nx) return n;
       return Math.round((new Date(nx.getFullYear(), nx.getMonth(), nx.getDate()) - s) / 86400000);
