@@ -1,0 +1,255 @@
+Batch inv-04 audit. Drik Panchang (New Delhi default) monthly festival lists:
+https://www.drikpanchang.com/festivals/month/festivals-<month>.html?year=<yyyy>
+"Drik date" below is read from those lists unless another URL is named.
+
+id: durgashtami
+rule: Āśvayuja śukla aṣṭamī (Mahāṣṭamī). Nirṇayasindhu (Āśvina, Durgāṣṭamī): saptamī-viddhā aṣṭamī is to be avoided; navamī-yuktā aṣṭamī is taken (yugma rule, aṣṭamī–navamī pair). Drik takes the aṣṭamī at sunrise, avoiding saptamī-viddhā.
+kala: udaya (sunrise), with saptamī-vedha excluded.
+tie-break: if aṣṭamī touches two sunrises take the first only if not saptamī-viddhā, else the navamī-joined day; if lost (kṣaya), the day it begins after sunrise and runs into navamī.
+span: 1 day.
+sources: Nirṇayasindhu, pariccheda 2, Āśvina; https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2026 ; ...?year=2027 ; https://www.drikpanchang.com/festivals/month/festivals-september.html?year=2028
+drik 2026/2027/2028: 2026-10-19 / 2027-10-07 / 2028-09-26
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: mahanavami
+rule: Āśvayuja śukla navamī. Two observances share the name: Bengal/Durgā-pūjā Mahānavamī (navamī joined with aṣṭamī, sandhi-pūjā; Drik "Maha Navami") and the South Indian Āyudha Pūjā / Sarasvatī pūjā (navamī at sunrise; Drik "Ayudha Puja", "South Saraswati Puja"). Nirṇayasindhu: navamī aṣṭamī-viddhā is preferred for Durgā-navamī (yugma rule). The app's entry is titled Āyudha Pūjā and follows the Telugu practice of navamī at sunrise.
+kala: udaya for Āyudha Pūjā (Drik); aṣṭamī-viddhā navamī for Durgā Mahānavamī.
+tie-break: Āyudha Pūjā on the day navamī prevails at sunrise; Durgā Mahānavamī moves to the earlier (aṣṭamī-joined) day when navamī begins before sunset that day.
+span: 1 day.
+sources: Nirṇayasindhu, Āśvina navamī; Drik October 2026/2027 and September 2028 lists (URLs as above).
+drik 2026/2027/2028: Āyudha Pūjā 2026-10-20 / 2027-10-09 / 2028-09-27. Drik "Maha Navami" (Durgā-pūjā): 2026-10-19 / 2027-10-08 / 2028-09-26.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (against Āyudha Pūjā; one day later than Drik's Durgā-pūjā Mahānavamī every year, which is the Bengal observance, not the Telugu one)
+
+id: annapurna-jayanti
+rule: Mārgaśīrṣa pūrṇimā (Annapūrṇā Jayantī, also Dattātreya Jayantī). Drik keys Annapūrṇā Jayantī to the Pūrṇimā Vrata day, i.e. the day pūrṇimā prevails at pradoṣa / moonrise (Drik's Purnima Vrat rule: the fast is kept on the day pūrṇimā is present at moonrise, which can be the caturdaśī day). The snāna-dāna pūrṇimā is the sunrise day.
+kala: Drik: pradoṣa / candrodaya (Pūrṇimā Vrata day). App: udaya.
+tie-break: when pūrṇimā begins in the afternoon of day 1 and covers sunrise of day 2, the vrata and jayantī go to day 1 (moonrise), the snāna-dāna to day 2.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/month/festivals-december.html?year=2026 (and ?year=2027, ?year=2028); https://www.drikpanchang.com/vrats/purnimasidates.html
+drik 2026/2027/2028: 2026-12-23 / 2027-12-13 / 2028-12-01 (Drik shows "Ishti", the sunrise-pūrṇimā marker, on 2026-12-24)
+verdict 2026/2027/2028: DIFF (app takes the sunrise pūrṇimā, Dec 24; Drik's jayantī/vrata day is the moonrise pūrṇimā, Dec 23) / MATCH / MATCH
+
+id: bhogi
+rule: The day before Makara Saṅkrānti (solar; not a tithi festival). Drik "Bhogi Pandigai" and "Lohri" are both "day before Makara Sankranti". Makara Saṅkrānti day itself is fixed by the Dhanu→Makara transit, with the puṇyakāla rule (Nirṇayasindhu, saṅkrānti-prakaraṇa: transit after sunset gives the puṇyakāla to the next day, so the festival day follows).
+kala: civil day before the Saṅkrānti festival day (Saṅkrānti day reckoned by puṇyakāla).
+tie-break: follows the Saṅkrānti day; when the transit falls after sunset, Saṅkrānti moves to the next day and Bhogi with it.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/month/festivals-january.html?year=2026 (also 2027, 2028); https://www.drikpanchang.com/sankranti/makar-sankranti-date-time.html
+drik 2026/2027/2028: 2026-01-13 / 2027-01-14 / 2028-01-14
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: kanuma
+rule: Kanuma = the day after Makara Saṅkrānti; Mukkanuma = the day after that (Telugu regional practice, solar). Drik lists "Mattu Pongal" (Tamil) as the day after Saṅkrānti; it has no separate Kanuma/Mukkanuma entry in the month list.
+kala: civil days following the Saṅkrānti festival day.
+tie-break: follows Saṅkrānti.
+span: 2 days; the count is fixed by custom (the two days after Saṅkrānti), not by tithis. That is the correct basis here because the festival is reckoned from the solar day, not a tithi.
+sources: Drik January 2026/2027/2028 lists (URLs as above).
+drik 2026/2027/2028: Mattu Pongal (= Kanuma) 2026-01-15 / 2027-01-16 / 2028-01-16; Mukkanuma by count the next day.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: shakambhari-purnima
+rule: Pauṣa pūrṇimā (Śākambharī Pūrṇimā / Jayantī, end of Śākambharī Navarātri). Drik lists it on the sunrise pūrṇimā day (in 2028 it separates "Pausha Purnima Vrat" on Jan 11 from Śākambharī Pūrṇimā on Jan 12).
+kala: udaya (Drik).
+tie-break: sunrise day; the vrata (moonrise) can fall a day earlier.
+span: 1 day.
+sources: https://www.drikpanchang.com/navratri/shakambari/shakambari-purnima-date-time.html ; Drik January 2027, January 2028, December 2028 lists.
+drik (app's three dates: 2027/2028/2028-Dec): 2027-01-22 / 2028-01-12 / 2028-12-31
+verdict: MATCH / MATCH / MATCH
+
+id: pitru-tarpanam
+rule: Darśa (Amāvāsyā) śrāddha / tarpaṇa each month. Nirṇayasindhu and Dharmasindhu (darśa-śrāddha): the amāvāsyā prevailing at aparāhṇa is taken; if it covers aparāhṇa on both days, the earlier (Kālamādhava: the one with greater aparāhṇa-vyāpti); if neither, the day of greater extent. Drik "Darsha Amavasya" / Amavasya Shraddha uses the aparāhṇa rule.
+kala: aparāhṇa.
+tie-break: as above.
+span: 1 day each month.
+sources: https://www.drikpanchang.com/shraddha/tithi/amavasya-shraddha-date-time.html ; Drik January 2027 list.
+drik: not a dated festival (recurs every amāvāsyā). The app's next date, 2027-01-07, equals Drik's Darsha Amavasya 2027-01-07.
+verdict: not a dated festival; the one date given MATCHES Drik.
+
+id: sharad-purnima
+rule: Āśvayuja pūrṇimā, Kojāgara vrata: Lakṣmī is worshipped and the night kept awake. Nirṇayasindhu (Āśvina, Kojāgara) and Dharmasindhu: the pūrṇimā prevailing at niśītha (midnight) is taken ("niśīthavyāpinī grāhyā"); the moonlit night is the point of the rite. Drik keys Sharad Purnima/Kojagara to the night the pūrṇimā covers (moonrise to midnight).
+kala: niśītha / pradoṣa (night), not sunrise.
+tie-break: if pūrṇimā covers niśītha on both nights, the earlier (pūrvaviddhā) per Nirṇayasindhu; if on neither, the night of greater extent. In every year here the pūrṇimā begins in day 1 and runs past sunrise of day 2, so the night is day 1.
+span: 1 day (one night).
+sources: Nirṇayasindhu, Āśvina, Kojāgara-vrata; https://www.drikpanchang.com/festivals/month/festivals-october.html?year=2026 (also 2027, 2028)
+drik 2026/2027/2028: 2026-10-25 / 2027-10-14 / 2028-10-02
+verdict 2026/2027/2028: DIFF / DIFF / DIFF (wrong kāla: the app takes the sunrise pūrṇimā, which is the day after the pūrṇimā night every year)
+
+id: valmiki-jayanti
+rule: Āśvayuja pūrṇimā. No dharmaśāstra rule (a jayantī of modern observance); Drik lists it on the sunrise pūrṇimā day, separate from Sharad Purnima.
+kala: udaya (Drik).
+tie-break: the day pūrṇimā prevails at sunrise.
+span: 1 day.
+sources: Drik October 2026/2027/2028 lists.
+drik 2026/2027/2028: 2026-10-26 / 2027-10-15 / 2028-10-03
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: govatsa-dvadashi
+rule: Āśvayuja kṛṣṇa dvādaśī amānta (Kārtika kṛṣṇa pūrṇimānta), cow-and-calf pūjā (Vasu Bāras). Dharmasindhu: Govatsa-dvādaśī is to be taken as the dvādaśī prevailing at pradoṣa (the cow is worshipped at the evening return); Drik: "Govatsa Dwadashi Puja is done during Pradosh Kaal".
+kala: pradoṣa.
+tie-break: pradoṣa-vyāpinī dvādaśī; if it covers pradoṣa on both days, the earlier.
+span: 1 day.
+sources: Dharmasindhu, pariccheda 2, Kārtika; https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026 ; ...october.html?year=2027 ; ...october.html?year=2028
+drik 2026/2027/2028: 2026-11-05 / 2027-10-26 / 2028-10-15
+verdict 2026/2027/2028: DIFF (wrong kāla: app takes the sunrise dvādaśī, Nov 6; pradoṣa dvādaśī is Nov 5) / MATCH / MATCH
+
+id: dhana-trayodashi
+rule: Āśvayuja kṛṣṇa trayodaśī amānta (Dhanteras, Yama-dīpa-dāna, Dhanvantari Jayantī). Nirṇayasindhu / Dharmasindhu: Yama-dīpa is given at pradoṣa on the trayodaśī ("kārtikasyāsite pakṣe trayodaśyāṃ niśāmukhe yamadīpaṃ bahir dadyāt"); the trayodaśī prevailing at pradoṣa is taken. Drik: Dhanteras puja during Pradosh Kaal with sthira lagna.
+kala: pradoṣa.
+tie-break: pradoṣa-vyāpinī trayodaśī; if on both days, the earlier.
+span: 1 day.
+sources: Nirṇayasindhu, Kārtika, Yama-dīpa; https://www.drikpanchang.com/festivals/dhanteras/festivals-dhanteras-puja-timings.html ; Drik November 2026, October 2027, October 2028 lists.
+drik 2026/2027/2028: 2026-11-06 / 2027-10-27 / 2028-10-15
+verdict 2026/2027/2028: DIFF (wrong kāla: app takes sunrise trayodaśī, Nov 7, which is Drik's Naraka Caturdaśī/Kālī Caudas eve; pradoṣa trayodaśī is Nov 6) / MATCH / DIFF (same cause: app Oct 16, Drik Oct 15)
+
+id: bali-padyami
+rule: Kārtika śukla pratipadā (Bali-pūjā, Govardhana-pūjā, Annakūṭa). Nirṇayasindhu / Dharmasindhu: the pratipadā prevailing at prātaḥkāla is taken; a later-day pratipadā joined with dvitīyā on which the moon is seen (candra-darśana) is avoided, and the rite then goes to the earlier, amāvāsyā-joined day. Drik's Govardhan Puja date follows this (it separates "Chandra Darshana" to the next day).
+kala: prātaḥ (morning), with the candra-darśana exclusion.
+tie-break: as above; this decides 2028.
+span: 1 day.
+sources: Dharmasindhu, Kārtika śukla pratipadā; https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026 ; ...october.html?year=2027 ; ...october.html?year=2028
+drik 2026/2027/2028: 2026-11-10 / 2027-10-30 / 2028-10-18
+verdict 2026/2027/2028: MATCH / MATCH / DIFF (app 2028-10-19 lands on the day Drik gives Candra-darśana and Yama Dvitīyā; app puts Bali Pāḍyami and Yama Dvitīyā on the same day, Drik takes the amāvāsyā-joined pratipadā Oct 18)
+
+id: yama-dvitiya
+rule: Kārtika śukla dvitīyā (Yama Dvitīyā, Bhrātṛ Dvitīyā). Nirṇayasindhu: the dvitīyā prevailing at aparāhṇa is taken ("yamadvitīyā aparāhṇavyāpinī grāhyā"). Drik Bhai Dooj: "Bhai Dooj Aparahna time".
+kala: aparāhṇa.
+tie-break: aparāhṇa-vyāpinī; if on both days or neither, the earlier (pūrvaviddhā) per Nirṇayasindhu.
+span: 1 day.
+sources: Nirṇayasindhu, Kārtika; https://www.drikpanchang.com/festivals/bhai-dooj/bhai-dooj-date-time.html ; Drik Nov 2026, Oct 2027, Oct 2028 lists.
+drik 2026/2027/2028: 2026-11-11 / 2027-10-31 / 2028-10-19
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (the app reaches these days by sunrise; the kāla differs from the śāstra's aparāhṇa, though the day agrees in these three years)
+
+id: nagula-cavithi
+rule: Kārtika śukla caturthī, nāga-pūjā at the anthill (Telugu/Kannada regional). Drik lists Nagula Chavithi on the caturthī day; for caturthī vratas the yugma rule (Nirṇayasindhu) takes caturthī joined with pañcamī, i.e. not tṛtīyā-viddhā. Drik's own page gives the pūjā muhūrta in the morning (pūrvāhṇa).
+kala: udaya / pūrvāhṇa.
+tie-break: tṛtīyā-viddhā caturthī avoided; the pañcamī-joined day taken.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026 ; ...november.html?year=2027 ; ...october.html?year=2028
+drik 2026/2027/2028: 2026-11-13 / 2027-11-02 / 2028-10-21
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: utthana-ekadashi
+rule: Kārtika śukla ekādaśī (Prabodhinī / Devutthāna). Ekādaśī rule (Nirṇayasindhu, ekādaśī-nirṇaya; Dharmasindhu): for smārta householders the ekādaśī at sunrise not daśamī-viddhā; when ekādaśī covers two sunrises, gṛhasthas fast on the first day and the second (gauṇa) is for yatis, vaiṣṇavas and those seeking mokṣa. Drik lists the smārta day as "Devutthana Ekadashi" and the second as "Gauna / Vaishnava".
+kala: udaya (smārta), aruṇodaya-vedha for vaiṣṇavas.
+tie-break: vṛddhi → first day for smārtas; daśamī-viddhā at sunrise → next day.
+span: 1 day.
+sources: Nirṇayasindhu, ekādaśī-nirṇaya; https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026 ; ...november.html?year=2027 ; ...october.html?year=2028
+drik 2026/2027/2028: smārta 2026-11-20 (gauṇa/vaiṣṇava 11-21) / 2027-11-10 / smārta 2028-10-28 (vaiṣṇava 10-29)
+verdict 2026/2027/2028: DIFF (app takes the gauṇa/vaiṣṇava second day, Nov 21; smārta householders keep Nov 20) / MATCH / MATCH
+
+id: vaikuntha-caturdashi
+rule: Kārtika śukla caturdaśī; Viṣṇu (then Śiva) worship at niśītha. Nirṇayasindhu (Kārtika, Vaikuṇṭha-caturdaśī): the caturdaśī prevailing at niśītha / arddharātra is taken. Drik: "Vaikuntha Chaturdashi Nishita Kaal".
+kala: niśītha.
+tie-break: niśītha-vyāpinī; if on both, the earlier.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026 ; ...november.html?year=2027 ; ...october.html?year=2028
+drik 2026/2027/2028: 2026-11-23 / 2027-11-12 / 2028-10-31
+verdict 2026/2027/2028: MATCH / DIFF (wrong kāla: app sunrise day Nov 13, niśītha day Nov 12) / DIFF (same: app Nov 1, Drik Oct 31)
+
+id: kalabhairava-jayanti
+rule: Kārtika kṛṣṇa aṣṭamī amānta (Mārgaśīrṣa kṛṣṇa aṣṭamī pūrṇimānta). Bhairava's appearance is at madhyarātri; the aṣṭamī prevailing at niśītha / madhyarātri is taken (Drik: "Kalabhairav Jayanti ... Nishita"; Dharmasindhu, Mārgaśīrṣa).
+kala: niśītha.
+tie-break: niśītha-vyāpinī; if on both nights, the earlier.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/kalabhairav/kalabhairav-jayanti-date-time.html ; Drik December 2026, November 2027, November 2028 lists.
+drik 2026/2027/2028: 2026-12-01 / 2027-11-20 / 2028-11-09
+verdict 2026/2027/2028: MATCH / DIFF (wrong kāla: app sunrise Nov 21, Drik niśītha Nov 20) / DIFF (same: app Nov 10, Drik Nov 9)
+
+id: margashira-lakshmi
+rule: Every Thursday (Guruvāra) of amānta Mārgaśīrṣa: Mārgaśira Lakṣmīvāra vrata (Telugu/Odia regional; no dharmaśāstra source found, and Drik does not list it). The month is reckoned from the day after Kārtika amāvāsyā to Mārgaśīrṣa amāvāsyā.
+kala: the civil Thursday inside the amānta month.
+tie-break: none; a Thursday that is the Kārtika amāvāsyā itself is not in Mārgaśīrṣa.
+span: weekly through the month (4–5 Thursdays); the app lists only the first Thursday.
+sources: Drik month lists for Kārtika amāvāsyā: December 2026, November 2027, November 2028.
+drik 2026/2027/2028: not listed by Drik. Month start from Drik's amāvāsyā: Kārtika amāvāsyā 2026-12-08 → first Thursday 2026-12-10; 2027-11-27/28 → 2027-12-02; 2028-11-16 (a Thursday, still Kārtika) → 2028-11-23.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (first Thursday of the amānta month, derived from Drik's amāvāsyā; Drik itself gives no date)
+
+id: mitra-saptami
+rule: Mārgaśīrṣa śukla saptamī, Sūrya (Mitra) vrata (Bhaviṣya Purāṇa). Saptamī by the yugma rule (Nirṇayasindhu) is taken ṣaṣṭhī-yuktā. Drik has no Mitra Saptamī entry.
+kala: udaya, with the ṣaṣṭhī-yuktā preference.
+tie-break: ṣaṣṭhī-joined saptamī preferred.
+span: 1 day.
+sources: Drik December 2026, December 2027, November 2028 lists (no entry).
+drik 2026/2027/2028: not listed. Drik neighbours: 2026 ṣaṣṭhī Dec 15, aṣṭamī Dec 17 (so saptamī at sunrise Dec 16); 2027 ṣaṣṭhī Dec 4, aṣṭamī Dec 6; 2028 ṣaṣṭhī Nov 21, aṣṭamī Nov 24 (a vṛddhi in between, day not settled).
+verdict 2026/2027/2028: UNVERIFIED / UNVERIFIED / UNVERIFIED (no Drik date; the app's days are consistent with Drik's neighbouring tithis in 2026 and 2027)
+
+id: sakata-caturthi
+rule: Pauṣa kṛṣṇa caturthī amānta (Māgha kṛṣṇa caturthī pūrṇimānta): Sakaṭ Cauth / Lambodara Saṅkaṣṭī. Saṅkaṣṭa-caturthī rule (Nirṇayasindhu, Saṅkaṣṭa-caturthī; Drik's Sankashti rule): the caturthī prevailing at candrodaya (moonrise) is taken, the fast being broken on sighting the moon.
+kala: candrodaya.
+tie-break: if caturthī covers moonrise on both days, the earlier (tṛtīyā-yuktā is accepted for Saṅkaṣṭī); if on neither, the day of greater extent at night.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/sakat-chauth/sakat-chauth-date-time.html ; https://www.drikpanchang.com/vrats/sankashti-chaturthi-dates.html ; Drik January 2027, January 2028, January 2029 lists.
+drik (app's three dates: 2027/2028/2029): 2027-01-25 / 2028-01-15 / 2029-01-03
+verdict: DIFF (wrong kāla: app sunrise day Jan 26, moonrise caturthī Jan 25) / MATCH / DIFF (same cause: app Jan 4, Drik Jan 3)
+
+id: magha-snana
+rule: Māgha-snāna, a month of dawn bathing. Nirṇayasindhu (Māgha): the month may be begun on Pauṣa śukla ekādaśī, on Pauṣa pūrṇimā, or at the Sun's entry into Makara, and runs one month (to Māgha pūrṇimā, or to the Kumbha saṅkrānti on the solar reckoning). Drik's Paush Purnima page states Māgha snāna begins on Pauṣa pūrṇimā. The Telugu amānta practice (Māgha-māsa snānam) runs the whole amānta Māgha month, from Māgha śukla pratipadā to Māgha amāvāsyā; this is regional custom, not one of the three śāstra starts.
+kala: aruṇodaya / dawn each day of the month.
+tie-break: n/a (start and end follow the chosen month boundary).
+span: one month following the tithis (or the solar month), not a fixed count of days.
+sources: Nirṇayasindhu, pariccheda 2, Māgha; https://www.drikpanchang.com/purnima/paush/paush-purnima-date-time.html ; Drik January/February 2027, 2028, 2029 lists.
+drik (app's three start dates 2027/2028/2029): Drik's Pauṣa-pūrṇimā start: 2027-01-22 / 2028-01-12 / 2028-12-31. Amānta Māgha śukla pratipadā per Drik's amāvāsyā: 2027-02-07 / 2028-01-27 / 2029-01-15.
+verdict: DIFF / DIFF / DIFF against Drik's (and the śāstra's) Pauṣa-pūrṇimā start, about 15 days earlier; MATCH / MATCH / MATCH against the Telugu amānta-month reckoning the app uses. Needs a ruling on which start the app intends.
+
+id: bhishmashtami
+rule: Māgha śukla aṣṭamī: Bhīṣma-tarpaṇa and arghya. Nirṇayasindhu / Dharmasindhu (Māgha): the aṣṭamī prevailing at madhyāhna is taken, the tarpaṇa being a madhyāhna rite. Drik: "Bhishma Ashtami Madhyahna Time".
+kala: madhyāhna.
+tie-break: madhyāhna-vyāpinī; if on both days, the earlier.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/bhishma-ashtami/bhishma-ashtami-date-time.html ; Drik February 2027, February 2028, January 2029 lists.
+drik (app's three dates: 2027/2028/2029): 2027-02-14 / 2028-02-03 / 2029-01-23
+verdict: MATCH / DIFF (wrong kāla: app sunrise aṣṭamī Feb 4; madhyāhna aṣṭamī is Feb 3, the Ratha Saptamī day) / MATCH
+
+id: madhva-navami
+rule: Māgha śukla navamī: Madhvācārya's departure (Mādhva sampradāya). No dharmaśāstra rule found; the Mādhva maṭha calendars fix it. Drik lists no Madhva Navamī (its "Madhvacharya Jayanti" is Āśvayuja śukla daśamī, a different day).
+kala: UNVERIFIED (presumably udaya, as for a puṇya-tithi kept by the maṭhas).
+tie-break: UNVERIFIED.
+span: 1 day.
+sources: Drik February 2027, February 2028, January 2029 lists (no entry).
+drik (2027/2028/2029): not listed. Drik neighbours: aṣṭamī at sunrise 2027-02-14, 2028-02-04, 2029-01-23, so the app's next-day navamī is consistent.
+verdict: UNVERIFIED / UNVERIFIED / UNVERIFIED
+
+id: varaha-dvadashi
+rule: Māgha śukla dvādaśī: Varāha Dvādaśī (Varāha Purāṇa). Dvādaśī vratas by the yugma rule (Nirṇayasindhu) take ekādaśī-yuktā dvādaśī. Drik lists no Varāha Dvādaśī; its observance on the same tithi is "Bhishma Dwadashi".
+kala: udaya, with the ekādaśī-yuktā preference.
+tie-break: ekādaśī-joined dvādaśī preferred.
+span: 1 day.
+sources: Drik February 2027, February 2028, January 2029 lists.
+drik (2027/2028/2029): Varāha Dvādaśī not listed. Same-tithi Bhīṣma Dvādaśī: 2027-02-18 / 2028-02-07 / 2029-01-27.
+verdict: UNVERIFIED / UNVERIFIED / UNVERIFIED (no Drik date for Varāha Dvādaśī; note that Drik's Māgha śukla dvādaśī in 2028 is Feb 7, one day before the app's Feb 8, and the yugma rule points the same way)
+
+id: amalaki-ekadashi
+rule: Phālguna śukla ekādaśī; ekādaśī rule as for Utthāna (smārta: sunrise ekādaśī, not daśamī-viddhā; vṛddhi → first day for gṛhasthas).
+kala: udaya (smārta).
+tie-break: as Utthāna Ekādaśī.
+span: 1 day.
+sources: https://www.drikpanchang.com/ekadashis/amalaki/amalaki-ekadashi-date-time.html ; Drik March 2027, March 2028, February 2029 lists.
+drik (2027/2028/2029): 2027-03-18 / 2028-03-07 / 2029-02-25
+verdict: MATCH / MATCH / MATCH
+
+id: lakshmi-jayanti
+rule: Phālguna pūrṇimā: Lakṣmī Jayantī (Lakṣmī's emergence at the churning). No dharmaśāstra rule found; Drik lists it on the Phālguna Pūrṇimā Vrata day (pūrṇimā at moonrise), with Caitanya Jayantī and Dol Pūrṇimā.
+kala: Drik: candrodaya (Pūrṇimā Vrata day). App: udaya.
+tie-break: when pūrṇimā covers moonrise of day 1 and sunrise of day 2, Drik takes day 1.
+span: 1 day.
+sources: Drik March 2027, March 2028, February 2029 lists.
+drik (2027/2028/2029): 2027-03-22 / 2028-03-10 / 2029-02-28
+verdict: MATCH / DIFF (wrong kāla: app takes the sunrise pūrṇimā Mar 11, which Drik gives as Holi/Caitra kṛṣṇa pratipadā; Drik Mar 10) / MATCH
+
+id: caitanya-jayanti
+rule: Phālguna pūrṇimā (Gaura Pūrṇimā). Gauḍīya practice: Caitanya was born at moonrise on the pūrṇimā (during a lunar eclipse), so the pūrṇimā at moonrise is taken; Drik lists it on the Pūrṇimā Vrata day.
+kala: candrodaya.
+tie-break: as Lakṣmī Jayantī.
+span: 1 day.
+sources: Drik March 2027, March 2028, February 2029 lists; https://www.drikpanchang.com/iskcon/iskcon-event-calendar.html
+drik (2027/2028/2029): 2027-03-22 / 2028-03-10 / 2029-02-28
+verdict: MATCH / DIFF (wrong kāla: app sunrise Mar 11, Drik moonrise Mar 10) / MATCH
+
+id: vijaya-ekadashi
+rule: Māgha kṛṣṇa ekādaśī amānta (Phālguna kṛṣṇa pūrṇimānta). Ekādaśī rule as for Utthāna (Nirṇayasindhu ekādaśī-nirṇaya: smārta sunrise ekādaśī, daśamī-viddhā excluded; vṛddhi → first day for gṛhasthas, the second gauṇa/vaiṣṇava).
+kala: udaya (smārta).
+tie-break: as Utthāna Ekādaśī.
+span: 1 day.
+sources: https://www.drikpanchang.com/ekadashis/vijaya/vijaya-ekadashi-date-time.html ; Drik March 2027, February 2028, February 2029 lists.
+drik (2027/2028/2029): 2027-03-04 (no separate vaiṣṇava day listed; Mar 2 is daśamī per Drik) / smārta 2028-02-20 (vaiṣṇava 02-21) / 2029-02-09
+verdict: DIFF (app Mar 3 is a day before Drik's only Vijayā Ekādaśī, Mar 4; Drik's tithi times for Mar 3 could not be fetched (rate-limited), so whether Ujjain sunrise or a daśamī-vedha decides it is not established) / MATCH / MATCH

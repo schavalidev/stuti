@@ -1,0 +1,257 @@
+NOTE ON SOURCES (batch inv-00)
+- drikpanchang.com answered one fetch in full (Ganesa Caturthi), then served a reCAPTCHA/Turnstile page to every request (several audit agents share the IP). The challenge was not solved or bypassed.
+- Drik data used below comes from pages other agents fetched earlier in this session and left in the scratchpad: Drik's full-year Hindu festival calendar for Hyderabad 2026 (dp/calendars_hindu_hinducalendar...1269843_year_2026.html), Drik's New Delhi monthly festival lists for Jan-Mar and Sep-Dec 2026-2029 (dp4/all.txt), and Drik's Purnima, Akshaya Tritiya and Nag Panchami pages for Delhi and Hyderabad 2026-2028 (drik03/). Called "Drik" below.
+- Where Drik was not reachable, prokerala.com festival pages were read (default place Ujjain; Hyderabad where marked). Prokerala's tithi start/end times are wrong on its pages for years other than the upcoming one (it repeats another year's times), so only its dates are used, plus tithi times from its 2026 and 2027 pages, which agree with Drik where both exist.
+- Dharmasastra rules are given from standard Nirnayasindhu/Dharmasindhu doctrine as paraphrase; no Sanskrit text was fetched this run, so no verbatim quotation is offered.
+
+id: ganesha-chaturthi
+rule: Bhadrapada (amanta) sukla Caturthi, Siddhivinayaka vrata.
+kala: madhyahna. Drik states it: "Madhyahna Ganesha Puja Muhurat".
+tie-break: Nirnayasindhu (Bhadrapada): the Caturthi touching madhyahna is taken; if it touches madhyahna on both days, or on neither, the earlier day (trtiya-yukta caturthi preferred for Ganesa).
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/ganesh-chaturthi/ganesh-chaturthi-date-time.html?year=2026 (Recent Years list; Hyderabad muhurta 10:58 AM-1:25 PM same day); https://www.prokerala.com/festivals/ganesh-chaturthi.html ; https://www.prokerala.com/calendar/telugucalendar-2027.html (AP/TS Vinayaka Chavithi 4 Sep 2027)
+drik 2026/2027/2028: 14 Sep 2026 / 4 Sep 2027 / 23 Aug 2028 (Delhi; Hyderabad 2026 same; prokerala Ujjain same all three)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: varalakshmi
+rule: Sravana sukla paksa, the Friday before Sravana Purnima (Drik's own label in its Hyderabad calendar: "Friday before Shravana Purnima"). Vrata kalpa (Skanda Purana) gives the Friday before the full moon of Sravana; no dharmasastra tie-break text found for the case where Purnima itself falls on a Friday.
+kala: the Friday (vara at sunrise); puja muhurtas are lagna-based (Simha/Vrscika/Kumbha/Vrsabha lagna).
+tie-break: the case that decides 2026: Sravana Purnima at sunrise on a Friday (28 Aug 2026; Purnima 09:08 AM 27 Aug to 09:48 AM 28 Aug). Drik and prokerala take that Friday itself; the app takes the Friday a week earlier. HinduTone reports that most Telugu, Tamil and Kannada panchangams give 21 Aug 2026 and some give 28 Aug; Boldsky likewise reports the 21/28 split. Sources disagree; the app's choice has Telugu support but is not Drik's.
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar (cached); Drik Purnima pages 2026-2028 (Sravana Purnima 28 Aug 2026, 17 Aug 2027, 5 Aug 2028); https://www.prokerala.com/festivals/varalakshmi-vratam.html (Ujjain and Hyderabad); https://www.prokerala.com/calendar/telugucalendar-2027.html (AP/TS 13 Aug 2027); https://hindutone.com/festivals/varalakshmi-vratam-2026-date-21-or-28-august/
+drik 2026/2027/2028: 28 Aug 2026 (Drik Hyderabad) / 13 Aug 2027 (prokerala; Drik not loaded) / 4 Aug 2028 (prokerala; Drik not loaded)
+verdict 2026/2027/2028: DIFF (Purnima falls on Friday 28 Aug; Drik keeps that Friday, app takes 21 Aug; several Telugu panchangams side with the app) / MATCH / MATCH
+
+id: satyanarayana
+rule: not a dated festival. Any Purnima (also Sankranti, Ekadasi or any day of resolve per the Skanda Purana Reva khanda katha); Drik lists the Purnima vrat day, which is the day Purnima covers the evening (pradosa/moonrise), not the day of sunrise.
+kala: Drik's Purnima Vrat day (evening/moonrise); app uses sunrise.
+tie-break: when Purnima begins after sunrise and ends before the next sunrise, Drik takes the day it begins (the evening day).
+span: 1 day.
+sources: Drik Purnima 2026 (cached, Delhi and Hyderabad): Margashirsha Purnima vrat 23 Dec 2026
+drik 2026/2027/2028: next instance only: 23 Dec 2026 (Drik); app shows 23 Dec 2026
+verdict 2026/2027/2028: not a dated festival (next instance agrees with Drik)
+
+id: navaratri
+rule: Asvayuja sukla Pratipada (ghatasthapana) through Navami. Nirnayasindhu (Asvina): amavasya-yukta pratipada is avoided and dvitiya-yukta pratipada is taken; ghatasthapana in the first third of the day or abhijit.
+kala: udaya for the day count; ghatasthapana muhurta in the morning.
+tie-break: when Pratipada is ksaya (touches no sunrise), Drik and prokerala take the day on which it begins after the amavasya ends (2027: Pratipada 08:06 AM 30 Sep to 05:35 AM 1 Oct, ghatasthapana 08:06-11:28 AM on 30 Sep). The app takes 1 Oct, a dvitiya day.
+span: Pratipada to Navami follows the tithis: 9 days normally, 10 when a tithi is doubled or the start is a ksaya day. A fixed count of 10 is not a count the sastra gives. Drik's end (Navami at sunrise, Ayudha puja): 20 Oct 2026, 9 Oct 2027, 27 Sep 2028.
+sources: Drik Hyderabad 2026 calendar and Drik Delhi Sep/Oct lists (cached); https://www.prokerala.com/festivals/navratri.html (Ujjain and Hyderabad, day-by-day tithis); Ayudha puja dates from batch inv-04's Drik reading
+drik 2026/2027/2028: 11-20 Oct 2026 / 30 Sep-9 Oct 2027 / 19-27 Sep 2028 (Hyderabad agrees on start all three)
+verdict 2026/2027/2028: MATCH / DIFF (ksaya Pratipada: app starts 1 Oct, Drik 30 Sep; app also runs to 10 Oct) / DIFF (start matches, but fixed 10 days runs to 28 Sep, a Dasami day; Navami ends the rite on 27 Sep)
+
+id: mangala-gauri
+rule: every Tuesday of Sravana. Telugu (amanta) Sravana runs from the day after Asadha Amavasya; Drik's Mangala Gauri page counts by the purnimanta month (north), which starts two weeks earlier.
+kala: vara at sunrise within the amanta month.
+tie-break: none (weekday rule); the only question is where the month begins.
+span: 1 day each Tuesday (a series of four or five).
+sources: Drik Hyderabad 2026 calendar (Surya Grahan during Amavasya 12 Aug 2026; Sravana Purnima 28 Aug); Drik Purnima pages 2027/2028; amavasya dates 2 Aug 2027 and 22 Jul 2028 taken from the solar eclipses of those days (new moon after sunrise IST both times, so each of those days still belongs to Asadha). Drik's Mangala Gauri page could not be loaded.
+drik 2026/2027/2028: first amanta Tuesday 18 Aug 2026 / 3 Aug 2027 / 25 Jul 2028 (derived from Drik month boundaries, not from a Drik list); Drik's own purnimanta list would start two weeks earlier (UNVERIFIED, page not loaded)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (as first Tuesday of amanta Sravana; derived)
+
+id: naga-panchami
+rule: Sravana sukla Pancami. Drik gives a morning (purvahna) puja muhurta. Gujarat keeps Nag Pancham on the dark Pancami (Drik lists it separately); Telugu Nagula Cavithi is Karttika and is a different entry.
+kala: purvahna (Drik's muhurta 05:51-08:29 AM 2026); app uses sunrise.
+tie-break: not stated on Drik's page; in all three years Pancami holds sunrise and the morning on the same day, so no tie-break is reached.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/nag-panchami/nag-panchami-date-time.html?year=2026, 2027, 2028 (cached); Drik Hyderabad 2026 calendar
+drik 2026/2027/2028: 17 Aug 2026 / 6 Aug 2027 / 26 Jul 2028 (Hyderabad 2026 same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: shitala-saptami
+rule: the app's Sravana sukla Saptami has no Drik counterpart. Drik's Sheetala Saptami is Caitra krsna Saptami (purnimanta; north, Basoda), e.g. 10 Mar 2026, 28 Mar 2027; Gujarat's Shitala Satam is Sravana krsna Saptami. The project's own memory notes that the printed source says the dark fortnight of Sravana and the user has not yet ruled.
+kala: sunrise (app); no source rule found for the bright-fortnight form.
+tie-break: none found.
+span: 1 day.
+sources: Drik Delhi March lists (cached); https://www.prokerala.com/festivals/sheetala-saptami.html
+drik 2026/2027/2028: UNVERIFIED (no Drik entry for Sravana sukla Saptami)
+verdict 2026/2027/2028: UNVERIFIED / UNVERIFIED / UNVERIFIED (the fortnight itself is an open ruling)
+
+id: shravana-ravivaram
+rule: every Sunday of amanta Sravana (same month boundaries as mangala-gauri).
+kala: vara at sunrise.
+tie-break: none (weekday rule).
+span: 1 day each Sunday.
+sources: as mangala-gauri
+drik 2026/2027/2028: first amanta Sunday 16 Aug 2026 / 8 Aug 2027 / 23 Jul 2028 (derived from Drik month boundaries)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (derived)
+
+id: shravana-somavaram
+rule: every Monday of amanta Sravana. Drik's Sawan Somwar page is purnimanta (north) and starts after Asadha Purnima (e.g. Mondays from 3 Aug 2026), so Drik's first date will differ by design; the Telugu amanta month is what the app uses.
+kala: vara at sunrise.
+tie-break: 2 Aug 2027 is a Monday on which amavasya still holds sunrise (new moon in the afternoon), so it belongs to Asadha; the app correctly starts 9 Aug.
+span: 1 day each Monday.
+sources: as mangala-gauri; https://www.drikpanchang.com/festivals/sawan/sawan-somwar-vrat-dates.html (not loaded)
+drik 2026/2027/2028: first amanta Monday 17 Aug 2026 / 9 Aug 2027 / 24 Jul 2028 (derived); Drik purnimanta list UNVERIFIED
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (derived, amanta)
+
+id: vata-savitri
+rule: Jyestha (purnimanta) Amavasya = Vaisakha (amanta) Amavasya, the north Indian Vat Savitri. Maharashtra, Gujarat and the south keep Vat Purnima on Jyestha sukla Purnima (Nirnayasindhu places Savitri vrata at Jyestha Purnima, trayodasi to purnima); Drik lists both.
+kala: Drik takes the Amavasya day (udaya/day-long; 2026 Amavasya 05:11 AM 16 May to 01:31 AM 17 May).
+tie-break: none reached in these years.
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar; https://www.prokerala.com/festivals/vat-savitri-vrat.html ; https://www.prokerala.com/festivals/vat-purnima-vrat.html
+drik 2026/2027/2028: 16 May 2026 (Drik Hyderabad) / 4 Jun 2027 / 24 May 2028 (prokerala). Vat Purnima: 29 Jun 2026 (Drik) / 18 Jun 2027 / 6 Jun 2028 (prokerala)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (against the Amavasya form; the app does not offer the Purnima form)
+
+id: shivaratri
+rule: Magha (amanta) krsna Caturdasi. Nirnayasindhu/Dharmasindhu: nisitha-vyapini caturdasi; pradosa-vyapti is the secondary test.
+kala: nisitha.
+tie-break: if nisitha on both days, Dharmasindhu's preference applies (not fetched this run); not reached in these years per Drik's dates.
+span: 1 night.
+sources: Drik Delhi Feb/Mar lists 2027-2029 (cached); https://www.prokerala.com/festivals/maha-shivaratri.html ; AP/TS 2027 holiday list
+drik 2026/2027/2028: 6 Mar 2027 / 23 Feb 2028 / 11 Feb 2029
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: ekadashi
+rule: not a dated festival. Smarta rule: fast on the ekadasi at sunrise, avoiding dasami-viddha; when ekadasi touches two sunrises, smartas fast on the first, vaisnavas (aruNodaya-viddha rule) on the second.
+kala: sunrise (smarta).
+tie-break: as above.
+span: 1 day.
+sources: Drik Delhi December 2026 list (Mokshada/Vaikuntha Ekadashi 20 Dec 2026)
+drik 2026/2027/2028: next instance 20 Dec 2026 (Drik), app 20 Dec 2026
+verdict 2026/2027/2028: not a dated festival (next instance agrees)
+
+id: pradosha
+rule: not a dated festival. Trayodasi that prevails at pradosa (about 1.5 hours either side of sunset) is the vrata day.
+kala: pradosa. The app's kala is sunrise, which is the wrong test: on a day where trayodasi begins after sunrise and covers the evening, the sunrise test would miss it.
+tie-break: the trayodasi in force at pradosa; if both evenings, the first.
+span: 1 day.
+sources: Drik Delhi December 2026 list (Soma Pradosh Vrat 21 Dec 2026)
+drik 2026/2027/2028: next instance 21 Dec 2026 (Drik), app 21 Dec 2026
+verdict 2026/2027/2028: not a dated festival (next instance agrees; kala stored as sunrise should be pradosa)
+
+id: dipavali
+rule: Lakshmi puja on the Amavasya (Asvayuja amanta = Karttika purnimanta) that covers pradosa. Dharmasindhu: if pradosa on both days, the second; if on neither, the first. Drik's dates follow pradosa-vyapti.
+kala: pradosa.
+tie-break: as above.
+span: the five days are each set by their own tithi and kala (Dhanteras trayodasi at pradosa; Naraka Caturdasi caturdasi at arunodaya/moonrise; Lakshmi puja amavasya at pradosa; Bali Pratipada/Govardhan pratipada at sunrise; Yama Dvitiya dvitiya at aparahna), so the span is not a fixed count. Drik: 2026 Dhanteras 6 Nov, Naraka Caturdasi and Lakshmi puja both 8 Nov, Govardhan 10 Nov, Bhai Dooj 11 Nov (six calendar days); 2027 27-31 Oct; 2028 Dhanteras 15 Oct, Naraka and Lakshmi 17 Oct, Govardhan 18 Oct, Bhai Dooj 19 Oct.
+sources: Drik Delhi Oct/Nov lists 2026-2028 and Drik Hyderabad 2026 calendar (cached); https://www.prokerala.com/festivals/lakshmi-puja.html
+drik 2026/2027/2028: Lakshmi puja 8 Nov 2026 / 29 Oct 2027 / 17 Oct 2028 (Delhi, Hyderabad 2026 same)
+verdict 2026/2027/2028: DIFF (main day matches, but the fixed 5 days with lead 2 ends 10 Nov and drops Bhai Dooj/Yama Dvitiya on 11 Nov) / MATCH / MATCH
+
+id: rama-navami
+rule: Caitra sukla Navami. Nirnayasindhu: madhyahna-vyapini navami (Rama born at madhyahna); astami-viddha is acceptable for smartas, vaisnavas avoid it. Drik prints two dates when they split: "Rama Navami *Smarta" and "*ISKCON".
+kala: madhyahna. App uses sunrise.
+tie-break: navami at madhyahna; if both days, the first (smarta).
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar and Delhi March 2026 list (cached); https://www.prokerala.com/festivals/rama-navami.html (Ujjain and Hyderabad; 2026 navami 11:49 AM 26 Mar to 10:07 AM 27 Mar); AP/TS 2027 holiday list (15 Apr)
+drik 2026/2027/2028: 26 Mar 2026 smarta (27 Mar ISKCON) / 15 Apr 2027 (prokerala) / 3 Apr 2028 (prokerala, Ujjain and Hyderabad; Drik not loaded)
+verdict 2026/2027/2028: DIFF (wrong kala: navami covers madhyahna on 26 Mar; the app's 27 Mar is Drik's ISKCON date) / MATCH / DIFF (prokerala's madhyahna date 3 Apr; app's sunrise test gives 4 Apr; tithi times for 2028 not verified)
+
+id: janmashtami
+rule: Sravana (amanta) = Bhadrapada (purnimanta) krsna Astami. Smarta rule (Nirnayasindhu/Dharmasindhu): astami at nisitha, Rohini conjunction preferred; vaisnava (ISKCON) rule follows udaya and Rohini and often falls a day later.
+kala: nisitha.
+tie-break: nisitha on both days, or on neither: Dharmasindhu's Rohini-based rules (not fetched).
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar and Delhi Sep 2026 list (cached); https://www.prokerala.com/festivals/krishna-janmashtami.html (2027 astami 08:25 PM 24 Aug to 07:20 PM 25 Aug)
+drik 2026/2027/2028: 4 Sep 2026 (Drik) / UNVERIFIED (prokerala gives 25 Aug, but its own times show astami ending before nisitha on 25 Aug, so it is not the nisitha date; nisitha on 24 Aug holds astami) / 13 Aug 2028 (prokerala)
+verdict 2026/2027/2028: MATCH / UNVERIFIED (app's 24 Aug is the nisitha day by the tithi times; Drik's smarta date not loaded) / MATCH
+
+id: hanuman-jayanti
+rule: Telugu: Vaisakha krsna (bahula) Dasami, closing the 41-day diksa begun on Caitra Purnima; north: Caitra Purnima (Drik "Hanuman Jayanti"), plus Kannada (Margasirsa sukla Trayodasi) and Tamil (Margasirsa Amavasya) forms. The app's dates are the Telugu form.
+kala: sunrise (dasami at sunrise, per HinduTone; no sastra text found).
+tie-break: not found.
+span: 1 day.
+sources: Drik Purnima pages and Drik Hyderabad 2026 calendar (north form 2 Apr 2026, 20 Apr 2027, 9 Apr 2028); https://hindutone.com/news/telugu-hanuman-jayanti-2026-may-12-celebrations-india-usa-bahula-dashami/ ; https://sundayguardianlive.com/trending/telugu-hanuman-jayanti-2026-history-theme-meaning-significance-wishes-and-quotes-to-share-on-whatsapp-191542/ (dasami 03:24 PM 11 May to 02:52 PM 12 May 2026); https://www.drikpanchang.com/telugu/festivals/hanuman-jayanthi/hanuman-jayanthi-date-time.html?year=2027 (not loaded; a search index summary says 30 May 2027)
+drik 2026/2027/2028: Telugu: 12 May 2026 (news sources; Drik page not loaded) / sources split: 30 May 2027 per a search summary of Drik's Telugu page, 31 May per HinduTone and hindu-blog / UNVERIFIED
+verdict 2026/2027/2028: MATCH / UNVERIFIED (Drik Telugu reportedly 30 May, others 31 May; the app says 31 May) / UNVERIFIED
+
+id: guru-purnima
+rule: Asadha sukla Purnima (Vyasa puja). Drik's day is the Purnima at sunrise (Purnima Vrat may fall the evening before).
+kala: sunrise.
+tie-break: not reached; in all three years Purnima holds the sunrise of the day given.
+span: 1 day.
+sources: Drik Purnima pages 2026-2028 Delhi and Hyderabad (cached): 2026 Purnima 06:18 PM 28 Jul to 08:05 PM 29 Jul; 2027 06:48 PM 17 Jul to 09:14 PM 18 Jul; 2028 11:03 PM 5 Jul to 11:40 PM 6 Jul
+drik 2026/2027/2028: 29 Jul 2026 / 18 Jul 2027 / 6 Jul 2028
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: ratha-saptami
+rule: Magha sukla Saptami; snana at arunodaya, arghya at sunrise. Nirnayasindhu: arunodaya-vyapini saptami.
+kala: arunodaya/sunrise.
+tie-break: not reached in these years.
+span: 1 day.
+sources: Drik Delhi Feb 2027, Feb 2028, Jan 2029 lists (cached); https://www.prokerala.com/festivals/ratha-saptami.html
+drik 2026/2027/2028: 13 Feb 2027 / 3 Feb 2028 / 22 Jan 2029
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: ugadi
+rule: Caitra sukla Pratipada (samvatsararambha). Udaya-vyapini pratipada; if pratipada touches no sunrise (ksaya), the day on which it begins is taken, never the following dvitiya day. Drik and prokerala both apply this.
+kala: sunrise.
+tie-break: 2026 is the ksaya case: Pratipada 06:53 AM 19 Mar to 04:52 AM 20 Mar; sunrise 19 Mar 06:35 AM Ujjain, 06:24 AM Hyderabad, so it touches neither sunrise. Drik and prokerala keep 19 Mar; the app's 20 Mar is a dvitiya day.
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar and Delhi March lists 2026/2028 (cached); https://www.prokerala.com/festivals/ugadi.html (Ujjain and Hyderabad); AP/TS 2027 holiday list (7 Apr)
+drik 2026/2027/2028: 19 Mar 2026 (Drik, Delhi and Hyderabad) / 7 Apr 2027 (prokerala and AP/TS list) / 27 Mar 2028 (Drik Delhi)
+verdict 2026/2027/2028: DIFF (ksaya pratipada: app takes the next day) / MATCH / MATCH
+
+id: skanda-shashti
+rule: Karttika sukla Sasthi = Tamil Soora Samharam (Drik "Skanda Sashti" and "Soora Samharam" on the same day). Drik's Skanda Sashti rule takes pancami-viddha sasthi. Note: the Telugu Subrahmanya Sasthi is Margasirsa sukla Sasthi (Drik 15 Dec 2026, 3 Dec 2027, 21 Nov 2028 per prokerala), a different day.
+kala: sunrise with pancami-viddha preference (Drik).
+tie-break: if sasthi begins before sunset on the pancami day, that day is taken (Drik's stated Skanda Sashti practice).
+span: 1 day.
+sources: Drik Delhi Nov 2026, Nov 2027, Oct 2028 lists (cached); https://www.prokerala.com/festivals/soorasamharam.html ; https://www.prokerala.com/festivals/subrahmanya-sashti.html
+drik 2026/2027/2028: 15 Nov 2026 / 4 Nov 2027 / 23 Oct 2028
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (against the Karttika form; the Telugu Margasirsa Subrahmanya Sasthi is not this entry)
+
+id: nrsimha-jayanti
+rule: Vaisakha sukla Caturdasi. Nrsimha appeared at sayankala; Nirnayasindhu: sayankala-vyapini caturdasi. Drik prints "Sayankala puja time" and a madhyahna sankalpa time.
+kala: sayankala (evening). App uses sunrise.
+tie-break: caturdasi at sayankala; 2027 case: caturdasi 04:04 PM 18 May to 04:03 PM 19 May, so it covers the evening of 18 May only.
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar (cached); https://www.prokerala.com/festivals/narasimha-jayanti.html (Ujjain and Hyderabad)
+drik 2026/2027/2028: 30 Apr 2026 (Drik) / 18 May 2027 (prokerala) / 7 May 2028 (prokerala)
+verdict 2026/2027/2028: MATCH / DIFF (wrong kala: caturdasi holds the evening of 18 May; app's sunrise test gives 19 May) / DIFF (prokerala 7 May, app 8 May; same kala fault, 2028 tithi times not verified)
+
+id: lalita-jayanti
+rule: Magha sukla Purnima (Drik "Lalita Jayanti" with Magha Purnima).
+kala: Drik's Purnima day; app uses sunrise.
+tie-break: 2027 is a ksaya Purnima: 07:59 AM 20 Feb to 04:52 AM 21 Feb, touching neither sunrise. Drik keeps 20 Feb, the day on which it runs; the app's 21 Feb is a pratipada day.
+span: 1 day.
+sources: Drik Delhi Feb 2027, Feb 2028, Jan 2029 lists; Drik Purnima pages 2027/2028 (cached); https://www.prokerala.com/festivals/magha-purnima.html
+drik 2026/2027/2028: 20 Feb 2027 / 10 Feb 2028 / 30 Jan 2029
+verdict 2026/2027/2028: DIFF (ksaya Purnima: app takes the next day) / MATCH / MATCH
+
+id: sita-navami
+rule: Vaisakha sukla Navami; Drik and prokerala give a madhyahna puja muhurta (Sita's appearance at madhyahna).
+kala: madhyahna.
+tie-break: navami at madhyahna; not reached as a split in these years.
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar (cached); https://www.prokerala.com/festivals/sita-navami.html
+drik 2026/2027/2028: 25 Apr 2026 (Drik) / 14 May 2027 / 3 May 2028 (prokerala)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: parashurama-jayanti
+rule: Vaisakha sukla Trtiya. Parasurama Jayanti is taken at pradosa (born in the first prahara of the night); Aksaya Trtiya, the same tithi, is taken at purvahna. Drik lists them separately and they split when trtiya begins in the late morning.
+kala: pradosa for Parasurama; purvahna for Aksaya Trtiya. App uses sunrise.
+tie-break: 2026: trtiya 10:49 AM 19 Apr to 07:27 AM 20 Apr; both Parasurama (pradosa) and Aksaya Trtiya (purvahna, 10:49 AM-12:20 PM) fall on 19 Apr, while the sunrise test gives 20 Apr. 2027: trtiya 11:42 AM 8 May to 09:03 AM 9 May; Parasurama 8 May (pradosa), Aksaya Trtiya 9 May.
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/akshaya-tritiya/akshaya-tritiya-date-time.html?year=2026, 2027, 2028 (cached, Delhi and Hyderabad); Drik Hyderabad 2026 calendar ("Parashurama Jayanti" 19 Apr 2026); https://www.prokerala.com/festivals/parashurama-jayanti.html (Ujjain and Hyderabad)
+drik 2026/2027/2028: Parasurama 19 Apr 2026 / 8 May 2027 / 27 Apr 2028; Aksaya Trtiya 19 Apr 2026 / 9 May 2027 / 27 Apr 2028
+verdict 2026/2027/2028: DIFF (neither pradosa nor purvahna: both rites are 19 Apr, app 20 Apr) / DIFF (app's 9 May is Aksaya Trtiya; Parasurama Jayanti at pradosa is 8 May) / MATCH
+
+id: vamana-jayanti
+rule: Bhadrapada sukla Dvadasi, Sravana naksatra preferred; Vamana appeared at madhyahna (abhijit).
+kala: madhyahna/abhijit per tradition; app uses sunrise.
+tie-break: when dvadasi qualifies on two days, the one with Sravana is preferred (reported, not fetched).
+span: 1 day.
+sources: Drik Delhi Sep 2026 and Sep 2027 lists (cached); 2028 not found
+drik 2026/2027/2028: 23 Sep 2026 / 12 Sep 2027 / UNVERIFIED (Drik's August 2028 list not cached; prokerala has no page)
+verdict 2026/2027/2028: MATCH / MATCH / UNVERIFIED
+
+id: radha-ashtami
+rule: Bhadrapada sukla Astami; Drik gives a madhyahna puja time.
+kala: madhyahna.
+tie-break: astami at madhyahna; 2027 astami 11:28 AM 7 Sep to 12:44 PM 8 Sep covers madhyahna on both days, Drik takes 8 Sep.
+span: 1 day.
+sources: Drik Hyderabad 2026 calendar and Delhi Sep 2026/2027 lists (cached); https://www.prokerala.com/festivals/radha-ashtami.html
+drik 2026/2027/2028: 19 Sep 2026 / 8 Sep 2027 (Drik) / 27 Aug 2028 (prokerala)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: shankara-jayanti
+rule: Vaisakha sukla Pancami (Sringeri and Drik). Drik notes that its day runs sunrise to sunrise; no dharmasastra kala found.
+kala: sunrise; when pancami is ksaya, Drik takes the day on which it begins.
+tie-break: 2027: Drik's English page (as indexed) gives pancami 06:22 AM 10 May to 03:47 AM 11 May, i.e. ksaya; Drik and hindu-blog give 10 May, the app 11 May.
+span: 1 day.
+sources: https://www.drikpanchang.com/hindu-saints/shankaracharya/adi-shankaracharya-jayanti.html?year=2026, 2027 (not loaded; read via search index); https://www.hindu-blog.com/2019/04/adi-shankaracharya-jayanti-date-importance-birth-anniversary.html (fetched: 10 May 2027); https://www.sringeri.net/announcement/sri-shankara-jayanti-mahotsava-2026 (21 Apr 2026)
+drik 2026/2027/2028: 21 Apr 2026 / 10 May 2027 / UNVERIFIED
+verdict 2026/2027/2028: MATCH / DIFF (ksaya pancami: app takes the next day) / UNVERIFIED

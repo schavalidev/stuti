@@ -1,0 +1,255 @@
+BATCH inv-03 — festival/vrata date audit. Drik pages fetched 11 Dec 2026, New Delhi default and Hyderabad (geoname-id=1269843) as the Telugu reference. Drik names months pūrṇimānta for kṛṣṇa-pakṣa ekādaśīs; converted to amānta below.
+
+id: utpanna-ekadashi
+rule: Kārtika (amānta) Kṛṣṇa Ekādaśī = Drik "Margashirsha Krishna Ekadashi" (pūrṇimānta).
+kala: smārta ekādaśī: the ekādaśī not viddhā by daśamī at sunrise; the fast day is the sunrise-ekādaśī day, EXCEPT where Drik applies its smārta/gauṇa split: when ekādaśī runs into the next day, or dvādaśī is lost (trisparśā mahādvādaśī), gṛhasthas (smārta) fast on the first day and sannyāsins/vaiṣṇavas on the second (Gauṇa).
+tie-break: trisparśā (ekādaśī, dvādaśī and trayodaśī all on one civil day) → Drik puts the smārta fast on the day before. Dharmasindhu text not fetched; the rule is cited from Drik's list behaviour.
+span: 1 day
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (and 2027, 2028; with &geoname-id=1269843 for Hyderabad); https://www.drikpanchang.com/telugu/calendar/telugu-calendar.html?geoname-id=1269843&year=2028
+drik 2026/2027/2028: Delhi 2026-12-04 / 2027-11-24 / 2028-11-12 (Gauṇa/Vaiṣṇava 11-13, Trisparśā Mahādvādaśī 11-13). Hyderabad and Drik Telugu calendar: identical (2028-11-12 smārta, 11-13 Gauṇa).
+verdict 2026/2027/2028: MATCH / MATCH / DIFF: the app gives 11-13, the Gauṇa/vaiṣṇava day. Trisparśā mahādvādaśī: ekādaśī runs 09:30 on 11-12 to 06:41 on 11-13 (Delhi), so a sunrise-only rule misses the smārta day.
+
+id: pausha-putrada-ekadashi
+rule: Pauṣa Śukla Ekādaśī.
+kala: as utpanna-ekadashi (smārta sunrise ekādaśī, with Drik's smārta/gauṇa split).
+tie-break: as above. In 2027 the ekādaśī runs 10:26 on 01-18 to 07:49 on 01-19, and 01-19 is Trisparśā Mahādvādaśī. Drik: smārta 01-18, Gauṇa/Vaiṣṇava 01-19.
+span: 1 day
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2027 , ?year=2028 (Delhi and Hyderabad); Drik Telugu calendar 2027 and 2028 (Hyderabad)
+drik 2027-01 / 2028-01 / 2028-12: Delhi and Hyderabad 2027-01-18 (Gauṇa 01-19) / 2028-01-08 / 2028-12-27
+verdict (app 2027-01-19 / 2028-01-08 / 2028-12-27): DIFF: the app gives the Gauṇa/vaiṣṇava day, the trisparśā case / MATCH / MATCH
+
+id: saphala-ekadashi
+rule: Mārgaśīrṣa (amānta) Kṛṣṇa Ekādaśī = Drik "Pausha Krishna".
+kala: as utpanna-ekadashi.
+tie-break: as above. No vṛddhi or kṣaya in these years.
+span: 1 day
+sources: Drik ekadashidates 2027 and 2028 (Delhi and Hyderabad)
+drik (app years 2027-01 / 2027-12 / 2028-12): 2027-01-03 / 2027-12-23 / 2028-12-12, Delhi and Hyderabad the same
+verdict: MATCH / MATCH / MATCH
+
+id: shattila-ekadashi
+rule: Pauṣa (amānta) Kṛṣṇa Ekādaśī = Drik "Magha Krishna".
+kala: as utpanna-ekadashi.
+tie-break: as above.
+span: 1 day
+sources: Drik ekadashidates 2027, 2028 and 2029 (Delhi and Hyderabad)
+drik (app years 2027 / 2028 / 2029): 2027-02-02 / 2028-01-22 / 2029-01-10, Delhi and Hyderabad the same. Note: Drik also has 2026-01-14, which the app's list does not show (probably because the list starts from today).
+verdict: MATCH / MATCH / MATCH
+
+id: caitra-purnima
+rule: Caitra Pūrṇimā.
+kala: Drik gives the Pūrṇimā day as the sunrise-pūrṇimā day and lists a separate "Pūrṇimā upavāsa" day (the evening/moonrise pūrṇimā) where the two differ. Telugu name: Madana Pūrṇimā.
+tie-break: in 2026 the pūrṇimā runs 07:06 on 04-01 to 07:41 on 04-02. Upavāsa 04-01; Pūrṇimā 04-02.
+span: 1 day
+sources: https://www.drikpanchang.com/purnima/chaitra/chaitra-purnima-date-time.html?year=2026 (and 2027, 2028; Hyderabad too); https://www.drikpanchang.com/vrats/purnimasidates.html?year=2026
+drik 2026/2027/2028: 04-02 (upavāsa 04-01) / 04-20 / 04-09. Hyderabad and the Drik Telugu calendar ("Madana Pournami") the same.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: akshaya-tritiya
+rule: Vaiśākha Śukla Tṛtīyā.
+kala: pūrvāhṇa. Drik picks the day whose pūrvāhṇa holds the tṛtīyā; its muhūrta is set in the pūrvāhṇa. Nirṇayasindhu text not fetched; the karmakāla is inferred from Drik's muhūrta.
+tie-break: 2026: the tṛtīyā runs 10:49 on 04-19 to 07:27 on 04-20. The pūrvāhṇa of 04-19 holds it (muhūrta 10:49–12:20); 04-20 has it only about 1.5 h after sunrise. Drik takes 04-19.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/akshaya-tritiya/akshaya-tritiya-date-time.html?year=2026 (2027, 2028; Hyderabad too); Drik Telugu calendar 2026–2028
+drik 2026/2027/2028: 04-19 / 05-09 / 04-27. Hyderabad and the Drik Telugu calendar ("Akshaya Trutiya") the same.
+verdict 2026/2027/2028: DIFF: the app uses the sunrise tithi (04-20), while the kāla is pūrvāhṇa and Drik's Telugu calendar gives 04-19 / MATCH / MATCH
+
+id: ganga-saptami
+rule: Vaiśākha Śukla Saptamī.
+kala: madhyāhna-vyāpinī (Drik quoting Vratarāja).
+tie-break: Drik quoting Vratarāja and the yugma-vākya: if the saptamī holds madhyāhna on both days or on neither, or touches the ṣaṣṭhī day at all, take the ṣaṣṭhī-viddhā (earlier) saptamī.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/ganga-saptami/ganga-saptami-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 04-23 / 05-12 / 05-01 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH. Note: the app's sunrise rule agrees here only because none of these years falls in the both-days or ṣaṣṭhī-viddhā case. A year that does will break it.
+
+id: mohini-ekadashi
+rule: Vaiśākha Śukla Ekādaśī.
+kala: as utpanna-ekadashi.
+tie-break: as above.
+span: 1 day
+sources: Drik ekadashidates 2026–2028 (Delhi and Hyderabad); Drik Telugu calendar
+drik 2026/2027/2028: 04-27 / 05-16 / 05-05 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: kurma-jayanti
+rule: Vaiśākha Pūrṇimā (Drik: "observed on the Vaishakha Shukla Purnima").
+kala: sāyāhna. Drik's muhūrta is the evening window (about 16:17–18:56), so it takes the day whose evening holds the pūrṇimā.
+tie-break: 2027: the pūrṇimā runs 16:02 on 05-19 to 16:28 on 05-20. The evening of 05-19 holds it, the evening of 05-20 does not, so Drik takes 05-19.
+span: 1 day
+sources: https://www.drikpanchang.com/dashavatara/kurma/kurma-jayanti-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 05-01 / 05-19 / 05-08 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / DIFF: wrong kāla; the app uses the sunrise tithi (05-20), Drik's sāyāhna gives 05-19 / MATCH
+
+id: buddha-purnima
+rule: Vaiśākha Pūrṇimā.
+kala: sunrise (udaya) pūrṇimā on Drik's page. 2027: the pūrṇimā runs 16:02 on 05-19 to 16:28 on 05-20, and Drik gives 05-20.
+tie-break: the sunrise day.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/buddha-purnima/buddha-purnima-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 05-01 / 05-20 / 05-08 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: narada-jayanti
+rule: Vaiśākha (amānta) Kṛṣṇa Pratipadā (Drik: Jyeṣṭha Kṛṣṇa Pratipadā pūrṇimānta = Vaiśākha Kṛṣṇa Pratipadā amānta, the same day).
+kala: Drik gives the udaya day; no karmakāla is stated.
+tie-break: not stated by Drik.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/narada-jayanti/narada-jayanti-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 05-02 / 05-21 / 05-09 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: devashayani-ekadashi
+rule: Āṣāḍha Śukla Ekādaśī (Tholi Ekādaśī).
+kala: as utpanna-ekadashi.
+tie-break: as above.
+span: 1 day
+sources: Drik ekadashidates 2026–2028 (Delhi and Hyderabad); Drik Telugu calendar
+drik 2026/2027/2028: 07-25 / 07-14 / 07-02 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: shravana-putrada-ekadashi
+rule: Śrāvaṇa Śukla Ekādaśī.
+kala: as utpanna-ekadashi.
+tie-break: 2026: Drik smārta 08-23, Vaiṣṇava 08-24 (Vañjulī mahādvādaśī).
+span: 1 day
+sources: Drik ekadashidates 2026–2028 (Delhi and Hyderabad); Drik Telugu calendar
+drik 2026/2027/2028: 08-23 / 08-12 / 08-01 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: kalki-jayanti
+rule: Śrāvaṇa Śukla Ṣaṣṭhī (Drik).
+kala: sāyāhna/aparāhṇa. Drik's muhūrta is an evening window (about 16:21–17:50 in 2026), so it takes the ṣaṣṭhī holding the evening.
+tie-break: 2028: the ṣaṣṭhī runs 16:45 on 07-26 to 14:10 on 07-27. Only the evening of 07-26 holds it, so Drik takes 07-26.
+span: 1 day
+sources: https://www.drikpanchang.com/dashavatara/kalki/kalki-jayanti-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 08-18 / 08-07 / 07-26 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / DIFF: wrong kāla; the app uses the sunrise tithi (07-27), Drik's evening ṣaṣṭhī gives 07-26
+
+
+id: garuda-panchami
+rule: Śrāvaṇa Śukla Pañcamī, the same tithi as Nāga Pañcamī in the rest of India. Drik has no Garuḍa Pañcamī page; its Nāga Pañcamī page is used as the witness for the day.
+kala: Drik's Nāga Pañcamī muhūrta is morning (about 05:51–08:29), so it takes the day whose morning holds the pañcamī. Dharmaśāstra kāla and viddhā rule for Garuḍa Pañcamī itself: UNVERIFIED.
+tie-break: not stated by Drik.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/nag-panchami/nag-panchami-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik (Nāga Pañcamī) 2026/2027/2028: 08-17 / 08-06 / 07-26 (Hyderabad the same). Note: the Drik Telugu calendar's "Naga Panchami" is the Kārtika one, a different festival.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (on the Nāga Pañcamī day; no Garuḍa-specific Drik date)
+
+id: gayatri-jayanti
+rule: Drik says most people, especially in South India, keep Gāyatrī Jayantī on Śrāvaṇa Pūrṇimā (the Gāyatrī japa follows Upākarma). A second opinion (matāntara) puts it on Jyeṣṭha Śukla Ekādaśī. NEITHER source gives Śrāvaṇa Śukla Ekādaśī, the app's rule.
+kala: Drik's South Indian date sits on the Śrāvaṇa Pūrṇimā / Upākarma-next-day pattern.
+tie-break: n/a
+span: 1 day
+sources: https://www.drikpanchang.com/hindu-goddesses/gayatri/jayanti/gayatri-jayanti-date-time.html?year=2026 (2027, 2028; Hyderabad too); https://www.drikpanchang.com/hindu-goddesses/gayatri/jayanti/jyeshtha-gayatri-jayanti-date.html (URL as linked from Drik; page not fetched; Jyeṣṭha dates taken from the Drik ekādaśī list)
+drik 2026/2027/2028: 08-28 / 08-17 / 08-05 (Śrāvaṇa Pūrṇimā; Hyderabad the same). The Jyeṣṭha form falls on Nirjalā Ekādaśī: 2026-06-25, 2027-06-14, 2028-06-03.
+verdict 2026/2027/2028: DIFF / DIFF / DIFF: wrong tithi and month. The app's Śrāvaṇa Śukla Ekādaśī (08-23 / 08-12 / 08-01) matches no Drik tradition.
+
+id: hartalika
+rule: Bhādrapada Śukla Tṛtīyā.
+kala: Drik: prātaḥkāla pūjā preferred, pradoṣa allowed. The dharmaśāstra viddhā rule (the traditional caturthī-yuktā preference) was not fetched, so it is UNVERIFIED here.
+tie-break: 2028 is a kṣaya year: the tṛtīyā runs 08:44 on 08-22 to 05:09 on 08-23, so no sunrise holds it. Drik gives 08-22, the only day with tṛtīyā in it. 08-23 is caturthī from sunrise; it is Gaṇeśa Caturthī.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/teej/hartalika-teej-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 09-14 / 09-03 / 08-22 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / DIFF: kṣaya handling; the app moves to 08-23, a day with no tṛtīyā
+
+id: swarna-gauri
+rule: Bhādrapada Śukla Tṛtīyā, the day before Vināyaka Caturthī (the same tithi as Haritālikā). Drik has no separate Svarṇa Gaurī page, so its Haritālikā tṛtīyā is used as the witness.
+kala: as hartalika (tṛtīyā holding the morning; kṣaya → the day that holds the tṛtīyā).
+tie-break: 2028 is a kṣaya year, as in hartalika.
+span: 1 day
+sources: as hartalika
+drik 2026/2027/2028: 09-14 / 09-03 / 08-22
+verdict 2026/2027/2028: MATCH / MATCH / DIFF: kṣaya handling; the app puts it on 08-23, Vināyaka Caturthī itself
+
+id: rishi-panchami
+rule: Bhādrapada Śukla Pañcamī.
+kala: madhyāhna-vyāpinī. Drik's "Rishi Panchami Puja Muhurat" is the madhyāhna window.
+tie-break: 2026: the pañcamī runs 07:44 on 09-15 to 08:59 on 09-16. Only 09-15 holds madhyāhna; Drik takes 09-15. 2027: the pañcamī runs 12:25 on 09-04 to 11:17 on 09-05. Drik takes 09-04, whose madhyāhna (12:25–13:36) holds it.
+span: 1 day
+sources: https://www.drikpanchang.com/festivals/rishi-panchami/rishi-panchami-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 09-15 / 09-04 / 08-24 (Hyderabad the same)
+verdict 2026/2027/2028: DIFF / DIFF / MATCH. Both DIFFs: wrong kāla; the app uses the sunrise tithi, a day late.
+
+id: parivartini-ekadashi
+rule: Bhādrapada Śukla Ekādaśī (Drik "Parsva Ekadashi").
+kala: as utpanna-ekadashi.
+tie-break: as above.
+span: 1 day
+sources: Drik ekadashidates 2026–2028 (Delhi and Hyderabad)
+drik 2026/2027/2028: 09-22 / 09-11 / 08-30 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: aja-ekadashi
+rule: Śrāvaṇa (amānta) Kṛṣṇa Ekādaśī = Drik "Bhadrapada Krishna".
+kala: as utpanna-ekadashi.
+tie-break: 2028: smārta 08-16, Vaiṣṇava 08-17.
+span: 1 day
+sources: Drik ekadashidates 2026–2028 (Delhi and Hyderabad); Drik Telugu calendar
+drik 2026/2027/2028: 09-07 / 08-28 / 08-16 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: lalita-panchami
+rule: Āśvayuja Śukla Pañcamī (Upāṅga Lalitā vrata).
+kala: madhyāhna-vyāpinī (Drik). Drik also cites Bhūrijanma's view that rātri-vyāpinī pañcamī is preferred, but rejects it because the vrata is not a night vigil.
+tie-break: Drik: if the pañcamī holds madhyāhna on both days or on neither, take the first day. 2028: the pañcamī runs 10:14 on 09-22 to 08:11 on 09-23. Only 09-22 holds madhyāhna, so Drik takes 09-22.
+span: 1 day
+sources: https://www.drikpanchang.com/navratri/events/lalita-panchami-date-time.html?year=2026 (2027, 2028; Hyderabad too)
+drik 2026/2027/2028: 10-15 / 10-04 / 09-22 (Hyderabad the same)
+verdict 2026/2027/2028: MATCH / MATCH / DIFF: wrong kāla; the app's sunrise tithi gives 09-23, Drik's madhyāhna gives 09-22
+
+id: sarasvati-avahana
+rule: Drik: Sarasvatī Āvāhana is fixed by MŪLA NAKṢATRA in Āśvayuja Śukla pakṣa, not by Saptamī tithi. The Telugu custom also keeps Sarasvatī pūjā on Mūla nakṣatra. The app's rule (Śukla Saptamī at sunrise) is the wrong determinant.
+kala: Mūla nakṣatra in the āvāhana window (Drik "Mula Nakshatra Avahan Muhurat").
+tie-break: 2026: Mūla runs 06:47 on 10-16 to 09:47 on 10-17. Drik takes 10-16, whose āvāhana window (15:33–17:51) holds Mūla.
+span: 1 day
+sources: https://www.drikpanchang.com/navratri/saraswati-puja/saraswati-avahan-date-time.html?year=2026 (2027, 2028; Hyderabad too); https://www.drikpanchang.com/navratri/ashwin-shardiya-navratri-dates.html?geoname-id=1269843&year=2026
+drik 2026/2027/2028: 10-16 / 10-06 / 09-25 (Hyderabad the same)
+verdict 2026/2027/2028: DIFF: wrong determinant (Saptamī instead of Mūla); the app gives 10-17 / MATCH (Saptamī and Mūla coincide) / MATCH (they coincide)
+
+id: vasavi-jayanti
+rule: Vaiśākha Śukla Daśamī (hindupad, hindu-blog, thedivineindia). No dharmaśāstra karmakāla found; Drik has no page.
+kala: not stated by any source found. The app assumes sunrise; UNVERIFIED.
+tie-break: UNVERIFIED
+span: 1 day
+sources: https://hindupad.com/vasavi-jayanti-vasavi-kanyaka-parameshwari-jayanthi ; https://www.thedivineindia.com/amp/7601.html ; https://news.fullhyderabad.com/hyderabad-news/vasavi-matha-jayanthi-gets-state-festival-tag-in-telangana-33650.html (Telangana made it a state festival in Apr 2026)
+drik 2026/2027/2028: no Drik page. Published 2026 date: 04-26 (several sites agree). 2027 and 2028: no published date found. Cross-check: daśamī holds sunrise on 2027-05-15 and 2028-05-04, because Drik's ekādaśī begins 18:17 on 2027-05-15 and 14:12 on 2028-05-04.
+verdict 2026/2027/2028: MATCH / UNVERIFIED / UNVERIFIED (the sunrise tithi agrees, but no published date exists)
+
+
+id: annamacharya-jayanti
+rule: Annamācārya was born on Vaiśākha Pūrṇimā (blogs). TTD fixes the observance itself; its rule (tithi or nakṣatra) is not published.
+kala: UNVERIFIED (TTD's determinant is unknown)
+tie-break: UNVERIFIED
+span: 1 day (TTD runs a 7-day utsavam, 2026-05-02 to 05-08)
+sources: https://hindupad.com/tallapaka-annamacharya-jayanti-utsavams/ (TTD CPRO press release: 618th Jayanti celebrations May 2–8, 2026); https://hindutone.com/tirumala/festivals-of-tirumala-a-divine-calendar-of-2026/ (TTD-derived calendar: "Sri Annamacharya Jayanthi – May 2", Kūrma Jayantī May 1); blog sites give May 1 (the Vaiśākha Pūrṇimā tithi).
+drik 2026/2027/2028: no Drik page. Vaiśākha Pūrṇimā on Drik: 05-01 / 05-20 / 05-08. TTD 2026: 05-02. TTD 2027 and 2028: not published.
+verdict 2026/2027/2028: DIFF: the app gives the pūrṇimā day (05-01); TTD's own calendar keeps the Jayantī on 05-02, the day after, and the rule TTD uses is unknown / UNVERIFIED / UNVERIFIED
+
+id: snana-yatra
+rule: Jyeṣṭha Pūrṇimā (Deva Snāna Pūrṇimā, Puri).
+kala: the Pūrṇimā day by the Odia pañjikā. Drik gives no Snāna Yātrā page; its Jyeṣṭha Pūrṇimā day is used as the witness.
+tie-break: 2028: Drik gives the Pūrṇimā vrata on 06-06 and the Pūrṇimā on 06-07. Puri's 2028 choice is not published.
+span: 1 day
+sources: https://newsonair.gov.in/lakhs-of-devotees-witness-sacred-deva-snana-purnima-of-lord-jagannath-at-puri/ (held 2026-06-29); https://www.prokerala.com/astrology/deva-snana-purnima-29-june-2026-timings.htm ; https://www.drikpanchang.com/vrats/purnimasidates.html?year=2027 , ?year=2028
+drik 2026/2027/2028: Jyeṣṭha Pūrṇimā 06-29 / 06-18 / 06-07 (vrata 06-06). Puri 2026: 06-29 (observed).
+verdict 2026/2027/2028: MATCH / MATCH (Drik Pūrṇimā; Puri date not yet published) / MATCH (Drik Pūrṇimā day; Puri date not yet published)
+
+id: raghavendra-aradhana
+rule: Madhyārādhana on Śrāvaṇa (amānta) Kṛṣṇa Dvitīyā (Mantralaya). Pūrvārādhana falls on the Pratipadā and Uttarārādhana on the Tṛtīyā. The Maṭha fixes the dates by its own (Mādhva) pañcāṅga.
+kala: UNVERIFIED (the Maṭha's determinant is not published)
+tie-break: UNVERIFIED
+span: 1 day in the app; the festival is 3 days (pūrva, madhya, uttara) within the Sapta-rātrotsava
+sources: https://www.srsmatha.org/aradhana2026/index.php (355th Ārādhana, 27 Aug–2 Sep 2026); https://hindupad.com/tag/raghavendra-aradhana/ (Pūrva 08-29, Madhya 08-30, Uttara 08-31, 2026); https://www.prokerala.com/astrology/panchang/2027-august-19.html (Ujjain: Kṛṣṇa Dvitīyā 18 Aug 15:15 – 19 Aug 17:15, 2027)
+drik 2026/2027/2028: no Drik page. Maṭha 2026 Madhyārādhana: 08-30. 2027 and 2028: not announced. Prokerala shows the dvitīyā holds sunrise on 2027-08-19.
+verdict 2026/2027/2028: MATCH / UNVERIFIED (consistent with the tithi) / UNVERIFIED
+
+id: bathukamma
+rule: Begins with Engili Pūla Bathukamma on Mahālaya (Pethara) Amāvāsyā, i.e. Bhādrapada (amānta) Amāvāsyā. Ends with Saddula Bathukamma on Āśvayuja Śukla Aṣṭamī, which coincides with Durgāṣṭamī. Nine NAMED days, but the end is tied to the aṣṭamī tithi, so the length follows the tithis, not a fixed count. This is a folk festival with no dharmaśāstra rule; the Telangana government publishes the schedule.
+kala: start: amāvāsyā at sunrise (Drik Hyderabad Amāvāsyā list); end: Drik's Durgāṣṭamī.
+tie-break: when a tithi is doubled in between, the span becomes 10 days by the tithi rule. Published schedules sometimes keep 9 days anyway (2026).
+span: app: a fixed 9 days. By the tithi rule: 2026 runs 10 days (saptamī holds sunrise on both 10-17 and 10-18).
+sources: https://www.drikpanchang.com/vrats/amavasyadates.html?geoname-id=1269843&year=2026 , 2027; https://www.drikpanchang.com/navratri/durga-puja/mahashtami-date-time.html?geoname-id=1269843&year=2026 (2027, 2028); https://www.prokerala.com/astrology/panchang/2028-september-18.html (amāvāsyā 03:47–23:53 on 09-18) and 2026-october-18/19, 2027-september-30; https://hindutone.com/festivals/navratri/bathukamma-2026-dates-engili-pula-to-saddula/ (10–18 Oct 2026); https://hindutone.com/festivals/bathukamma-2026-dates-engili-pula-to-saddula/ (Saddula 19 Oct = Durgāṣṭamī); https://www.officeholidays.com/holidays/india/telangana/india-telangana-bathukamma (Saddula 2026-10-18 regional holiday); https://www.prokerala.com/festivals/bathukamma.html (2027 start 09-30)
+drik-derived 2026/2027/2028: start (Mahālaya Amāvāsyā, Hyderabad) 10-10 / 09-30 (amāvāsyā 10:55 on 09-29 to 08:05 on 09-30; aparāhṇa Mahālaya śrāddha would be 09-29) / 09-18. End (Durgāṣṭamī, Hyderabad) 10-19 / 10-07 / 09-26. The published Telangana schedule for 2026 says 10-10 to 10-18 (Incredible India gives 11–18).
+verdict 2026/2027/2028 (app 10-10→10-18 / 09-30→10-08 / 09-18→09-26): DIFF: a fixed 9-day count. By the tithi rule Saddula falls on Durgāṣṭamī, 10-19; the published Telangana 2026 schedule agrees with the app's 10-18, so the user must rule / DIFF: the 9-day count ends on 10-08, a day after Durgāṣṭamī (10-07) / MATCH

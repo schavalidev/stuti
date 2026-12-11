@@ -1,0 +1,263 @@
+AUDIT BATCH inv-02 — festival/vrata dates
+Sources: drikpanchang.com list pages fetched by curl (detail pages hit a Drik reCAPTCHA wall mid-run, so tithi start/end times come from prokerala.com, whose festival pages take ?date=YYYY-01-01&loc=<geonames id>; loc 1261481 = New Delhi, 1253914 = Ujjain).
+
+COMMON EKĀDAŚĪ RULE (applies to every ekādaśī entry below)
+Drik's stated smārta rule (vrats/ekadashidates.html): "At times Ekadashi fasting is suggested on two consecutive days. It is advised that Smartha with family should observe fasting on first day only. The alternate Ekadashi fasting, which is the second one, is suggested for Sanyasis, widows and for those who want Moksha ... coincides with Vaishnava Ekadashi." Smārta kāla is sunrise (sūryodaya-vedha by daśamī); Vaiṣṇavas use aruṇodaya-vedha and may fast a day later. Where ekādaśī touches NO sunrise (kṣaya: begins after day-1 sunrise and ends before day-2 sunrise), Drik lists day 1 (the daśamī-at-sunrise day) as the smārta day and day 2 as "Gauna". Dharmasindhu pariccheda 1 (ekādaśī-nirṇaya) is the classical locus; not fetched here, so the rule is cited as Drik states it.
+Drik's names are pūrṇimānta (e.g. Drik "Kamika" = amānta Āṣāḍha Kṛṣṇa 11); names, not months, were matched.
+
+id: kamada-ekadashi
+rule: Caitra śukla ekādaśī (amānta). Smārta.
+kala: sunrise (sūryodaya).
+tie-break: vṛddhi or kṣaya -> first day for smārta householders; second ("Gauna") for yatis/Vaiṣṇavas (Drik).
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (and 2027, 2028); https://www.prokerala.com/festivals/kamada-ekadashi.html?date=2028-01-01&loc=1261481
+drik 2026/2027/2028: 2026-03-29 / 2027-04-17 / 2028-04-05 (smārta; Gauna Kamada 2028-04-06). Prokerala 2028: ekādaśī 07:46 Apr 5 to 04:58 Apr 6 — kṣaya, touches neither sunrise; prokerala also gives Apr 5.
+verdict 2026/2027/2028: MATCH / MATCH / DIFF — kṣaya ekādaśī: app took the day after (the dvādaśī-at-sunrise "Gauna" day, 04-06); smārta day is 04-05.
+
+id: papamocani-ekadashi
+rule: Phālguna kṛṣṇa ekādaśī (amānta). Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2027 , ?year=2028 , ?year=2029 ; https://www.prokerala.com/festivals/papamochani-ekadashi.html?date=2028-01-01&loc=1261481
+drik (app lists 2027/2028/2029): 2027-04-02 / 2028-03-21 / 2029-03-10. Note: Drik also has Papamochani on 2026-03-15, which the app's three listed dates do not include (the app's first slot is 2027).
+verdict 2027/2028/2029: MATCH / MATCH / MATCH. (Check separately whether the app shows 2026-03-15 at all.)
+
+id: varuthini-ekadashi
+rule: Caitra kṛṣṇa ekādaśī (amānta) = Vaiśākha kṛṣṇa pūrṇimānta. Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-04-13 / 2027-05-02 / 2028-04-20
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: apara-ekadashi
+rule: Vaiśākha kṛṣṇa ekādaśī (amānta). Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-05-13 / 2027-06-01 / 2028-05-20
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: yogini-ekadashi
+rule: Jyeṣṭha kṛṣṇa ekādaśī (amānta). Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028); https://www.prokerala.com/festivals/yogini-ekadashi.html?date=2026-01-01&loc=1253914 (and loc=1261481)
+drik 2026/2027/2028: 2026-07-10 (smārta; Gauna Yogini 2026-07-11) / 2027-06-30 / 2028-06-18. Prokerala 2026: ekādaśī 08:16 Jul 10 to 05:23 Jul 11; sunrise Jul 10 05:35 Delhi, 05:52 Ujjain — kṣaya at both places; prokerala Ujjain gives Jul 10.
+verdict 2026/2027/2028: DIFF — kṣaya ekādaśī: app took the Gauna day 07-11, smārta day is 07-10 / MATCH / MATCH
+
+id: kamika-ekadashi
+rule: Āṣāḍha kṛṣṇa ekādaśī (amānta). Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028); https://www.prokerala.com/festivals/kamika-ekadashi.html?date=2027-01-01&loc=1253914
+drik 2026/2027/2028: 2026-08-09 / 2027-07-29 (smārta; Gauna Kamika 2027-07-30) / 2028-07-18. Prokerala 2027: ekādaśī 07:34 Jul 29 to 05:13 Jul 30; Ujjain sunrise Jul 29 06:00 — kṣaya; prokerala Ujjain gives Jul 29.
+verdict 2026/2027/2028: MATCH / DIFF — kṣaya ekādaśī: app took the Gauna day 07-30, smārta day is 07-29 / MATCH
+
+id: pashankusha-ekadashi
+rule: Āśvayuja śukla ekādaśī. Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-10-22 / 2027-10-11 / 2028-09-29
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: indira-ekadashi
+rule: Bhādrapada kṛṣṇa ekādaśī (amānta). Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-10-06 / 2027-09-26 / 2028-09-15
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: rama-ekadashi
+rule: Āśvayuja kṛṣṇa ekādaśī (amānta). Smārta.
+kala: sunrise.
+tie-break: as common rule.
+span: 1 day.
+sources: https://www.drikpanchang.com/vrats/ekadashidates.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-11-05 / 2027-10-25 (smārta; Vaiṣṇava Ramā 10-26) / 2028-10-14
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: ratha-yatra
+rule: Āṣāḍha śukla dvitīyā (Puri Jagannātha Ratha Yātrā).
+kala: sunrise (the dvitīyā in force at sunrise; Drik prints the dvitīyā span and the udaya day).
+tie-break: not stated by Drik; in practice the Puri temple almanac fixes it. No year in 2026-28 is a boundary case (2026: dvitīyā 11:50 Jul 15 to 08:52 Jul 16, so udaya on Jul 16).
+span: 1 day.
+sources: https://www.drikpanchang.com/festivals/ratha-yatra/jagannatha-rathayatra-date-time.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-07-16 / 2027-07-05 / 2028-06-24
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: pitru-paksha
+rule: Mahālaya pakṣa = amānta Bhādrapada kṛṣṇa pakṣa, pratipadā to amāvāsyā (Drik: "15 lunar days ... South Indian Amanta calendar it falls in the lunar month of Bhadrapada beginning with the full moon day or day after full moon day"; last day Sarvapitṛ/Mahālaya Amāvāsyā). Drik also lists Bhādrapada Pūrṇimā (Proṣṭhapadī) śrāddha the day before.
+kala: aparāhṇa (śrāddha kāla; Drik lists Kutapa, Rauhiṇa and Aparāhṇa for each śrāddha day). Each day's śrāddha tithi is the one at aparāhṇa, which is why Drik doubles up some days (e.g. Caturthī and Pañcamī both on 2026-09-30).
+tie-break: per-tithi aparāhṇa-vyāpti; a tithi lost at aparāhṇa shares a day with its neighbour.
+span: NOT a fixed count. It runs from the pratipadā day to the amāvāsyā day, so it is 14, 15 or 16 civil days as the tithis fall. A fixed 15-day hold is not a śāstric count.
+sources: https://www.drikpanchang.com/shraddha/pitru-paksha-shraddha-dates.html?year=2026 (2027, 2028)
+drik 2026/2027/2028: 2026-09-27 to 2026-10-10 (14 days; Pūrṇimā śrāddha 09-26) / 2027-09-16 to 2027-09-29 (14 days; Pūrṇimā 09-15) / 2028-09-04 to 2028-09-18 (15 days; Pūrṇimā 09-03)
+verdict 2026/2027/2028: DIFF — start matches, but fixed 15-day span runs one day past Mahālaya Amāvāsyā (app ends 10-11; Drik ends 10-10) / DIFF — same: app ends 09-30, Drik amāvāsyā 09-29 / MATCH (start 09-04, 15 days to 09-18 agrees)
+
+id: upakarma
+rule: Śrāvaṇa pūrṇimā. Drik: "Those who follow Yajurveda observe the Upakarma on the full moon day during Shravan month ... In Andhra Pradesh, Upakarma during Shravana Purnima is known as Jandhyala Purnima." Ṛgvedins use Śravaṇa nakṣatra in Śrāvaṇa; Sāmavedins Hasta in Bhādrapada. Rakṣā Bandhana (Drik): Śrāvaṇa pūrṇimā at aparāhṇa (else pradoṣa), never in Bhadrā; Drik cites Vratarāja.
+kala: Telugu Jandhyāla Pūrṇimā on Drik = the udaya pūrṇimā day. Rakṣā Bandhana = aparāhṇa, Bhadrā excluded.
+tie-break: Drik's Tamil Yajur Upākarma (Āvaṇi Aviṭṭam) page takes a different day from its Telugu page in 2026 and 2027 (see below); its rule for this is not printed. Not established from a dharmaśāstra text here.
+span: 1 day.
+sources: https://www.drikpanchang.com/telugu/purnima/shravana/jandhyala-purnima-date-time.html?year=2026 (2027, 2028); https://www.drikpanchang.com/festivals/raksha-bandhan/raksha-bandhan-date-time.html?year=2026 (2027, 2028); https://www.drikpanchang.com/ceremony/upakarma/yajurveda/yajurveda-upakarma-date-time.html?year=2026 (2027, 2028); https://www.prokerala.com/festivals/avani-avittam.html?date=2026-01-01&loc=1269843
+drik 2026/2027/2028: Telugu Jandhyāla Pūrṇimā 2026-08-28 / 2027-08-17 / 2028-08-05. Rakṣā Bandhana 2026-08-28 / 2027-08-17 / 2028-08-05. Drik Yajurveda Upākarma (Tamil page) 2026-08-27 / 2027-08-06 / 2028-08-05. Prokerala Āvaṇi Aviṭṭam (Hyderabad) 2026-08-27 / 2027-08-16. Pūrṇimā 2026: 09:08 Aug 27 to 09:48 Aug 28.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (against Drik's Telugu Jandhyāla Pūrṇimā and Rakṣā Bandhana). Note for the user: Drik's Tamil Yajur Upākarma differs in 2026 (08-27) and 2027 (08-06); if the app's Upākarma line is meant for Taittirīya practice, the Telugu and Tamil almanacs disagree and the rule behind Drik's Tamil date was not found.
+
+NOTE ON SOURCES FROM HERE ON: drikpanchang.com put up a reCAPTCHA wall partway through and further Drik fetches were refused, so the remaining entries use prokerala.com (festival pages, and day pañcāṅga pages https://www.prokerala.com/astrology/panchang/YYYY-month-DD.html?loc=<id>). Where an entry says "Drik: UNVERIFIED" Drik itself was not read.
+
+id: vijayadashami
+rule: Āśvayuja śukla daśamī. Śāstra kāla is aparāhṇa, not pradoṣa (Drik's own stated rule, quoted in the brief: "Dussehra is celebrated during Aparahna"; prokerala prints an "Aparahna Kaal" window and Vijay muhūrta for it). Dharmasindhu/Nirṇayasindhu (from memory, not fetched): aparāhṇa-vyāpinī daśamī; if aparāhṇa on both days the earlier, unless Śravaṇa nakṣatra joins the later day's aparāhṇa; Śravaṇa at aparāhṇa is a strong deciding factor.
+kala: aparāhṇa (app uses pradoṣa; and the app's dates behave like udaya, see below).
+tie-break: as above.
+span: 1 day.
+sources: https://www.prokerala.com/festivals/vijaya-dashami.html?date=2026-01-01&loc=1253914 (2027, 2028); https://www.prokerala.com/astrology/panchang/2026-october-20.html?loc=1261481 (and -21, 2027-october-09/10, 2028-september-27/28); secondary reports of Drik: https://hindutone.com/festivals/dussehra-2026-date-vijayadashami-muhurat/
+drik 2026/2027/2028: Drik UNVERIFIED (blocked); secondary pages citing Drik say 2026-10-20. Prokerala (Ujjain and Delhi): 2026-10-21 / 2027-10-09 / 2028-09-27.
+ Tithi facts (Delhi): 2026 daśamī 12:50 Oct 20 to 14:12 Oct 21; aparāhṇa ~13:13-15:28, so daśamī covers all of Oct 20's aparāhṇa and part of Oct 21's; Śravaṇa nakṣatra runs to 18:02 Oct 20 (so Oct 20 aparāhṇa = daśamī + Śravaṇa), Oct 21 is Dhaniṣṭhā. 2027 daśamī 09:02 Oct 9 to 11:40 Oct 10 (Oct 10 has no aparāhṇa daśamī). 2028 daśamī 08:09 Sep 27 to 09:55 Sep 28 (Sep 28 has no aparāhṇa daśamī).
+verdict 2026/2027/2028: DIFF (probable) — aparāhṇa on both days with Śravaṇa on the first points to 10-20, which secondary reports of Drik also give; prokerala sides with the app's 10-21, so this year needs Drik read directly / DIFF — wrong kāla: app 10-10 is the udaya day; daśamī is gone before aparāhṇa (and before pradoṣa) on 10-10; correct 10-09 / DIFF — same: app 09-28, correct 09-27.
+
+id: sapta-shanivara
+rule: seven consecutive Saturdays, begun on any Saturday; Śrāvaṇa or Kārtika favoured. Not a dated festival.
+kala: n/a (weekday vow; the day is the civil Saturday).
+tie-break: n/a.
+span: 7 Saturdays (a count the vow itself fixes).
+sources: none needed; weekday check only.
+drik 2026/2027/2028: not a dated festival. App's sample dates 2026-01-03, 2027-01-02, 2028-01-01 are all Saturdays (the first Saturday of each year).
+verdict 2026/2027/2028: not a dated festival (dates are valid Saturdays).
+
+id: ekadasha-somavara
+rule: eleven consecutive Mondays, begun on any Monday; Śrāvaṇa and Kārtika favoured. Not a dated festival.
+kala: n/a.
+tie-break: n/a.
+span: 11 Mondays (fixed by the vow).
+sources: weekday check only.
+drik 2026/2027/2028: not a dated festival. 2026-01-05, 2027-01-04, 2028-01-03 are Mondays.
+verdict 2026/2027/2028: not a dated festival.
+
+id: shodasha-somavara
+rule: sixteen consecutive Mondays, udyāpana on the seventeenth. Not a dated festival.
+kala: n/a.
+tie-break: n/a.
+span: 16 Mondays + udyāpana (fixed by the vow).
+sources: weekday check only.
+drik 2026/2027/2028: not a dated festival. 2026-01-05, 2027-01-04, 2028-01-03 are Mondays.
+verdict 2026/2027/2028: not a dated festival.
+
+id: vaibhava-lakshmi
+rule: eleven or twenty-one consecutive Fridays, begun on any Friday. Not a dated festival.
+kala: n/a.
+tie-break: n/a.
+span: 11 or 21 Fridays (fixed by the vow).
+sources: weekday check only.
+drik 2026/2027/2028: not a dated festival. 2026-01-02, 2027-01-01, 2028-01-07 are Fridays.
+verdict 2026/2027/2028: not a dated festival.
+
+id: govinda-mala
+rule: begun on a Saturday; length set by the guru (often 41 days), ending at Tirumala or a local Veṅkaṭeśvara temple. Not a dated festival.
+kala: n/a.
+tie-break: n/a.
+span: guru-set; 41 is customary, not a fixed śāstric count.
+sources: weekday check only.
+drik 2026/2027/2028: not a dated festival. 2026-01-03, 2027-01-02, 2028-01-01 are Saturdays.
+verdict 2026/2027/2028: not a dated festival.
+
+id: mangala-gauri-5
+rule: every Tuesday of (amānta) Śrāvaṇa, for five years after marriage; udyāpana in the fifth year. The app's date is the first Tuesday of Śrāvaṇa. A Tuesday counts if the sunrise falls in Śrāvaṇa.
+kala: sunrise (the day's month is the month at sunrise).
+tie-break: n/a.
+span: 1 day each Tuesday; 4 or 5 Tuesdays a year.
+sources: https://www.prokerala.com/astrology/panchang/2026-august-11.html?loc=1253914 , 2026-august-18, 2027-july-27, 2027-august-03, 2027-august-31, 2028-july-18, 2028-july-25, 2028-august-15, 2028-august-22
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Prokerala: 2026 Śrāvaṇa begins after amāvāsyā Aug 12 (Aug 11 Āṣāḍha), first Tuesday 2026-08-18. 2027 amāvāsyā ends 15:34 Aug 2; Aug 3 sunrise is Śrāvaṇa śukla pratipadā, first Tuesday 2027-08-03 (Jul 27 is Āṣāḍha). 2028 Jul 18 Āṣāḍha, Jul 25 Śrāvaṇa: first Tuesday 2028-07-25.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (against prokerala; Drik not read)
+
+id: ananta-padmanabha-14
+rule: Bhādrapada śukla caturdaśī, yearly for fourteen years; udyāpana in the fourteenth. Caturdaśī taken at udaya (Drik/prokerala both print the udaya day).
+kala: sunrise.
+tie-break: not reached in 2026-28 (each year one clear udaya day).
+span: 1 day.
+sources: https://www.prokerala.com/festivals/anant-chaturdashi.html?date=2026-01-01&loc=1253914 (2027, 2028)
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Prokerala Ujjain: 2026-09-25 (caturdaśī 23:18 Sep 24 to 23:07 Sep 25) / 2027-09-14 (00:40 Sep 14 to 02:48 Sep 15) / 2028-09-02 (00:35 Sep 2 to 02:52 Sep 3).
+verdict 2026/2027/2028: MATCH / MATCH / MATCH (against prokerala)
+
+id: kartika-dipa-damodara
+rule: amānta Kārtika, every day from śukla pratipadā to amāvāsyā (Telugu Kārtika māsam). Note: "Dāmodara māsa" in Gauḍīya use runs Āśvayuja pūrṇimā to Kārtika pūrṇimā (prokerala's "Kartik Snan" starts 2026-10-26, 2027-10-15, 2028-10-03), a different window.
+kala: sunrise (a civil day belongs to the month current at its sunrise).
+tie-break: when Kārtika śukla pratipadā is kṣaya the month's first civil day is the dvitīyā day.
+span: follows the month: 29 or 30 days. Not a fixed 30.
+sources: prokerala day pañcāṅga 2026-november-09/10, 2026-december-08/09, 2027-october-29/30, 2027-november-27/28, 2028-october-18/19, 2028-november-16/17 (loc=1253914); https://www.prokerala.com/festivals/kartik-snan.html?date=2026-01-01&loc=1253914
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Prokerala Ujjain: 2026 Kārtika 11-10 to 12-08 (29 days); 2027 10-30 to 11-28 (30 days); 2028 10-19 to 11-16 (29 days; pratipadā 08:26 Oct 18 to 05:00 Oct 19 is kṣaya, so Oct 18 sunrise is still Āśvayuja amāvāsyā and Oct 19 is the first Kārtika sunrise).
+verdict 2026/2027/2028: MATCH / MATCH / MATCH on the start date. The app holds "30 wholeMonth": if it truly holds 30 days it overruns by one day in 2026 (should end 12-08) and 2028 (should end 11-16); if wholeMonth reads the real month length it is right.
+
+id: ayyappa-mandala
+rule: 41 days (one maṇḍala) from Vṛścikam 1 (Malayalam solar month), ending in Maṇḍala Pūjā at Sabarimala. Kerala month start: saṅkrānti in the first 3/5 of daytime -> that day; later -> next day. The 41-day count is the tradition's own maṇḍala, so a fixed count is acceptable here.
+kala: Kerala saṅkrānti rule (as above), not tithi.
+tie-break: as above.
+span: 41 days fixed (maṇḍala).
+sources: https://www.prokerala.com/festivals/vrischika-sankranti.html?date=2026-01-01&loc=1253914 (2027, 2028); https://www.prokerala.com/festivals/sabarimala-mandala-kalam.html?date=2026-01-01&loc=1253914 ; https://www.prokerala.com/festivals/mandala-puja.html
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Saṅkrānti: 19:39 Nov 16 2026 / 01:53 Nov 17 2027 / 07:55 Nov 16 2028. Prokerala Maṇḍala Kālam start: 2026-11-17 / 2027-11-17 / 2028-11-16; Maṇḍala Pūjā 2026-12-27 / 2027-12-27 / 2028-12-26 (41st day in each case).
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: dhanurmasa
+rule: the sun in Dhanus, Dhanu saṅkrānti to Makara saṅkrānti. Telugu Dhanurmāsa (Tiruppāvai) follows the Tamil Mārgazhi reckoning: saṅkrānti before sunset -> that day is day 1; after sunset -> next day. Last day = Bhogi, the day before the Makara (Thai 1) day.
+kala: Tamil solar-month rule (sunset). Kerala's 3/5-of-day rule would differ in 2027 (Dhanu 1 = Dec 17 there).
+tie-break: as above.
+span: follows the solar month (29 or 30 civil days). Not a fixed 30.
+sources: https://www.prokerala.com/festivals/dhanu-sankranti.html?date=2025-01-01&loc=1253914 (2026, 2027; also loc=1269843 Hyderabad); https://www.prokerala.com/festivals/makar-sankranti.html?date=2026-01-01&loc=1253914 (2027, 2028)
+drik (app slots 2025/2026/2027): Drik UNVERIFIED (blocked). Dhanu saṅkrānti 04:18 Dec 16 2025 / 10:21 Dec 16 2026 / 16:33 Dec 16 2027 (Ujjain sunset 17:39) -> day 1 = 2025-12-16 / 2026-12-16 / 2027-12-16. Makara saṅkrānti 15:04 Jan 14 2026 / 21:06 Jan 14 2027 / 03:17 Jan 15 2028 -> last day 2026-01-13 (29 days) / 2027-01-14 (30 days) / 2028-01-14 (30 days).
+verdict 2025/2026/2027: MATCH / MATCH / MATCH on the start. Span: the 2025-26 Dhanurmāsa is 29 days (ends 2026-01-13); a fixed 30 would run into Makara Saṅkrānti day. Fine if wholeSolarMonth reads the real length.
+
+id: bhavani-diksha
+rule (source): Bhavānī Dīkṣā of the Vijayawada Kanaka Durgā temple begins in Kārtika (Kārtika pūrṇimā or Utthāna ekādaśī, per hindupad), is kept for 41 days (or 21), and ends at the viramaṇa (visarjana) at Indrakīlādri in Mārgaśīrṣa, a five-day event in December (11-15 Dec 2025; announced 30 Dec 2026 to 3 Jan 2027). The source does not tie any form of it to Vijayadaśamī.
+kala: n/a (temple-fixed season).
+tie-break: n/a.
+span: 41 days (maṇḍala) or 21 (ardha), counted by the tradition; the end is the temple's viramaṇa dates.
+sources: https://hindupad.com/bhavani-deeksha-durga-bhavani-deeksha-dedicated-to-vijayawada-kanakadurga/ ; https://hindupad.com/vijayawada-kanakadurga-bhavani-deeksha-2011-in-durga-malleshwara-swamy-temple/ ; https://hindutone.com/spirituality/bhavani-deeksha-viramana-2025-at-kanaka-durga-temple-vijayawada/ ; Deccan Chronicle viramaṇa reports (search results)
+drik 2026/2027/2028: Drik lists no Bhavānī Dīkṣā (not a Drik festival). Temple dates: 2026-27 season viramaṇa 2026-12-30 to 2027-01-03 (single source). 2027-28 and 2028-29: UNVERIFIED (not yet announced).
+verdict 2026/2027/2028: DIFF / DIFF / DIFF — wrong anchor: the app ends the dīkṣā on Vijayadaśamī (10-21, 10-10, 09-28); the source places it Kārtika to Mārgaśīrṣa, ending at the December viramaṇa. Even if a Dasara-ending variant exists, its anchor would carry the vijayadashami errors above.
+
+id: kedara-gauri-diksha
+rule: 21 days ending on the Kedāra Gaurī vrata, Dīpāvalī amāvāsyā (Āśvayuja amāvāsyā, amānta). Prokerala lists the vrata on the Dīpāvalī/Lakṣmī-pūjā day and a "Kedara Gauri Vrata Start" exactly 20 days earlier.
+kala: as prokerala prints it, the Dīpāvalī (pradoṣa) day, not the udaya amāvāsyā: in 2026 the amāvāsyā is 11:28 Nov 8 to 12:32 Nov 9 and prokerala gives Nov 8. (By a strict sunrise rule it would be Nov 9.)
+tie-break: n/a in source.
+span: 21 days inclusive (prokerala's start = end - 20); the count is the vrata's own.
+sources: https://www.prokerala.com/festivals/kedara-gauri-vrata.html?date=2026-01-01&loc=1253914 (2027, 2028); https://www.prokerala.com/festivals/kedara-gauri-vrata-start.html?date=2026-01-01&loc=1253914 (2027, 2028)
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Prokerala: vrata 2026-11-08 / 2027-10-29 / 2028-10-17; start 2026-10-19 / 2027-10-09 / 2028-09-27.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH. Note: the app's kāla says sunrise but the date matches the pradoṣa day; and the user's open ruling on the Kedāreśvara day (Dīpāvalī vs Bhādrapada) is untouched here.
+
+id: hanuman-diksha
+rule: 41 days ending on Telugu Hanumān Jayantī, Vaiśākha kṛṣṇa daśamī (amānta). In practice it is begun on Caitra pūrṇimā (North Indian Hanumān Jayantī) — hindutone: "the 41-day Hanuman Deeksha that began on Chaitra Purnima".
+kala: not established. Drik's Telugu Hanumān Jayanthi page could not be read; whether it takes the udaya daśamī or a midday one is unknown.
+tie-break: unknown (see kala).
+span: 41 is the customary maṇḍala, but Caitra pūrṇimā to Vaiśākha kṛṣṇa daśamī is not always 41 days (2027: Apr 20 to May 31 = 42 days).
+sources: https://www.drikpanchang.com/telugu/festivals/hanuman-jayanthi/hanuman-jayanthi-date-time.html (not readable); https://hindutone.com/news/telugu-hanuman-jayanti-2026-today-grand-celebrations-across/ ; https://www.prokerala.com/astrology/panchang/2026-may-12.html?loc=1253914 , 2027-may-31, 2028-may-19 ; https://www.prokerala.com/festivals/hanuman-jayanti.html (Caitra pūrṇimā 2026-04-02, 2027-04-20, 2028-04-09)
+drik 2026/2027/2028: 2026-05-12 (several sources citing Drik; daśamī 15:24 May 11 to 14:52 May 12, so udaya and midday agree). 2027: UNVERIFIED — daśamī 09:35 May 30 to 10:02 May 31; udaya gives 05-31, a midday rule gives 05-30; a search snippet of Drik's Telugu page shows 05-30 but for a US location, so not usable. 2028: UNVERIFIED — daśamī 07:55 May 18 to 10:10 May 19; udaya gives 05-19, midday gives 05-18.
+verdict 2026/2027/2028: MATCH / UNVERIFIED / UNVERIFIED (app's anchors are the udaya days; need Drik's Telugu page for 2027 and 2028). Start-day note: with a 40-day lead the 2027 start is 04-21, the day after Caitra pūrṇimā (04-20), where the custom begins.
+
+id: saubhagya-gauri
+rule: Caitra śukla tṛtīyā (Saubhāgya Gaurī / Gaurī tṛtīyā; same day as Gaṇagaur). The yugma rule (Nirṇayasindhu's yugma-vākya: dvitīyā with tṛtīyā) favours tṛtīyā joined to dvitīyā, i.e. the earlier day, when the tithi straddles; not fetched, cited from memory.
+kala: sunrise in prokerala's listing.
+tie-break: yugma (pūrva-viddhā) by the dharmaśāstra rule above; prokerala uses udaya.
+span: 1 day.
+sources: https://www.prokerala.com/festivals/gangaur.html?date=2026-01-01&loc=1253914 (2027, 2028)
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Prokerala Gaṇagaur: 2026-03-21 (tṛtīyā 02:31 to 23:56 Mar 21) / 2027-04-09 (03:10 Apr 9 to 01:32 Apr 10) / 2028-03-29 (13:03 Mar 28 to 13:58 Mar 29).
+verdict 2026/2027/2028: MATCH / MATCH / UNVERIFIED — 2028 straddles: udaya gives 03-29 (app, prokerala), the yugma rule would give 03-28; Drik not read.
+
+id: matsya-jayanti
+rule: Caitra śukla tṛtīyā.
+kala: prokerala prints the udaya day; Drik's stated kāla for Matsya Jayantī was not read.
+tie-break: not established.
+span: 1 day.
+sources: https://www.prokerala.com/festivals/matsya-jayanti.html?date=2026-01-01&loc=1253914 (2027, 2028)
+drik 2026/2027/2028: Drik UNVERIFIED (blocked). Prokerala: 2026-03-21 / 2027-04-09 / 2028-03-29 (tithi times as saubhagya-gauri).
+verdict 2026/2027/2028: MATCH / MATCH / UNVERIFIED — 2028 tṛtīyā straddles (13:03 Mar 28 to 13:58 Mar 29); udaya gives 03-29 as the app does, but if Drik uses aparāhṇa or madhyāhna for this jayantī it would be 03-28.
+
+TALLY (entry-years): MATCH 54, DIFF 11, UNVERIFIED 4, not a dated festival 15 (5 entries x 3).

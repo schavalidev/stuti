@@ -1,0 +1,248 @@
+BATCH inv-05. SOURCE NOTE: Drik Panchang answered the first few requests, then put up a robot-check (CAPTCHA), so it could not be read further; the CAPTCHA was not bypassed. One Drik page was saved before that: the 2026 Diwali puja calendar (https://www.drikpanchang.com/diwali/diwali-puja-calendar.html?year=2026, New Delhi). Everything else is from Prokerala, whose default place is Ujjain, the same reference the app uses:
+ - festival pages (https://www.prokerala.com/festivals/<slug>.html?date=YYYY-MM-DD), each with a table of dates for 2020-2030. On those pages the 2028 tithi times are unreliable (they sometimes print another year's times), but the headline date and the table agree with the daily pages.
+ - daily panchāṅga pages (https://www.prokerala.com/astrology/panchang/YYYY-month-DD.html), which give the tithi start and end times, the amānta month, the sunrise, and the festivals Prokerala lists for that day.
+"prokerala" below means Prokerala at Ujjain. Verdicts are against Drik where Drik was read, otherwise against Prokerala. "tithi-only" means neither site lists the entry, so only the tithi in force at sunrise on the app's date was checked.
+
+id: yama-tarpanam
+rule: Āśvayuja (amānta) kṛṣṇa caturdaśī, Naraka Caturdaśī. Tarpaṇa to Yama with his 14 names, after the abhyaṅga snāna (Dharmasindhu, Naraka-caturdaśī prakaraṇa; Nirṇayasindhu, Āśvina).
+kala: the snāna is at aruṇodaya / candrodaya with caturdaśī in force (Dharmasindhu). Drik's own rule: Abhyang Snan during Chandrodaya, before sunrise.
+tie-break: if caturdaśī is at candrodaya/aruṇodaya on both days, take the first; if on neither, take the day caturdaśī touches the pre-dawn (Dharmasindhu, paraphrased; not read from the text this run).
+span: 1 day
+sources: drik diwali-puja-calendar 2026 (above); https://www.prokerala.com/festivals/naraka-chaturdashi.html
+drik 2026/2027/2028: Drik 2026-11-08 (Delhi). Prokerala: 2026-11-08, 2027-10-28, 2028-10-17.
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: yama-dipavali
+rule: Dīpāvalī amāvāsyā abhyaṅga snāna, then Yama tarpaṇa, shown when the amāvāsyā snāna falls on a different day from Naraka Caturdaśī. Drik lists it as "Diwali Snan".
+kala: aruṇodaya, amāvāsyā in force
+tie-break: as for Naraka Caturdaśī
+span: 1 day
+sources: drik diwali-puja-calendar 2026: Narak Chaturdashi on 8 Nov, "Diwali Snan" and "Diwali Devpuja" on 9 Nov 2026. Prokerala daily pages: amāvāsyā runs 8 Nov 11:28 to 9 Nov 12:31 (2026); 28 Oct 20:48 to 29 Oct 19:06 (2027); 17 Oct 12:05 to 18 Oct 08:26 (2028).
+drik 2026/2027/2028: Drik 2026-11-09 (Diwali Snan). 2027 and 2028 Drik not read. Prokerala lists Lakshmī Pūjā 2027-10-29.
+verdict 2026/2027/2028: DIFF (amāvāsyā is in force at aruṇodaya on 9 Nov and Drik keeps a separate Diwali Snan that day, but the app shows nothing) / MATCH / UNVERIFIED (by the app's own rule, amāvāsyā is in force at aruṇodaya on 18 Oct 2028, yet the app shows nothing; Drik not read)
+
+id: yama-angaraka
+rule: Aṅgāraka (Kṛṣṇāṅgāraka) Caturdaśī: kṛṣṇa caturdaśī on a Tuesday, with Yama tarpaṇa (Nirṇayasindhu, quoting the Skānda; paraphrased, text not read this run). Not tied to a month, so it can occur in any month.
+kala: the app uses aparāhṇa. That kāla was not confirmed from a source this run.
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages for every Tuesday from 2026-01-06 to 2028-12-26
+drik 2026/2027/2028: no festival page on either site. Tuesdays with kṛṣṇa caturdaśī in force through aparāhṇa, from Prokerala tithi times:
+  2026-03-17 (caturdaśī from 09:23); 2026-08-11 (04:54 to 01:53 next day); 2027-09-28 (from 13:54, over most of aparāhṇa, and Wednesday has none); 2028-01-25 (until 18:17).
+verdict 2026/2027/2028: DIFF / DIFF / DIFF. The app shows no date in any year, but at least one qualifying Tuesday occurs in each year.
+
+id: bhishma-tarpanam
+rule: Māgha śukla aṣṭamī, Bhīṣmāṣṭamī tarpaṇa (Nirṇayasindhu, Māgha). Drik: observed during madhyāhna.
+kala: madhyāhna
+tie-break: śukla aṣṭamī is yugma with navamī, so prefer the navamī-viddhā day and avoid the saptamī-viddhā day. If madhyāhna is covered on the second day, take the second day.
+span: 1 day
+sources: https://www.prokerala.com/festivals/bhishma-ashtami.html ; Prokerala daily pages for 2028-02-03/04 and 2029-01-22/23
+drik 2026/2027/2028: Prokerala: 2027-02-14, 2028-02-04, 2029-01-23. Aṣṭamī runs 3 Feb 12:21 to 4 Feb 12:47 (2028) and 22 Jan 11:42 to 23 Jan 13:57 (2029). Drik not read.
+verdict 2026/2027/2028: MATCH / DIFF (the app takes 3 Feb, the saptamī-viddhā day, which is also Ratha Saptamī; the yugma rule and Prokerala give 4 Feb) / DIFF (madhyāhna is fully covered on 23 Jan; the app takes 22 Jan, which is saptamī-viddhā)
+
+id: graha-janma-ravi
+rule: Māgha śukla saptamī, Ratha Saptamī / Sūrya Jayantī. The snāna is at aruṇodaya with saptamī in force (Nirṇayasindhu, Māgha). Drik: Ratha Saptami snāna at aruṇodaya.
+kala: aruṇodaya (the app uses sunrise; they give the same day in all three years)
+tie-break: if saptamī is at aruṇodaya on both days, take the first (not confirmed this run)
+span: 1 day
+sources: https://www.prokerala.com/festivals/ratha-saptami.html
+drik 2026/2027/2028: Prokerala: 2027-02-13, 2028-02-03, 2029-01-22
+verdict 2026/2027/2028: MATCH / MATCH / MATCH
+
+id: graha-janma-shani
+rule: the app uses Puṣya śukla navamī. Drik and Prokerala keep Śani Jayantī on Jyeṣṭha amāvāsyā (pūrṇimānta North India; Vaiśākha amāvāsyā in the amānta South), a different tradition. No source for the Puṣya navamī date was found.
+kala: sunrise (the app's)
+tie-break: UNVERIFIED
+span: 1 day
+sources: https://www.prokerala.com/festivals/shani-jayanti.html ; Prokerala daily pages
+drik 2026/2027/2028: no Puṣya-navamī entry. Navamī is in force at sunrise on 2027-01-17, 2028-01-06 and 2028-12-25.
+verdict 2026/2027/2028: MATCH (tithi-only) x3. The tradition itself is not verified.
+
+id: graha-janma-guru
+rule: Vaiśākha śukla ekādaśī (the app's tradition; no Drik or Prokerala entry)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Ekādaśī is in force at sunrise on 2026-04-27, 2027-05-16 and 2028-05-05.
+verdict: MATCH (tithi-only) x3
+
+id: graha-janma-budha
+rule: Mārgaśīrṣa śukla saptamī (no Drik or Prokerala entry)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Saptamī is in force at sunrise on 2026-12-16, 2027-12-05 and 2028-11-23.
+verdict: MATCH (tithi-only) x3
+
+id: graha-janma-shukra
+rule: Śrāvaṇa śukla aṣṭamī (no Drik or Prokerala entry)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Aṣṭamī is in force at sunrise on 2026-08-20, 2027-08-09 and 2028-07-29.
+verdict: MATCH (tithi-only) x3
+
+id: graha-janma-chandra
+rule: Kārtika pūrṇimā (no Drik or Prokerala entry)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Pūrṇimā is in force at sunrise on 2026-11-24, 2027-11-14 and 2028-11-02; Prokerala lists Kārtika Pūrṇimā on the same days.
+verdict: MATCH (tithi-only) x3
+
+id: graha-janma-ketu
+rule: Caitra kṛṣṇa caturdaśī (no Drik or Prokerala entry)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Caturdaśī is in force at sunrise on 2026-04-16, 2027-05-05 and 2028-04-23.
+verdict: MATCH (tithi-only) x3
+
+id: graha-janma-kuja
+rule: Āṣāḍha śukla daśamī (no Drik or Prokerala entry)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Daśamī is in force at sunrise on 2026-07-24, 2027-07-13 and 2028-07-01.
+verdict: MATCH (tithi-only) x3
+
+id: graha-janma-rahu
+rule: Bhādrapada kṛṣṇa caturdaśī (no Drik or Prokerala entry)
+kala: sunrise
+tie-break: a kṣaya tithi is kept on the day it occurs, the earlier civil day (general rule)
+span: 1 day
+sources: Prokerala daily pages for 2028-09-17/18
+drik 2026/2027/2028: no entry. 2026-10-09 and 2027-09-29 are correct. In 2028 caturdaśī is KṢAYA, running 17 Sep 07:29 to 18 Sep 03:47, so the right day is 2028-09-17.
+verdict: MATCH / MATCH / DIFF (kṣaya handling: the app gives 18 Sep, when amāvāsyā is in force at sunrise; it should be 17 Sep)
+
+id: deity-janma-ganesha-jayanti
+rule: Māgha śukla caturthī. Drik and Prokerala keep it at madhyāhna.
+kala: madhyāhna (the app uses sunrise; they give the same day in all three years)
+tie-break: madhyāhna-vyāpinī
+span: 1 day
+sources: https://www.prokerala.com/festivals/ganesh-jayanti.html
+drik 2026/2027/2028: Prokerala: 2027-02-10, 2028-01-30, 2029-01-18
+verdict: MATCH x3
+
+id: deity-janma-kalabhairava-jayanti
+rule: Kārtika (amānta) kṛṣṇa aṣṭamī, Kālabhairavāṣṭamī. Drik and Prokerala keep it on the day aṣṭamī is in force at night (pradoṣa/niśītha; Prokerala describes a vigil and midnight ārati). Some nibandhas take madhyāhna; not confirmed this run.
+kala: night (Drik and Prokerala); the app uses sunrise
+tie-break: the night-vyāpinī day
+span: 1 day
+sources: https://www.prokerala.com/festivals/kalabhairav-jayanti.html
+drik 2026/2027/2028: Prokerala: 2026-12-01, 2027-11-20, 2028-11-09. Aṣṭamī runs 20 Nov 19:17 to 21 Nov 17:19 (2027) and 9 Nov 15:40 to 10 Nov 14:03 (2028).
+verdict: MATCH / DIFF (wrong kāla: sunrise against night) / DIFF (wrong kāla)
+
+id: deity-janma-annapurna-jayanti
+rule: Mārgaśīrṣa pūrṇimā (Drik and Prokerala)
+kala: sunrise (app); Prokerala keeps the day the pūrṇimā occurs
+tie-break: a kṣaya tithi is kept on the day it occurs; in vṛddhi, take the first day
+span: 1 day
+sources: https://www.prokerala.com/festivals/annapurna-jayanti.html ; Prokerala daily pages
+drik 2026/2027/2028: Prokerala: 2026-12-23, 2027-12-13, 2028-12-01. In 2026 pūrṇimā is KṢAYA, running 23 Dec 10:47 to 24 Dec 06:58.
+verdict: DIFF (kṣaya: the app gives 24 Dec, when pratipadā is in force at sunrise) / MATCH / MATCH
+
+id: deity-janma-lakshmi-jayanti
+rule: Phālguna pūrṇimā (Drik and Prokerala)
+kala: sunrise (app)
+tie-break: a kṣaya tithi is kept on the day it occurs
+span: 1 day
+sources: https://www.prokerala.com/festivals/lakshmi-jayanti.html ; Prokerala daily pages
+drik 2026/2027/2028: Prokerala: 2027-03-22, 2028-03-10, 2029-02-28. In 2028 pūrṇimā is KṢAYA, running 10 Mar 10:21 to 11 Mar 06:35.
+verdict: MATCH / DIFF (kṣaya: the app gives 11 Mar, the day of pratipadā and Holi; it should be 10 Mar) / MATCH
+
+id: deity-janma-matsya-jayanti
+rule: Caitra śukla tṛtīyā
+kala: sunrise
+tie-break: none needed in these years
+span: 1 day
+sources: https://www.prokerala.com/festivals/matsya-jayanti.html
+drik 2026/2027/2028: Prokerala: 2026-03-21, 2027-04-09, 2028-03-29
+verdict: MATCH x3
+
+id: deity-janma-rukmini-dvadashi
+rule: Vaiśākha śukla dvādaśī (no Drik or Prokerala entry; Drik's Rukmiṇī Aṣṭamī is a different observance)
+kala: sunrise
+tie-break: UNVERIFIED
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no entry. Dvādaśī is in force at sunrise on 2026-04-28, 2027-05-17 and 2028-05-06.
+verdict: MATCH (tithi-only) x3
+
+id: deity-janma-kurma-jayanti
+rule: Vaiśākha pūrṇimā
+kala: sunrise
+tie-break: none needed in these years
+span: 1 day
+sources: https://www.prokerala.com/festivals/kurma-jayanti.html
+drik 2026/2027/2028: Prokerala: 2026-05-01, 2027-05-20, 2028-05-08
+verdict: MATCH x3
+
+id: deity-janma-kalki-jayanti
+rule: Śrāvaṇa śukla ṣaṣṭhī. Prokerala (and, as far as is known, Drik) keep it on the day ṣaṣṭhī is in force in the late afternoon/evening, not at sunrise.
+kala: evening per Prokerala; the app uses sunrise
+tie-break: the evening-vyāpinī day
+span: 1 day
+sources: https://www.prokerala.com/festivals/kalki-jayanti.html
+drik 2026/2027/2028: Prokerala: 2026-08-17, 2027-08-07, 2028-07-26. Ṣaṣṭhī runs 17 Aug 17:00 to 18 Aug 17:50 (2026) and 26 Jul 16:46 to 27 Jul 14:10 (2028).
+verdict: DIFF (wrong kāla) / MATCH / DIFF (wrong kāla)
+
+id: deity-janma-varaha-jayanti
+rule: Bhādrapada śukla tṛtīyā. Prokerala keeps it on the day tṛtīyā is in force during the day, not merely at sunrise; its 2028 date is the kṣaya day.
+kala: daytime (madhyāhna/aparāhṇa per Prokerala); the app uses sunrise
+tie-break: a kṣaya tithi is kept on the day it occurs
+span: 1 day
+sources: https://www.prokerala.com/festivals/varaha-jayanti.html ; Prokerala daily pages
+drik 2026/2027/2028: Prokerala: 2026-09-13, 2027-09-03, 2028-08-22. In 2026 tṛtīyā runs 13 Sep 07:08 to 14 Sep 07:07, so on 14 Sep it lasts only 51 minutes past sunrise. In 2028 tṛtīyā is KṢAYA, running 22 Aug 08:44 to 23 Aug 05:09.
+verdict: DIFF (kāla: a tṛtīyā that ends just after sunrise) / MATCH / DIFF (kṣaya: the app gives 23 Aug, when caturthī is in force, the Gaṇeśa Caturthī day)
+
+id: deity-janma-balarama-jayanti
+rule: the app uses Bhādrapada śukla ṣaṣṭhī, the Braj "Baldev Chhath" tradition. Prokerala's Balarāma Jayantī is Hal Ṣaṣṭhī, Bhādrapada kṛṣṇa ṣaṣṭhī pūrṇimānta (= Śrāvaṇa kṛṣṇa ṣaṣṭhī amānta). The Gauḍīya tradition uses Śrāvaṇa pūrṇimā. The traditions disagree.
+kala: sunrise
+tie-break: none needed
+span: 1 day
+sources: https://www.prokerala.com/festivals/balarama-jayanti.html ; Prokerala daily pages
+drik 2026/2027/2028: Prokerala: 2026-09-02, 2027-08-23, 2028-08-11. Under the app's own rule, ṣaṣṭhī is in force at sunrise on 2026-09-17, 2027-09-06 and 2028-08-25.
+verdict: DIFF x3 (a different tradition from Prokerala and, as far as is known, Drik; the app's dates are internally correct for Baldev Chhath)
+
+id: deity-janma-dhanvantari-jayanti
+rule: Āśvayuja (amānta) kṛṣṇa trayodaśī. Drik lists "Dhanvantari Trayodashi" on the Dhanteras day, which is pradoṣa-vyāpinī. Prokerala's Dhanvantari Jayantī uses the trayodaśī in force at sunrise.
+kala: pradoṣa (Drik) against sunrise (Prokerala and the app)
+tie-break: the pradoṣa-vyāpinī day (Drik)
+span: 1 day
+sources: drik diwali-puja-calendar 2026 (Dhanvantari Trayodashi 6 Nov 2026); https://www.prokerala.com/festivals/dhanvantari-jayanti.html
+drik 2026/2027/2028: Drik 2026-11-06 (2027 and 2028 Drik not read). Prokerala: 2026-11-07, 2027-10-27, 2028-10-16. Prokerala's Dhanteras: 2026-11-06, 2027-10-27, 2028-10-15.
+verdict: DIFF (Drik takes the pradoṣa day, 6 Nov; Prokerala agrees with the app) / MATCH / MATCH (against Prokerala; Drik's pradoṣa rule would probably give 15 Oct, not verified)
+
+id: deity-janma-gayatri-jayanti
+rule: Jyeṣṭha śukla ekādaśī (Drik and Prokerala; some keep it on Ganga Dussehra daśamī). Prokerala takes the day on which ekādaśī begins in the evening, which suggests a night or pradoṣa kāla; its rule is not stated.
+kala: UNVERIFIED (the app uses sunrise)
+tie-break: UNVERIFIED
+span: 1 day
+sources: https://www.prokerala.com/festivals/gayatri-jayanti.html
+drik 2026/2027/2028: Prokerala: 2026-06-24, 2027-06-14, 2028-06-02. Ekādaśī runs 24 Jun 18:12 to 25 Jun 20:09 (2026) and 2 Jun 19:32 to 3 Jun 17:25 (2028).
+verdict: DIFF (the app takes the Nirjalā Ekādaśī day; Prokerala takes the day before) / MATCH / DIFF (same). Drik was not read, and the deciding kāla is not established.
+
+id: deity-janma-gayatri-jayanti-shravana
+rule: Śrāvaṇa pūrṇimā (the app's Telugu tradition). Drik's "Gayatri Japam" is the next day, pratipadā after Upākarma, a separate observance.
+kala: sunrise
+tie-break: none needed in these years
+span: 1 day
+sources: Prokerala daily pages
+drik 2026/2027/2028: no Gāyatrī Jayantī entry on Śrāvaṇa pūrṇimā. Pūrṇimā is in force at sunrise on 2026-08-28, 2027-08-17 and 2028-08-05 (Prokerala's Rakṣā Bandhan days).
+verdict: MATCH (tithi-only) x3
+
+id: deity-janma-yamuna-jayanti
+rule: Caitra śukla ṣaṣṭhī, Yamunā Chhath (Drik and Prokerala)
+kala: sunrise
+tie-break: none needed in these years
+span: 1 day
+sources: https://www.prokerala.com/festivals/yamuna-chhath.html
+drik 2026/2027/2028: Prokerala: 2026-03-24, 2027-04-12, 2028-04-01
+verdict: MATCH x3
