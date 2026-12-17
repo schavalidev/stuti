@@ -11,8 +11,8 @@
    ============================================================ */
 window.STUTI_BACKLOG_EXTRA = (function () {
   const P = () => window.AKSHARA_PANCHANGA;
-  let lunar = null, monthStart = null, monthEnd = null;
-  const L = (m, ti, rule) => (y) => (lunar ? lunar(y, m, ti, rule) : null);
+  let lunar = null, monthStart = null, monthEnd = null, nakshatraDay = null, onOrAfter = null;
+  const L = (m, ti, rule, tie) => (y) => (lunar ? lunar(y, m, ti, rule, tie) : null);
   const MN = {
     roman: ["Caitra", "Vaiśākha", "Jyeṣṭha", "Āṣāḍha", "Śrāvaṇa", "Bhādrapada", "Āśvayuja", "Kārtika", "Mārgaśīrṣa", "Pauṣa", "Māgha", "Phālguna"],
     deva: ["चैत्र", "वैशाख", "ज्येष्ठ", "आषाढ", "श्रावण", "भाद्रपद", "आश्विन", "कार्तिक", "मार्गशीर्ष", "पौष", "माघ", "फाल्गुन"],
@@ -35,7 +35,7 @@ window.STUTI_BACKLOG_EXTRA = (function () {
   /* id, month, tithi (0–29), deity, type, roman, deva, tel, [extra] */
   const R = (id, m, ti, deity, type, roman, deva, tel, extra) => Object.assign({
     id, deity, type, brief: true, backlog: true, masa: m, kind: type === "vratam" ? "vratam" : undefined,
-    name: { roman, deva, tel }, rule: ruleOf(m, ti), find: L(m, ti),
+    name: { roman, deva, tel }, rule: ruleOf(m, ti), find: L(m, ti, extra && extra.kala, extra && extra.tie),
   }, extra || {});
   const C = 0, VA = 1, JY = 2, AS = 3, SR = 4, BH = 5, AV = 6, KA = 7, MA = 8, PU = 9, MG = 10, PH = 11;
 
@@ -70,11 +70,11 @@ window.STUTI_BACKLOG_EXTRA = (function () {
     KE("shattila-ekadashi", MG, "Ṣaṭtilā Ekādaśī", "षट्तिला एकादशी", "షట్తిలా ఏకాదశి"),
     R("caitra-purnima", C, 14, "vishnu", "parva", "Caitra Pūrṇimā", "चैत्र पूर्णिमा", "చైత్ర పౌర్ణమి"),
     /* Vaiśākha */
-    R("akshaya-tritiya", VA, 2, "vishnu", "parva", "Akṣaya Tṛtīyā", "अक्षय तृतीया", "అక్షయ తృతీయ"),
+    R("akshaya-tritiya", VA, 2, "vishnu", "parva", "Akṣaya Tṛtīyā", "अक्षय तृतीया", "అక్షయ తృతీయ", { kala: "purvahna" }),
     R("ganga-saptami", VA, 6, "devi", "parva", "Gaṅgā Saptamī", "गङ्गा सप्तमी", "గంగా సప్తమి"),
     R("vasavi-jayanti", VA, 9, "devi", "jayanti", "Vāsavī Kanyakā Parameśvarī Jayantī", "वासवी कन्यका परमेश्वरी जयन्ती", "వాసవీ కన్యకా పరమేశ్వరీ జయంతి"),
     R("mohini-ekadashi", VA, 10, "vishnu", "vratam", "Mohinī Ekādaśī", "मोहिनी एकादशी", "మోహినీ ఏకాదశి"),
-    R("kurma-jayanti", VA, 14, "vishnu", "jayanti", "Vaiśākha Pūrṇimā · Kūrma Jayantī", "वैशाख पूर्णिमा · कूर्म जयन्ती", "వైశాఖ పౌర్ణమి · కూర్మ జయంతి"),
+    R("kurma-jayanti", VA, 14, "vishnu", "jayanti", "Vaiśākha Pūrṇimā · Kūrma Jayantī", "वैशाख पूर्णिमा · कूर्म जयन्ती", "వైశాఖ పౌర్ణమి · కూర్మ జయంతి", { kala: "sayahna" }),
     R("buddha-purnima", VA, 14, "vishnu", "jayanti", "Vaiśākha Pūrṇimā · Buddha Pūrṇimā", "वैशाख पूर्णिमा · बुद्ध पूर्णिमा", "వైశాఖ పౌర్ణమి · బుద్ధ పౌర్ణమి"),
     R("annamacharya-jayanti", VA, 14, "guru", "jayanti", "Vaiśākha Pūrṇimā · Annamācārya Jayantī", "वैशाख पूर्णिमा · अन्नमाचार्य जयन्ती", "వైశాఖ పౌర్ణమి · అన్నమాచార్య జయంతి"),
     R("narada-jayanti", VA, 15, "guru", "jayanti", "Nārada Jayantī", "नारद जयन्ती", "నారద జయంతి"),
@@ -84,34 +84,38 @@ window.STUTI_BACKLOG_EXTRA = (function () {
     R("devashayani-ekadashi", AS, 10, "vishnu", "vratam", "Devaśayanī Ekādaśī", "देवशयनी एकादशी", "దేవశయనీ ఏకాదశి"),
     /* Śrāvaṇa */
     R("garuda-panchami", SR, 4, "vishnu", "parva", "Garuḍa Pañcamī", "गरुड पञ्चमी", "గరుడ పంచమి"),
-    R("kalki-jayanti", SR, 5, "vishnu", "jayanti", "Kalki Jayantī", "कल्कि जयन्ती", "కల్కి జయంతి"),
+    R("kalki-jayanti", SR, 5, "vishnu", "jayanti", "Kalki Jayantī", "कल्कि जयन्ती", "కల్కి జయంతి", { kala: "sayahna", tie: "second" }),
     R("shravana-putrada-ekadashi", SR, 10, "vishnu", "vratam", "Śrāvaṇa Putradā Ekādaśī", "श्रावण पुत्रदा एकादशी", "శ్రావణ పుత్రదా ఏకాదశి"),
     R("gayatri-jayanti", SR, 10, "devi", "jayanti", "Gāyatrī Jayantī", "गायत्री जयन्ती", "గాయత్రీ జయంతి"),
     R("raghavendra-aradhana", SR, 16, "guru", "parva", "Rāghavendra Svāmi Ārādhana", "राघवेन्द्र स्वामी आराधना", "రాఘవేంద్ర స్వామి ఆరాధన"),
     /* Bhādrapada */
     R("hartalika", BH, 2, "devi", "vratam", "Haritālikā Tīj", "हरितालिका तीज", "హరితాలికా వ్రతం"),
     R("swarna-gauri", BH, 2, "devi", "vratam", "Svarṇa Gaurī Vratam", "स्वर्ण गौरी व्रतम्", "స్వర్ణ గౌరీ వ్రతం"),
-    R("rishi-panchami", BH, 4, "guru", "vratam", "Ṛṣi Pañcamī", "ऋषि पञ्चमी", "ఋషి పంచమి"),
+    R("rishi-panchami", BH, 4, "guru", "vratam", "Ṛṣi Pañcamī", "ऋषि पञ्चमी", "ఋషి పంచమి", { kala: "madhyahna" }),
     R("parivartini-ekadashi", BH, 10, "vishnu", "vratam", "Parivartinī Ekādaśī", "परिवर्तिनी एकादशी", "పరివర్తినీ ఏకాదశి"),
     KE("aja-ekadashi", BH, "Ajā Ekādaśī", "अजा एकादशी", "అజా ఏకాదశి"),
     /* Āśvayuja */
-    R("bathukamma", BH, 29, "devi", "regional", "Bathukamma", "बतुकम्मा", "బతుకమ్మ", { days: 9,
+    R("bathukamma", BH, 29, "devi", "regional", "Bathukamma", "बतुकम्मा", "బతుకమ్మ", { days: 9, until: (s) => (onOrAfter ? onOrAfter("durgashtami", s) : null),
       rule: { roman: "Nine days from Mahālaya Amāvāsyā to Durgāṣṭamī — Telangana", deva: "महालय अमावस्या से दुर्गाष्टमी तक नौ दिन — तेलंगाणा", tel: "మహాలయ అమావాస్య నుంచి దుర్గాష్టమి దాకా తొమ్మిది రోజులు — తెలంగాణ" } }),
-    R("lalita-panchami", AV, 4, "devi", "puja", "Lalitā Pañcamī", "ललिता पञ्चमी", "లలితా పంచమి"),
-    R("sarasvati-avahana", AV, 6, "devi", "puja", "Sarasvatī Āvāhana", "सरस्वती आवाहन", "సరస్వతీ ఆవాహన"),
+    R("lalita-panchami", AV, 4, "devi", "puja", "Lalitā Pañcamī", "ललिता पञ्चमी", "లలితా పంచమి", { kala: "madhyahna" }),
+    /* set by Mūla nakṣatra (index 18) in the aparāhṇa of the bright
+       fortnight, not by a tithi */
+    R("sarasvati-avahana", AV, 6, "devi", "puja", "Sarasvatī Āvāhana", "सरस्वती आवाहन", "సరస్వతీ ఆవాహన", {
+      rule: { roman: "Āśvayuja · Mūla nakṣatra", deva: "आश्विन · मूल नक्षत्र", tel: "ఆశ్వయుజ · మూల నక్షత్రం" },
+      find: (y) => (nakshatraDay ? nakshatraDay(y, AV, 18, "aparahna", 4, 9) : null) }),
     R("durgashtami", AV, 7, "devi", "parva", "Durgāṣṭamī", "दुर्गाष्टमी", "దుర్గాష్టమి"),
     R("mahanavami", AV, 8, "devi", "parva", "Mahānavamī · Āyudha Pūjā", "महानवमी · आयुध पूजा", "మహానవమి · ఆయుధ పూజ"),
-    R("sharad-purnima", AV, 14, "devi", "vratam", "Śarad Pūrṇimā · Kojāgarī", "शरद पूर्णिमा · कोजागरी", "శరద్ పౌర్ణమి · కోజాగరీ"),
+    R("sharad-purnima", AV, 14, "devi", "vratam", "Śarad Pūrṇimā · Kojāgarī", "शरद पूर्णिमा · कोजागरी", "శరద్ పౌర్ణమి · కోజాగరీ", { kala: "nishitha" }),
     R("valmiki-jayanti", AV, 14, "guru", "jayanti", "Vālmīki Jayantī", "वाल्मीकि जयन्ती", "వాల్మీకి జయంతి"),
-    R("govatsa-dvadashi", AV, 26, "vishnu", "parva", "Govatsa Dvādaśī", "गोवत्स द्वादशी", "గోవత్స ద్వాదశి"),
-    R("dhana-trayodashi", AV, 27, "devi", "parva", "Dhana Trayodaśī · Dhanvantari Jayantī", "धन त्रयोदशी · धन्वन्तरि जयन्ती", "ధన త్రయోదశి · ధన్వంతరి జయంతి"),
+    R("govatsa-dvadashi", AV, 26, "vishnu", "parva", "Govatsa Dvādaśī", "गोवत्स द्वादशी", "గోవత్స ద్వాదశి", { kala: "pradosha" }),
+    R("dhana-trayodashi", AV, 27, "devi", "parva", "Dhana Trayodaśī · Dhanvantari Jayantī", "धन त्रयोदशी · धन्वन्तरि जयन्ती", "ధన త్రయోదశి · ధన్వంతరి జయంతి", { kala: "pradosha" }),
     /* Kārtika */
     R("bali-padyami", KA, 0, "vishnu", "parva", "Bali Pāḍyami · Govardhana Pūjā", "बलि प्रतिपदा · गोवर्धन पूजा", "బలి పాడ్యమి · గోవర్ధన పూజ"),
     R("yama-dvitiya", KA, 1, "vishnu", "parva", "Yama Dvitīyā · Bhaginī Hastā Bhojanam", "यम द्वितीया · भगिनी हस्ता भोजनम्", "యమ ద్వితీయ · భగినీ హస్త భోజనం"),
     R("nagula-cavithi", KA, 3, "subrahmanya", "vratam", "Nāgula Cavithi", "नागुल चविति", "నాగుల చవితి"),
     R("utthana-ekadashi", KA, 10, "vishnu", "vratam", "Utthāna Ekādaśī", "उत्थान एकादशी", "ఉత్థాన ఏకాదశి"),
-    R("vaikuntha-caturdashi", KA, 13, "vishnu", "parva", "Vaikuṇṭha Caturdaśī", "वैकुण्ठ चतुर्दशी", "వైకుంఠ చతుర్దశి"),
-    R("kalabhairava-jayanti", KA, 22, "shiva", "jayanti", "Kālabhairava Jayantī", "कालभैरव जयन्ती", "కాలభైరవ జయంతి"),
+    R("vaikuntha-caturdashi", KA, 13, "vishnu", "parva", "Vaikuṇṭha Caturdaśī", "वैकुण्ठ चतुर्दशी", "వైకుంఠ చతుర్దశి", { kala: "nishitha" }),
+    R("kalabhairava-jayanti", KA, 22, "shiva", "jayanti", "Kālabhairava Jayantī", "कालभैरव जयन्ती", "కాలభైరవ జయంతి", { kala: "pradosha" }),
     /* Mārgaśīrṣa */
     Object.assign(R("margashira-lakshmi", MA, 0, "devi", "vratam", "Mārgaśira Lakṣmī Vāram", "मार्गशीर्ष लक्ष्मी गुरुवार", "మార్గశిర లక్ష్మీవారం", {
       rule: { roman: "Every Thursday of Mārgaśīrṣa", deva: "मार्गशीर्ष के प्रत्येक गुरुवार", tel: "మార్గశిర మాసంలోని ప్రతి గురువారం" } }), {
@@ -129,12 +133,12 @@ window.STUTI_BACKLOG_EXTRA = (function () {
       rule: { roman: "The two days after Makara Saṅkrānti", deva: "मकर सङ्क्रान्ति के बाद के दो दिन", tel: "మకర సంక్రాంతి తరువాతి రెండు రోజులు" },
       find: (y) => { try { const d = P().sankrantiDay(y, 9); if (!d) return null; const b = new Date(d); b.setDate(b.getDate() + 1); return b; } catch (e) { return null; } } }),
     R("shakambhari-purnima", PU, 14, "devi", "parva", "Pauṣa Pūrṇimā · Śākambharī Jayantī", "पौष पूर्णिमा · शाकम्भरी जयन्ती", "పుష్య పౌర్ణమి · శాకంభరీ జయంతి"),
-    R("sakata-caturthi", PU, 18, "ganesha", "vratam", "Sakaṭa Caturthī", "सकट चौथ", "సకట చతుర్థి"),
+    R("sakata-caturthi", PU, 18, "ganesha", "vratam", "Sakaṭa Caturthī", "सकट चौथ", "సకట చతుర్థి", { kala: "moonrise" }),
     /* Māgha */
     R("magha-snana", MG, 0, "vishnu", "seasonal", "Māgha Snāna", "माघ स्नान", "మాఘ స్నానం", { days: 30, wholeMonth: true, quiet: true,
       rule: { roman: "Every dawn of Māgha", deva: "माघ के प्रत्येक प्रातः", tel: "మాఘమాసంలో ప్రతి వేకువ" },
       find: (y) => (monthStart ? monthStart(y, MG) : null) }),
-    R("bhishmashtami", MG, 7, "vishnu", "parva", "Bhīṣmāṣṭamī", "भीष्माष्टमी", "భీష్మాష్టమి"),
+    R("bhishmashtami", MG, 7, "vishnu", "parva", "Bhīṣmāṣṭamī", "भीष्माष्टमी", "భీష్మాష్టమి", { kala: "madhyahna" }),
     R("madhva-navami", MG, 8, "guru", "jayanti", "Madhva Navamī", "मध्व नवमी", "మధ్వ నవమి"),
     R("varaha-dvadashi", MG, 11, "vishnu", "jayanti", "Varāha Dvādaśī", "वराह द्वादशी", "వరాహ ద్వాదశి"),
     KE("vijaya-ekadashi", PH, "Vijayā Ekādaśī", "विजया एकादशी", "విజయా ఏకాదశి"),
@@ -147,5 +151,5 @@ window.STUTI_BACKLOG_EXTRA = (function () {
   /* every backlog record is published as such: grade Q, status backlog */
   entries.forEach((e) => { e.prov = { type: e.type, grade: "Q", status: "backlog", tags: [], region: null }; });
 
-  return { entries, bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; } };
+  return { entries, bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; nakshatraDay = fns.nakshatraDay; onOrAfter = fns.onOrAfter; } };
 })();

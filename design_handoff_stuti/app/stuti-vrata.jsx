@@ -60,7 +60,11 @@ function VrataSpanRows({ entry, lang, onOpen, no }) {
           <span className="gs-vc">{vDateStr(entry.start, lang)} – {vDateStr(end, lang)}</span>
         </button>
       </div>
-      {v.dayLines.slice(0, entry.days).map((dl, i) => {
+      {Array.from({ length: entry.days }, (_, i) => i).map((i) => {
+        /* each day's line is read for that day; a day with no rite of its
+           own (Dīpāvalī 2026's doubled amāvāsyā) has no row */
+        const dl = window.STUTI_VRATA.dayLineOf ? window.STUTI_VRATA.dayLineOf(v, entry.start, i + 1) : v.dayLines[i];
+        if (!dl) return null;
         const d = new Date(entry.start.getFullYear(), entry.start.getMonth(), entry.start.getDate() + i);
         const away = Math.round((d - t0) / 86400000);
         const past = away < 0;
@@ -104,7 +108,7 @@ function vNameColored(name, lang) {
 }
 
 function VrataRow({ entry, lang, onOpen, no }) {
-  if (entry.days > 1 && entry.v.dayLines && entry.v.dayLines.length >= entry.days) return <VrataSpanRows entry={entry} lang={lang} onOpen={onOpen} no={no} />;
+  if (entry.days > 1 && entry.v.dayLines && entry.v.dayLines.length) return <VrataSpanRows entry={entry} lang={lang} onOpen={onOpen} no={no} />;
   const S = window.STUTI;
   const v = entry.v, d = S.deityById[v.deity];
   const soon = entry.away <= 10;

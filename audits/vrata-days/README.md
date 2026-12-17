@@ -45,7 +45,31 @@ Drik Panchang (New Delhi, and Hyderabad where it was read) answered only the fir
 - **Annamācārya Jayantī 2026:** TTD keeps 2 May; the app gives 1 May.
 - **Gāyatrī Jayantī (Jyeṣṭha form), Hayagrīva Jayantī, Subrahmaṇya Ṣaṣṭhī:** the kāla is still unestablished.
 
-## Next action
+## Fixed — S110, 17 Dec 2026
+
+Day selection was rewritten in `design_handoff_stuti/app/stuti-vrata-data.js` (`lunar`, `tithiSpan`, `pickDay`, `kalaWindowOf`, `nakshatraDay`, `startOf`, `spanDays`, `dayLineOf`). The saṅkrānti parva day is `sankrantiParvaDay` in the engine. `reference-dates.json` holds the reference days. `stuti-app/tools/vrata-check/check.mjs` compares the built src against them; run it after the port. Before the fix: 320 agree, 89 differ. After: 384 agree, 0 differ.
+
+Three of the audit's findings were not faults:
+- **Yama Dīpāvalī 2026:** empty by design. It steps aside when Naraka Caturdaśī shares the day.
+- **Yama-aṅgāraka:** a monthly entry. It does find 17 Mar and 11 Aug 2026; the agent queried it the wrong way.
+- **Mahānavamī:** the app keeps Āyudha Pūjā, the Telugu day.
+
+The `held` list in `reference-dates.json` is what still waits on a ruling or a source:
+- Varalakṣmī 2026
+- Māgha Snāna start
+- Gāyatrī Jayantī
+- Gaṅgā Daśaharā in adhika Jyeṣṭha
+- Bhavānī Dīkṣā anchor
+- Balarāma Jayantī
+- Annamācārya 2026
+- Bathukamma 2026 end (the Telangana schedule says 18 Oct; the tithi gives 19 Oct)
+- Kalki 2026 (Drik against Prokerala)
+- Kālabhairava 2026, settled by Drik's pradoṣa reading
+- Bhīṣma Ekādaśī 2028 (mPanchang against Drik's trisparśā rule)
+
+Not yet covered: the tarpaṇa module's own day rules (manvādi, yugādi, aṣṭakā) still read the tithi at sunrise. They now gain the kṣaya fix, but not their aparāhṇa kāla. Drik was rate-limited during the audit, so years after 2028 are checked for plausibility only (spans and missing days), not against a reference.
+
+## Original next action (done)
 
 Write one day-selection routine in `stuti-vrata-data.js`. It should:
 - test whether the tithi covers the kāla window, with explicit rules for both days, neither day, kṣaya and vṛddhi;

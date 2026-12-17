@@ -22,7 +22,7 @@ export const STUTI_DEITY_JANMA = (function () {
       meta:  { roman: "Śiva and Pārvatī", deva: "शिव और पार्वती", tel: "శివుడు, పార్వతి" } },
 
     /* ---- Śiva ---- */
-    { id: "kalabhairava-jayanti", deity: "shiva", form: "kalabhairava", masa: M.kartika, ti: 22,
+    { id: "kalabhairava-jayanti", deity: "shiva", form: "kalabhairava", masa: M.kartika, ti: 22, kala: "pradosha",
       name:  { roman: "Kālabhairava Jayantī", deva: "कालभैरव जयन्ती", tel: "కాలభైరవ జయంతి" },
       tithi: { roman: "Kārtika · Kṛṣṇa Aṣṭamī", deva: "कार्तिक कृष्ण अष्टमी", tel: "కార్తిక బహుళ అష్టమి" } },
     { id: "lingodbhava", deity: "shiva", form: "shiva", vrata: "shivaratri",
@@ -78,7 +78,7 @@ export const STUTI_DEITY_JANMA = (function () {
       name:  { roman: "Kūrma Jayantī", deva: "कूर्म जयन्ती", tel: "కూర్మ జయంతి" },
       tithi: { roman: "Vaiśākha · Pūrṇimā", deva: "वैशाख पूर्णिमा", tel: "వైశాఖ పౌర్ణమి" },
       origin:  { roman: "Viṣṇu's avatāra", deva: "विष्णु का अवतार", tel: "విష్ణువు అవతారం" } },
-    { id: "kalki-jayanti", deity: "vishnu", form: "narayana", masa: M.shravana, ti: 5,
+    { id: "kalki-jayanti", deity: "vishnu", form: "narayana", masa: M.shravana, ti: 5, kala: "sayahna", tie: "second",
       name:  { roman: "Kalki Jayantī", deva: "कल्कि जयन्ती", tel: "కల్కి జయంతి" },
       tithi: { roman: "Śrāvaṇa · Śukla Ṣaṣṭhī", deva: "श्रावण शुक्ल षष्ठी", tel: "శ్రావణ శుక్ల షష్ఠి" },
       meta:  { roman: "Viṣṇuyaśas and Sumati", deva: "विष्णुयशस् और सुमति", tel: "విష్ణుయశస్, సుమతి" },
@@ -92,7 +92,7 @@ export const STUTI_DEITY_JANMA = (function () {
       tithi: { roman: "Śrāvaṇa · Kṛṣṇa Aṣṭamī", deva: "श्रावण कृष्ण अष्टमी", tel: "శ్రావణ బహుళ అష్టమి" },
       meta:  { roman: "Vasudeva and Devakī · Yadu line", deva: "वसुदेव और देवकी · यदु वंश", tel: "వసుదేవుడు, దేవకి · యదు వంశం" },
       naks:  { roman: "Rohiṇī nakṣatra", deva: "रोहिणी नक्षत्र", tel: "రోహిణీ నక్షత్రం" } },
-    { id: "varaha-jayanti", deity: "vishnu", form: "narayana", masa: M.bhadrapada, ti: 2,
+    { id: "varaha-jayanti", deity: "vishnu", form: "narayana", masa: M.bhadrapada, ti: 2, kala: "madhyahna",
       name:  { roman: "Varāha Jayantī", deva: "वराह जयन्ती", tel: "వరాహ జయంతి" },
       tithi: { roman: "Bhādrapada · Śukla Tṛtīyā", deva: "भाद्रपद शुक्ल तृतीया", tel: "భాద్రపద శుక్ల తదియ" },
       origin:  { roman: "Viṣṇu's avatāra", deva: "विष्णु का अवतार", tel: "విష్ణువు అవతారం" } },
@@ -109,7 +109,7 @@ export const STUTI_DEITY_JANMA = (function () {
       tithi: { roman: "Bhādrapada · Śukla Dvādaśī", deva: "भाद्रपद शुक्ल द्वादशी", tel: "భాద్రపద శుక్ల ద్వాదశి" },
       meta:  { roman: "Kaśyapa and Aditi", deva: "कश्यप और अदिति", tel: "కశ్యపుడు, అదితి" },
       naks:  { roman: "Śravaṇa nakṣatra", deva: "श्रवण नक्षत्र", tel: "శ్రవణ నక్షత్రం" } },
-    { id: "dhanvantari-jayanti", deity: "vishnu", form: "narayana", masa: M.ashvina, ti: 27,
+    { id: "dhanvantari-jayanti", deity: "vishnu", form: "narayana", masa: M.ashvina, ti: 27, kala: "pradosha",
       name:  { roman: "Dhanvantarī Jayantī", deva: "धन्वन्तरि जयन्ती", tel: "ధన్వంతరి జయంతి" },
       tithi: { roman: "Āśvayuja · Kṛṣṇa Trayodaśī", deva: "आश्विन कृष्ण त्रयोदशी", tel: "ఆశ్వయుజ బహుళ త్రయోదశి" },
       origin:  { roman: "Risen from the Ocean of Milk", deva: "क्षीरसागर से प्रकट", tel: "క్షీరసాగరం నుండి ఆవిర్భావం" } },
@@ -193,7 +193,7 @@ export const STUTI_DEITY_JANMA_EXTRA = (function () {
   const entries = G.rows.filter((r) => !r.vrata).map((r) => ({
     id: G.vratId(r), deity: r.deity, brief: true, quiet: true,
     name: r.name, rule: r.tithi,
-    find: (y) => (lunar ? lunar(y, r.masa, r.ti) : null),
+    find: (y) => (lunar ? lunar(y, r.masa, r.ti, r.kala, r.tie) : null), kala: r.kala,
     duration: { roman: "One day", deva: "एक दिन", tel: "ఒక రోజు" },
     tagline: r.tithi,
   }));

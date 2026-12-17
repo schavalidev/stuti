@@ -112,7 +112,7 @@ window.STUTI_KEEP = (function () {
     const t = noon(new Date());
     if (sp.weekly != null) { const d = new Date(t); while (d.getDay() !== sp.weekly) d.setDate(d.getDate() + 1); return dkey(d); }
     if (v.floating) return dkey(t);
-    try { const nd = V.nextDate(v); if (nd) { const s = new Date(noon(nd).getTime() - ((v.lead || 0)) * DAY); return dkey(s); } } catch (e) {}
+    try { const nd = V.nextDate(v); if (nd) { const s = V.startOf ? V.startOf(v, nd) : new Date(noon(nd).getTime() - ((v.lead || 0)) * DAY); return dkey(noon(s)); } } catch (e) {}
     return dkey(t);
   };
 

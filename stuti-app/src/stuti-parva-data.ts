@@ -15,7 +15,7 @@ export const STUTI_PARVA_EXTRA = (function () {
   const P = () => AKSHARA_PANCHANGA;
   const MASA = { caitra: 0, vaisakha: 1, jyeshtha: 2, ashadha: 3, shravana: 4, bhadrapada: 5, ashvina: 6, kartika: 7, margashirsha: 8, pausha: 9, magha: 10, phalguna: 11 };
   /* `lunar` and `monthStart` are lent by stuti-vrata-data.js at join time */
-  let lunar = null, monthStart = null, monthEnd = null;
+  let lunar = null, monthStart = null, monthEnd = null, onOrAfter = null;
   const L = (m, ti, rule) => (y) => (lunar ? lunar(y, m, ti, rule) : null);
   const weeklyIn = (m, wd) => ({
     weekly: wd,
@@ -40,7 +40,7 @@ export const STUTI_PARVA_EXTRA = (function () {
       id: "kartika-purnima", deity: "shiva", brief: true, kala: "pradosha",
       name: { roman: "Kārtika Pūrṇimā · Kārtika Dīpam", deva: "कार्तिक पूर्णिमा · त्रिपुरारि पूर्णिमा", tel: "కార్తిక పౌర్ణమి · జ్వాలా తోరణం" },
       rule: { roman: "Kārtika · Pūrṇimā", deva: "कार्तिक पूर्णिमा", tel: "కార్తిక పౌర్ణమి" },
-      find: L(MASA.kartika, 14),
+      find: L(MASA.kartika, 14, "pradosha"),
       tagline: { roman: "Tripurāri Pūrṇimā — 365 wicks in one lamp, the jvālā tōraṇam at the temple gate, Śiva's victory over the three cities.", tel: "త్రిపురారి పౌర్ణమి — ఒక దీపంలో 365 వత్తులు, గుడి గుమ్మంలో జ్వాలా తోరణం." },
       stotras: [{ deity: "shiva", m: "lingastakam" }, { deity: "shiva", m: "bilvastakam" }, { deity: "shiva", m: "rudram" }],
     },
@@ -77,7 +77,7 @@ export const STUTI_PARVA_EXTRA = (function () {
       id: "mahalaya-amavasya", deity: "vishnu", brief: true,
       name: { roman: "Mahālaya Amāvāsyā", deva: "महालय अमावस्या", tel: "మహాలయ అమావాస్య" },
       rule: { roman: "Bhādrapada · Amāvāsyā — the last day of Pitṛ Pakṣa", deva: "भाद्रपद अमावस्या — पितृपक्ष का अन्त", tel: "భాద్రపద అమావాస్య — పితృపక్షం చివరి రోజు" },
-      find: L(MASA.bhadrapada, 29),
+      find: L(MASA.bhadrapada, 29, "aparahna"), kala: "aparahna",
       tagline: { roman: "Tarpaṇa for every ancestor whose tithi is not known; the fortnight of the fathers closes, and Navarātri opens tomorrow.", tel: "తిథి తెలియని పితరులందరికీ తర్పణం; పితృపక్షం ముగుస్తుంది, రేపు నవరాత్రి." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
@@ -93,7 +93,7 @@ export const STUTI_PARVA_EXTRA = (function () {
       id: "atla-taddi", deity: "devi", brief: true, kind: "vratam",
       name: { roman: "Aṭla Taddi", deva: "अट्ल तद्दि", tel: "అట్ల తద్ది" },
       rule: { roman: "Āśvayuja · Kṛṣṇa Tṛtīyā", deva: "आश्विन कृष्ण तृतीया", tel: "ఆశ్వయుజ బహుళ తదియ" },
-      find: L(MASA.ashvina, 17),
+      find: L(MASA.ashvina, 17, "moonrise"), kala: "moonrise",
       tagline: { roman: "The Telugu Karvā Cauth — a day's fast to Gaurī, eleven aṭlu offered at moonrise, the swings and the gorintāku the night before.", tel: "గౌరీదేవికి పగలంతా ఉపవాసం, చంద్రోదయాన పదకొండు అట్లు; ముందు రాత్రి ఉయ్యాలలు, గోరింటాకు." },
       stotras: [{ deity: "devi", m: "gauri" }, { deity: "devi", m: "lalita sahasra" }],
     },
@@ -102,7 +102,7 @@ export const STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Karvā Cauth", deva: "करवा चौथ", tel: "కర్వా చౌత్" },
       rule: { roman: "Āśvayuja · Kṛṣṇa Caturthī — the north", deva: "कार्तिक कृष्ण चतुर्थी (पूर्णिमान्त) — उत्तर भारत", tel: "ఆశ్వయుజ బహుళ చవితి — ఉత్తరాది" },
       ruleP: { roman: "Kārtika · Kṛṣṇa Caturthī — the north", deva: "कार्तिक कृष्ण चतुर्थी — उत्तर भारत", tel: "కార్తిక బహుళ చవితి — ఉత్తరాది" },
-      find: L(MASA.ashvina, 18),
+      find: L(MASA.ashvina, 18, "moonrise"), kala: "moonrise",
       tagline: { roman: "A waterless fast from dawn to moonrise, broken through the sieve at the husband's face.", tel: "సూర్యోదయం నుండి చంద్రోదయం వరకు నిర్జల ఉపవాసం." },
       stotras: [{ deity: "devi", m: "gauri" }],
     },
@@ -110,7 +110,7 @@ export const STUTI_PARVA_EXTRA = (function () {
       id: "tulasi-vivaha", deity: "vishnu", brief: true,
       name: { roman: "Utthāna Dvādaśī · Tulasī Vivāha", deva: "उत्थान द्वादशी · तुलसी विवाह", tel: "ఉత్థాన ద్వాదశి · తులసీ కల్యాణం" },
       rule: { roman: "Kārtika · Śukla Dvādaśī", deva: "कार्तिक शुक्ल द्वादशी", tel: "కార్తిక శుద్ధ ద్వాదశి" },
-      find: L(MASA.kartika, 11),
+      find: L(MASA.kartika, 11, "pradosha"),
       kala: "pradosha",
       tagline: { roman: "Viṣṇu wakes from the four months' sleep; Tulasī is married to him at dusk, and the wedding season opens.", tel: "చాతుర్మాస్య నిద్ర నుండి విష్ణువు మేల్కొంటాడు; సాయంత్రం తులసీ కల్యాణం, పెళ్ళిళ్ళ కాలం ఆరంభం." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
@@ -191,7 +191,7 @@ export const STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Pitṛ Pakṣa · Mahālaya", deva: "पितृपक्ष · महालय", tel: "పితృపక్షం · మహాలయం" },
       rule: { roman: "Bhādrapada · Kṛṣṇa Pratipadā to Amāvāsyā", deva: "भाद्रपद कृष्ण प्रतिपदा से अमावस्या", tel: "భాద్రపద బహుళ పాడ్యమి నుండి అమావాస్య" },
       find: L(MASA.bhadrapada, 15),
-      days: 15,
+      days: 15, until: (s) => (onOrAfter ? onOrAfter("mahalaya-amavasya", s) : null),
       tagline: { roman: "The fortnight of the fathers — tarpaṇa daily, or at least on the ancestor's own tithi; the last day gathers every one left out.", tel: "పితరుల పక్షం — రోజూ తర్పణం, లేదా కనీసం పితరుని తిథి నాడు; చివరి రోజు మిగిలినవారందరికీ." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
@@ -207,8 +207,8 @@ export const STUTI_PARVA_EXTRA = (function () {
       id: "vijayadashami", deity: "devi", brief: true,
       name: { roman: "Vijayadaśamī · Dasarā", deva: "विजयदशमी · दशहरा", tel: "విజయదశమి · దసరా" },
       rule: { roman: "Āśvayuja · Śukla Daśamī", deva: "आश्विन शुक्ल दशमी", tel: "ఆశ్వయుజ శుద్ధ దశమి" },
-      find: L(MASA.ashvina, 9),
-      kala: "pradosha",
+      find: L(MASA.ashvina, 9, "aparahna"),
+      kala: "aparahna",
       tagline: { roman: "The tenth day: śamī pūjā at dusk, the akṣarābhyāsa, anything begun today succeeds — the one day no muhūrta is asked for.", tel: "పదోరోజు: సాయంత్రం శమీ పూజ, అక్షరాభ్యాసం; ముహూర్తం చూడనవసరం లేని ఒకే రోజు." },
       stotras: [{ deity: "devi", m: "mahisasuramardini" }, { deity: "devi", m: "durga" }],
     },
@@ -217,6 +217,6 @@ export const STUTI_PARVA_EXTRA = (function () {
   return {
     entries,
     /* the vrata module hands over its finders once it has built them */
-    bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; },
+    bind: (fns) => { lunar = fns.lunar; monthStart = fns.monthStart; monthEnd = fns.monthEnd; onOrAfter = fns.onOrAfter; },
   };
 })();

@@ -114,19 +114,164 @@ export const STUTI_VRATA = (function () {
   /* The day carrying a given tithi inside a named lunar month. An elided
      tithi has no sunrise of its own, so the first day at or past it is
      taken — which is where the observance moves to in practice. */
-  function lunar(y, n, ti, rule) {
+  /* The day a tithi is kept on, read from the tithi's own span.
+     The old search took the first day whose SUNRISE tithi had reached
+     the one wanted. When a tithi begins after one sunrise and ends before
+     the next (kṣaya), no sunrise holds it, and that search landed on the
+     following day — Ugādi 2026 on Caitra Dvitīyā (20 Mar) instead of the
+     day the pratipadā ran (19 Mar). Across 2026–2028 the S110 audit found
+     89 days wrong, nearly all one day late, from this and from reading
+     every rite at sunrise. Now the tithi's start and end are found first,
+     and the day is chosen by the rite's own kāla (see pickDay). */
+  function lunar(y, n, ti, rule, tie) {
+    const sp = tithiSpan(y, n, ti);
+    if (!sp) return null;
+    return pickDay(sp, rule, tie);
+  }
+
+  /* The day a NAKṢATRA governs, inside month n between tithis tiFrom and
+     tiTo — Sarasvatī Āvāhana is set by Mūla, not by a tithi, which is why
+     reading it as Śukla Saptamī put 2026 on 17 Oct against 16 Oct. Each
+     day's kāla window is sampled at five instants; the day on which the
+     nakṣatra holds most of it is taken. */
+  function nakshatraDay(y, n, nak, rule, tiFrom, tiTo) {
     const s = monthStart(y, n);
     if (!s) return null;
-    const loc = REF(), d = new Date(s);
-    let prev = -1, base = null;
-    for (let i = 0; i <= 31; i++) {
-      const cur = P().forDay(d, loc).tithiIndex;
-      if (cur < prev) break;                 // rolled into the next month
-      if (cur >= ti) { base = new Date(d); break; }
-      prev = cur;
-      d.setDate(d.getDate() + 1);
+    const Pa = P(), loc = REF();
+    let best = null, bestN = 0;
+    for (let i = Math.max(0, tiFrom - 2); i <= tiTo + 2; i++) {
+      const d = addDays(s, i), pa = Pa.forDay(d, loc);
+      if (pa.tithiIndex < tiFrom - 1 || pa.tithiIndex > tiTo + 1) continue;
+      const w = kalaWindowOf(rule, pa, Pa.forDay(addDays(d, 1), loc));
+      if (!w) continue;
+      const tz = Pa.effTz(loc, d);
+      let hit = 0;
+      for (let k = 0; k <= 4; k++) {
+        const jd = jdAtLocal(d, w[0] + (w[1] - w[0]) * k / 4, tz);
+        const at = Pa.forDay(new Date((jd - 2440587.5) * 86400000), loc, { instant: true });
+        if (at.nakIdx === nak) hit++;
+      }
+      if (hit > bestN) { best = d; bestN = hit; }
     }
-    return base ? governed(base, ti, rule) : null;
+    return best;
+  }
+
+  /* the start and end (JD) of tithi `ti` inside the amānta month n of year y.
+     Walks one whole tithi at a time from the month's first sunrise, so a
+     lost (kṣaya) tithi is found as surely as any other. */
+  function tithiSpan(y, n, ti) {
+    const s = monthStart(y, n), E = STUTI_EPHEM;
+    if (!s || !E) return null;
+    let jd = P().forDay(s, REF()).jdRef;
+    if (jd == null) return null;
+    for (let k = 0; k < 40; k++) {
+      const idx = Math.floor(E.elong(jd) / 12);
+      /* the walk runs forward through this month only; an index of 27–29
+         at the start is the previous month's tail, not this month's end */
+      const diff = ti - (k === 0 && idx >= 27 ? idx - 30 : idx);
+      if (diff === 0) return { ti, start: E.tithiStart(jd), end: E.tithiEnd(jd) };
+      jd = diff > 0 ? E.tithiEnd(jd) + 0.02 : E.tithiStart(jd) - 0.02;
+    }
+    return null;
+  }
+
+  /* the civil day (Ujjain) on which a JD falls */
+  const civilDay = (jd, tz) => {
+    const u = new Date((jd - 2440587.5 + tz / 24) * 86400000);
+    return new Date(u.getUTCFullYear(), u.getUTCMonth(), u.getUTCDate());
+  };
+
+  /* The kāla windows, as parts of the day and the night that follows it.
+     The day from sunrise to sunset is divided in five (prātaḥ, saṅgava,
+     madhyāhna, aparāhṇa, sāyāhna); pūrvāhṇa is the forenoon, sunrise to
+     midday, as in the twofold division. The first third was tried and put
+     Akṣaya Tṛtīyā 2026 on 20 Apr against Drik Panchang's 19 Apr. Pradoṣa is the first three of the fifteen muhūrtas
+     of the night, niśītha the eighth. Moonrise and aruṇodaya (four ghaṭikās,
+     96 minutes, before sunrise) are moments, not spans.
+     Returns [from, to] in minutes from the day's midnight, or null. */
+  function kalaWindowOf(rule, pa, nx) {
+    const sr = pa.sunrise, ss = pa.sunset;
+    if (sr == null || ss == null) return null;
+    const L = ss - sr, N = (nx && nx.sunrise != null ? nx.sunrise + 1440 : sr + 1440) - ss;
+    switch (rule) {
+      case "purvahna": return [sr, sr + L / 2];
+      case "madhyahna": return [sr + 2 * L / 5, sr + 3 * L / 5];
+      case "aparahna": return [sr + 3 * L / 5, sr + 4 * L / 5];
+      case "sayahna": return [sr + 4 * L / 5, ss];
+      case "pradosha": return [ss, ss + N / 5];
+      case "nishitha": return [ss + 7 * N / 15, ss + 8 * N / 15];
+      case "arunodaya": return [sr - 96, sr - 96];
+      case "moonrise": {
+        const m = pa.moonrise != null ? pa.moonrise : pa.moonriseNext;
+        return m == null ? null : [m, m];
+      }
+      default: return [sr, sr];
+    }
+  }
+
+  /* Which day keeps the tithi, by the rite's kāla.
+     - Sunrise (udaya): the day whose sunrise the tithi holds. If it holds
+       two (vṛddhi), the first; if it holds none (kṣaya), the day it begins.
+     - Any other kāla: the day on which the tithi covers the kāla. If it
+       covers it on two days, the day it covers more of; if it covers it
+       wholly on both, the first — unless the rite's `tie` is "second",
+       which takes the later of any two days that touch it.
+       If it covers the kāla on neither day, the sunrise rule decides.
+     The smārta ekādaśī is the sunrise rule as it stands; the vaiṣṇava one
+     keeps its own aruṇodaya test (viddhaShift). */
+  function pickDay(sp, rule, tie) {
+    const Pa = P(), loc = REF();
+    if (rule === "viddha") {
+      const d = pickDay(sp, "sunrise");
+      return sampradaya() === "vaishnava" ? viddhaShift(d, sp.ti) : d;
+    }
+    if (rule === "janmashtami") return pickDay(sp, sampradaya() === "vaishnava" ? "sunrise" : "nishitha");
+    const tz = Pa.effTz(loc, civilDay(sp.start, 5.5));
+    const d0 = civilDay(sp.start, tz);
+    const days = [-1, 0, 1, 2].map((o) => {
+      const d = addDays(d0, o);
+      return { d, pa: Pa.forDay(d, loc), nx: Pa.forDay(addDays(d, 1), loc) };
+    });
+    const J = (d, m) => jdAtLocal(d, m, tz);
+    const inT = (jd) => jd >= sp.start && jd < sp.end;
+    const x2rise = (x) => (x.nx.sunrise != null ? J(addDays(x.d, 1), x.nx.sunrise) : Infinity);
+    const byRise = () => {
+      const held = days.filter((x) => x.pa.sunrise != null && inT(J(x.d, x.pa.sunrise)));
+      if (held.length) {
+        /* the smārta ekādaśī: the fast is broken in dvādaśī the next
+           morning. When the ekādaśī holds a sunrise but the dvādaśī after
+           it ends before the following sunrise (trisparśā), no pāraṇa in
+           dvādaśī is possible from that day, and the fast is kept the day
+           before. Utpannā 2028 and Pauṣa Putradā 2027 are such days. */
+        const d = held[0];
+        if ((sp.ti === 10 || sp.ti === 25) && sampradaya() !== "vaishnava") {
+          const E = STUTI_EPHEM, dvEnd = E && E.tithiEnd(sp.end + 0.01);
+          if (dvEnd && x2rise(d) > dvEnd) return addDays(d.d, -1);
+        }
+        return d.d;
+      }
+      const before = days.filter((x) => x.pa.sunrise != null && J(x.d, x.pa.sunrise) <= sp.start);
+      return before.length ? before[before.length - 1].d : d0;
+    };
+    if (!rule || rule === "sunrise") return byRise();
+    const cover = days.map((x) => {
+      const w = kalaWindowOf(rule, x.pa, x.nx);
+      if (!w) return 0;
+      const a = J(x.d, w[0]), b = J(x.d, w[1]);
+      if (b <= a) return inT(a) ? 1 : 0;
+      const lo = Math.max(a, sp.start), hi = Math.min(b, sp.end);
+      return hi > lo ? (hi - lo) / (b - a) : 0;
+    });
+    const hits = days.map((x, i) => ({ d: x.d, c: cover[i] })).filter((h) => h.c > 0);
+    if (!hits.length) return byRise();
+    if (hits.length === 1) return hits[0].d;
+    /* a rite whose own rule names the later day when the tithi touches the
+       kāla on both (Kalki Jayantī: Drik 18 Aug 2026, though more of the
+       sāyāhna falls on the 17th) says so with tie: "second" */
+    if (tie === "second") return hits[hits.length - 1].d;
+    const full = hits.filter((h) => h.c >= 0.999);
+    if (full.length > 1) return full[0].d;
+    return hits.reduce((a, b) => (b.c > a.c ? b : a)).d;
   }
 
   /* ---------- which day a vrata is kept on ----------
@@ -479,6 +624,9 @@ export const STUTI_VRATA = (function () {
       name: { roman: "Śarad Navarātri", deva: "शरद नवरात्रि", tel: "శరత్ నవరాత్రి" },
       rule: { roman: "Āśvayuja · Śukla Pratipadā to Navamī", deva: "आश्विन शुक्ल प्रतिपदा से नवमी", tel: "ఆశ్వయుజ శుక్ల పాడ్యమి నుండి నవమి" },
       find: (y) => lunar(y, MASA.ashvina, T.pratipada), days: 10,
+      /* to Vijayadaśamī, however many days the tithis take; each day's
+         alaṅkāra follows its own sunrise tithi */
+      until: (s) => onOrAfter("vijayadashami", s), lineByTithi: 0,
       /* the day's own line, for the home card while the nine nights run.
          Alaṅkāra orders differ by family; these are the Telugu smārta ones. */
       dayLines: [
@@ -977,12 +1125,15 @@ export const STUTI_VRATA = (function () {
          (find) stays the Lakṣmī Pūjā amāvāsyā, so `lead` says how many days
          the span opens before it. The kāla applies to the pūjā day alone. */
       find: (y) => lunar(y, MASA.ashvina, T.amavasya, "pradosha"), kala: "pradosha", days: 5, lead: 2, kalaDay: 3,
+      /* from the Dhanatrayodaśī to the Yama Dvitīyā the app keeps; five
+         days most years, six when a tithi is doubled (2026: 6–11 Nov) */
+      from: (a) => onOrBefore("dhana-trayodashi", a), until: (s) => onOrAfter("yama-dvitiya", s),
       dayLines: [
-        { roman: "Dhanatrayodaśī · Dhanteras", deva: "धनत्रयोदशी · धनतेरस", tel: "ధనత్రయోదశి · ధంతేరస్" },
-        { roman: "Naraka Caturdaśī · the oil bath at dawn", deva: "नरक चतुर्दशी · प्रभात अभ्यङ्ग स्नान", tel: "నరక చతుర్దశి · తెల్లవారుజామున అభ్యంగ స్నానం" },
-        { roman: "Lakṣmī Pūjā · the lamps", deva: "लक्ष्मी पूजा · दीपदान", tel: "లక్ష్మీ పూజ · దీపాలు" },
-        { roman: "Bali Pāḍyami · Govardhana pūjā", deva: "बलि प्रतिपदा · गोवर्धन पूजा", tel: "బలి పాడ్యమి · గోవర్ధన పూజ" },
-        { roman: "Bhrātṛ Dvitīyā · Bhāgi Bhāgi", deva: "भ्रातृ द्वितीया · भाई दूज", tel: "భగినీ హస్త భోజనం · యమ ద్వితీయ" },
+        { on: "dhana-trayodashi", roman: "Dhanatrayodaśī · Dhanteras", deva: "धनत्रयोदशी · धनतेरस", tel: "ధనత్రయోదశి · ధంతేరస్" },
+        { on: "yama-tarpanam", roman: "Naraka Caturdaśī · the oil bath at dawn", deva: "नरक चतुर्दशी · प्रभात अभ्यङ्ग स्नान", tel: "నరక చతుర్దశి · తెల్లవారుజామున అభ్యంగ స్నానం" },
+        { on: "dipavali", roman: "Lakṣmī Pūjā · the lamps", deva: "लक्ष्मी पूजा · दीपदान", tel: "లక్ష్మీ పూజ · దీపాలు" },
+        { on: "bali-padyami", roman: "Bali Pāḍyami · Govardhana pūjā", deva: "बलि प्रतिपदा · गोवर्धन पूजा", tel: "బలి పాడ్యమి · గోవర్ధన పూజ" },
+        { on: "yama-dvitiya", roman: "Bhrātṛ Dvitīyā · Bhāgi Bhāgi", deva: "भ्रातृ द्वितीया · भाई दूज", tel: "భగినీ హస్త భోజనం · యమ ద్వితీయ" },
       ],
       duration: { roman: "Five days · Dhanatrayodaśī to Bhrātṛ Dvitīyā; the Lakṣmī Pūjā at pradoṣa on the amāvāsyā", tel: "ఐదు రోజులు · ధనత్రయోదశి నుండి యమ ద్వితీయ వరకు; అమావాస్య ప్రదోష వేళ లక్ష్మీ పూజ" },
       who: { roman: "The whole household; the lamps are lit by everyone.", tel: "ఇల్లంతా; దీపాలు అందరూ వెలిగిస్తారు." },
@@ -1033,7 +1184,7 @@ export const STUTI_VRATA = (function () {
       id: "rama-navami", deity: "vishnu", brief: true,
       name: { roman: "Śrī Rāma Navamī", deva: "श्री राम नवमी", tel: "శ్రీ రామ నవమి" },
       rule: { roman: "Caitra · Śukla Navamī", deva: "चैत्र शुक्ल नवमी", tel: "చైత్ర శుక్ల నవమి" },
-      find: (y) => lunar(y, MASA.caitra, 8),
+      find: (y) => lunar(y, MASA.caitra, 8, "madhyahna"), kala: "madhyahna",
       duration: { roman: "Noon — the hour of the birth", tel: "మధ్యాహ్నం — జన్మ ఘడియ" },
       who: { roman: "The household, often with a kalyāṇam in the evening.", tel: "కుటుంబం, సాయంత్రం కల్యాణంతో." },
       tagline: { roman: "The birth of Rāma at noon — the Rāma Rakṣā and the thousand names.", tel: "మధ్యాహ్నం రాముని జననం — రామరక్ష, సహస్రనామం." },
@@ -1113,7 +1264,7 @@ export const STUTI_VRATA = (function () {
       id: "nrsimha-jayanti", deity: "vishnu", brief: true,
       name: { roman: "Nṛsiṁha Jayantī", deva: "नृसिंह जयन्ती", tel: "నృసింహ జయంతి" },
       rule: { roman: "Vaiśākha · Śukla Caturdaśī", deva: "वैशाख शुक्ल चतुर्दशी", tel: "వైశాఖ శుక్ల చతుర్దశి" },
-      find: (y) => lunar(y, MASA.vaisakha, 13),
+      find: (y) => lunar(y, MASA.vaisakha, 13, "sayahna"), kala: "sayahna",
       duration: { roman: "Dusk — the hour between day and night, which is when he came", tel: "సాయం సంధ్య — పగలు, రాత్రి కానివేళ; అదే ఆవిర్భావ ఘడియ" },
       who: { roman: "Kept by Vaiṣṇavas; especially those asking for protection.", tel: "వైష్ణవులు; ముఖ్యంగా రక్షణ కోరేవారు." },
       tagline: { roman: "Neither man nor beast, neither day nor night — the pillar opens at dusk.", tel: "నరుడూ కాదు మృగమూ కాదు, పగలూ కాదు రాత్రీ కాదు — సంధ్యలో స్తంభం చీలుతుంది." },
@@ -1143,7 +1294,7 @@ export const STUTI_VRATA = (function () {
       id: "parashurama-jayanti", deity: "vishnu", brief: true,
       name: { roman: "Paraśurāma Jayantī", deva: "परशुराम जयन्ती", tel: "పరశురామ జయంతి" },
       rule: { roman: "Vaiśākha · Śukla Tṛtīyā — Akṣaya Tṛtīyā", deva: "वैशाख शुक्ल तृतीया — अक्षय तृतीया", tel: "వైశాఖ శుక్ల తృతీయ — అక్షయ తృతీయ" },
-      find: (y) => lunar(y, MASA.vaisakha, T.tritiya),
+      find: (y) => lunar(y, MASA.vaisakha, T.tritiya, "pradosha"), kala: "pradosha",
       duration: { roman: "Forenoon; the tithi needs no muhūrta of its own", tel: "పూర్వాహ్ణం; ఈ తిథికి వేరే ముహూర్తం అక్కరలేదు" },
       who: { roman: "Kept where the axe-bearer is the family's own; the tithi itself is kept by all.", tel: "పరశురాముని కులదైవంగా భావించే ఇళ్ళలో; తిథిని అందరూ పాటిస్తారు." },
       tagline: { roman: "The sixth descent, on the tithi that is said to lose nothing.", tel: "ఆరవ అవతారం — ఏదీ క్షయం కాని తిథి నాడు." },
@@ -1203,7 +1354,7 @@ export const STUTI_VRATA = (function () {
       id: "vasanta-panchami", deity: "devi", brief: true,
       name: { roman: "Vasanta Pañcamī · Sarasvatī Jayantī", deva: "वसन्त पञ्चमी · सरस्वती जयन्ती", tel: "వసంత పంచమి · సరస్వతీ జయంతి" },
       rule: { roman: "Māgha · Śukla Pañcamī", deva: "माघ शुक्ल पञ्चमी", tel: "మాఘ శుక్ల పంచమి" },
-      find: (y) => lunar(y, MASA.magha, T.panchami),
+      find: (y) => lunar(y, MASA.magha, T.panchami, "purvahna"), kala: "purvahna",
       duration: { roman: "Forenoon; the akṣarābhyāsa is done in it", tel: "పూర్వాహ్ణం; అక్షరాభ్యాసం ఈ వేళలోనే" },
       who: { roman: "Students, musicians, and any child beginning letters.", tel: "విద్యార్థులు, గాయకులు, అక్షరాలు మొదలుపెట్టే పిల్లలు." },
       tagline: { roman: "Spring's first day belongs to Sarasvatī — books are worshipped, not opened.", tel: "వసంతపు మొదటి రోజు సరస్వతికి — పుస్తకాలు పూజిస్తారు, చదవరు." },
@@ -1220,7 +1371,7 @@ export const STUTI_VRATA = (function () {
       parayana: { name: { roman: "Devī Māhātmyam · Saptaśatī", deva: "देवी माहात्म्यम् · सप्तशती", tel: "దేవీ మాహాత్మ్యం · సప్తశతి" }, sub: { roman: "Seven hundred verses, divided over the nine nights", deva: "सात सौ श्लोक, नौ रातों में विभाजित", tel: "ఏడు వందల శ్లోకాలు, తొమ్మిది రాత్రులకు విభజించి" } },
       name: { roman: "Vasanta Navarātri", deva: "वसन्त नवरात्रि", tel: "వసంత నవరాత్రి" },
       rule: { roman: "Caitra · Śukla Pratipadā to Navamī — the first nine days of Vasanta", deva: "चैत्र शुक्ल प्रतिपदा से नवमी — वसन्त के प्रथम नौ दिन", tel: "చైత్ర శుక్ల పాడ్యమి నుండి నవమి — వసంతపు మొదటి తొమ్మిది రోజులు" },
-      find: (y) => lunar(y, MASA.caitra, T.pratipada), days: 9,
+      find: (y) => lunar(y, MASA.caitra, T.pratipada), days: 9, until: (s) => onOrAfter((y) => lunar(y, MASA.caitra, 8), s),
       duration: { roman: "Nine nights, ending on Rāma Navamī", tel: "తొమ్మిది రాత్రులు, రామనవమితో ముగింపు" },
       who: { roman: "Devī upāsakas; in Rāma temples the same nine days are kept as Rāma's.", tel: "దేవీ ఉపాసకులు; రామాలయాల్లో ఇవే తొమ్మిది రోజులు రామునికి." },
       tagline: { roman: "The spring nine nights — the year's other Navarātri, closing on Rāma's birth.", tel: "వసంతపు తొమ్మిది రాత్రులు — సంవత్సరపు రెండో నవరాత్రి, రామజననంతో ముగుస్తుంది." },
@@ -1231,7 +1382,7 @@ export const STUTI_VRATA = (function () {
       parayana: { name: { roman: "Devī Māhātmyam · Saptaśatī", deva: "देवी माहात्म्यम् · सप्तशती", tel: "దేవీ మాహాత్మ్యం · సప్తశతి" }, sub: { roman: "Seven hundred verses, divided over the nine nights", deva: "सात सौ श्लोक, नौ रातों में विभाजित", tel: "ఏడు వందల శ్లోకాలు, తొమ్మిది రాత్రులకు విభజించి" } },
       name: { roman: "Śyāmalā Navarātri · Gupta Navarātri", deva: "श्यामला नवरात्रि · गुप्त नवरात्रि", tel: "శ్యామలా నవరాత్రి · గుప్త నవరాత్రి" },
       rule: { roman: "Māgha · Śukla Pratipadā to Navamī — the first nine days of Māgha", deva: "माघ शुक्ल प्रतिपदा से नवमी — माघ के प्रथम नौ दिन", tel: "మాఘ శుక్ల పాడ్యమి నుండి నవమి — మాఘపు మొదటి తొమ్మిది రోజులు" },
-      find: (y) => lunar(y, MASA.magha, T.pratipada), days: 9,
+      find: (y) => lunar(y, MASA.magha, T.pratipada), days: 9, until: (s) => onOrAfter((y) => lunar(y, MASA.magha, 8), s),
       duration: { roman: "Nine nights, kept quietly", tel: "తొమ్మిది రాత్రులు, నిశ్శబ్దంగా" },
       who: { roman: "Śrīvidyā upāsakas; Śyāmalā is the minister of the Devī's court, asked for speech and skill.", tel: "శ్రీవిద్యా ఉపాసకులు; శ్యామల దేవీ మంత్రిణి — వాక్కు, నైపుణ్యం కోరతారు." },
       tagline: { roman: "Gupta — hidden: nine nights done without announcement, to Rāja-Mātaṅgī.", tel: "గుప్తం — ప్రకటన లేకుండా చేసే తొమ్మిది రాత్రులు, రాజమాతంగికి." },
@@ -1242,7 +1393,7 @@ export const STUTI_VRATA = (function () {
       parayana: { name: { roman: "Devī Māhātmyam · Saptaśatī", deva: "देवी माहात्म्यम् · सप्तशती", tel: "దేవీ మాహాత్మ్యం · సప్తశతి" }, sub: { roman: "Seven hundred verses, divided over the nine nights", deva: "सात सौ श्लोक, नौ रातों में विभाजित", tel: "ఏడు వందల శ్లోకాలు, తొమ్మిది రాత్రులకు విభజించి" } },
       name: { roman: "Vārāhī Navarātri", deva: "वाराही नवरात्रि", tel: "వారాహీ నవరాత్రి" },
       rule: { roman: "Āṣāḍha · Śukla Pratipadā to Navamī — the first nine days of Āṣāḍha", deva: "आषाढ शुक्ल प्रतिपदा से नवमी — आषाढ के प्रथम नौ दिन", tel: "ఆషాఢ శుక్ల పాడ్యమి నుండి నవమి — ఆషాఢపు మొదటి తొమ్మిది రోజులు" },
-      find: (y) => lunar(y, MASA.ashadha, T.pratipada), days: 9,
+      find: (y) => lunar(y, MASA.ashadha, T.pratipada), days: 9, until: (s) => onOrAfter((y) => lunar(y, MASA.ashadha, 8), s),
       duration: { roman: "Nine nights, kept quietly", tel: "తొమ్మిది రాత్రులు, నిశ్శబ్దంగా" },
       who: { roman: "Śrīvidyā upāsakas; Vārāhī is the commander of the Devī's forces, asked for protection.", tel: "శ్రీవిద్యా ఉపాసకులు; వారాహి దేవీ దండనాయకి — రక్షణ కోరతారు." },
       tagline: { roman: "The other gupta nine nights — to Daṇḍanāthā, who removes what stands in the way.", tel: "మరో గుప్త నవరాత్రి — అడ్డు తొలగించే దండనాథకు." },
@@ -1259,14 +1410,14 @@ export const STUTI_VRATA = (function () {
      tithi finders from here, then join the list the same way */
   if (STUTI_PARVA_EXTRA) {
     lunar.viddha = viddhaShift;
-    STUTI_PARVA_EXTRA.bind({ lunar, monthStart, monthEnd });
+    STUTI_PARVA_EXTRA.bind({ lunar, monthStart, monthEnd, onOrAfter });
     STUTI_PARVA_EXTRA.entries.forEach((e) => vratas.push(e));
   }
 
   /* fixed-count vows, dīkṣās, and the calendar backlog join the same way */
   [STUTI_CYCLE_EXTRA, STUTI_DIKSHA_EXTRA, STUTI_BACKLOG_EXTRA].forEach((mod) => {
     if (!mod) return;
-    mod.bind({ lunar, monthStart, monthEnd });
+    mod.bind({ lunar, monthStart, monthEnd, nakshatraDay, onOrAfter });
     mod.entries.forEach((e) => vratas.push(e));
   });
 
@@ -1346,20 +1497,16 @@ export const STUTI_VRATA = (function () {
      the third fifth of daylight, pradoṣa the two muhūrtas after sunset,
      niśītha the muhūrta astride true midnight. Returned in minutes after
      local midnight, like every other window the engine hands out. */
+  /* the pūjā window shown on Home: the same kāla the day was chosen by
+     (kalaWindowOf), so the time printed and the day picked never disagree */
   function kalaWindow(v, date, loc) {
     if (!v.kala) return null;
-    const pa = P().forDay(date, loc || REF());
-    if (pa.sunrise == null || pa.sunset == null) return null;
-    const day = pa.sunset - pa.sunrise;
-    if (v.kala === "madhyahna") return { start: pa.sunrise + day * 0.4, end: pa.sunrise + day * 0.6 };
-    /* aparāhṇa is the fourth of the five parts of daylight — śrāddha's hour,
-       and the hour that decides which day an amāvāsyā tarpaṇam belongs to */
-    if (v.kala === "aparahna") return { start: pa.sunrise + day * 0.6, end: pa.sunrise + day * 0.8 };
-    /* aruṇodaya — the four ghaṭikās before sunrise, when the oil bath is taken */
-    if (v.kala === "arunodaya") return { start: pa.sunrise - 96, end: pa.sunrise };
-    if (v.kala === "pradosha") return { start: pa.sunset, end: pa.sunset + 96 };
-    if (v.kala === "nishitha") { const mid = pa.sunset + (1440 - day) / 2; return { start: mid - 24, end: mid + 24 }; }
-    return null;
+    const l = loc || REF(), pa = P().forDay(date, l), nx = P().forDay(addDays(date, 1), l);
+    const w = kalaWindowOf(v.kala, pa, nx);
+    if (!w) return null;
+    /* aruṇodaya is chosen by its moment, but kept as the span up to sunrise */
+    if (v.kala === "arunodaya") return { start: w[0], end: pa.sunrise };
+    return { start: w[0], end: w[1] };
   }
 
   /* the next occurrence on or after `from` — monthly vratas roll forward;
@@ -1367,8 +1514,7 @@ export const STUTI_VRATA = (function () {
      until its last day has passed */
   function nextDate(v, from) {
     const base = from || today();
-    const lead = v.lead || 0;
-    const lastDay = (d) => { const s = addDays(d, -lead); return addDays(s, spanDays(v, s) - 1); };
+    const lastDay = (d) => { const s = startOf(v, d); return addDays(s, spanDays(v, s) - 1); };
     const t0 = new Date(base.getFullYear(), base.getMonth(), base.getDate());
     /* a weekly vrata: the next matching weekday still inside this year's
        window, else the first of next year's */
@@ -1405,8 +1551,66 @@ export const STUTI_VRATA = (function () {
      ends the day before the next saṅkrānti is kept: Dhanurmāsa is 29 days
      in five of the years 2026 to 2035 and 30 in the other five, and Bhogi
      is its last day. `days` stays as the fallback. */
+  /* the first and last day of a many-day parva, read from the days that
+     bound it rather than counted. `from(anchor)` and `until(start)` name
+     those days; a fixed count stays only where the śāstra itself counts
+     (a 41-day dīkṣā). Fixed counts put Pitṛ Pakṣa 2026 a day past Mahālaya
+     Amāvāsyā, ended Śarad Navarātri 2028 on Daśamī though Vijayadaśamī was
+     the day before, and left Yama Dvitīyā out of Dīpāvalī 2026. */
+  /* declared as functions, not consts: the data modules are bound to
+     these before this point of the file has run */
+  function near(d, s, before) { return d && (before ? d <= s && s - d <= 12 * 864e5 : d >= s && d - s <= 45 * 864e5); }
+  function boundDay(of, s, before) {
+    const fn = typeof of === "string" ? (lookup(of) || {}).find : of;
+    if (!fn) return null;
+    let best = null;
+    for (const y of [s.getFullYear() - 1, s.getFullYear(), s.getFullYear() + 1]) {
+      let d; try { d = fn(y); } catch (e) { d = null; }
+      if (!d) continue;
+      d = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+      if (near(d, s, before) && (!best || (before ? d > best : d < best))) best = d;
+    }
+    return best;
+  }
+  function onOrAfter(of, s) { return boundDay(of, s, false); }
+  function onOrBefore(of, s) { return boundDay(of, s, true); }
+  function startOf(v, anchor) {
+    const a = new Date(anchor.getFullYear(), anchor.getMonth(), anchor.getDate());
+    if (v.from) { const f = v.from(a); if (f) return f; }
+    return addDays(a, -(v.lead || 0));
+  }
+  /* the line for one day of a span: by the day's own sunrise tithi where the
+     lines follow the tithis (Navarātri's alaṅkāras), by the day each line
+     names where they follow other parvas (Dīpāvalī), else by day number */
+  function dayLineOf(v, start, dayNo) {
+    const L = v.dayLines;
+    if (!L) return null;
+    const d = addDays(start, dayNo - 1);
+    try {
+      if (v.lineByTithi != null) {
+        /* the closing day carries the closing line even when its sunrise
+           still holds the tithi before (Vijayadaśamī 2026 is kept on 20 Oct
+           by aparāhṇa, while Navamī holds that sunrise) */
+        if (v.until && dayNo === spanDays(v, start)) return L[L.length - 1];
+        const ti = P().forDay(d, REF()).tithiIndex - v.lineByTithi;
+        return ti >= 0 && ti < L.length ? L[ti] : null;
+      }
+      if (L.some((l) => l.on)) {
+        return L.find((l) => { const x = l.on && onOrAfter(l.on, addDays(start, -1)); return x && dayKey(x) === dayKey(d); }) || null;
+      }
+    } catch (e) { return null; }
+    return L[dayNo - 1] || null;
+  }
+
   function spanDays(v, start) {
     const n = v.days || 1;
+    if (v.until && start) {
+      try {
+        const s = new Date(start.getFullYear(), start.getMonth(), start.getDate()), e = v.until(s);
+        if (e && e >= s) return Math.round((e - s) / 86400000) + 1;
+      } catch (e) {}
+      return n;
+    }
     if (!(v.wholeMonth || v.wholeSolarMonth) || !start) return n;
     try {
       const s = new Date(start.getFullYear(), start.getMonth(), start.getDate());
@@ -1467,7 +1671,7 @@ export const STUTI_VRATA = (function () {
       if (restored) { upCache = restored; return limit ? upCache.slice(0, limit) : upCache.slice(); }
       upCache = all().map((v) => {
         const d = nextDate(v); if (!d) return null;
-        const lead = v.lead || 0, start = addDays(d, -lead), days = spanDays(v, start);
+        const start = startOf(v, d), days = spanDays(v, start);
         const raw = daysAway(start);
         const running = raw <= 0 && -raw < days;
         return { v, date: d, start, away: running ? 0 : raw, dayNo: running ? 1 - raw : null, days };
@@ -1523,5 +1727,5 @@ export const STUTI_VRATA = (function () {
     return upcoming().filter((x) => x.date.getFullYear() === y && x.date.getMonth() === m);
   }
 
-  return { vratas, byId, lookup, all, nextDate, spanDays, daysAway, upFingerprint, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };
+  return { vratas, byId, lookup, all, nextDate, spanDays, startOf, dayLineOf, daysAway, upFingerprint, upcoming, inMonth, dayKey, today, kalaWindow, isParva, parvaNow, parvasNow, southern, lunarDay: lunar };
 })();

@@ -418,20 +418,26 @@ function ParvaOne({ hit, go, lang, onDismiss }) {
     madhyahna: { roman: "Madhyāhna pūjā", deva: "मध्याह्न पूजा", tel: "మధ్యాహ్న పూజ" },
     aparahna:  { roman: "Aparāhṇa kāla",   deva: "अपराह्ण काल", tel: "అపరాహ్ణ కాలం" },
     arunodaya: { roman: "Before sunrise",  deva: "अरुणोदय",     tel: "అరుణోదయం" },
-    pradosha:  { roman: "Pradoṣa kāla",   deva: "प्रदोष कल", tel: "ప్రదోష కాలం" },
-    nishitha:  { roman: "Niśītha kāla",   deva: "नशीथ कल", tel: "నిశీథ కాలం" },
+    pradosha:  { roman: "Pradoṣa kāla",   deva: "प्रदोष काल", tel: "ప్రదోష కాలం" },
+    nishitha:  { roman: "Niśītha kāla",   deva: "निशीथ काल", tel: "నిశీథ కాలం" },
+    purvahna:  { roman: "Pūrvāhṇa kāla",  deva: "पूर्वाह्ण काल", tel: "పూర్వాహ్ణ కాలం" },
+    sayahna:   { roman: "Sāyāhna kāla",   deva: "सायाह्न काल", tel: "సాయాహ్న కాలం" },
+    moonrise:  { roman: "Moonrise",       deva: "चन्द्रोदय",   tel: "చంద్రోదయం" },
   };
   /* the sub-line: the pūjā window when the vrata names one, else its rule
      (regional where the vrata has two; pūrṇimānta where the month
      reckoning asks). A many-day parva says the day's own line instead. */
   const rule = v.ruleBy ? v.ruleBy(V.southern()) : (window.masaSys && window.masaSys() === "purnimanta" && v.ruleP) ? v.ruleP : v.rule;
   let sub = rule[T] || rule.roman;
-  const kalaDay = v.kalaDay || 1;
-  if (!hit.eve && v.kala && (!hit.dayNo || hit.dayNo === kalaDay)) {
+  /* the pūjā day's place in the span, read from the dates: Dīpāvalī's
+     Lakṣmī Pūjā is the third day most years, but not when a tithi doubles */
+  const kalaDay = hit.start && hit.date ? Math.round((new Date(hit.date.getFullYear(), hit.date.getMonth(), hit.date.getDate()) - new Date(hit.start.getFullYear(), hit.start.getMonth(), hit.start.getDate())) / 86400000) + 1 : (v.kalaDay || 1);
+  const dayLine = hit.dayNo ? (V.dayLineOf && hit.start ? V.dayLineOf(v, hit.start, hit.dayNo) : (v.dayLines && v.dayLines[hit.dayNo - 1])) : null;
+  if (!hit.eve && v.kala && KALA[v.kala] && (!hit.dayNo || hit.dayNo === kalaDay)) {
     const w = V.kalaWindow(v, hit.date, loc);
-    if (w) sub = `${KALA[v.kala][T]} · ${PA.fmtTime(w.start)} – ${PA.fmtTime(w.end)}`;
-  } else if (hit.dayNo && v.dayLines && v.dayLines[hit.dayNo - 1]) {
-    const dl = v.dayLines[hit.dayNo - 1]; sub = dl[T] || dl.roman;
+    if (w) sub = w.end > w.start ? `${KALA[v.kala][T]} · ${PA.fmtTime(w.start)} – ${PA.fmtTime(w.end)}` : `${KALA[v.kala][T]} · ${PA.fmtTime(w.start)}`;
+  } else if (dayLine) {
+    sub = dayLine[T] || dayLine.roman;
   }
   if (hit.dayNo && hit.days > 1) {
     const dayOf = window.STUTI_L.t("vrataDayOf", L).replace("{n}", hit.dayNo).replace("{d}", hit.days);

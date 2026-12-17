@@ -75,14 +75,14 @@ function CalendarView({ go, lang = "deva" }) {
       let d;
       try { d = v.everyMonth ? v.find(cursor.y, cursor.m) : v.find(cursor.y); } catch (e) { d = null; }
       if (!d) continue;
-      /* a many-day parva marks each of its days; Dīpāvalī's span opens
-         before its own pūjā day, which is what `lead` says */
-      const lead = v.lead || 0;
-      const days = V.spanDays ? V.spanDays(v, new Date(d.getFullYear(), d.getMonth(), d.getDate() - lead)) : (v.days || 1);
+      /* a many-day parva marks each of its days, from the day that opens it
+         (Dīpāvalī's opens on Dhanatrayodaśī, before its own pūjā day) */
+      const start = V.startOf ? V.startOf(v, d) : new Date(d.getFullYear(), d.getMonth(), d.getDate() - (v.lead || 0));
+      const days = V.spanDays ? V.spanDays(v, start) : (v.days || 1);
       for (let i = 0; i < days; i++) {
-        const day = new Date(d.getFullYear(), d.getMonth(), d.getDate() - lead + i);
+        const day = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
         const key = V.dayKey(day);
-        (map[key] = map[key] || []).push(days > 1 ? Object.assign(Object.create(v), { dayNo: i + 1, days, spanMid: !!v.quiet && i > 0 && i < days - 1 }) : v);
+        (map[key] = map[key] || []).push(days > 1 ? Object.assign(Object.create(v), { dayNo: i + 1, days, spanStart: start, spanMid: !!v.quiet && i > 0 && i < days - 1 }) : v);
       }
     }
     return map;
@@ -483,7 +483,7 @@ function CalendarView({ go, lang = "deva" }) {
               <span className="cal-fest-dot" aria-hidden="true" />
               <span className="cal-fest-body">
                 <span className="cal-fest-name" style={{ fontFamily: calFont(lang) }}>{nameOf(v.name)}</span>
-                {v.dayNo && <span className="cal-fest-sub">{window.STUTI_L.t("vrataDayOf", lang).replace("{n}", v.dayNo).replace("{d}", v.days) + (v.dayLines && v.dayLines[v.dayNo - 1] ? " · " + nameOf(v.dayLines[v.dayNo - 1]) : "")}</span>}
+                {v.dayNo && (() => { const dl = V.dayLineOf ? V.dayLineOf(v, v.spanStart, v.dayNo) : (v.dayLines && v.dayLines[v.dayNo - 1]); return <span className="cal-fest-sub">{window.STUTI_L.t("vrataDayOf", lang).replace("{n}", v.dayNo).replace("{d}", v.days) + (dl ? " · " + nameOf(dl) : "")}</span>; })()}
               </span>
               <Icon name="next" size={15} />
             </button>

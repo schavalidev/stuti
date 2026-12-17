@@ -414,7 +414,7 @@ export const STUTI_TARPANA = (function () {
     /* saṅkrānti: the ingress instant, not a tithi */
     try {
       const s = (Pa.sankrantis(date.getFullYear()) || []).find((x) => {
-        const d2 = Pa.sankrantiDay(date.getFullYear(), x.rashi);
+        const d2 = (Pa.sankrantiParvaDay || Pa.sankrantiDay)(date.getFullYear(), x.rashi);
         return d2 && dayKeyOf(d2) === dayKeyOf(date);
       });
       if (s) out.push({ id: "sankranti-pitru", name: SANKRANTI_NAME, rashi: s.rashi });
@@ -466,7 +466,7 @@ export const STUTI_TARPANA = (function () {
 
     /* 12 saṅkrāntis */
     const sk = [];
-    try { (Pa.sankrantis(y) || []).forEach((s) => { const d = Pa.sankrantiDay(y, s.rashi); if (d) sk.push({ date: d, label: Pa.RASHI ? Pa.RASHI[s.rashi] : null }); }); } catch (e) {}
+    try { (Pa.sankrantis(y) || []).forEach((s) => { const d = (Pa.sankrantiParvaDay || Pa.sankrantiDay)(y, s.rashi); if (d) sk.push({ date: d, label: Pa.RASHI ? Pa.RASHI[s.rashi] : null }); }); } catch (e) {}
     push("sankranti", { roman: "The twelve saṅkrāntis", deva: "द्वादश सङ्क्रान्ति", tel: "పన్నెండు సంక్రాంతులు" },
       { roman: "Each solar ingress, with its own puṇyakāla — not a tithi rule.", tel: "ప్రతి సంక్రమణం, దాని పుణ్యకాలంతో — తిథి నియమం కాదు." }, sk);
 
@@ -833,7 +833,7 @@ export const STUTI_TARPANA = (function () {
       let nextS = null;
       [y, y + 1].forEach((yy) => {
         (Pa.sankrantis(yy) || []).forEach((s) => {
-          const d = Pa.sankrantiDay(yy, s.rashi);
+          const d = (Pa.sankrantiParvaDay || Pa.sankrantiDay)(yy, s.rashi);
           if (d && d >= today && (!nextS || d < nextS)) nextS = d;
         });
       });

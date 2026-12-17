@@ -146,7 +146,7 @@ function maDateIn(v, rng) {
     let d; try { d = v.everyMonth ? null : v.find(y); } catch (e) { d = null; }
     if (!d) continue;
     d = day(d);
-    const s = new Date(d.getFullYear(), d.getMonth(), d.getDate() - (v.lead || 0));
+    const s = typeof STUTI_VRATA !== "undefined" && STUTI_VRATA.startOf ? STUTI_VRATA.startOf(v, d) : new Date(d.getFullYear(), d.getMonth(), d.getDate() - (v.lead || 0));
     const span = typeof STUTI_VRATA !== "undefined" && STUTI_VRATA.spanDays ? STUTI_VRATA.spanDays(v, s) : (v.days || 1);
     const e = new Date(s.getFullYear(), s.getMonth(), s.getDate() + span - 1);
     if (s >= r0 && s <= r1) return s;

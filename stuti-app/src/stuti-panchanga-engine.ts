@@ -1112,6 +1112,34 @@ export const AKSHARA_PANCHANGA = (function () {
     return d;
   }
 
+  /* The day a saṅkrānti is KEPT as a parva — its puṇyakāla — which is not
+     always the day that opens the solar month (keptDay, above, which the
+     saura calendar counts from). Dharmasindhu's rule: a transit by day is
+     kept that day. A transit by night is kept on the day before it if it
+     falls before midnight, and on the day after if it falls after. Two
+     exceptions: Makara is always kept on the day after a night transit,
+     and Karka always on the day before. Reading every night transit as
+     "the next morning" put Karka 2026 (23:36, 16 Jul), Tulā 2026,
+     Meṣa 2028 and Kanyā 2028 one day late. */
+  function sankrantiParvaDay(year, rashi) {
+    const s = sankrantis(year).find((x) => x.rashi === rashi);
+    if (!s) return null;
+    const d = civilDay(s.jd), tz = effTz(REF_LOC, d);
+    const at = (day, min) => julianDay(day.getFullYear(), day.getMonth() + 1, day.getDate(), min / 60 - tz);
+    const pa = forDay(d, REF_LOC);
+    if (pa.sunrise == null || pa.sunset == null) return d;
+    const rise = at(d, pa.sunrise), set = at(d, pa.sunset);
+    const prev = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1);
+    const next = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+    if (s.jd >= rise && s.jd <= set) return d;              // by day
+    const afterSet = s.jd > set;                             // the evening of d
+    if (rashi === 9) return afterSet ? next : d;             // Makara: the morning after
+    if (rashi === 3) return afterSet ? d : prev;             // Karka: the day before the night
+    /* any other: before midnight the civil day is d itself, and after
+       midnight d is already the morning that follows — d either way */
+    return d;
+  }
+
   /* ---------- the solar month, and the day inside it ----------
      A saura saṅkalpa does not name the lunar māsa at all: it names the rāśi
      the sun stands in and the day counted from the saṅkrānti that opened it —
@@ -1203,6 +1231,6 @@ export const AKSHARA_PANCHANGA = (function () {
 
   return {
     locations, VARA, TITHI, NAKSHATRA, MASA, MASA_LUNAR, RITU, RASHI, nearest, effTz, sunRashi, masaOf,
-    forDay, sunTimes, findTithiDate, nextTithiFrom, dayOfSunrise, sankrantis, sankrantiDay, solarDate, fmtTime, fmtDur, toDeva,
+    forDay, sunTimes, findTithiDate, nextTithiFrom, dayOfSunrise, sankrantis, sankrantiDay, sankrantiParvaDay, solarDate, fmtTime, fmtDur, toDeva,
   };
 })();

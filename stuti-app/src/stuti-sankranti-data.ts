@@ -22,7 +22,7 @@ export const STUTI_SANKRANTI = (function () {
   const P = () => AKSHARA_PANCHANGA;
   /* rāśi indices, as the engine numbers them: Meṣa 0 … Mīna 11 */
   const R = { mesha: 0, karka: 3, kanya: 5, tula: 6, dhanu: 8, makara: 9 };
-  const on = (rashi) => (y) => { try { return P().sankrantiDay(y, rashi); } catch (e) { return null; } };
+  const on = (rashi) => (y) => { try { return P().sankrantiParvaDay(y, rashi); } catch (e) { return null; } };
 
   const entries = [
     /* ---------------------------------------------------------- */
