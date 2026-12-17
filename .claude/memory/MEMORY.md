@@ -1,0 +1,67 @@
+- [Stuti sourcing authority](stuti-sourcing-authority.md) — Gita Press is the authority; check for an embedded PDF text layer before reading page images, decode the whole volume before writing any of it, and treat a second witness's disagreement as evidence about your decoder too.
+- [Purāṇa source witnesses](stuti-purana-source-witnesses.md) — before declaring "no witness found", look for the Purāṇa named in the colophon on archive.org; its commentarial edition's OCR is a real independent witness.
+- [Parallel sessions](stuti-parallel-sessions.md) — several sessions write this corpus at once; counts drift, so don't reconcile by hand and check disk before authoring.
+- [Never merge into existing files](stuti-never-merge-files.md) — an existing file is never rewritten from a new witness; write a separate file, cross-reference both, and ask when they conflict.
+- [Prose register](stuti-prose-register.md) — all prose simple, direct, formal, respectful; written for an elder, never literary.
+- [Reader text-language selector](reader-hindi-awadhi-selector.md) — on the next design dump, remind the user; 31 non-Sanskrit files in four languages (Awadhi, Hindi, Braj, Tamil), so not a two-way toggle.
+- [Vernacular language split](stuti-vernacular-language-split.md) — Awadhi and Hindi texts are labelled and separated; a text exists in the language its author wrote it in, never translated across.
+- [Variant bracket audit](stuti-variant-bracket-audit.md) — the sweep is written and has run (bin/variant_sweep.py); nine candidate pairs await the user's go.
+- [Śākhā beats Gītā Press](stuti-sakha-beats-gita-press.md) — a GP edition in the wrong śākhā is not a weaker witness, it is not a witness at all; check which recension it prints before reaching for it.
+- [stotranidhi ASCII colon](stuti-stotranidhi-ascii-colon.md) — its Veda pages write visarga as `:`, so map it to `ः` before diffing or a clean collation reads as a failure.
+- [Sūktas carry their accent](stuti-suktas-carry-accent.md) — a sūkta is Vedic by nature, so an unaccented sūkta file is incomplete; find an accented source in its own śākhā, and check the page, not the site.
+- [Reader never sees sources](stuti-reader-never-sees-sources.md) — sourcing is apparatus, never shown to the reciter; keep it out of Title/Author/Blurb/counts and check with `bin/reader_view.py --audit`.
+- [vignanam accented Devanāgarī](stuti-vignanam-accented-devanagari.md) — vignanam does carry accented Devanāgarī Vedic text; 80 Taittirīya pāṭha pages, reachable only through its sitemap.xml with relative-path locs.
+- [Vrata source ladder](stuti-vrata-source-ladder.md) — the vrata reader is South Indian and Telugu, so Āru Vratālu (1999) is the base and the Sanskrit nibandhas are witnesses; Gītā Press and GRETIL publish no vrata vidhāna, and śākhā does not apply to this genre.
+- [stotranidhi quote-for-svarita](stuti-stotranidhi-quote-svarita.md) — it prints the dīrgha svarita as a Latin ” but uses the same mark as a real closing quote in prose; convert only on lines that already carry an accent.
+- [Nomu base source](stuti-nomu-base-source.md) — Balantrapu Venkataravu's Strila Vrata Kathalu is the authentic base for the 98 nomulu; it has a real text layer, its heading numerals are OCR-destroyed, and a blank duration is usually faithful.
+- [Lift accented text, don't type it](stuti-lift-accented-text-dont-type.md) — take accented Vedic lines from the fetched source by machine and diff byte for byte; a dropped anudātta is invisible on review and survives accent-stripped comparison.
+- [Header numbers are claims about output](stuti-header-numbers-are-claims.md) — every count and "corrected here" in a header must be read back off the built file, not written from the plan.
+- [Vālmīki Sundarakāṇḍa sources](stuti-valmiki-sundarakanda-sources.md) — which Gītā Press scan is readable and which is glyphless, GRETIL's Southern file does not carry this kāṇḍa, and the 68-sarga collation is already cached in bin/.
+- [Telugu anusvāra, no brackets](stuti-telugu-anusvara-first.md) — Telugu prints the anusvāra spelling alone; the bracketed conjunct was removed corpus-wide 27 Oct 2026, but a Telugu bracket can still be a real variant.
+- [Lists are listed](stuti-lists-are-listed.md) — ritual lists get one numbered item per line in deva/iast only; translations stay prose, accented lines are never numbered.
+- [Critical editions are a standing witness](stuti-ramayana-critical-edition.md) — corpus-wide: look for a scholarly edition before writing any file and collate against it; use bin/gretil.py, read the TEI XML, and say so when no such edition exists.
+- [Smārthamitra catalogue](stuti-smarthamitra-catalogue.md) — a bookseller's catalogue with no ritual text, but its vrata list is a bibliography of the Telugu Taittirīya prints; it led to a clean Kedāreśvara witness and to Vrata Cūḍāmaṇi 1928, whose OCR is unusable.
+- [vignanam Ṛgveda trap](stuti-vignanam-rigveda-trap.md) — its Taittirīya pages are sound accented Devanāgarī, but its Ṛgvedic pages are machine-converted from Aufrecht IAST with broken akṣaras; use sa.wikisource by pageid instead.
+- [Short replies](short-replies.md) — answer briefly and plainly; no long structured write-ups unless asked.
+- [Taittirīya tarpaṇa location](stuti-taittiriya-tarpana-location.md) — the daily tarpaṇa is inside the brahmayajña file; only the amāvāsyā tila-tarpaṇa is missing.
+- [Users outside India](stuti-users-outside-india.md) — many overseas users expected; GDPR-grade consent, non-SMS sign-in, international payments.
+- [GP āgamokta pūjā](stuti-gp-agamokta-puja.md) — Gītā Press 592 prints a full non-Vedic ṣoḍaśopacāra for any deity, with a देव/देवि gender rule; the authority for Paurāṇika pūjā substitutes.
+- [Vedic and Paurāṇika both kept](stuti-vedic-and-pauranika-both-kept.md) — the Vedic pūjā stays for the initiated; the Vedic-removed form is a separate new file for the uninitiated; never delete or overwrite.
+- [Vārāhī's enemies are inner](stuti-varahi-inner-enemies.md) — in Vārāhī texts, enemies = the six inner enemies; keep the word, gloss it.
+- [Audit Satyanārāyaṇa Paurāṇika twin](audit-satyanarayana-pauranika.md) — remind the user to audit it; GP 592 substitutes and reworded instructions are our own work
+- [Satyanārāyaṇa adhyāyas 6–9](satyanarayana-adhyayas-6-9.md) — remind the user to decide whether to add the print's extra kathā adhyāyas
+- [Kedāreśvara day open](stuti-kedareshwara-day-open.md) — the app shows Dīpāvali, the printed kalpa says Bhādrapada; the user has not ruled, so do not move find() alone.
+- [Śītalā Saptamī day open](stuti-shitala-day-open.md) — the print says the dark fortnight of Śrāvaṇa, the app's calendar the bright; the user has not ruled, so do not move find() alone.
+- [Push needs the user](stuti-push-needs-the-user.md) — push failed 19 Sep, worked 1 Oct; try once, report the real outcome, hand over the command if it fails.
+- [Preview browser has no service worker](stuti-preview-browser-no-sw.md) — the "unknown error fetching the script" on every built-bundle check is the pane, not the app.
+- [Sanskrit recension always](stuti-sanskrit-recension-always.md) — where a work exists in both Sanskrit and a vernacular, write the Sanskrit; settled on the Guru Caritra 19 Sep 2026.
+- [Guru Caritra sources](stuti-gurucaritra-sources.md) — DONE 23 Sep 2026, 2,008 verses; three Sanskrit recensions not one, never count verses from the contents table, and the print's own numbering jumps.
+- [Nārāyaṇīyam sources](stuti-narayaniyam-sources.md) — GP 639 is a phone scan with no text layer, and GRETIL merges verses across the 6/7 and 36/37 boundaries.
+- [Nārāyaṇīyam open decisions](narayaniyam-open-decisions.md) — daśaka 45's two verses are added from the Trivandrum 1912 print; only the pārāyaṇa schedule is still open.
+- [Workflow resume is session-bound](workflow-resume-is-session-bound.md) — a usage limit kills the run and resume does not survive a restart; keep batches to 16–18.
+- [Design pull via connector](stuti-design-pull-via-connector.md) — her project is an Artifact now, and it is a FORK of our design folder; take only what adds and drive the rest from her Changelog.html.
+- [Relay token and publish permission](stuti-relay-token-and-publish-permission.md) — mended 25 Oct 2026; the repeated invalid_grant was the restricted whole-Drive scope, not the token; now drive.file with the consent screen published.
+- [Corpus hyphenation](stuti-corpus-hyphenation.md) — whole Sanskrit corpus done 31 Oct 2026 (285k hyphens, undo via tag or ledger, never apply on top); epic wave not yet verified; upload pending.
+- [Two text lineages](stuti-two-text-lineages.md) — bundled app texts and corpus texts are separate lineages with different readings; cannot be matched by script, and the user ruled 31 Oct 2026 to leave both.
+- [Corpus delivery state](stuti-corpus-delivery-state.md) — LIVE since 27 Oct 2026: 2,015 texts on corpus.stutiapp.com; CORS is per-origin and the web origin is stuti-app.netlify.app, not stutiapp.com.
+- [pdfimages, not pdftoppm](stuti-pdfimages-not-pdftoppm.md) — pdftoppm re-renders and upsamples; a whole recension was misidentified from its output.
+- [Measure what you cannot read](stuti-measure-what-you-cannot-read.md) — line pitch gives a name count off a scan too poor to transcribe.
+- [Agents read with the crib open](stuti-agents-read-with-the-crib-open.md) — a subagent given a digital text will confirm it; brief transcribe-first, and distrust a clean divergence list.
+- [Gītā Press 1594 is finished](stuti-gita-press-1594-done.md) — all 22 done; it has no Subrahmaṇya, so minor deities need a printed edition found for them.
+- [Session numbering](session-numbering.md) — Stuti session titles are prefixed S1…S60 (S60 = 1 Oct 2026); number a new session on startup and carry it into the handoff.
+- [Bhāgavata sources](stuti-bhagavata-sources.md) — whole Purāṇa and both māhātmyas complete with meanings (māhātmyas 14 Nov 2026, not yet uploaded); two readings await the user's ruling.
+- [Gloss pass](stuti-gloss-pass.md) — how the meanings pass is run (add_meanings.py plus a brief handed to parallel agents) and where it stands; read before resuming it.
+- [Launch checklist](launch-checklist.md) — the tickable pending list lives in the repo at LAUNCH_CHECKLIST.md; read and update it rather than re-surveying the code.
+- [Schedules are not fixed](stuti-schedules-are-not-fixed.md) — time-based nudges stay opt-in and self-set; many reciters’ schedules depend on others’.
+- [Vālmīki Rāmāyaṇa build](stuti-valmiki-ramayana-build.md) — six kāṇḍas COMPLETE 22 Oct 2026 (S59): GP voted across all scans + agents read page crops; audit list open; IITK Uttara is the critical text.
+- [Gītā-Saṅgraha volume](stuti-gita-sangraha-volume.md) — Gītā Press publishes 25 Gītās in one volume; reach for it before saying GP has not published a minor Gītā, and its leaf numbers equal its printed pages.
+- [Aṣṭāvakra Gītā done](stuti-ashtavakra-gita-done.md) — 304 verses in 21 prakaraṇas, finished 13 Oct 2026; GP alone carries the 21st, and that chapter miscounts prakaraṇa 16.
+- [Telugu svara sits on the sunna](stuti-telugu-svara-sits-on-sunna.md) — the print puts the accent on the sunna, so the app's Telugu is faithful; do not shift it to match Devanāgarī.
+- [Saubhāgya-bhāskara](stuti-saubhagya-bhaskara.md) — Bhāskararāya's commentary has a usable text layer at archive.org, and it rules on how the thousand names are divided.
+- [Corpus lint and S75 audit](stuti-corpus-lint-audit.md) — bin/corpus_lint.py checks all files in 15 s; the 17 Oct report records 124 one-word fixes applied on the user's ruling, a fixed parser leak, and what still needs a witness.
+- [Audit S76](stuti-audit-s76.md) — AUDIT_S76.md; re-checked 9 Dec 2026 (S102), the block at its top is current; six launch-worthy fixes listed there.
+- [Rudram written](stuti-rudram-written.md) — Namakam and Camakam in the corpus since 5 Dec 2026 (S109), accented, with meanings; the anuvāka-1 recited closing awaits a ruling; corpus upload pending.
+- [Renamed Anushtaanam](stuti-renamed-anushtaanam.md) — visible name changed 27 Nov 2026 via fix-app-name.mjs; app id, keys, APK name, domains still say Stuti on purpose.
+- [stotranidhi accent check](stotranidhi-accent-check.md) — S107, 5 Dec 2026: 52 of 79 accented files agree fully; 16 vignanam-lineage files await the user’s ruling; tools and report in stotras/.
+- [Audit S106](stuti-audit-s106.md) — the 5 Dec 2026 corpus audit: report, evidence, and the refutation pass that never ran.
+- [Never assume, use data](never-assume-use-data.md) — measure lengths and rules with the engine across years before writing or ruling anything out; a wrong day is wrong even if it fixes itself tomorrow.
