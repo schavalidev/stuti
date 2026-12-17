@@ -538,8 +538,7 @@ is bought.
 
 - [x] Build stamp matches the changelog (0.9.107 / 2026.10.03, S64), and
       `release-apk.sh` now refuses to build when they disagree
-- [x] Google Play developer account created (17 Dec 2026, S110), on a Google
-      account other than the maker's personal one
+- [x] Google Play developer account created (17 Dec 2026, S110)
 - [ ] Confirm in Play Console (Settings > Developer account) whether it is
       Personal or Organisation. Personal means a closed test with at least 12
       testers for 14 days in a row before production access, so recruit the
