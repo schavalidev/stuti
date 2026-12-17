@@ -538,6 +538,16 @@ is bought.
 
 - [x] Build stamp matches the changelog (0.9.107 / 2026.10.03, S64), and
       `release-apk.sh` now refuses to build when they disagree
+- [x] Google Play developer account created (17 Dec 2026, S110), on a Google
+      account other than the maker's personal one
+- [ ] Confirm in Play Console (Settings > Developer account) whether it is
+      Personal or Organisation. Personal means a closed test with at least 12
+      testers for 14 days in a row before production access, so recruit the
+      12 now: the clock is the longest lead time left
+- [ ] Play Console forms: Data safety, content rating, target audience,
+      privacy policy link, and a web page for account deletion requests
+- [ ] Store listing: 512 px icon (a new one is being drawn, S110), feature
+      graphic 1024 x 500, phone screenshots, short and full description
 - [ ] `GATE = "matsya"` — set to null for a public build
 - [ ] `CHANNEL = "beta"` — move to `release`
 - [ ] Keep the beta latch's grandfather clause in `main.tsx` for devices that finished
