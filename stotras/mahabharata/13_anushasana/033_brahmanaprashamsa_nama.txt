@@ -10,7 +10,7 @@ Sort: 13033
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 27, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
@@ -180,10 +180,10 @@ hi: ये चाहें तो जो देवता नहीं है उ
 
 --- verse 18 ---
 deva:
-परिवादं च ये कुर्र्युर्ब्राह्मणानामचेतसः ।
+परिवादं च ये कुर्युर्ब्राह्मणानामचेतसः ।
 सत्यं ब्रवीमि ते राजन् विनश्येयुर्न संशयः ॥
 iast:
-parivādaṁ ca ye kurryurbrāhmaṇānāmacetasaḥ |
+parivādaṁ ca ye kuryurbrāhmaṇānāmacetasaḥ |
 satyaṁ bravīmi te rājan vinaśyeyurna saṁśayaḥ ||
 hi: राजन्! मैं तुमसे यह सच्ची बात बता रहा हूँ कि जो मूढ़ मानव ब्राह्मणोंकी निन्दा करते हैं वे नष्ट हो जाते हैं—इसमें संशय नहीं है
 
@@ -212,7 +212,7 @@ deva:
 iast:
 śakā yavanakāmbojāstāstāḥ kṣatriyajātayaḥ |
 vṛṣalatvaṁ parigatā brāhmaṇānāmadarśanāt ||
-hi: शक, यवन और काम्बोज आदि जातियाँ पहले क्षत्रिय ही थीं; किंतु ब्राह्मणोंकी कृपादृष्टिसे वंञ्चित होनेके कारण उन्हें वृषल (शूद्र एवं म्लेच्छ) होना पड़ा
+hi: शक, यवन और काम्बोज आदि जातियाँ पहले क्षत्रिय ही थीं; किंतु ब्राह्मणोंकी कृपादृष्टिसे वञ्चिंत होनेके कारण उन्हें वृषल (शूद्र एवं म्लेच्छ) होना पड़ा
 
 --- verse 22 ---
 deva:
@@ -269,6 +269,6 @@ hi: राजन्! हवाको मुट्ठीमें पकड़न
 
 --- verse none ---
 deva:
-इति श्रीमहाभारते अनुशासनपर्वणि दानधर्मपर्वणि ब्राह्मणप्रशंसा नाम त्रयस्त्रि्ांशोऽध्यायः ॥
+इति श्रीमहाभारते अनुशासनपर्वणि दानधर्मपर्वणि ब्राह्मणप्रशंसा नाम त्रयस्त्रिंशोऽध्यायः ॥
 iast:
 iti śrīmahābhārate anuśāsanaparvaṇi dānadharmaparvaṇi brāhmaṇapraśaṁsā nāma trayastriṁśo'dhyāyaḥ ||

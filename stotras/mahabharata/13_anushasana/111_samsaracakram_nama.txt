@@ -10,7 +10,7 @@ Sort: 13111
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 133 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 133 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 4 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 133, plus the closing colophon printed unnumbered.
 
@@ -261,11 +261,11 @@ hi: तदनन्तर धर्मयुक्त वह जीव इहल
 --- verse 27 ---
 deva:
 युधिष्ठिर उवाच
-तद् दर्शितं भगवता यथा धर्र्मोऽनुगच्छति ।
+तद् दर्शितं भगवता यथा धर्मोऽनुगच्छति ।
 एतत् तु ज्ञातुमिच्छामि कथं रेतः प्रवर्तते ॥
 iast:
 yudhiṣṭhira uvāca
-tad darśitaṁ bhagavatā yathā dharrmo'nugacchati |
+tad darśitaṁ bhagavatā yathā dharmo'nugacchati |
 etat tu jñātumicchāmi kathaṁ retaḥ pravartate ||
 hi: युधिष्ठिरने पूछा— भगवन्! धर्म जिस प्रकार जीवका अनुसरण करता है, वह तो आपने समझा दिया । अब मैं यह जानना चाहता हूँ कि इस शरीरमें वीर्यकी उत्पत्ति कैसे होती है? बृहस्पतिरुवाच
 
@@ -329,11 +329,11 @@ hi: शरीरमें सम्पूर्ण भूतोंसे यु�
 --- verse 34 ---
 deva:
 युधिष्ठिर उवाच
-त्वगस्थिमांसमुत्सृज्य तैश्च भूर्तैविर्वजितः ।
+त्वगस्थिमांसमुत्सृज्य तैश्च भूतैर्विवर्जितः ।
 जीवः स भगवन् क्वस्थः सुखदुःखे समश्नुते ॥
 iast:
 yudhiṣṭhira uvāca
-tvagasthimāṁsamutsṛjya taiśca bhūrtaivirvajitaḥ |
+tvagasthimāṁsamutsṛjya taiśca bhūtairvivarjitaḥ |
 jīvaḥ sa bhagavan kvasthaḥ sukhaduḥkhe samaśnute ||
 hi: युधिष्ठिरने पूछा— भगवन्! जीव त्वचा, अस्थि और मांसमय शरीरका त्याग करके जब पाँचों भूतोंके सम्बन्धसे पृथक् हो जाता है, तब कहाँ रहकर वह सुख-दुःखका उपभोग करता है? बृहस्पतिरुवाच
 
@@ -411,10 +411,10 @@ hi: शास्त्र, इतिहास और वेदमें जो �
 --- verse 43 ---
 deva:
 इह स्थानानि पुण्यानि देवतुल्यानि भूपते ।
-तिर्र्यग्योन्यतिरिक्तानि गतिमन्ति च सर्वशः ॥
+तिर्यग्योन्यतिरिक्तानि गतिमन्ति च सर्वशः ॥
 iast:
 iha sthānāni puṇyāni devatulyāni bhūpate |
-tirryagyonyatiriktāni gatimanti ca sarvaśaḥ ||
+tiryagyonyatiriktāni gatimanti ca sarvaśaḥ ||
 hi: भूपाल! इस यमलोकमें देवलोकके समान पुण्यमय स्थान भी हैं, जिनमें तिर्यक् (तथा कीट-पतंग आदि) योनिके प्राणियोंको छोड़कर समस्त पुण्यात्मा जंगम जीव जाते हैं
 
 --- verse 44 ---
@@ -1210,11 +1210,11 @@ etanmayā mahārāja brahmaṇo vadataḥ purā ||
 --- verse 133 ---
 deva:
 सुरर्षीणां श्रुतं मध्ये पृष्टश्चापि यथातथम् ।
-मयापि तच्च कार्त्स्न्येन यथावदनुर्वणितम् ।
+मयापि तच्च कार्त्स्न्येन यथावदनुवर्णितम् ।
 एतच्छ्रुत्वा महाराज धर्मे कुरु मनः सदा ॥
 iast:
 surarṣīṇāṁ śrutaṁ madhye pṛṣṭaścāpi yathātatham |
-mayāpi tacca kārtsnyena yathāvadanurvaṇitam |
+mayāpi tacca kārtsnyena yathāvadanuvarṇitam |
 etacchrutvā mahārāja dharme kuru manaḥ sadā ||
 hi: भरतनन्दन! अब दूसरी बार बातचीतके प्रसंगमें फिर कभी इस विषयको सुनना । महाराज! पूर्वकालमें ब्रह्माजी देवर्षियोंके बीच यह प्रसंग सुना रहे थे । वहाँ उन्हींके मुँहसे मैंने ये सारी बातें सुनी थीं और तुम्हारे पूछनेपर उन्हीं सब बातोंका मैंने भी यथार्थरूपसे वर्णन किया है । राजन्! यह सुनकर तुम सदा धर्ममें मन लगाओ
 

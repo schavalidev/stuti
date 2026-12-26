@@ -10,7 +10,7 @@ Sort: 12138
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 221 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 221 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 221, plus the closing colophon printed unnumbered.
 
@@ -29,10 +29,10 @@ hi: युधिष्ठिर बोले— भरतश्रेष्ठ! 
 
 --- verse 2 ---
 deva:
-तदिच्छामि परां श्रोतुं बुंद्धि ते भरतर्षभ ।
+तदिच्छामि परां श्रोतुं बुद्धिं ते भरतर्षभ ।
 यथा राजा न मुह्येत शत्रुभिः परिवारितः ॥
 iast:
-tadicchāmi parāṁ śrotuṁ buṁddhi te bharatarṣabha |
+tadicchāmi parāṁ śrotuṁ buddhiṁ te bharatarṣabha |
 yathā rājā na muhyeta śatrubhiḥ parivāritaḥ ||
 
 --- verse 3 ---
@@ -429,10 +429,10 @@ hi: “विद्वान् शत्रु भी अच्छा होत
 
 --- verse 47 ---
 deva:
-मम त्वमित्रे मार्जार‘ जीवितं सम्प्रतिष्ठितम् ।
+मम त्वमित्रे मार्जारे जीवितं सम्प्रतिष्ठितम् ।
 हन्तास्मै सम्प्रवक्ष्यामि हेतुमात्माभिरक्षणे ॥
 iast:
-mama tvamitre mārjāra‘ jīvitaṁ sampratiṣṭhitam |
+mama tvamitre mārjāre jīvitaṁ sampratiṣṭhitam |
 hantāsmai sampravakṣyāmi hetumātmābhirakṣaṇe ||
 hi: “अच्छा, अब मैं इसे आत्मरक्षाके लिये एक युक्ति बता रहा हूँ । सम्भव है, यह शत्रु इस समय मेरी संगतिसे विद्वान् हो जाय—विवेकसे काम ले”
 
@@ -770,11 +770,11 @@ hi: भीष्मजी कहते हैं— युधिष्ठिर!
 --- verse 84 ---
 deva:
 ४२०श्रीमहाभारते ।
-एवमाश्वासितो विद्वान् मार्जार‘ण स मूषिकः ।
+एवमाश्वासितो विद्वान् मार्जारेण स मूषिकः ।
 मार्जारोरसि विस्रब्धः सुष्वाप पितृमातृवत् ॥
 iast:
 420śrīmahābhārate |
-evamāśvāsito vidvān mārjāra‘ṇa sa mūṣikaḥ |
+evamāśvāsito vidvān mārjāreṇa sa mūṣikaḥ |
 mārjārorasi visrabdhaḥ suṣvāpa pitṛmātṛvat ||
 hi: बिलावने जब उस विद्वान् चूहेको पूर्वोक्तरूपसे आश्वासन दिया, तब वह माता-पिताकी गोदके समान उस बिलावकी छातीपर निर्भय होकर सो गया
 
@@ -1228,10 +1228,10 @@ hi: “तुम साक्षात् शुक्राचार्यक�
 
 --- verse 135 ---
 deva:
-एवमुक्तः परां शान्तिं मार्जार‘ण स मूषिकः ।
+एवमुक्तः परां शान्तिं मार्जारेण स मूषिकः ।
 उवाच परमन्त्रज्ञः श्लक्ष्णमात्महितं वचः ॥
 iast:
-evamuktaḥ parāṁ śāntiṁ mārjāra‘ṇa sa mūṣikaḥ |
+evamuktaḥ parāṁ śāntiṁ mārjāreṇa sa mūṣikaḥ |
 uvāca paramantrajñaḥ ślakṣṇamātmahitaṁ vacaḥ ||
 hi: बिलावकी ऐसी परम शान्तिपूर्ण बातें सुनकर उत्तम मन्त्रणाके ज्ञाता चूहेने मधुर वाणीमें अपने लिये हितकर वचन कहा—
 
@@ -1724,10 +1724,10 @@ hi: यदि तुम कह दो तो मैं बन्धु-बान
 --- verse 190 ---
 deva:
 तदेतद् धर्मतत्त्वज्ञ न त्वं शंकितुमर्हसि ।
-इति संस्तूयमानोऽपि मार्जार‘ण स मूषिकः ॥
+इति संस्तूयमानोऽपि मार्जारेण स मूषिकः ॥
 iast:
 tadetad dharmatattvajña na tvaṁ śaṁkitumarhasi |
-iti saṁstūyamāno'pi mārjāra‘ṇa sa mūṣikaḥ ||
+iti saṁstūyamāno'pi mārjāreṇa sa mūṣikaḥ ||
 hi: बिलावके द्वरा इस प्रकारकी स्तुति की जानेपर भी चूहा अपने मनसे गम्भीर भाव ही धारण किये रहा । उसने मार्जारसे पुनः इस प्रकार कहा-
 
 --- verse 191 ---
@@ -1938,10 +1938,10 @@ hi: युधिष्ठिर! इस प्रकार यह मैंन�
 --- verse 214 ---
 deva:
 श्रुत्वा त्वं सुहृदां मध्ये यथावत् समुपाचर ।
-उपलभ्य मतिं चाग्रयामरिमित्रान्तरं तथा ॥
+उपलभ्य मतिं चाग्र्यामरिमित्रान्तरं तथा ॥
 iast:
 śrutvā tvaṁ suhṛdāṁ madhye yathāvat samupācara |
-upalabhya matiṁ cāgrayāmarimitrāntaraṁ tathā ||
+upalabhya matiṁ cāgryāmarimitrāntaraṁ tathā ||
 hi: श्रेष्ठ बुद्धिका आश्रय लेकर शत्रु और मित्रके भेद, संधि और विग्रह के अवसरका तथा विपत्तिसे छूटनेके उपायका ज्ञान प्राप्त करना चाहिये
 
 --- verse 215 ---

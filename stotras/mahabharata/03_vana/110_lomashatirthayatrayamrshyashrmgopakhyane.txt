@@ -10,7 +10,7 @@ Sort: 3110
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 58 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 58 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 2 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 58, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
@@ -477,10 +477,10 @@ tato'ṅgapatirāhūya sacivān mantrakovidān ||
 
 --- verse 51 ---
 deva:
-ऋष्यशृङ्गागमे यत्तमकरोन्मन्त्रनिश्चये ।
+ऋष्यशृङ्गागमे यत्नमकरोन्मन्त्रनिश्चये ।
 सोऽध्यगच्छदुपायं तु तैरमात्यैः सहाच्युतः ॥
 iast:
-ṛṣyaśṛṅgāgame yattamakaronmantraniścaye |
+ṛṣyaśṛṅgāgame yatnamakaronmantraniścaye |
 so'dhyagacchadupāyaṁ tu tairamātyaiḥ sahācyutaḥ ||
 
 --- verse 52 ---
@@ -536,11 +536,11 @@ hi: “महाराज! मैं उन तपोधन मुनिकु�
 
 --- verse 58 ---
 deva:
-धनं च प्रददौ भूरि रत्तानि विविधानि च ।
+धनं च प्रददौ भूरि रत्नानि विविधानि च ।
 ततो रूपेण सम्पन्ना वयसा च महीपते ।
 स्त्रिय आदाय काश्चित् सा जगाम वनमञ्जसा ॥
 iast:
-dhanaṁ ca pradadau bhūri rattāni vividhāni ca |
+dhanaṁ ca pradadau bhūri ratnāni vividhāni ca |
 tato rūpeṇa sampannā vayasā ca mahīpate |
 striya ādāya kāścit sā jagāma vanamañjasā ||
 hi: साथ ही उसे प्रचुर धन और नाना प्रकारके रत्त भी दिये । युधिष्ठिर! तदनन्तर वह वेश्या रूप और यौवनसे सम्पन्न कुछ सुन्दरी स्त्रियोंको साथ लेकर शीघ्रतापूर्वक वनकी ओर चल दी

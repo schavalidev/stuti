@@ -10,7 +10,7 @@ Sort: 3107
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 69 verses here. Verse numbers not found by the reader, to be checked against the page: 15, 40. 4 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 69 verses here. Verse numbers not found by the reader, to be checked against the page: 15, 40. 4 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 2 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 67, plus 4 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
@@ -119,11 +119,11 @@ hi: भरतश्रेष्ठ! तदनन्तर बहुत समय
 --- verse 12 ---
 deva:
 तस्याश्वो व्यचरद् भूमिं पुत्रैः स परिरक्षितः ।
-(सर्वैर‘व महोत्साहैः स्वच्छन्दप्रचरो नृप ।) ।
+(सर्वैरेव महोत्साहैः स्वच्छन्दप्रचरो नृप ।) ।
 समुद्रं स समासाद्य निस्तोयं भीमदर्शनम् ॥
 iast:
 tasyāśvo vyacarad bhūmiṁ putraiḥ sa parirakṣitaḥ |
-(sarvaira‘va mahotsāhaiḥ svacchandapracaro nṛpa |) |
+(sarvaireva mahotsāhaiḥ svacchandapracaro nṛpa |) |
 samudraṁ sa samāsādya nistoyaṁ bhīmadarśanam ||
 
 --- verse 13 ---
@@ -214,10 +214,10 @@ athāpaśyanta te vīrāḥ pṛthivīmavadāritām ||
 --- verse 23 ---
 deva:
 समासाद्य बिलं तच्चाप्यखनन् सगरात्मजाः ।
-कुद्दालैर्ह्रेषुकैश्चैव समुद्रं यत्तमास्थिताः ॥
+कुद्दालैर्ह्रेषुकैश्चैव समुद्रं यत्नमास्थिताः ॥
 iast:
 samāsādya bilaṁ taccāpyakhanan sagarātmajāḥ |
-kuddālairhreṣukaiścaiva samudraṁ yattamāsthitāḥ ||
+kuddālairhreṣukaiścaiva samudraṁ yatnamāsthitāḥ ||
 hi: उस बिलके पास पहुँचकर सगरपुत्रोंने कुदालोंऔर फावड़ोंसे समुद्रको प्रयत्तपूर्वक खोदना आरम्भ किया॥
 
 --- verse 24 ---
@@ -618,10 +618,10 @@ dilīpastu tataḥ śrutvā pitṝṇāṁ nidhanaṁ mahat ||
 --- verse 67 ---
 deva:
 पर्यतप्यत दुःखेन तेषां गतिमचिन्तयत् ।
-गङ्गावतरणे यत्तं सुमहच्चाकरोन्नृपः ॥
+गङ्गावतरणे यत्नं सुमहच्चाकरोन्नृपः ॥
 iast:
 paryatapyata duḥkhena teṣāṁ gatimacintayat |
-gaṅgāvataraṇe yattaṁ sumahaccākaronnṛpaḥ ||
+gaṅgāvataraṇe yatnaṁ sumahaccākaronnṛpaḥ ||
 hi: दिलीपको राज्य देकर अंशुमान् भी परलोकवासी हुए । दिलीपने जब अपने पितरोंके महान् संहारका समाचार सुना, तब वे दुःखसे संतप्त हो उठे और उनकी सद्गतिका उपाय सोचने लगे । राजा दिलीपने गंगाजीको इस भूतलपर उतारनेके लिये महान् प्रयत्त किया
 
 --- verse 68 ---

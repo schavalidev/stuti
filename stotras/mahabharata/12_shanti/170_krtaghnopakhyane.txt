@@ -10,7 +10,7 @@ Sort: 12170
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 26 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 26 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 26, plus the closing colophon printed unnumbered.
 
@@ -185,10 +185,10 @@ hi: राजन्! उसके ऐसा कहनेपर गौतम व�
 --- verse 19 ---
 deva:
 ततो मेरुव्रजं नाम नगरं शैलतोरणम् ।
-शैलप्राकारवपं्र च शैलयन्त्राकुलं तथा ॥
+शैलप्राकारवप्रं च शैलयन्त्राकुलं तथा ॥
 iast:
 tato meruvrajaṁ nāma nagaraṁ śailatoraṇam |
-śailaprākāravapaṁra ca śailayantrākulaṁ tathā ||
+śailaprākāravapraṁ ca śailayantrākulaṁ tathā ||
 hi: चलते-चलते वह मेरुव्रज नामक नगरमें जा पहुँचा, जिसके चारों ओर पर्वतोंके टीले और पर्वतोंकी ही चहारदीवारी थी । उसका सदर फाटक भी एक पर्वत ही था । नगरकी रक्षाके लिये सब ओर शिलाकी बड़ीबड़ी चट्टानें और मशीनें थीं
 
 --- verse 20 ---

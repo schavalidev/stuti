@@ -10,7 +10,7 @@ Sort: 13018
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 83 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 83 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 83, plus the closing colophon printed unnumbered.
 
@@ -47,10 +47,10 @@ hi: “पाण्डुनन्दन! इसके पाठसे मैं
 
 --- verse 4 ---
 deva:
-कपिलश्च ततः प्राह सांर्ख्यषिर्देवसम्मतः ।
+कपिलश्च ततः प्राह सांख्यर्षिर्देवसम्मतः ।
 मया जन्मान्यनेकानि भक्त्या चाराधितो भवः ॥
 iast:
-kapilaśca tataḥ prāha sāṁrkhyaṣirdevasammataḥ |
+kapilaśca tataḥ prāha sāṁkhyarṣirdevasammataḥ |
 mayā janmānyanekāni bhaktyā cārādhito bhavaḥ ||
 hi: “तत्पश्चात् वहाँ सांख्यके आचार्य देवसम्मानित कपिलने कहा—“मैंने भी अनेक जन्मोंतक भक्तिभावसे भगवान् शंकरकी आराधना की थी । इससे प्रसन्न होकर भगवान्ने मुझे भवभयनाशक ज्ञान प्रदान किया था”
 

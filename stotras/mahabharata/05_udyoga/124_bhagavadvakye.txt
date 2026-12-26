@@ -10,7 +10,7 @@ Sort: 5124
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 62 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 62 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 62, plus the closing colophon printed unnumbered.
 
@@ -140,10 +140,10 @@ hi: “तुम्हारे भीतर यह विपरीत वृत
 --- verse 14 ---
 deva:
 तमनर्थं परिहरन्नात्मश्रेयः करिष्यसि ।
-भ्रातृ ृणामथ भृत्यानां मित्राणां च परंतप ॥
+भ्रातॄणामथ भृत्यानां मित्राणां च परंतप ॥
 iast:
 tamanarthaṁ pariharannātmaśreyaḥ kariṣyasi |
-bhrātṛ ṇāmatha bhṛtyānāṁ mitrāṇāṁ ca paraṁtapa ||
+bhrātṝṇāmatha bhṛtyānāṁ mitrāṇāṁ ca paraṁtapa ||
 hi: “परंतप! यदि तुम उस अनर्थकारी दुराग्रहको छोड़ दो तो अपने कल्याणके साथ ही भाइयों, सेवकों तथा मित्रोंका भी महान् हित-साधन करोगे
 
 --- verse 15 ---
@@ -539,10 +539,10 @@ hi: “जो समरभूमिमें अर्जुनको जीत 
 
 --- verse 58 ---
 deva:
-पश्य पुत्रांस्तथा भ्रातृञ्ज्ञातीन् सम्बन्धिनस्तथा ।
+पश्य पुत्रांस्तथा भ्रातॄञ्ज्ञातीन् सम्बन्धिनस्तथा ।
 त्वत्कृते न विनश्येयुरिमे भरतसत्तमाः ॥
 iast:
-paśya putrāṁstathā bhrātṛñjñātīn sambandhinastathā |
+paśya putrāṁstathā bhrātṝñjñātīn sambandhinastathā |
 tvatkṛte na vinaśyeyurime bharatasattamāḥ ||
 hi: “दुर्योधन! अपने इन पुत्रों, भाइयों, कुटुम्बीजनों और सगे-सम्बन्धियोंकी ओर तो देखो । ये श्रेष्ठ भरतवंशी तुम्हारे कारण नष्ट न हो जायँ
 

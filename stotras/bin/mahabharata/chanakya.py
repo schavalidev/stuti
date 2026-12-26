@@ -69,6 +69,8 @@ def tokens(s):
         if c == 'Z':
             out.append(REPH); out.append('ं'); i += 1; continue
         if c == 'Á':
+            if i + 1 < len(s) and s[i + 1] == '¢':
+                out += [IMAT, ANU]; i += 2; continue   # ि and ं both typed before the cluster
             out.append(IMAT); i += 1; continue
         if c == 'Ï':   # र्विं-type: reph on next syllable, i-matra, anusvara
             out += [FREPH, IMAT, ANU]; i += 1; continue
@@ -76,6 +78,14 @@ def tokens(s):
             out += [IMAT, ANU]; i += 1; continue
         if c == 'Ì':   # i-matra carrying a reph for the next syllable (वÌजत = वर्जित)
             out.append(FREPH); out.append(IMAT); i += 1; continue
+        if c == 'Á' and i + 1 < len(s) and s[i + 1] == '¢':
+            out += [IMAT, ANU]; i += 2; continue   # ि and ं both typed before the cluster
+        if c == '˛' and i + 1 < len(s) and s[i + 1] == '˛':
+            i += 1; continue           # doubled ्र under a conjunct
+        if c == '‘' and out and out[-1][-1:] >= 'क' and out[-1][-1:] <= 'ह':
+            out.append('े'); i += 1; continue   # the े glyph after र, not a quote
+        if c == 'Ê' and len(out) >= 2 and out[-1] == 'ं' and out[-2].endswith(H) and out[-2] != H:
+            out[-2] = out[-2][:-1]; i += 1; continue   # half form, ं, then the stroke that completes it
         if c == '˝' and i + 1 < len(s) and s[i + 1] == '˝':
             i += 1; continue           # the typesetter's doubled ्र
         if c == ' ' and out and out[-1].endswith(H) and out[-1] != H and i + 1 < len(s) \
@@ -176,6 +186,20 @@ def page_lines(doc, p):
                 cur = {'y': y, 'x0': x, 'xl': x, 'font': font, 'size': sp['size'], 'raw': ''}
                 runs.append(cur)
             cur['raw'] += chr(c[0]); cur['xl'] = x
+    # A combining glyph is sometimes set as a run of its own, a point or two off the
+    # baseline and of zero width: the ृ that makes ॄ in पितॄन्, the ्र of सहस्र.  It belongs at
+    # the end of the run immediately to its left on the same line.
+    keep = []
+    for r in runs:
+        if len(r['raw']) == 1 and r['raw'] in 'Î˝˛¸ÔÈ‰Í' and r['xl'] == r['x0']:
+            left = [q for q in runs if q is not r and q['font'] == r['font']
+                    and abs(q['y'] - r['y']) <= 3 and q['xl'] <= r['x0'] + 0.5
+                    and r['x0'] - q['xl'] < 15 and len(q['raw']) > 1]
+            if left:
+                max(left, key=lambda q: q['xl'])['raw'] += r['raw']
+                continue
+        keep.append(r)
+    runs = keep
     out = []
     for r in sorted(runs, key=lambda r: (r['x0'] > 220, r['y'], r['x0'])):
         if not r['raw'].strip():

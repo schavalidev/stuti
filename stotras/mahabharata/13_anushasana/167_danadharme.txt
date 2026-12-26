@@ -10,7 +10,7 @@ Sort: 13167
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 2 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 52, plus the closing colophon printed unnumbered.
 
@@ -376,17 +376,17 @@ hi: कमलनयन श्रीकृष्ण! पुरुषोत्त�
 --- verse 40 ---
 deva:
 रक्ष्याश्च ते पाण्डवेया भवान् येषां परायणम् ।
-उक्तवानस्मि दुर्बुंद्धि मन्दं दुर्योधनं तदा ॥
+उक्तवानस्मि दुर्बुद्धिं मन्दं दुर्योधनं तदा ॥
 iast:
 rakṣyāśca te pāṇḍaveyā bhavān yeṣāṁ parāyaṇam |
-uktavānasmi durbuṁddhi mandaṁ duryodhanaṁ tadā ||
+uktavānasmi durbuddhiṁ mandaṁ duryodhanaṁ tadā ||
 
 --- verse 41 ---
 deva:
-“यतः कृष्णस्ततो धर्मो” यतो धर्मस्ततो जयः ।
+‘यतः कृष्णस्ततो धर्मो’ यतो धर्मस्ततो जयः ।
 वासुदेवेन तीर्थेन पुत्र संशाम्य पाण्डवैः ॥
 iast:
-“yataḥ kṛṣṇastato dharmo” yato dharmastato jayaḥ |
+‘yataḥ kṛṣṇastato dharmo’ yato dharmastato jayaḥ |
 vāsudevena tīrthena putra saṁśāmya pāṇḍavaiḥ ||
 
 --- verse 42 ---

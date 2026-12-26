@@ -10,7 +10,7 @@ Sort: 5125
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 27, plus the closing colophon printed unnumbered.
 
@@ -138,10 +138,10 @@ hi: “जो लोग तुम्हें युद्धके लिये
 
 --- verse 14 ---
 deva:
-मा जीघनः प्रजाः सर्वाः पुत्रान् भ्रातृंस्तथैव च ।
+मा जीघनः प्रजाः सर्वाः पुत्रान् भ्रातॄंस्तथैव च ।
 वासुदेवार्जुनौ यत्र विद्ध्यजेयानलं हि तान् ॥
 iast:
-mā jīghanaḥ prajāḥ sarvāḥ putrān bhrātṛṁstathaiva ca |
+mā jīghanaḥ prajāḥ sarvāḥ putrān bhrātṝṁstathaiva ca |
 vāsudevārjunau yatra viddhyajeyānalaṁ hi tān ||
 hi: “समस्त प्रजाओं, पुत्रों और भाइयोंकी हत्या न कराओ । जिनकी ओर भगवान् श्रीकृष्ण और अर्जुन हैं, उन्हें युद्धमें अजेय समझो
 

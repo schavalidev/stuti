@@ -10,7 +10,7 @@ Sort: 12284
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 203 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 2 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 203 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 3 place(s) the two digital files of the Gītā Press volume disagreed, and the word was settled by reading the page image. In 2 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 203, plus the closing colophon printed unnumbered.
 
@@ -799,10 +799,10 @@ hi: जिनकी स्तुति हो चुकी है, वे आप
 
 --- verse 85 ---
 deva:
-नमो होत्रेऽथ मन्त्राय शुक£ध्वजपताकिने ।
+नमो होत्रेऽथ मन्त्राय शुक्लध्वजपताकिने ।
 नमो नाभाय नाभ्याय नमः कटकटाय च ॥
 iast:
-namo hotre'tha mantrāya śuka£dhvajapatākine |
+namo hotre'tha mantrāya śukladhvajapatākine |
 namo nābhāya nābhyāya namaḥ kaṭakaṭāya ca ||
 hi: आप ही होता और मन्त्र हैं । आपको नमस्कार है । आपकी ध्वजा और पताकाका रंग श्वेत है । आपको नमस्कार है । आप नाभ (नाभिमें सम्पूर्ण जगत्को धारण करनेवाले), नाभ्य (संसार-चक्रके नाभि-स्थान) तथा कट-कट (आवरणके भी आवरण) हैं । आपको नमस्कार है
 
@@ -1262,7 +1262,7 @@ deva:
 iast:
 unmeṣaśca nimeṣaśca kṣutaṁ jṛmbhitameva ca |
 lohitāntargatā dṛṣṭirmahāvaktro mahodaraḥ ||
-hi: आप पवित्राेंंके भी पवित्र और मंगलोंके भी मंगल हैं । आप ही गिरिक (अचेतनको भी चेतन करनेवाले), हिंडुक (गमनागमन करनेवाले), संसार-वृक्ष, जीव, शरीर, प्राण, सत्त्व, रज, तम, अप्रमद (स्त्रीरहित— ऊर्ध्वर‘ता), प्राण, अपान, समान, उदान, व्यान, उन्मेष, निमेष (आँखोंका खोलना-मींचना), छींकना और जँभाई लेना आदि चेष्टाएँ भी आप ही हैं । आपकी अग्निमयी लाल रंगकी दृष्टि भीतर छिपी हुई है । आपके मुख और उदर महान् हैं॥१३४—१३६॥
+hi: आप पवित्राेंंके भी पवित्र और मंगलोंके भी मंगल हैं । आप ही गिरिक (अचेतनको भी चेतन करनेवाले), हिंडुक (गमनागमन करनेवाले), संसार-वृक्ष, जीव, शरीर, प्राण, सत्त्व, रज, तम, अप्रमद (स्त्रीरहित— ऊर्ध्वरेता), प्राण, अपान, समान, उदान, व्यान, उन्मेष, निमेष (आँखोंका खोलना-मींचना), छींकना और जँभाई लेना आदि चेष्टाएँ भी आप ही हैं । आपकी अग्निमयी लाल रंगकी दृष्टि भीतर छिपी हुई है । आपके मुख और उदर महान् हैं॥१३४—१३६॥
 
 --- verse 137 ---
 deva:
@@ -1746,10 +1746,10 @@ hi: “दक्ष! मैंने पूर्वकालमें एक �
 
 --- verse 191 ---
 deva:
-एवमुक्त्वा महादेवः सपत्तीकः सहानुगः ।
+एवमुक्त्वा महादेवः सपत्नीकः सहानुगः ।
 अदर्शनमनुप्राप्तो दक्षस्यामितविक्रमः ॥
 iast:
-evamuktvā mahādevaḥ sapattīkaḥ sahānugaḥ |
+evamuktvā mahādevaḥ sapatnīkaḥ sahānugaḥ |
 adarśanamanuprāpto dakṣasyāmitavikramaḥ ||
 hi: दक्षसे ऐसा कहकर पत्नी और पार्षदोंसहित अमित पराक्रमी महादेवजी वहीं अन्तर्धान हो गये॥
 
@@ -1774,10 +1774,10 @@ hi: जैसे भगवान् शिव सब देवताओंमे
 --- verse 194 ---
 deva:
 यशोराज्यसुखैश्वर्यकामार्थधनकांक्षिभिः ।
-श्रोतव्यो भक्तिमास्थाय विद्याकामैश्च यत्ततः ॥
+श्रोतव्यो भक्तिमास्थाय विद्याकामैश्च यत्नतः ॥
 iast:
 yaśorājyasukhaiśvaryakāmārthadhanakāṁkṣibhiḥ |
-śrotavyo bhaktimāsthāya vidyākāmaiśca yattataḥ ||
+śrotavyo bhaktimāsthāya vidyākāmaiśca yatnataḥ ||
 hi: यश, राज्य, सुख, ऐश्वर्य, काम, अर्थ, धन और विद्याकी इच्छा रखनेवाले पुरुषोंको भक्तिभावका आश्रय लेकर यत्तपूर्वक इस स्तोत्रका श्रवण करना चाहिये॥
 
 --- verse 195 ---
