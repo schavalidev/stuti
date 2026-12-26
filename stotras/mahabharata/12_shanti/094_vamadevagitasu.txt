@@ -10,9 +10,9 @@ Sort: 12094
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 13 verses here. Its own count at the foot of the adhyāya is 18. 5 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 13 verses here. Its own count at the foot of the adhyāya is 18. 3 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 13, plus 5 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 13, plus 3 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -58,20 +58,20 @@ hi: जिसके सैनिक संतुष्ट, राजाके �
 
 --- verse none ---
 deva:
-(दण्डो हि बलवान् यत्र तत्र साम प्रयुज्यते ।
-प्रदानं सामपूर्वं च भेदमूलं प्रशस्यते) ॥
+(दण्डो हि बलवान् यत्र तत्र साम प्रयुज्यते ।) ।
+(प्रदानं सामपूर्वं च भेदमूलं प्रशस्यते) ॥
 iast:
-(daṇḍo hi balavān yatra tatra sāma prayujyate |
-pradānaṁ sāmapūrvaṁ ca bhedamūlaṁ praśasyate) ||
+(daṇḍo hi balavān yatra tatra sāma prayujyate |) |
+(pradānaṁ sāmapūrvaṁ ca bhedamūlaṁ praśasyate) ||
 hi: जिस स्थानपर शत्रुपक्षकी सेना अधिक प्रबल हो, वहाँ पहले सामनीतिका ही प्रयोग करना उचित है । यदि उससे काम न चले तो धन या उपहार देनेकी नीतिको अपनाना चाहिये । इस दाननीतिके मूलमें भी यदि भेदनीतिका समावेश हो अर्थात् शत्रुओंमें फूट डालनेकी चेष्टा की जा रही हो तो उसे उत्तम माना गया है॥
 
 --- verse none ---
 deva:
-(त्रयाणां विफलं कर्म यदा पश्येत भूमिपः ।
-रन्ध्रं ज्ञात्वा ततो दण्डं प्रयुञ्जीताविचारयन्॥)) ॥
+(त्रयाणां विफलं कर्म यदा पश्येत भूमिपः ।) ।
+(रन्ध्रं ज्ञात्वा ततो दण्डं प्रयुञ्जीताविचारयन्) ॥
 iast:
-(trayāṇāṁ viphalaṁ karma yadā paśyeta bhūmipaḥ |
-randhraṁ jñātvā tato daṇḍaṁ prayuñjītāvicārayan||)) ||
+(trayāṇāṁ viphalaṁ karma yadā paśyeta bhūmipaḥ |) |
+(randhraṁ jñātvā tato daṇḍaṁ prayuñjītāvicārayan) ||
 hi: जब राजा साम, दान और भेद—तीनोंका प्रयोग निष्फल देखे, तब शत्रुकी दुर्बलताका पता लगाकर दूसरा कोई विचार मनमें न लाते हुए दण्डनीतिका ही प्रयोग करे—शत्रुके साथ युद्ध छेड़ दे॥
 
 --- verse 5 ---
@@ -81,33 +81,23 @@ deva:
 iast:
 paurajānapadā yasya bhūteṣu ca dayālavaḥ |
 sadhanā dhānyavantaśca dṛḍhamūlaḥ sa pārthivaḥ ||
-hi: जिसके नगर और जनपदमें रहनेवाले लोग समस्त प्राणियोंपर दया करनेवाले और धन-धान्यसे सम्पन्न होते हैं, उस राजाकी जड़ मजबूत समझी जाती है॥
+hi: जिसके नगर और जनपदमें रहनेवाले लोग समस्त प्राणियोंपर दया करनेवाले और धन-धान्यसे सम्पन्न होते हैं, उस राजाकी जड़ मजबूत समझी जाती है॥ ये नगर और जनपदके लोग राष्ट्रके कार्यकी सिद्धि करनेवाले और उसके विरोधी भी होते हैं । उद्दण्ड और विनयशील भी होते हैं । उन सबको प्रयत्नपूर्वक अपने वशमें करना चाहिये॥
 
 --- verse none ---
 deva:
-(राष्ट्रकर्मकरा ह्येते राष्ट्रस्य च विरोधिनः ।
-दुर्विनीता विनीताश्च सर्वे साध्याः प्रयत्नतः) ॥
+(राष्ट्रकर्मकरा ह्येते राष्ट्रस्य च विरोधिनः ।( ।
+(दुर्विनीता विनीताश्च सर्वे साध्याः प्रयत्नतः॥( ।
+(चाण्डालम्लेच्छजात्याश्च पाषण्डाश्च विकर्मिणः ।( ।
+(बलिनश्चाश्रमाश्चैव तथा गायकनर्तकाः॥( ।
+(यस्य राष्ट्रे वसन्त्येते धान्योपचयकारिणः ।( ।
+(आयवृद्धौ सहायाश्च दृढमूलः स पार्थिवः) ॥
 iast:
-(rāṣṭrakarmakarā hyete rāṣṭrasya ca virodhinaḥ |
-durvinītā vinītāśca sarve sādhyāḥ prayatnataḥ) ||
-hi: ये नगर और जनपदके लोग राष्ट्रके कार्यकी सिद्धि करनेवाले और उसके विरोधी भी होते हैं । उद्दण्ड और विनयशील भी होते हैं । उन सबको प्रयत्नपूर्वक अपने वशमें करना चाहिये॥
-
---- verse none ---
-deva:
-(चाण्डालम्लेच्छजात्याश्च पाषण्डाश्च विकर्मिणः ।
-बलिनश्चाश्रमाश्चैव तथा गायकनर्तकाः॥) ॥
-iast:
-(cāṇḍālamlecchajātyāśca pāṣaṇḍāśca vikarmiṇaḥ |
-balinaścāśramāścaiva tathā gāyakanartakāḥ||) ||
-hi: जिसे श्रेष्ठ पुरुष बुरा समझते हों, बुद्धिमान् राजा वैसा कर्म कभी न करे । जिस कार्यको सबके लिये कल्याणकारी समझे, उसीमें अपने आपको लगावे॥
-
---- verse none ---
-deva:
-(यस्य राष्ट्रे वसन्त्येते धान्योपचयकारिणः ।
-आयवृद्धौ सहायाश्च दृढमूलः स पार्थिवः॥)) ॥
-iast:
-(yasya rāṣṭre vasantyete dhānyopacayakāriṇaḥ |
-āyavṛddhau sahāyāśca dṛḍhamūlaḥ sa pārthivaḥ||)) ||
+(rāṣṭrakarmakarā hyete rāṣṭrasya ca virodhinaḥ |( |
+(durvinītā vinītāśca sarve sādhyāḥ prayatnataḥ||( |
+(cāṇḍālamlecchajātyāśca pāṣaṇḍāśca vikarmiṇaḥ |( |
+(balinaścāśramāścaiva tathā gāyakanartakāḥ||( |
+(yasya rāṣṭre vasantyete dhānyopacayakāriṇaḥ |( |
+(āyavṛddhau sahāyāśca dṛḍhamūlaḥ sa pārthivaḥ) ||
 hi: चाण्डाल, म्लेच्छ, पाखण्डी, शास्त्र-विरुद्ध कर्म करनेवाले, बलवान्, सभी आश्रमोंके निवासी तथागायक और नर्तक—इन सबको प्रयत्नपूर्वक वशमें करना चाहिये । जिसके राज्यमें ये सब लोग धन-धान्यकी वृद्धि करनेवाले और आय बढ़ानेमें सहायक होकर रहते हैं, उस राजाकी जड़ मजबूत समझी जाती है॥
 
 --- verse 6 ---
@@ -153,6 +143,7 @@ deva:
 iast:
 yadāryajanavidviṣṭaṁ karma tannācared budhaḥ |
 yat kalyāṇamabhidhyāyet tatrātmānaṁ niyojayet ||
+hi: जिसे श्रेष्ठ पुरुष बुरा समझते हों, बुद्धिमान् राजा वैसा कर्म कभी न करे । जिस कार्यको सबके लिये कल्याणकारी समझे, उसीमें अपने आपको लगावे॥
 
 --- verse 11 ---
 deva:

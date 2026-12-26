@@ -10,7 +10,7 @@ Sort: 5038
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 47 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 47 verses here. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 47, plus the closing colophon printed unnumbered.
 
@@ -94,12 +94,12 @@ hi: जो क्रोध न करनेवाला, लोष्ट*, प�
 
 --- verse 7 ---
 deva:
-नीवारमूलेङ्गुदशाकवृत्तिः ।
+नीवारमूलेङ् गुदशाकवृत्तिः ।
 सुसंयतात्माग्निकार्येषु चोद्यः ।
 वने वसन्नतिथिष्वप्रमत्तो ।
 धुरन्धरः पुण्यकृदेष तापसः ॥
 iast:
-nīvāramūleṅgudaśākavṛttiḥ |
+nīvāramūleṅ gudaśākavṛttiḥ |
 susaṁyatātmāgnikāryeṣu codyaḥ |
 vane vasannatithiṣvapramatto |
 dhurandharaḥ puṇyakṛdeṣa tāpasaḥ ||
@@ -148,7 +148,7 @@ deva:
 iast:
 piturantaḥpuraṁ dadyānmāturdadyānmahānasam |
 goṣu cātmasamaṁ dadyāt svayameva kṛṣiṁ vrajet ||
-hi: अन्तःपुरकी रक्षाका कार्य पिताको सौंप दे, रसोईघरका प्रबन्ध माताके हाथमें दे दे, गौओंकी सेवामें अपने समान व्यक्तिको नियुक्त करे और कृषिका कार्य स्वयं ही करे । इसी प्रकार सेवकोंद्वारा वाणिज्य—व्यापार करे और पुत्रोंके द्वारा ब्राह्मणोंकी सेवा करे॥ १२ ॥
+hi: अन्तःपुरकी रक्षाका कार्य पिताको सौंप दे, रसोईघरका प्रबन्ध माताके हाथमें दे दे, गौओंकी सेवामें अपने समान व्यक्तिको नियुक्त करे और कृषिका कार्य स्वयं ही करे । इसी प्रकार सेवकोंद्वारा वाणिज्य—व्यापार करे और पुत्रोंके द्वारा ब्राह्मणोंकी सेवा करे
 
 --- verse 13 ---
 deva:
@@ -157,7 +157,7 @@ deva:
 iast:
 bhṛtyairvāṇijyacāraṁ ca putraiḥ seveta ca dvijān |
 adbhyo'gnirbrahmataḥ kṣatramaśmano lohamutthitam ||
-hi: जलसे अग्नि, ब्राह्मणसे क्षत्रिय और पत्थरसे लोहा पैदा हुआ है । इनका तेज सर्वत्र व्याप्त होनेपर भी अपने उत्पत्तिस्थानमें शान्त हो जाता है॥१३ ॥
+hi: जलसे अग्नि, ब्राह्मणसे क्षत्रिय और पत्थरसे लोहा पैदा हुआ है । इनका तेज सर्वत्र व्याप्त होनेपर भी अपने उत्पत्तिस्थानमें शान्त हो जाता है
 
 --- verse 14 ---
 deva:
@@ -166,7 +166,7 @@ deva:
 iast:
 teṣāṁ sarvatragaṁ tejaḥ svāsu yoniṣu śāmyati |
 nityaṁ santaḥ kule jātāḥ pāvakopamatejasaḥ ||
-hi: अच्छे कुलमें उत्पन्न, अग्निके समान तेजस्वी, क्षमाशील और विकारशून्य संत पुरुष सदा काष्ठमें अग्निकी भाँति शान्तभावसे स्थित रहते हैं॥ १४ ॥
+hi: अच्छे कुलमें उत्पन्न, अग्निके समान तेजस्वी, क्षमाशील और विकारशून्य संत पुरुष सदा काष्ठमें अग्निकी भाँति शान्तभावसे स्थित रहते हैं
 
 --- verse 15 ---
 deva:
@@ -175,7 +175,7 @@ deva:
 iast:
 kṣamāvanto nirākārāḥ kāṣṭhe'gniriva śerate |
 yasya mantraṁ na jānanti bāhyāścābhyantarāśca ye ||
-hi: जिस राजाकी मन्त्रणाको उसके बहिरंग एवं अन्तरंग कोई भी मनुष्य नहीं जानते, सब ओर दृष्टि रखनेवाला वह राजा चिरकालतक ऐश्वर्यका उपभोग करता है॥१५ ॥
+hi: जिस राजाकी मन्त्रणाको उसके बहिरंग एवं अन्तरंग कोई भी मनुष्य नहीं जानते, सब ओर दृष्टि रखनेवाला वह राजा चिरकालतक ऐश्वर्यका उपभोग करता है
 
 --- verse 16 ---
 deva:
@@ -184,7 +184,7 @@ deva:
 iast:
 sa rājā sarvataścakṣuściramaiśvaryamaśnute |
 kariṣyan na prabhāṣeta kṛtānyeva tu darśayet ||
-hi: धर्म, काम और अर्थसम्बन्धी कार्योंको करनेसे पहले न बतावे, करके ही दिखावे । ऐसा करनेसे अपनी मन्त्रणा दूसरोंपर प्रकट नहीं होती॥ १६ ॥
+hi: धर्म, काम और अर्थसम्बन्धी कार्योंको करनेसे पहले न बतावे, करके ही दिखावे । ऐसा करनेसे अपनी मन्त्रणा दूसरोंपर प्रकट नहीं होती
 
 --- verse 17 ---
 deva:
@@ -193,7 +193,7 @@ deva:
 iast:
 dharmakāmārthakāryāṇi tathā mantro na bhidyate |
 giripṛṣṭhamupāruhya prāsādaṁ vā rahogataḥ ||
-hi: पर्वतकी चोटी अथवा राजमहलपर चढ़कर एकान्त स्थानमें जाकर या जंगलमें तृण आदिसे अनावृतस्थानपर मन्त्रणा करनी चाहिये॥ १७ ॥
+hi: पर्वतकी चोटी अथवा राजमहलपर चढ़कर एकान्त स्थानमें जाकर या जंगलमें तृण आदिसे अनावृतस्थानपर मन्त्रणा करनी चाहिये
 
 --- verse 18 ---
 deva:
@@ -202,7 +202,7 @@ deva:
 iast:
 araṇye niḥśalāke vā tatra mantro'bhidhīyate |
 nāsuhṛt paramaṁ mantraṁ bhāratārhati veditum ||
-hi: भारत! जो मित्र न हो, मित्र होनेपर भी पण्डित न हो, पण्डित होनेपर भी जिसका मन वशमें न हो, “लोष्ट” कहते हैं । वह अपनी गुप्त मन्त्रणा जाननेके योग्य नहीं है॥१८ ॥
+hi: भारत! जो मित्र न हो, मित्र होनेपर भी पण्डित न हो, पण्डित होनेपर भी जिसका मन वशमें न हो, “लोष्ट” कहते हैं । वह अपनी गुप्त मन्त्रणा जाननेके योग्य नहीं है
 
 --- verse 19 ---
 deva:
@@ -350,10 +350,10 @@ hi: भारत! मूर्ख मनुष्य विद्या, शी�
 
 --- verse 35 ---
 deva:
-अनार्यवृत्तमप्राज्ञमसूयकमधार्मिकम् ।
+अनार्यवृत्तमप्राज्ञमसूयकमधार्मिकम् . ।
 अनर्थाः क्षिप्रमायान्ति वाग्दुष्टं क्रोधनं तथा ॥
 iast:
-anāryavṛttamaprājñamasūyakamadhārmikam |
+anāryavṛttamaprājñamasūyakamadhārmikam . |
 anarthāḥ kṣipramāyānti vāgduṣṭaṁ krodhanaṁ tathā ||
 hi: जिसका चरित्र निन्दनीय है, जो मूर्ख, गुणोंमें दोष देखनेवाला, अधार्मिक, बुरे वचन बोलनेवाला और क्रोधी है, उसके ऊपर शीघ्र ही अनर्थ (संकट) टूट पड़ते हैं॥
 

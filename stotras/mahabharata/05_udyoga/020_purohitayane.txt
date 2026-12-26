@@ -10,9 +10,9 @@ Sort: 5020
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 21 verses here. Verse numbers not found by the reader, to be checked against the page: 10, 14. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 21 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 19, plus the closing colophon printed unnumbered.
+Verse count: 21, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -98,19 +98,22 @@ deva:
 iast:
 tadapyanumataṁ karma yathāyuktamanena vai |
 vāsitāśca mahāraṇye varṣāṇīha trayodaśa ||
-hi: “तत्पश्चात् धृतराष्ट्रने भी उस द्यूतकर्मका अनुमोदन किया और उन्होंने जैसा आदेश दिया, उसके अनुसार पाण्डव महान् वनमें तेरह वर्षोंतक* निवास करनेके लिये विवश हुए “पत्नीसहित वीर पाण्डवोंको कौरव-सभामें भारी क्लेश पहुँचाया गया तथा वनमें भी उन्हें नाना प्रकारके भयंकर कष्ट भोगने पड़े
+hi: “तत्पश्चात् धृतराष्ट्रने भी उस द्यूतकर्मका अनुमोदन किया और उन्होंने जैसा आदेश दिया, उसके अनुसार पाण्डव महान् वनमें तेरह वर्षोंतक* निवास करनेके लिये विवश हुए
+
+--- verse 10 ---
+deva:
+सभायां क्लेशितैवीर्रैः सहभार्यैस्तथा भृशम् ।
+अरण्ये विविधाः क्लेशाः सम्प्राप्तास्तैः सुदारुणाः ॥
+iast:
+sabhāyāṁ kleśitaivīrraiḥ sahabhāryaistathā bhṛśam |
+araṇye vividhāḥ kleśāḥ samprāptāstaiḥ sudāruṇāḥ ||
+hi: “पत्नीसहित वीर पाण्डवोंको कौरव-सभामें भारी क्लेश पहुँचाया गया तथा वनमें भी उन्हें नाना प्रकारके भयंकर कष्ट भोगने पड़े
 
 --- verse 11 ---
 deva:
-सभायां क्लेशितैवी ।
-ः सहभार्यैस्तथा भृशम् ।
-अरण्ये विविधाः क्लेशाः सम्प्राप्तास्तैः सुदारुणाः ।
 तथा विराटनगरे योन्यन्तरगतैरिव ।
 प्राप्तः परमसंक्लेशो यथा पापैर्महात्मभिः ॥
 iast:
-sabhāyāṁ kleśitaivī |
-ḥ sahabhāryaistathā bhṛśam |
-araṇye vividhāḥ kleśāḥ samprāptāstaiḥ sudāruṇāḥ |
 tathā virāṭanagare yonyantaragatairiva |
 prāptaḥ paramasaṁkleśo yathā pāpairmahātmabhiḥ ||
 hi: “इतना ही नहीं, दूसरी योनिमें पड़े हुए पापियोंकी तरह विराटनगरमें भी इन महात्माओंको महान् क्लेश सहन करना पड़ा है
@@ -131,17 +134,22 @@ deva:
 iast:
 teṣāṁ ca vṛttamājñāya vṛttaṁ duryodhanasya ca |
 anunetumihārhanti dhārtarāṣṭraṁ suhṛjjanāḥ ||
-hi: “पाण्डवोंके आचार-व्यवहारको तथा दुर्योधनके बर्तावको जानकर (उभयपक्षका हित चाहनेवाले) सुहृदोंका यह कर्तव्य है कि वे दुर्योधनको समझावें “वीर पाण्डव कौरवोंके साथ युद्ध नहीं कर रहे हैं, वे जनसंहार किये बिना ही अपना राज्य पाना चाहते हैं
+hi: “पाण्डवोंके आचार-व्यवहारको तथा दुर्योधनके बर्तावको जानकर (उभयपक्षका हित चाहनेवाले) सुहृदोंका यह कर्तव्य है कि वे दुर्योधनको समझावें
+
+--- verse 14 ---
+deva:
+न हि ते विग्रहं वीराः कुर्वन्ति कुरुभिः सह ।
+अविनाशेन लोकस्य काङ्क्षन्ते पाण्डवाः स्वकम् ॥
+iast:
+na hi te vigrahaṁ vīrāḥ kurvanti kurubhiḥ saha |
+avināśena lokasya kāṅkṣante pāṇḍavāḥ svakam ||
+hi: “वीर पाण्डव कौरवोंके साथ युद्ध नहीं कर रहे हैं, वे जनसंहार किये बिना ही अपना राज्य पाना चाहते हैं
 
 --- verse 15 ---
 deva:
-न हि ते विग्रहं वीराः कुर्वन्ति कुरुभिः सह ।
-अविनाशेन लोकस्य काङ्क्षन्ते पाण्डवाः स्वकम् ।
 यश्चापि धार्तराष्ट्रस्य हेतुः स्याद् विग्रहं प्रति ।
 स च हेतुर्न मन्तव्यो बलीयांसस्तथा हि ते ॥
 iast:
-na hi te vigrahaṁ vīrāḥ kurvanti kurubhiḥ saha |
-avināśena lokasya kāṅkṣante pāṇḍavāḥ svakam |
 yaścāpi dhārtarāṣṭrasya hetuḥ syād vigrahaṁ prati |
 sa ca heturna mantavyo balīyāṁsastathā hi te ||
 hi: “दुर्योधन जिस हेतुको सामने रखकर युद्धके लिये उत्सुक है, उसे यथार्थ नहीं मानना चाहिये; क्योंकि पाण्डव इन कौरवोंसे अधिक बलिष्ठ हैं
@@ -171,7 +179,7 @@ deva:
 iast:
 ekādaśaitāḥ pṛtanā ekataśca samāgatāḥ |
 ekataśca mahābāhurbahurūpī dhanaṁjayaḥ ||
-hi: “ये कौरवोंकी ग्यारह अक्षौहिणी सेनाएँ एक ओरसे आवें और दूसरी ओर केवल अनेक रू पधारी महाबाहु अर्जुन हों, तो वे अकेले ही इन सबके लिये पर्याप्त हैं
+hi: “ये कौरवोंकी ग्यारह अक्षौहिणी सेनाएँ एक ओरसे आवें और दूसरी ओर केवल अनेक रूपधारी महाबाहु अर्जुन हों, तो वे अकेले ही इन सबके लिये पर्याप्त हैं
 
 --- verse 19 ---
 deva:

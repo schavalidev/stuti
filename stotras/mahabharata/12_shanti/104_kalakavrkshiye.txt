@@ -10,9 +10,9 @@ Sort: 12104
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. Verse numbers not found by the reader, to be checked against the page: 35, 41. 5 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 54, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 52, plus 5 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -333,26 +333,31 @@ hi: योगधर्मको जाननेवाले धर्मात�
 
 --- verse none ---
 deva:
-(त्यक्तं स्वायम्भुवे वंशे शुभेन भरतेन च ।
-नानारत्नसमाकीर्णं राज्यं स्फीतमिति श्रुतम्) ॥
+(त्यक्तं स्वायम्भुवे वंशे शुभेन भरतेन च ।) ।
+(नानारत्नसमाकीर्णं राज्यं स्फीतमिति श्रुतम्) ॥
 iast:
-(tyaktaṁ svāyambhuve vaṁśe śubhena bharatena ca |
-nānāratnasamākīrṇaṁ rājyaṁ sphītamiti śrutam) ||
+(tyaktaṁ svāyambhuve vaṁśe śubhena bharatena ca |) |
+(nānāratnasamākīrṇaṁ rājyaṁ sphītamiti śrutam) ||
+hi: सारे पदार्थ जब संसर्गमें आते हैं, तभी दृष्टिगोचर होते हैं । दूर हो जानेपर उनका दर्शन सम्भव नहीं हो पाता । ऐसी स्थितिमें ज्ञान और विज्ञानसे तृप्त तथा पराक्रमसे सम्पन्न तुम्हारे-जैसा पुरुष शोक नहीं करताहै॥
+
+--- verse none ---
+deva:
+(तथान्यैर्भूमिपालैश्च त्यक्तं राज्यं महोदयम् ।) ।
+(त्यक्त्वा राज्यानि सर्वे च वने वन्यफलाशनाः) ॥
+iast:
+(tathānyairbhūmipālaiśca tyaktaṁ rājyaṁ mahodayam |) |
+(tyaktvā rājyāni sarve ca vane vanyaphalāśanāḥ) ||
 hi: इन्द्रियोंको संयममें रखो, मनको वशमें करो और वाणीका संयम करके मौन रहा करो । ये मन, वाणी और इन्द्रियाँ दुर्बल हों या अहितकारक, इन्हें विषयोंकी ओर जानेसे रोकनेवाला अपने सिवा दूसरा कोई नहीं है॥
 
---- verse 35 ---
+--- verse none ---
 deva:
-तथान्यैर्भूमिपालैश्च त्यक्तं राज्यं महोदयम् ।
-त्यक्त्वा राज्यानि सर्वे च वने वन्यफलाशनाः ।
-गताश्च तपसः पारं दुःखस्यान्तं च भूमिपाः ।) ।
-बहुसंकुसुकं दृष्ट्वा विधित्सासाधनेन च ।
-तथान्ये संत्यजन्त्येव मत्वा परमदुर्लभम् ॥
+(गताश्च तपसः पारं दुःखस्यान्तं च भूमिपाः ।) ।
+(बहुसंकुसुकं दृष्ट्वा विधित्सासाधनेन च ।
+(तथान्ये संत्यजन्त्येव मत्वा परमदुर्लभम्) ॥
 iast:
-tathānyairbhūmipālaiśca tyaktaṁ rājyaṁ mahodayam |
-tyaktvā rājyāni sarve ca vane vanyaphalāśanāḥ |
-gatāśca tapasaḥ pāraṁ duḥkhasyāntaṁ ca bhūmipāḥ |) |
-bahusaṁkusukaṁ dṛṣṭvā vidhitsāsādhanena ca |
-tathānye saṁtyajantyeva matvā paramadurlabham ||
+(gatāśca tapasaḥ pāraṁ duḥkhasyāntaṁ ca bhūmipāḥ |) |
+(bahusaṁkusukaṁ dṛṣṭvā vidhitsāsādhanena ca |
+(tathānye saṁtyajantyeva matvā paramadurlabham) ||
 hi: स्वायम्भुव मनुके वंशमें उत्पन्न हुए शुभ आचारविचारवाले राजा भरतने नाना प्रकारके रत्नोंसे सम्पन्न अपने समृद्धिशाली राज्यको त्याग दिया था, यह बात मेरे सुननेमें आयी है इसी प्रकार अन्य भूमिपालोंने भी महान् अभ्युदयशाली राज्यका परित्याग किया है । राज्य छोड़कर वे सब-के-सब भूपाल वनमें जंगली फलमूल खाकररहते थे । वहीं वे तपस्या और दुःखके पार पहुँच गये । धनकी प्राप्ति निरन्तर प्रयत्नमें लगे रहनेसे होती है, फिर भी वह अत्यन्त अस्थिर है, यह देखकर तथा इसे परम दुर्लभ मानकर भी दूसरे लोग उसका परित्याग कर देते हैं
 
 --- verse 36 ---
@@ -402,15 +407,15 @@ kṛcchrāllabdhamabhipretaṁ yadi kausalya naśyati |
 tadā nirvidyate so'rthāt paribhagnakramo naraḥ ||
 hi: कोसलनरेश! बड़े कष्टसे प्राप्त किया हुआ वह अभीष्ट धन यदि नष्ट हो जाता है तो उसके उद्योगका सिलसिला टूट जाता है और वह धनसे विरक्त हो जाता है । इस प्रकार उस सम्पत्तिको अनित्य समझकर भी भला कौन उसे प्राप्त करनेकी इच्छा करेगा?
 
---- verse 41 ---
+--- verse none ---
 deva:
-अनित्यां तां श्रियं मत्वा श्रियं वा कः परीप्सति ।
+(अनित्यां तां श्रियं मत्वा श्रियं वा कः परीप्सति ।) ।
 धर्ममेकेऽभिपद्यन्ते कल्याणाभिजना नराः ।
-परत्र सुखमिच्छन्तो निर्विद्य्रेयुश्च लौकिकात् ॥
+परत्र सुखमिच्छन्तो निर्विद्य्रेयुश्च लौकिकात्) ॥
 iast:
-anityāṁ tāṁ śriyaṁ matvā śriyaṁ vā kaḥ parīpsati |
+(anityāṁ tāṁ śriyaṁ matvā śriyaṁ vā kaḥ parīpsati |) |
 dharmameke'bhipadyante kalyāṇābhijanā narāḥ |
-paratra sukhamicchanto nirvidyreyuśca laukikāt ||
+paratra sukhamicchanto nirvidyreyuśca laukikāt) ||
 hi: उत्तम कुलमें उत्पन्न हुए कुछ ही मनुष्य ऐसे हैं, जो धर्मकी शरण लेते हैं और परलोकमें सुखकी इच्छा रखकर समस्त लौकिक व्यापारसे उपरत हो जातेहैं
 
 --- verse 42 ---
@@ -451,11 +456,11 @@ hi: राजन्! चाहे मनुष्य धनको छोड़�
 
 --- verse none ---
 deva:
-(अन्यत्रोपनता ह्यापत् पुरुषं तोषयत्युत ।
-तेन शान्तिं न लभते नाहमेवेति कारणात्) ॥
+(अन्यत्रोपनता ह्यापत् पुरुषं तोषयत्युत ।( ।
+(तेन शान्तिं न लभते नाहमेवेति कारणात्) ॥
 iast:
-(anyatropanatā hyāpat puruṣaṁ toṣayatyuta |
-tena śāntiṁ na labhate nāhameveti kāraṇāt) ||
+(anyatropanatā hyāpat puruṣaṁ toṣayatyuta |( |
+(tena śāntiṁ na labhate nāhameveti kāraṇāt) ||
 hi: दूसरोंपर पड़ी हुई आपत्ति मूर्ख मनुष्यको संतोष प्रदान करती है । वह समझता है कि मैं उस संकटमें नहीं पड़ाहूँ । इस भेददृष्टिके कारण ही उसे कभी शान्ति नहीं मिलती॥
 
 --- verse 46 ---
@@ -482,7 +487,6 @@ deva:
 iast:
 prāptisṛṣṭeṣu bhāveṣu vyapakṛṣṭeṣvasambhave |
 prajñānatṛpto vikrāntastvadvidho nānuśocati ||
-hi: सारे पदार्थ जब संसर्गमें आते हैं, तभी दृष्टिगोचर होते हैं । दूर हो जानेपर उनका दर्शन सम्भव नहीं हो पाता । ऐसी स्थितिमें ज्ञान और विज्ञानसे तृप्त तथा पराक्रमसे सम्पन्न तुम्हारे-जैसा पुरुष शोक नहीं करताहै॥
 
 --- verse 49 ---
 deva:

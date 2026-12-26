@@ -10,9 +10,9 @@ Sort: 5053
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 16 verses here. Verse numbers not found by the reader, to be checked against the page: 2. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 16 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 15, plus the closing colophon printed unnumbered.
+Verse count: 16, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -25,17 +25,22 @@ iast:
 dhṛtarāṣṭra uvāca
 yathaiva pāṇḍavāḥ sarve parākrāntā jigīṣavaḥ |
 tathaivābhisarāsteṣāṁ tyaktātmāno jaye dhṛtāḥ ||
-hi: धृतराष्ट्र बोले— संजय! जैसे समस्त पाण्डव पराक्रमी और विजयके अभिलाषी हैं, उसी प्रकार उनके सहायक भी विजयके लिये कटिबद्ध तथा उनके लिये अपने प्राण निछावर करनेको तैयार हैं तुमने ही मेरे निकट पराक्रमशाली पांचाल,केकय, मत्स्य, मागध तथा वत्सदेशीय उत्कृष्ट भूमिपालोंकेनाम लिये हैं—(ये सभी पाण्डवोंकी विजय चाहते हैं)
+hi: धृतराष्ट्र बोले— संजय! जैसे समस्त पाण्डव पराक्रमी और विजयके अभिलाषी हैं, उसी प्रकार उनके सहायक भी विजयके लिये कटिबद्ध तथा उनके लिये अपने प्राण निछावर करनेको तैयार हैं
+
+--- verse 2 ---
+deva:
+त्वमेव हि पराक्रान्तानाचक्षीथाः परान् मम ।
+पञ्चालान् केकयान् मत्स्यान् मागधान् वत्सभूमिपान् ॥
+iast:
+tvameva hi parākrāntānācakṣīthāḥ parān mama |
+pañcālān kekayān matsyān māgadhān vatsabhūmipān ||
+hi: तुमने ही मेरे निकट पराक्रमशाली पांचाल,केकय, मत्स्य, मागध तथा वत्सदेशीय उत्कृष्ट भूमिपालोंकेनाम लिये हैं—(ये सभी पाण्डवोंकी विजय चाहते हैं)
 
 --- verse 3 ---
 deva:
-त्वमेव हि पराक्रान्तानाचक्षीथाः परान् मम ।
-पञ्चालान् केकयान् मत्स्यान् मागधान् वत्सभूमिपान् ।
 यश्च सेन्द्रानिमाँल्लोकानिच्छन् कुर्याद् वशे बली ।
 स स्रष्टा जगतः कृष्णः पाण्डवानां जये धृतः ॥
 iast:
-tvameva hi parākrāntānācakṣīthāḥ parān mama |
-pañcālān kekayān matsyān māgadhān vatsabhūmipān |
 yaśca sendrānimām̐llokānicchan kuryād vaśe balī |
 sa sraṣṭā jagataḥ kṛṣṇaḥ pāṇḍavānāṁ jaye dhṛtaḥ ||
 hi: इनके सिवा जो इच्छा करते ही इन्द्र आदि देवताओंसहित इन सम्पूर्ण लोकोंको अपने वशमें कर सकते हैं, वे जगत्स्रष्टा महाबली भगवान् श्रीकृष्ण भी पाण्डवोंको विजय दिलानेका दृढ़ निश्चय कर चुकेहैं॥
@@ -86,12 +91,10 @@ medhāvī sukṛtaprajño dharmātmā pāṇḍunandanaḥ ||
 --- verse 9 ---
 deva:
 मित्रामात्यैः सुसम्पन्नः सम्पन्नो युद्धयोजकैः ।
-भ्रातृभिः श्वशुरैवी ।
-रैरुपपन्नो महारथैः ॥
+भ्रातृभिः श्वशुरैवीर्रैरुपपन्नो महारथैः ॥
 iast:
 mitrāmātyaiḥ susampannaḥ sampanno yuddhayojakaiḥ |
-bhrātṛbhiḥ śvaśuraivī |
-rairupapanno mahārathaiḥ ||
+bhrātṛbhiḥ śvaśuraivīrrairupapanno mahārathaiḥ ||
 
 --- verse 10 ---
 deva:

@@ -10,9 +10,9 @@ Sort: 12143
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 33 verses here. Verse numbers not found by the reader, to be checked against the page: 13. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 33 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 32, plus the closing colophon printed unnumbered.
+Verse count: 33, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -130,17 +130,22 @@ deva:
 iast:
 naiva tasya suhṛt kaścinna sambandhī na bāndhavāḥ |
 sa hi taiḥ samparityaktastena raudreṇa karmaṇā ||
-hi: उसके न कोई सुहृद्, न सम्बन्धी और न भाईबन्धु ही थे । उसके भयानक क्रूर-कर्मके कारण सबने उसे त्याग दिया था वास्तवमें जो पापाचारी हो, उसे विज्ञ पुरुषोंको दूरसे ही त्याग देना चाहिये । जो अपने आपको धोखा देता है, वह दूसरेका हितैषी कैसे हो सकता है?
+hi: उसके न कोई सुहृद्, न सम्बन्धी और न भाईबन्धु ही थे । उसके भयानक क्रूर-कर्मके कारण सबने उसे त्याग दिया था
+
+--- verse 13 ---
+deva:
+नरः पापसमाचारस्त्यक्तव्यो दूरतो बुधैः ।
+आत्मानं योऽभिसंधत्ते सोऽन्यस्य स्यात् कथं हितः ॥
+iast:
+naraḥ pāpasamācārastyaktavyo dūrato budhaiḥ |
+ātmānaṁ yo'bhisaṁdhatte so'nyasya syāt kathaṁ hitaḥ ||
+hi: वास्तवमें जो पापाचारी हो, उसे विज्ञ पुरुषोंको दूरसे ही त्याग देना चाहिये । जो अपने आपको धोखा देता है, वह दूसरेका हितैषी कैसे हो सकता है?
 
 --- verse 14 ---
 deva:
-नरः पापसमाचारस्त्यक्तव्यो दूरतो बुधैः ।
-आत्मानं योऽभिसंधत्ते सोऽन्यस्य स्यात् कथं हितः ।
 ये नृशंसा दुरात्मानः प्राणिप्राणहरा नराः ।
 उद्वेजनीया भूतानां व्याला इव भवन्ति ते ॥
 iast:
-naraḥ pāpasamācārastyaktavyo dūrato budhaiḥ |
-ātmānaṁ yo'bhisaṁdhatte so'nyasya syāt kathaṁ hitaḥ |
 ye nṛśaṁsā durātmānaḥ prāṇiprāṇaharā narāḥ |
 udvejanīyā bhūtānāṁ vyālā iva bhavanti te ||
 hi: जो मनुष्य क्रूर, दुरात्मा तथा दूसरे प्राणियोंके प्राणोंका अपहरण करनेवाले होते हैं, उन्हें सर्पोंके समान सभी जीवोंकी ओरसे उद्वेग प्राप्त होता है
@@ -252,7 +257,7 @@ deva:
 iast:
 dṛṣṭvā''rto'pi hi pāpātmā sa tāṁ pañjarake'kṣipat |
 svayaṁ duḥkhābhibhūto'pi duḥkhamevākarot pare ||
-hi: वह पापात्मा व्याध यद्यपि स्वयं भी बड़े कष्टमें था तो भी उसने उस कबूतरीको उठाकर पिंजड़ेमें डाल लिया । स्वयं दुःखसे पीड़ित होनेपर भी उसने दूसरे प्राणीको दुःख ही पहुँचाया । सदा पापमें ही प्रवृत्त रहनेके कारण उस पापात्माने उस समय भी पाप ही किया॥२६ ॥
+hi: वह पापात्मा व्याध यद्यपि स्वयं भी बड़े कष्टमें था तो भी उसने उस कबूतरीको उठाकर पिंजड़ेमें डाल लिया । स्वयं दुःखसे पीड़ित होनेपर भी उसने दूसरे प्राणीको दुःख ही पहुँचाया । सदा पापमें ही प्रवृत्त रहनेके कारण उस पापात्माने उस समय भी पाप ही किया
 
 --- verse 27 ---
 deva:
@@ -304,7 +309,7 @@ deva:
 iast:
 kṛtabuddhirdrume tasmin vastuṁ tāṁ rajanīṁ tataḥ |
 sāñjaliḥ praṇatiṁ kṛtvā vākyamāha vanaspatim ||
-hi: इसके बाद उसने उस वृक्षके नीचे ही रातभर रहनेकानिश्चय किया । फिर हाथ जोड़ प्रणाम करके उस वनस्पतिसे कहा—“इस वृक्षपर जो-जो देवता हों, उन सबकी मैं शरण लेता हूँ॥”३२ ॥
+hi: इसके बाद उसने उस वृक्षके नीचे ही रातभर रहनेकानिश्चय किया । फिर हाथ जोड़ प्रणाम करके उस वनस्पतिसे कहा—“इस वृक्षपर जो-जो देवता हों, उन सबकी मैं शरण लेता हूँ॥”३२॥
 
 --- verse 33 ---
 deva:

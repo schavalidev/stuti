@@ -76,6 +76,18 @@ def lines_in_order(path):
         rs = [r for r in rs if not (r['y'] <= ytop + 4 and
               (']' in r['text'] or 'ऽध्याय' in r['text'] or '[' in r['text']
                or re.fullmatch(r'[\d०-९\s]+', r['text'])))]
+        # the text layer breaks one printed line into several runs, often inside a word
+        # (पितृ|न्, कूट|स्थो) or before a verse number standing apart (…ग्रहः|॥१०॥);
+        # real spaces are characters in the runs, so a run is joined on with nothing between
+        merged = []
+        for r in rs:
+            q = merged[-1] if merged else None
+            if q and abs(r['y'] - q['y']) <= 2 and r['font'] == q['font'] \
+                    and (r['x0'] > 220) == (q['x0'] > 220) and r['x0'] >= q['x1'] - 1:
+                q['text'] += r['text']; q['raw'] += r['raw']; q['x1'] = r['x1']
+                continue
+            merged.append(dict(r))
+        rs = merged
         for r in rs:
             wide = r['x0'] < 200 and r.get('x1', 0) > 245
             if wide:

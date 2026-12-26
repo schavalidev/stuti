@@ -10,9 +10,9 @@ Sort: 3033
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 90 verses here. Verse numbers not found by the reader, to be checked against the page: 13. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 90 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 89, plus the closing colophon printed unnumbered.
+Verse count: 90, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -124,17 +124,22 @@ deva:
 iast:
 yāṁ na kṛṣṇo na bībhatsurnābhimanyurna sṛṁjayāḥ |
 na cāhamabhinandāmi na ca mādrīsutāvubhau ||
-hi: “श्रीकृष्ण, अर्जुन, अभिमन्यु, सृंजयवंशी वीर, मैं और ये नकुल-सहदेव—कोई भी इस वनचर्याको पसंद नहीं करते “राजन्! आप “यह धर्म है, यह धर्म है”, ऐसा कहकर सदा व्रतोंका पालन करके कष्ट उठाते रहते हैं । कहीं ऐसा तो नहीं है कि आप वैराग्यके कारण साहसशून्य हो नपुंसकोंका-सा जीवन व्यतीत करने लगे हों?
+hi: “श्रीकृष्ण, अर्जुन, अभिमन्यु, सृंजयवंशी वीर, मैं और ये नकुल-सहदेव—कोई भी इस वनचर्याको पसंद नहीं करते
+
+--- verse 13 ---
+deva:
+भवान् धर्मो धर्म इति सततं व्रतकर्शितः ।
+कच्चिद् राजन् न निर्वेदादापन्नः क्लीबजीविकाम् ॥
+iast:
+bhavān dharmo dharma iti satataṁ vratakarśitaḥ |
+kaccid rājan na nirvedādāpannaḥ klībajīvikām ||
+hi: “राजन्! आप “यह धर्म है, यह धर्म है”, ऐसा कहकर सदा व्रतोंका पालन करके कष्ट उठाते रहते हैं । कहीं ऐसा तो नहीं है कि आप वैराग्यके कारण साहसशून्य हो नपुंसकोंका-सा जीवन व्यतीत करने लगे हों?
 
 --- verse 14 ---
 deva:
-भवान् धर्मो धर्म इति सततं व्रतकर्शितः ।
-कच्चिद् राजन् न निर्वेदादापन्नः क्लीबजीविकाम् ।
 दुर्मनुष्या हि निर्वेदमफलं स्वार्थघातकम् ।
 अशक्ताः श्रियमाहर्तुमात्मनः कुर्वते प्रियम् ॥
 iast:
-bhavān dharmo dharma iti satataṁ vratakarśitaḥ |
-kaccid rājan na nirvedādāpannaḥ klībajīvikām |
 durmanuṣyā hi nirvedamaphalaṁ svārthaghātakam |
 aśaktāḥ śriyamāhartumātmanaḥ kurvate priyam ||
 hi: “अपनी खोयी हुई राज्यलक्ष्मीका उद्धार करनेमें असमर्थ दुर्बल मनुष्य ही निष्फल और स्वार्थनाशक वैराग्यका आश्रय लेते हैं और उसीको प्रिय मानते हैं
@@ -343,7 +348,7 @@ deva:
 iast:
 indriyāṇāṁ ca pañcānāṁ manaso hṛdayasya ca |
 viṣaye vartamānānāṁ yā prītirupajāyate ||
-hi: “पाँचों ज्ञानेन्द्रियों, मन और बुद्धिकी अपने विषयोंमें प्रवृत्त होनेके समय जो प्रीति होती है, वही मेरी समझमें काम है । वह कर्मोंका उत्तम फल है॥३७ ॥
+hi: “पाँचों ज्ञानेन्द्रियों, मन और बुद्धिकी अपने विषयोंमें प्रवृत्त होनेके समय जो प्रीति होती है, वही मेरी समझमें काम है । वह कर्मोंका उत्तम फल है
 
 --- verse 38 ---
 deva:

@@ -10,9 +10,9 @@ Sort: 5157
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 35 verses here. Verse numbers not found by the reader, to be checked against the page: 12. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 35 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 34, plus the closing colophon printed unnumbered.
+Verse count: 35, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -68,7 +68,7 @@ iast:
 vaiśampāyana uvāca
 āpaddharmārthakuśalo mahābuddhiryudhiṣṭhiraḥ |
 sarvān bhrātṝn samānīya vāsudevaṁ ca śāśvatam ||
-hi: वैशम्पायनजीने कहा— राजन्! आपद्धर्मके विषयमें कुशल, वक्ताओंमें श्रेष्ठ, परम बुद्धिमान् युधिष्ठिरने उस समय सम्पूर्ण भाइयों तथा सनातन भगवान् वासुदेवको बुलाकर सान्त्वनापूर्वक इस प्रकार कहा—॥ ६ ॥
+hi: वैशम्पायनजीने कहा— राजन्! आपद्धर्मके विषयमें कुशल, वक्ताओंमें श्रेष्ठ, परम बुद्धिमान् युधिष्ठिरने उस समय सम्पूर्ण भाइयों तथा सनातन भगवान् वासुदेवको बुलाकर सान्त्वनापूर्वक इस प्रकार कहा—
 
 --- verse 7 ---
 deva:
@@ -117,18 +117,22 @@ vaiśampāyana uvāca
 tato drupadamānāyya virāṭaṁ śinipuṅgavam |
 dhṛṣṭadyumnaṁ ca pāñcālyaṁ dhṛṣṭaketuṁ ca pārthiva ||
 
---- verse 13 ---
+--- verse 12 ---
 deva:
 शिखण्डिनं च पाञ्चाल्यं सहदेवं च मागधम् ।
-एतान् सप्त महाभागान् वीरान् युद्धाभिकाङ्क्षिणः ।
+एतान् सप्त महाभागान् वीरान् युद्धाभिकाङ्क्षिणः ॥
+iast:
+śikhaṇḍinaṁ ca pāñcālyaṁ sahadevaṁ ca māgadham |
+etān sapta mahābhāgān vīrān yuddhābhikāṅkṣiṇaḥ ||
+
+--- verse 13 ---
+deva:
 सेनाप्रणेतॄन् विधिवदभ्यषिञ्चद् युधिष्ठिरः ।
 सर्वसेनापतिं चात्र धृष्टद्युम्नं चकार ह ॥
 iast:
-śikhaṇḍinaṁ ca pāñcālyaṁ sahadevaṁ ca māgadham |
-etān sapta mahābhāgān vīrān yuddhābhikāṅkṣiṇaḥ |
 senāpraṇetṝn vidhivadabhyaṣiñcad yudhiṣṭhiraḥ |
 sarvasenāpatiṁ cātra dhṛṣṭadyumnaṁ cakāra ha ||
-hi: वैशम्पायनजी कहते हैं— जनमेजय! तदनन्तर राजा द्रुपद, विराट, सात्यकि, पांचालराजकुमार धृष्टद्युम्न, धृष्टकेतु, पांचालवीर शिखण्डी और मगधराज सहदेव— इन सात युद्धाभिलाषी महाभाग वीरोंको युधिष्ठिरने विधिपूर्वक सेनापतिके पदपर अभिषिक्त कर दिया और धृष्टद्युम्नको सम्पूर्ण सेनाओंका प्रधान सेनापति बना दिया, जो द्रोणाचार्यका अन्त करनेके लिये प्रज्वलित अग्निसे उत्पन्न हुए थे॥११—१३ ॥
+hi: वैशम्पायनजी कहते हैं— जनमेजय! तदनन्तर राजा द्रुपद, विराट, सात्यकि, पांचालराजकुमार धृष्टद्युम्न, धृष्टकेतु, पांचालवीर शिखण्डी और मगधराज सहदेव— इन सात युद्धाभिलाषी महाभाग वीरोंको युधिष्ठिरने विधिपूर्वक सेनापतिके पदपर अभिषिक्त कर दिया और धृष्टद्युम्नको सम्पूर्ण सेनाओंका प्रधान सेनापति बना दिया, जो द्रोणाचार्यका अन्त करनेके लिये प्रज्वलित अग्निसे उत्पन्न हुए थे॥११—१३॥
 
 --- verse 14 ---
 deva:
@@ -137,7 +141,7 @@ deva:
 iast:
 droṇāntahetorutpanno ya iddhājjātavedasaḥ |
 sarveṣāmeva teṣāṁ tu samastānāṁ mahātmanām ||
-hi: तदनन्तर उन्होंने निद्राविजयी वीर धनंजयको उन समस्त महामना वीर सेनापतियोंका भी अधिपति बना दिया॥१४ ॥
+hi: तदनन्तर उन्होंने निद्राविजयी वीर धनंजयको उन समस्त महामना वीर सेनापतियोंका भी अधिपति बना दिया
 
 --- verse 15 ---
 deva:
@@ -146,7 +150,7 @@ deva:
 iast:
 senāpatipatiṁ cakre guḍākeśaṁ dhanaṁjayam |
 arjunasyāpinetā ca saṁyantā caiva vājinām ||
-hi: अर्जुनके भी नेता और उनके घोड़ोंके भी नियन्ता हुए बलरामजीके छोटे भाई परम बुद्धिमान् श्रीमान् भगवान् श्रीकृष्ण॥१५ ॥
+hi: अर्जुनके भी नेता और उनके घोड़ोंके भी नियन्ता हुए बलरामजीके छोटे भाई परम बुद्धिमान् श्रीमान् भगवान् श्रीकृष्ण
 
 --- verse 16 ---
 deva:
@@ -214,7 +218,7 @@ deva:
 iast:
 vāsudevapurogāstaṁ sarva evābhyavādayan |
 virāṭadrupadau vṛddhāvabhivādya halāyudhaḥ ||
-hi: श्रीकृष्ण आदि सब लोगोंने उन्हें प्रणाम किया । तत्पश्चात् बूढ़े राजा विराट और द्रुपदको प्रणाम करके शत्रुदमन बलराम युधिष्ठिरके साथ बैठे॥२३ ॥
+hi: श्रीकृष्ण आदि सब लोगोंने उन्हें प्रणाम किया । तत्पश्चात् बूढ़े राजा विराट और द्रुपदको प्रणाम करके शत्रुदमन बलराम युधिष्ठिरके साथ बैठे
 
 --- verse 24 ---
 deva:

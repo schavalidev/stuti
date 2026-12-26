@@ -10,9 +10,9 @@ Sort: 3145
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. Verse numbers not found by the reader, to be checked against the page: 4, 49. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. Verse numbers not found by the reader, to be checked against the page: 4. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 52, plus the closing colophon printed unnumbered.
+Verse count: 53, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -431,17 +431,22 @@ deva:
 iast:
 kamalaiḥ sotpalaiścaiva bhrājamānāni sarvaśaḥ |
 paśyantaścārurūpāṇi remire tatra pāṇḍavāḥ ||
-hi: खिले हुए उत्पल और कमल सब ओरसे उनकी शोभाका विस्तार करते थे । उन मनोहर सरोवरोंका दर्शन करते हुए पाण्डव वहाँ सानन्द विचरने लगे जनमेजय! गन्धमादन पर्वतपर पवित्र सुगन्धसे वासित सुखदायिनी वायु चल रही थी, जो द्रौपदीसहित पाण्डवोंको आनन्द-निमग्न किये देती थी
+hi: खिले हुए उत्पल और कमल सब ओरसे उनकी शोभाका विस्तार करते थे । उन मनोहर सरोवरोंका दर्शन करते हुए पाण्डव वहाँ सानन्द विचरने लगे
+
+--- verse 49 ---
+deva:
+पुण्यगन्धःसुखस्पर्शो ववौ तत्र समीरणः ।
+ह्लादयन् पाण्डवान् सर्वान् द्रौपद्या सहितान् प्रभो ॥
+iast:
+puṇyagandhaḥsukhasparśo vavau tatra samīraṇaḥ |
+hlādayan pāṇḍavān sarvān draupadyā sahitān prabho ||
+hi: जनमेजय! गन्धमादन पर्वतपर पवित्र सुगन्धसे वासित सुखदायिनी वायु चल रही थी, जो द्रौपदीसहित पाण्डवोंको आनन्द-निमग्न किये देती थी
 
 --- verse 50 ---
 deva:
-पुण्यगन्धःसुखस्पर्शो ववौ तत्र समीरणः ।
-ह्लादयन् पाण्डवान् सर्वान् द्रौपद्या सहितान् प्रभो ।
 भागीरथीं सुतीर्थां च शीतां विमलपङ्कजाम् ।
 मणिप्रवालप्रस्तारां पादपैरुपशोभिताम् ॥
 iast:
-puṇyagandhaḥsukhasparśo vavau tatra samīraṇaḥ |
-hlādayan pāṇḍavān sarvān draupadyā sahitān prabho |
 bhāgīrathīṁ sutīrthāṁ ca śītāṁ vimalapaṅkajām |
 maṇipravālaprastārāṁ pādapairupaśobhitām ||
 

@@ -10,9 +10,9 @@ Sort: 12340
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 119 verses here. Verse numbers not found by the reader, to be checked against the page: 10, 20, 36, 43, 89. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 119 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 114, plus the closing colophon printed unnumbered.
+Verse count: 119, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -90,7 +90,7 @@ deva:
 iast:
 mokṣaścoktastvayā brahman nirvāṇaṁ paramaṁ sukham |
 ye tu muktā bhavantīha puṇyapāpavivarjitāḥ ||
-hi: ब्रह्मन्! परंतु आपने मोक्षको परम शान्ति एवं परम सुखस्वरूप बताया है । जो मुक्त होते हैं, वे पुण्य और पापसे रहित हो सहस्रों किरणोंसे प्रकाशित होनेवाले भगवान् नारायणदेवमें प्रवेश करते हैं, यह बात मैंने सुन रखी है॥८ ॥
+hi: ब्रह्मन्! परंतु आपने मोक्षको परम शान्ति एवं परम सुखस्वरूप बताया है । जो मुक्त होते हैं, वे पुण्य और पापसे रहित हो सहस्रों किरणोंसे प्रकाशित होनेवाले भगवान् नारायणदेवमें प्रवेश करते हैं, यह बात मैंने सुन रखी है
 
 --- verse 9 ---
 deva:
@@ -99,17 +99,21 @@ deva:
 iast:
 te sahasrārciṣaṁ devaṁ praviśantīha śuśruma |
 ayaṁ hi duranuṣṭheyo mokṣadharmaḥ sanātanaḥ ||
-hi: किंतु यह सनातन मोक्षधर्म अत्यन्त दुष्कर जान पड़ता है, जिसे छोड़कर सब देवता हव्य और कव्योंके भोक्ता बन गये हैं॥९ ॥
+hi: किंतु यह सनातन मोक्षधर्म अत्यन्त दुष्कर जान पड़ता है, जिसे छोड़कर सब देवता हव्य और कव्योंके भोक्ता बन गये हैं
+
+--- verse 10 ---
+deva:
+यं हित्वा देवताः सर्वा हव्यकव्यभुजोऽभवन् ।
+किं च ब्रह्मा च रुद्रश्च शक्रश्च बलभित् प्रभुः ॥
+iast:
+yaṁ hitvā devatāḥ sarvā havyakavyabhujo'bhavan |
+kiṁ ca brahmā ca rudraśca śakraśca balabhit prabhuḥ ||
 
 --- verse 11 ---
 deva:
-यं हित्वा देवताः सर्वा हव्यकव्यभुजोऽभवन् ।
-किं च ब्रह्मा च रुद्रश्च शक्रश्च बलभित् प्रभुः ।
 सूर्यस्ताराधिपो वायुरग्निर्वरुण एव च ।
 आकाशं जगती चैव ये च शेषा दिवौकसः ॥
 iast:
-yaṁ hitvā devatāḥ sarvā havyakavyabhujo'bhavan |
-kiṁ ca brahmā ca rudraśca śakraśca balabhit prabhuḥ |
 sūryastārādhipo vāyuragnirvaruṇa eva ca |
 ākāśaṁ jagatī caiva ye ca śeṣā divaukasaḥ ||
 
@@ -167,7 +171,7 @@ iast:
 vaiśampāyana uvāca
 aho gūḍhatamaḥ praśnastvayā pṛṣṭo janeśvara |
 nātaptatapasā hyeṣa nāvedaviduṣā tathā ||
-hi: वैशम्पायनजीने कहा— जनेश्वर! तुमने बड़ा गूढ़ प्रश्न उपस्थित किया है । जिसने तपस्या नहीं की है तथा जो वेदों और पुराणोंका विद्वान् नहीं है, वह मनुष्य अनायास ही ऐसा प्रश्न नहीं कर सकता॥१७ ॥
+hi: वैशम्पायनजीने कहा— जनेश्वर! तुमने बड़ा गूढ़ प्रश्न उपस्थित किया है । जिसने तपस्या नहीं की है तथा जो वेदों और पुराणोंका विद्वान् नहीं है, वह मनुष्य अनायास ही ऐसा प्रश्न नहीं कर सकता
 
 --- verse 18 ---
 deva:
@@ -176,7 +180,7 @@ deva:
 iast:
 nāpurāṇavidā caiva śakyo vyāhartumañjasā |
 hanta te kathayiṣyāmi yanme pṛṣṭaḥ purā guruḥ ||
-hi: अब मैं प्रसन्नतापूर्वक तुम्हारे प्रश्नका उत्तर देता हूँ । पूर्वकालमें मेरे पूछनेपर वेदोंका विस्तार करनेवाले गुरुदेव महर्षि श्रीकृष्णद्वैपायन व्यासने जो कुछ बताया था, वही मैं तुमसे कहूँगा॥१८ ॥
+hi: अब मैं प्रसन्नतापूर्वक तुम्हारे प्रश्नका उत्तर देता हूँ । पूर्वकालमें मेरे पूछनेपर वेदोंका विस्तार करनेवाले गुरुदेव महर्षि श्रीकृष्णद्वैपायन व्यासने जो कुछ बताया था, वही मैं तुमसे कहूँगा
 
 --- verse 19 ---
 deva:
@@ -185,17 +189,21 @@ deva:
 iast:
 kṛṣṇadvaipāyano vyāso vedavyāso mahānṛṣiḥ |
 sumanturjaiminiścaiva pailaśca sudṛḍhavrataḥ ||
-hi: सुमन्तु, जैमिनि, दृढ़तापूर्वक उत्तम व्रतका पालन करनेवाले पैल—इन तीनके सिवा व्यासजीका चौथा शिष्य मैं ही हूँ और पाँचवें शिष्य उनके पुत्र शुकदेव माने गये हैं॥१९ ॥
+hi: सुमन्तु, जैमिनि, दृढ़तापूर्वक उत्तम व्रतका पालन करनेवाले पैल—इन तीनके सिवा व्यासजीका चौथा शिष्य मैं ही हूँ और पाँचवें शिष्य उनके पुत्र शुकदेव माने गये हैं
+
+--- verse 20 ---
+deva:
+अहं चतुर्थः शिष्यो वै पञ्चमश्च शुकःस्मृतः ।
+एतान् समागतान् सर्वान् पञ्च शिष्यान् दमान्वितान् ॥
+iast:
+ahaṁ caturthaḥ śiṣyo vai pañcamaśca śukaḥsmṛtaḥ |
+etān samāgatān sarvān pañca śiṣyān damānvitān ||
 
 --- verse 21 ---
 deva:
-अहं चतुर्थः शिष्यो वै पञ्चमश्च शुकःस्मृतः ।
-एतान् समागतान् सर्वान् पञ्च शिष्यान् दमान्वितान् ।
 शौचाचारसमायुक्तान् जितक्रोधान् जितेन्द्रियान् ।
 वेदानध्यापयामास महाभारतपञ्चमान् ॥
 iast:
-ahaṁ caturthaḥ śiṣyo vai pañcamaśca śukaḥsmṛtaḥ |
-etān samāgatān sarvān pañca śiṣyān damānvitān |
 śaucācārasamāyuktān jitakrodhān jitendriyān |
 vedānadhyāpayāmāsa mahābhāratapañcamān ||
 hi: ये पाँचों शिष्य इन्द्रियदमन एवं मनोनिग्रहसेसम्पन्न, शौच तथा सदाचारसे संयुक्त, क्रोधशून्य और जितेन्द्रिय हैं । अपनी सेवामें आये हुए इन सभी शिष्योंकोव्यासजीने चारों वेदों तथा पाँचवें वेद महाभारतका अध्ययनकराया॥
@@ -321,17 +329,21 @@ deva:
 iast:
 jñeyāḥ prakṛtayo'ṣṭau tā yāsu lokāḥ pratiṣṭhitāḥ |
 vedavedāṅgasaṁyuktān yajñān yajñāṅgasaṁyutān ||
+
+--- verse 36 ---
+deva:
+निर्ममे लोकसिद्ध्यर्थं ब्रह्मा लोकपितामहः ।
+अष्टाभ्यः प्रकृतिभ्यश्च जातं विश्वमिदं जगत् ॥
+iast:
+nirmame lokasiddhyarthaṁ brahmā lokapitāmahaḥ |
+aṣṭābhyaḥ prakṛtibhyaśca jātaṁ viśvamidaṁ jagat ||
 hi: “इन आठोंको प्रकृति जानना चाहिये, जिनमें सम्पूर्ण लोक प्रतिष्ठित हैं । लोकपितामह ब्रह्माने सम्पूर्ण लोकोंके जीवन-निर्वाहके लिये वेद-वेदांग और यज्ञांगोंसे युक्त यज्ञोंकी सृष्टि की है । पूर्वोक्त आठ प्रकृतियोंसे यह सम्पूर्ण जगत् उत्पन्न हुआ है
 
 --- verse 37 ---
 deva:
-निर्ममे लोकसिद्ध्यर्थं ब्रह्मा लोकपितामहः ।
-अष्टाभ्यः प्रकृतिभ्यश्च जातं विश्वमिदं जगत् ।
 रुद्रो रोषात्मको जातो दशान्यान् सोऽसृजत् स्वयम् ।
 एकादशैते रुद्रास्तु विकारपुरुषाः स्मृताः ॥
 iast:
-nirmame lokasiddhyarthaṁ brahmā lokapitāmahaḥ |
-aṣṭābhyaḥ prakṛtibhyaśca jātaṁ viśvamidaṁ jagat |
 rudro roṣātmako jāto daśānyān so'sṛjat svayam |
 ekādaśaite rudrāstu vikārapuruṣāḥ smṛtāḥ ||
 hi: “ब्रह्माजीके रोषसे रुद्रका प्रादुर्भाव हुआ है । उन रुद्रने स्वयं ही दस अन्य रुद्रोंकी भी सृष्टि कर ली है । इस प्रकार ये ग्यारह रुद्र हैं, जो विकारपुरुष माने गये हैं
@@ -378,17 +390,22 @@ deva:
 iast:
 sādhvahaṁ jñāpito devā yuṣmābhirbhadramastu vaḥ |
 mamāpyeṣā samutpannā cintā yā bhavatāṁ matā ||
-hi: ब्रह्माजी बोले— देवताओ! तुमने मुझे अच्छी बात सुझायी है! तुम्हारा कल्याण हो । तुम्हारे हृदयमें जो चिन्ता उत्पन्न हुई है, वही मेरे हृदयमें भी पैदा हुई है॥ किस प्रकार तीनों लोकोंके अधिकृत कार्यका सम्पादन किया जाय तथा किस तरह तुम्हारी और मेरी शक्तिका भी क्षय न हो
+hi: ब्रह्माजी बोले— देवताओ! तुमने मुझे अच्छी बात सुझायी है! तुम्हारा कल्याण हो । तुम्हारे हृदयमें जो चिन्ता उत्पन्न हुई है, वही मेरे हृदयमें भी पैदा हुई है॥
+
+--- verse 43 ---
+deva:
+लोकत्रयस्य कृत्स्नस्य कथं कार्यः परिग्रहः ।
+कथं बलक्षयो न स्याद् युष्माकं ह्यात्मनश्च मे ॥
+iast:
+lokatrayasya kṛtsnasya kathaṁ kāryaḥ parigrahaḥ |
+kathaṁ balakṣayo na syād yuṣmākaṁ hyātmanaśca me ||
+hi: किस प्रकार तीनों लोकोंके अधिकृत कार्यका सम्पादन किया जाय तथा किस तरह तुम्हारी और मेरी शक्तिका भी क्षय न हो
 
 --- verse 44 ---
 deva:
-लोकत्रयस्य कृत्स्नस्य कथं कार्यः परिग्रहः ।
-कथं बलक्षयो न स्याद् युष्माकं ह्यात्मनश्च मे ।
 इतः सर्वेऽपि गच्छामः शरणं लोकसाक्षिणम् ।
 महापुरुषमव्यक्तं स नो वक्ष्यति यद्धितम् ॥
 iast:
-lokatrayasya kṛtsnasya kathaṁ kāryaḥ parigrahaḥ |
-kathaṁ balakṣayo na syād yuṣmākaṁ hyātmanaśca me |
 itaḥ sarve'pi gacchāmaḥ śaraṇaṁ lokasākṣiṇam |
 mahāpuruṣamavyaktaṁ sa no vakṣyati yaddhitam ||
 hi: हम सब लोग यहाँसे अव्यक्त लोकसाक्षी महापुरुष नारायणदेवकी शरणमें चलें । वे हमारे लिये हितकी बात बतायेंगे
@@ -536,7 +553,7 @@ deva:
 iast:
 etad vo lakṣaṇaṁ devā matprasādasamudbhavam |
 svayaṁ yajñairyajamānāḥ samāptavaradakṣiṇaiḥ ||
-hi: “देवताओ! मेरी कृपासे तुम्हारा ऐसा ही लक्षणहोगा । तुम प्रत्येक युगमें उत्तम दक्षिणाओंसे संयुक्तयज्ञोंद्वारा यजन करके प्रवृत्तिरूप धर्मफलके भागी होओगे॥६० ॥
+hi: “देवताओ! मेरी कृपासे तुम्हारा ऐसा ही लक्षणहोगा । तुम प्रत्येक युगमें उत्तम दक्षिणाओंसे संयुक्तयज्ञोंद्वारा यजन करके प्रवृत्तिरूप धर्मफलके भागी होओगे
 
 --- verse 61 ---
 deva:
@@ -545,7 +562,7 @@ deva:
 iast:
 yuge yuge bhaviṣyadhvaṁ pravṛttiphalabhāginaḥ |
 yajñairye cāpi yakṣyanti sarvalokeṣu vai surāḥ ||
-hi: “देवगण! सम्पूर्ण लोकोंमें जो मनुष्य यज्ञोंद्वारा यजन करेंगे, वे तुम्हारे लिये वेदके कथनानुसार यज्ञभाग निश्चित करेंगे॥६१ ॥
+hi: “देवगण! सम्पूर्ण लोकोंमें जो मनुष्य यज्ञोंद्वारा यजन करेंगे, वे तुम्हारे लिये वेदके कथनानुसार यज्ञभाग निश्चित करेंगे
 
 --- verse 62 ---
 deva:
@@ -554,7 +571,7 @@ deva:
 iast:
 kalpayiṣyanti vo bhāgāṁste narā vedakalpitān |
 yo me yathā kalpitavān bhāgamasminmahākratau ||
-hi: “इस महान् यज्ञमें जिस देवताने मेरे लिये जैसा भाग निश्चित किया है, वह वैदिक सूत्रमें मेरेद्वारा वैसे ही यज्ञभागका अधिकारी बनाया गया॥६२ ॥
+hi: “इस महान् यज्ञमें जिस देवताने मेरे लिये जैसा भाग निश्चित किया है, वह वैदिक सूत्रमें मेरेद्वारा वैसे ही यज्ञभागका अधिकारी बनाया गया
 
 --- verse 63 ---
 deva:
@@ -563,7 +580,7 @@ deva:
 iast:
 sa tathā yajñabhāgārho vedasūtre mayā kṛtaḥ |
 yūyaṁ lokān bhāvayadhvaṁ yajñabhāgaphalocitāḥ ||
-hi: “तुमलोग यज्ञमें भाग लेकर यजमानको उसका फल देनेमें प्रवृत्त हो जगत्में अपने अधिकारके अनुसार सबके सभी मनोरथोंका चिन्तन करते हुए सब लोगोंको उन्नतिशील बनाओ॥६३ ॥
+hi: “तुमलोग यज्ञमें भाग लेकर यजमानको उसका फल देनेमें प्रवृत्त हो जगत्में अपने अधिकारके अनुसार सबके सभी मनोरथोंका चिन्तन करते हुए सब लोगोंको उन्नतिशील बनाओ
 
 --- verse 64 ---
 deva:
@@ -572,7 +589,7 @@ deva:
 iast:
 sarvārthacintakā loke yathādhīkāranirmitāḥ |
 yāḥ kriyāḥ pracariṣyanti pravṛttiphalasatkṛtāḥ ||
-hi: “प्रवृत्ति-फलसे समादृत होनेवाली जिन यज्ञक्रियाओंका जगत्में प्रचार होगा, उन्हींसे तुम्हारे बलकी वृद्धि होगी और बलिष्ठ होकर तुमलोग सम्पूर्ण लोकोंका भरण-पोषण करोगे॥६४ ॥
+hi: “प्रवृत्ति-फलसे समादृत होनेवाली जिन यज्ञक्रियाओंका जगत्में प्रचार होगा, उन्हींसे तुम्हारे बलकी वृद्धि होगी और बलिष्ठ होकर तुमलोग सम्पूर्ण लोकोंका भरण-पोषण करोगे
 
 --- verse 65 ---
 deva:
@@ -581,7 +598,7 @@ deva:
 iast:
 ābhirāpyāyitabalā lokān vai dhārayiṣyatha |
 yūyaṁ hi bhāvitā yajñaiḥ sarvayajñeṣu mānavaiḥ ||
-hi: “सम्पूर्ण यज्ञोंमें मनुष्य तुम्हारा यजन करके तुम्हें उन्नतिशील एवं पुष्ट बनायेंगे, फिर तुमलोग भी मुझे इसी प्रकार परिपुष्ट करोगे । यही तुम्हारे लिये मेरा उपदेश है॥६५ ॥
+hi: “सम्पूर्ण यज्ञोंमें मनुष्य तुम्हारा यजन करके तुम्हें उन्नतिशील एवं पुष्ट बनायेंगे, फिर तुमलोग भी मुझे इसी प्रकार परिपुष्ट करोगे । यही तुम्हारे लिये मेरा उपदेश है
 
 --- verse 66 ---
 deva:
@@ -590,7 +607,7 @@ deva:
 iast:
 māṁ tato bhāvayiṣyadhvameṣā vo bhāvanā mama |
 ityarthaṁ nirmitā vedā yajñāścauṣadhibhiḥ saha ||
-hi: “इसीके लिये मैंने वेदों तथा ओषधियों (अन्नफल आदि) सहित यज्ञोंकी सृष्टि की है । इनका भलीभाँति पृथ्वीपर अनुष्ठान होनेसे सम्पूर्ण देवता तृप्त होंगे॥६६ ॥
+hi: “इसीके लिये मैंने वेदों तथा ओषधियों (अन्नफल आदि) सहित यज्ञोंकी सृष्टि की है । इनका भलीभाँति पृथ्वीपर अनुष्ठान होनेसे सम्पूर्ण देवता तृप्त होंगे
 
 --- verse 67 ---
 deva:
@@ -678,7 +695,7 @@ deva:
 iast:
 so'haṁ kriyāvatāṁ panthāḥ punarāvṛttidurlabhaḥ |
 yo yathā nirmito janturyasmin yasmiṁśca karmaṇi ||
-hi: “वह क्षेत्रज्ञ मैं हूँ । जो कर्मपरायण मनुष्य हैं, वे पुनरावृत्तिशील हैं; अतः उनके लिये यह निवृत्तिमार्ग दुर्लभ है । जिस प्राणीका जिस प्रकार निर्माण हुआ है तथा वह जिस-जिस प्रवृत्ति या निवृत्तिरूप कर्ममें संलग्न होता है, वह उसीके महान् फलका भागी होता है॥७६ ॥
+hi: “वह क्षेत्रज्ञ मैं हूँ । जो कर्मपरायण मनुष्य हैं, वे पुनरावृत्तिशील हैं; अतः उनके लिये यह निवृत्तिमार्ग दुर्लभ है । जिस प्राणीका जिस प्रकार निर्माण हुआ है तथा वह जिस-जिस प्रवृत्ति या निवृत्तिरूप कर्ममें संलग्न होता है, वह उसीके महान् फलका भागी होता है
 
 --- verse 77 ---
 deva:
@@ -776,7 +793,7 @@ deva:
 iast:
 devā devarṣayaścocustamevaṁvādinaṁ gurum |
 ekapādasthite dharme yatra kvacana gāmini ||
-hi: तब देवताओं और देवर्षियोंने उपर्युक्त बात कहनेवाले गुरुस्वरूप भगवान्से कहा—“भगवन्! जब कलियुगमें जहाँ-कहीं भी धर्मका एक ही चरण अवशिष्ट रहेगा, तब हमें क्या करना होगा? यह बताइये”॥८७ ॥ श्रीभगवानुवाच
+hi: तब देवताओं और देवर्षियोंने उपर्युक्त बात कहनेवाले गुरुस्वरूप भगवान्से कहा—“भगवन्! जब कलियुगमें जहाँ-कहीं भी धर्मका एक ही चरण अवशिष्ट रहेगा, तब हमें क्या करना होगा? यह बताइये” श्रीभगवानुवाच
 
 --- verse 88 ---
 deva:
@@ -785,19 +802,23 @@ deva:
 iast:
 kathaṁ kartavyamasmābhirbhagavaṁstad vadasva naḥ |
 yatra vedāśca yajñāśca tapaḥ satyaṁ damastathā ||
+
+--- verse 89 ---
+deva:
+अहिंसाधर्मसंयुक्ताः प्रचरेयुः सुरोत्तमाः ।
+स वो देशः सेवितव्यो मा वोऽधर्मः पदा स्पृशेत् ॥
+iast:
+ahiṁsādharmasaṁyuktāḥ pracareyuḥ surottamāḥ |
+sa vo deśaḥ sevitavyo mā vo'dharmaḥ padā spṛśet ||
 hi: श्रीभगवान् बोले— सुरश्रेष्ठगण! जहाँ वेद, यज्ञ, तप, सत्य, इन्द्रियसंयम और अहिंसाधर्म प्रचलित हों, उसी देशका तुम्हें सेवन करना चाहिये । ऐसा करनेसे तुम्हें अधर्म अपने एक पैरसे भी नहीं छू सकेगा॥
 
 --- verse 90 ---
 deva:
 व्यास उवाच
-अहिंसाधर्मसंयुक्ताः प्रचरेयुः सुरोत्तमाः ।
-स वो देशः सेवितव्यो मा वोऽधर्मः पदा स्पृशेत् ।
 तेऽनुशिष्टा भगवता देवाः सर्षिगणास्तथा ।
 नमस्कृत्वा भगवते जग्मुर्देशान् यथेप्सितान् ॥
 iast:
 vyāsa uvāca
-ahiṁsādharmasaṁyuktāḥ pracareyuḥ surottamāḥ |
-sa vo deśaḥ sevitavyo mā vo'dharmaḥ padā spṛśet |
 te'nuśiṣṭā bhagavatā devāḥ sarṣigaṇāstathā |
 namaskṛtvā bhagavate jagmurdeśān yathepsitān ||
 hi: व्यासजी कहते हैं— शिष्यो! भगवान्का यह उपदेश पाकर ऋषियोंसहित देवता उन्हें नमस्कार करके अपने अभीष्ट देशोंको चले गये
@@ -987,7 +1008,7 @@ iast:
 vaiśampāyana uvāca
 ityuktāstu vayaṁ tena vedavyāsena dhīmatā |
 sarve śiṣyāḥ sutaścāsya śukaḥ paramadharmavit ||
-hi: वैशम्पायनजी कहते हैं— जनमेजय! परम बुद्धिमान ् वेदव्यासने हम सब शिष्योंको तथा अपने परम धर्मज्ञ पुत्र शुकदेवको ऐसा ही उपदेश दिया
+hi: वैशम्पायनजी कहते हैं— जनमेजय! परम बुद्धिमान् वेदव्यासने हम सब शिष्योंको तथा अपने परम धर्मज्ञ पुत्र शुकदेवको ऐसा ही उपदेश दिया
 
 --- verse 111 ---
 deva:

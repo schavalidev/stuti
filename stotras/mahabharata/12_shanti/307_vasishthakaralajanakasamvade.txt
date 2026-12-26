@@ -10,9 +10,9 @@ Sort: 12307
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 48 verses here. Verse numbers not found by the reader, to be checked against the page: 4. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 48 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 47, plus the closing colophon printed unnumbered.
+Verse count: 48, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -43,17 +43,22 @@ deva:
 iast:
 parasparasya vidyāṁ vai tvaṁ nibodhānupūrvaśaḥ |
 yathoktamṛṣibhistāta sāṁkhyasyābhinidarśanam ||
-hi: तात! ऋषियोंने जिस प्रकार सांख्यदर्शनकी बात बतायी है, उसी प्रकार तुम अव्यक्तका जो पारस्परिक भेद है,उनमेंजो जिसकी विद्या है अर्थात् श्रेष्ठ है, उसका वर्णन क्रमसे सुनो हमने सुन रखा है कि समस्त कर्मेन्द्रियोंकीविद्या ज्ञानेन्द्रियाँ मानी गयी हैं । अर्थात् कर्मेन्द्रियोंसे ज्ञानेन्द्रियाँ श्रेष्ठ हैं और ज्ञानेन्द्रियोंकी विद्या पञ्चमहाभूत हैं
+hi: तात! ऋषियोंने जिस प्रकार सांख्यदर्शनकी बात बतायी है, उसी प्रकार तुम अव्यक्तका जो पारस्परिक भेद है,उनमेंजो जिसकी विद्या है अर्थात् श्रेष्ठ है, उसका वर्णन क्रमसे सुनो
+
+--- verse 4 ---
+deva:
+कर्मेन्द्रियाणां सर्वेषां विद्या बुद्धीन्द्रियं स्मृतम् ।
+बुद्धीन्द्रियाणां च तथा विशेषा इति नः श्रुतम् ॥
+iast:
+karmendriyāṇāṁ sarveṣāṁ vidyā buddhīndriyaṁ smṛtam |
+buddhīndriyāṇāṁ ca tathā viśeṣā iti naḥ śrutam ||
+hi: हमने सुन रखा है कि समस्त कर्मेन्द्रियोंकीविद्या ज्ञानेन्द्रियाँ मानी गयी हैं । अर्थात् कर्मेन्द्रियोंसे ज्ञानेन्द्रियाँ श्रेष्ठ हैं और ज्ञानेन्द्रियोंकी विद्या पञ्चमहाभूत हैं
 
 --- verse 5 ---
 deva:
-कर्मेन्द्रियाणां सर्वेषां विद्या बुद्धीन्द्रियं स्मृतम् ।
-बुद्धीन्द्रियाणां च तथा विशेषा इति नः श्रुतम् ।
 विशेषाणां मनस्तेषां विद्यामाहुर्मनीषिणः ।
 मनसः पञ्च भूतानि विद्या इत्यभिचक्षते ॥
 iast:
-karmendriyāṇāṁ sarveṣāṁ vidyā buddhīndriyaṁ smṛtam |
-buddhīndriyāṇāṁ ca tathā viśeṣā iti naḥ śrutam |
 viśeṣāṇāṁ manasteṣāṁ vidyāmāhurmanīṣiṇaḥ |
 manasaḥ pañca bhūtāni vidyā ityabhicakṣate ||
 hi: मनीषी पुरुष कहते हैं कि स्थूल पञ्चभूतोंकी विद्या मन है और मनकी विद्या सूक्ष्म पञ्चभूत हैं

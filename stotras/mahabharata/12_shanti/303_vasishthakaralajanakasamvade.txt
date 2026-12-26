@@ -10,9 +10,9 @@ Sort: 12303
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. Verse numbers not found by the reader, to be checked against the page: 20, 22, 39. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 51, plus the closing colophon printed unnumbered.
+Verse count: 54, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -184,30 +184,40 @@ deva:
 iast:
 gomūtrabhojanaścaiva śākapuṣpāda eva ca |
 śaivālabhojanaścaiva tathā''cāmena vartayan ||
-hi: कभी वह गोमूत्रका भोजन करनेवाला बनता है । कभी वह साग, फूल या सेवार खाता है तथा कभी जलका आचमन मात्र करके जीवन-निर्वाह करता है॥ कभी सूखे पत्ते और पेड़से गिरे हुए फलोंको ही खाकर रह जाता है । इस प्रकार सिद्धि पानेकी अभिलाषासे वह नाना प्रकारके कठोर नियमोंका सेवन करता है॥
+hi: कभी वह गोमूत्रका भोजन करनेवाला बनता है । कभी वह साग, फूल या सेवार खाता है तथा कभी जलका आचमन मात्र करके जीवन-निर्वाह करता है॥
+
+--- verse 20 ---
+deva:
+वर्तयन् शीर्णपर्णैश्च प्रकीर्णफलभोजनः ।
+विविधानि च कृच्छ्राणि सेवते सिद्धिकाङ्क्षया ॥
+iast:
+vartayan śīrṇaparṇaiśca prakīrṇaphalabhojanaḥ |
+vividhāni ca kṛcchrāṇi sevate siddhikāṅkṣayā ||
+hi: कभी सूखे पत्ते और पेड़से गिरे हुए फलोंको ही खाकर रह जाता है । इस प्रकार सिद्धि पानेकी अभिलाषासे वह नाना प्रकारके कठोर नियमोंका सेवन करता है॥
 
 --- verse 21 ---
 deva:
-वर्तयन् शीर्णपर्णैश्च प्रकीर्णफलभोजनः ।
-विविधानि च कृच्छ्राणि सेवते सिद्धिकाङ्क्षया ।
 चान्द्रायणानि विधिवल्लिङ्गानि विविधानि च ।
 चातुराश्रम्यपन्थानमाश्रयत्यपथानपि ॥
 iast:
-vartayan śīrṇaparṇaiśca prakīrṇaphalabhojanaḥ |
-vividhāni ca kṛcchrāṇi sevate siddhikāṅkṣayā |
 cāndrāyaṇāni vidhivalliṅgāni vividhāni ca |
 cāturāśramyapanthānamāśrayatyapathānapi ||
-hi: कभी विधिपूर्वक चान्द्रायण-व्रतका अनुष्ठान करता और अनेक प्रकारके धार्मिक चिह्न धारण करता है । कभी चारों आश्रमोंके मार्गपर चलता और कभी विपरीत पथका भी आश्रय लेता है कभी नाना प्रकारके उपाश्रमों तथा भाँति-भाँतिके पाखण्डोंको अपनाता है । कभी एकान्तमें शिलाखण्डोंकी छायामें बैठता और कभी झरनोंके समीप निवास करता है
+hi: कभी विधिपूर्वक चान्द्रायण-व्रतका अनुष्ठान करता और अनेक प्रकारके धार्मिक चिह्न धारण करता है । कभी चारों आश्रमोंके मार्गपर चलता और कभी विपरीत पथका भी आश्रय लेता है
+
+--- verse 22 ---
+deva:
+उपाश्रमानप्यपरान् पाषण्डान् विविधानपि ।
+विविक्ताश्च शिलाच्छायास्तथा प्रस्रवणानि च ॥
+iast:
+upāśramānapyaparān pāṣaṇḍān vividhānapi |
+viviktāśca śilācchāyāstathā prasravaṇāni ca ||
+hi: कभी नाना प्रकारके उपाश्रमों तथा भाँति-भाँतिके पाखण्डोंको अपनाता है । कभी एकान्तमें शिलाखण्डोंकी छायामें बैठता और कभी झरनोंके समीप निवास करता है
 
 --- verse 23 ---
 deva:
-उपाश्रमानप्यपरान् पाषण्डान् विविधानपि ।
-विविक्ताश्च शिलाच्छायास्तथा प्रस्रवणानि च ।
 पुलिनानि विविक्तानि विविक्तानि वनानिच ।
 देवस्थानानि पुण्यानि विविक्तानि सरांसि च ॥
 iast:
-upāśramānapyaparān pāṣaṇḍān vividhānapi |
-viviktāśca śilācchāyāstathā prasravaṇāni ca |
 pulināni viviktāni viviktāni vanānica |
 devasthānāni puṇyāni viviktāni sarāṁsi ca ||
 hi: कभी नदियोंके एकान्त तटोंमें, कभी निर्जन वनोंमें, कभी पवित्र देवमन्दिरोंमें तथा कभी एकान्त सरोवरोंके आसपास रहता है
@@ -281,7 +291,7 @@ deva:
 iast:
 prakṛtiḥ kurute devī bhavaṁ pralayameva ca |
 divasānte guṇānetānabhyetyaiko'vatiṣṭhate ||
-hi: प्रकृतिदेवी ही जगत्की सृष्टि और प्रलय करती है । जैसे सूर्य प्रतिदिन प्रातःकाल अपनी किरणोंको सब ओर फैलाता और सायंकालमें अपने किरण-जालको समेट लेता है, वैसे ही आदिपुरुष ब्रह्मा अपने दिन— कल्पके आरम्भमें तीनों गुणोंका विस्तार करता और अन्तमें सबको समेटकर अकेला ही रह जाता है॥३१ ॥
+hi: प्रकृतिदेवी ही जगत्की सृष्टि और प्रलय करती है । जैसे सूर्य प्रतिदिन प्रातःकाल अपनी किरणोंको सब ओर फैलाता और सायंकालमें अपने किरण-जालको समेट लेता है, वैसे ही आदिपुरुष ब्रह्मा अपने दिन— कल्पके आरम्भमें तीनों गुणोंका विस्तार करता और अन्तमें सबको समेटकर अकेला ही रह जाता है
 
 --- verse 32 ---
 deva:
@@ -290,7 +300,7 @@ deva:
 iast:
 raśmijālamivādityastat tatkāle niyacchati |
 evameṣo'sakṛtpūrvaṁ krīḍārthamabhimanyate ||
-hi: इस प्रकार प्रकृतिसे संयुक्त हुआ पुरुष तत्त्वज्ञान होनेसे पहले मनको प्रिय लगनेवाले नाना प्रकारके अपने व्यापारोंको क्रीड़ाके लिये बार-बार करता और उन्हें अपना कर्तव्य मानता है॥३२ ॥
+hi: इस प्रकार प्रकृतिसे संयुक्त हुआ पुरुष तत्त्वज्ञान होनेसे पहले मनको प्रिय लगनेवाले नाना प्रकारके अपने व्यापारोंको क्रीड़ाके लिये बार-बार करता और उन्हें अपना कर्तव्य मानता है
 
 --- verse 33 ---
 deva:
@@ -341,17 +351,22 @@ deva:
 iast:
 bhoktavyāni mayaitāni devalokagatena vai |
 ihaiva cainaṁ bhokṣyāmi śubhāśubhaphalodayam ||
-hi: इस प्रकार प्रकृतिकी प्रेरणासे स्वभावतः सुखदुःखादि द्वन्द्वोंकी सदा पुनरावृत्ति होती रहती है; किंतु जीवात्मा अज्ञानवश यह मान बैठता है कि ये सारे द्वन्द्व मुझपर ही धावा करते हैं और मुझे इनसे निस्तार पानेकी चेष्टा करनी चाहिये । (ऐसा मानकर वह दुखी होता है) नरेश्वर! प्रकृतिसे संयुक्त हुआ पुरुष अज्ञानवश यह मान लेता है कि मैं देवलोकमें जाकर अपने समस्त पुण्योंके फलका उपभोग करूँगा और पूर्वजन्मके किये हुए शुभाशुभ कर्मोंका जो फल प्रकट हो रहा है, उसे यहीं भोगूँगा॥३६—३८॥ अब मुझे सुखके साधनभूत पुण्यका ही अनुष्ठान करना चाहिये । उसका एक बार भी अनुष्ठान कर लेनेपर मुझे आजीवन सुख मिलेगा तथा भविष्यमें भी प्रत्येक जन्ममें सुखकी प्राप्ति होती रहेगी
+hi: इस प्रकार प्रकृतिकी प्रेरणासे स्वभावतः सुखदुःखादि द्वन्द्वोंकी सदा पुनरावृत्ति होती रहती है; किंतु जीवात्मा अज्ञानवश यह मान बैठता है कि ये सारे द्वन्द्व मुझपर ही धावा करते हैं और मुझे इनसे निस्तार पानेकी चेष्टा करनी चाहिये । (ऐसा मानकर वह दुखी होता है) नरेश्वर! प्रकृतिसे संयुक्त हुआ पुरुष अज्ञानवश यह मान लेता है कि मैं देवलोकमें जाकर अपने समस्त पुण्योंके फलका उपभोग करूँगा और पूर्वजन्मके किये हुए शुभाशुभ कर्मोंका जो फल प्रकट हो रहा है, उसे यहीं भोगूँगा॥३६—३८॥
+
+--- verse 39 ---
+deva:
+सुखमेव तु कर्तव्यं सकृत् कृत्वा सुखंमम ।
+यावदन्तं च मे सौख्यं जात्यां जात्यां भविष्यति ॥
+iast:
+sukhameva tu kartavyaṁ sakṛt kṛtvā sukhaṁmama |
+yāvadantaṁ ca me saukhyaṁ jātyāṁ jātyāṁ bhaviṣyati ||
+hi: अब मुझे सुखके साधनभूत पुण्यका ही अनुष्ठान करना चाहिये । उसका एक बार भी अनुष्ठान कर लेनेपर मुझे आजीवन सुख मिलेगा तथा भविष्यमें भी प्रत्येक जन्ममें सुखकी प्राप्ति होती रहेगी
 
 --- verse 40 ---
 deva:
-सुखमेव तु कर्तव्यं सकृत् कृत्वा सुखंमम ।
-यावदन्तं च मे सौख्यं जात्यां जात्यां भविष्यति ।
 भविष्यति च मे दुःखं कृतेनेहाप्यनन्तकम् ।
 महद् दुःखं हि मानुष्यं निरये चापि मज्जनम् ॥
 iast:
-sukhameva tu kartavyaṁ sakṛt kṛtvā sukhaṁmama |
-yāvadantaṁ ca me saukhyaṁ jātyāṁ jātyāṁ bhaviṣyati |
 bhaviṣyati ca me duḥkhaṁ kṛtenehāpyanantakam |
 mahad duḥkhaṁ hi mānuṣyaṁ niraye cāpi majjanam ||
 hi: यदि इस जन्ममें मैं बुरे कर्म करूँगा तो मुझे यहाँ भीअनन्त दुःख भोगना पड़ेगा । यह मानव-जन्म महान् दुःखसेभरा हुआ है । इसके सिवा पापके फलसे नरकमें भी डूबना पड़ेगा
@@ -372,7 +387,7 @@ deva:
 iast:
 manuṣyatvācca nirayaṁ paryāyeṇopagacchati |
 ya evaṁ vetti nityaṁ vai nirātmā''tmaguṇairvṛtaḥ ||
-hi: इसी तरह बारी-बारीसे वह जीव मानव-योनिसे नरकमें (और नरकसे मानवयोनिमें) आता-जाता रहता है । आत्मासे भिन्न तथा आत्माके गुण चैतन्य आदिसे युक्त जो इन्द्रियोंका समुदाय शरीरमें ऐसी भावना रखता है कि “यह मैं हूँ” वही देवलोक, मनुष्यलोक, नरक तथा तिर्यग्योनिमें जाता है॥४२ ॥
+hi: इसी तरह बारी-बारीसे वह जीव मानव-योनिसे नरकमें (और नरकसे मानवयोनिमें) आता-जाता रहता है । आत्मासे भिन्न तथा आत्माके गुण चैतन्य आदिसे युक्त जो इन्द्रियोंका समुदाय शरीरमें ऐसी भावना रखता है कि “यह मैं हूँ” वही देवलोक, मनुष्यलोक, नरक तथा तिर्यग्योनिमें जाता है
 
 --- verse 43 ---
 deva:
@@ -381,7 +396,7 @@ deva:
 iast:
 tena devamanuṣyeṣu niraye copapadyate |
 mamatvenāvṛto nityaṁ tatraiva parivartate ||
-hi: स्त्री-पुत्र आदिके प्रति ममतासे बँधा हुआ पुरुष उन्हींके संसर्गमें रहकर सहस्र-सहस्र कोटि सृष्टिपर्यन्त नश्वर शरीरोंमें ही सदा चक्कर लगाता रहता है॥४३ ॥
+hi: स्त्री-पुत्र आदिके प्रति ममतासे बँधा हुआ पुरुष उन्हींके संसर्गमें रहकर सहस्र-सहस्र कोटि सृष्टिपर्यन्त नश्वर शरीरोंमें ही सदा चक्कर लगाता रहता है
 
 --- verse 44 ---
 deva:
@@ -390,7 +405,7 @@ deva:
 iast:
 sargakoṭisahasrāṇi maraṇāntāsu mūrtiṣu |
 ya evaṁ kurute karma śubhāśubhaphalātmakam ||
-hi: जो इस प्रकार शुभाशुभ फल देनेवाला कर्म करता है, वही तीनों लोकोंमें शरीर धारण करके इन उपर्युक्त फलोंको पाता है॥४४ ॥
+hi: जो इस प्रकार शुभाशुभ फल देनेवाला कर्म करता है, वही तीनों लोकोंमें शरीर धारण करके इन उपर्युक्त फलोंको पाता है
 
 --- verse 45 ---
 deva:

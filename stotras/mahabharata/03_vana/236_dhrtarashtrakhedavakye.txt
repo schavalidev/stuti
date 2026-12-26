@@ -10,9 +10,9 @@ Sort: 3236
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 31 verses here. Verse numbers not found by the reader, to be checked against the page: 26. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 31 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 30, plus the closing colophon printed unnumbered.
+Verse count: 31, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -332,21 +332,26 @@ iast:
 dhruvaṁ pravāsyatyasamīrito'pi |
 dhruvaṁ prajāsyatyuta garbhiṇī yā |
 stathā kṣapādau ca dinapraṇāśaḥ ||
-hi: “निश्चय ही बिना किसी प्रेरणाके भी हवा चलेगी ही, जो गर्भिणी है, वह समयपर अवश्य ही बच्चाजनेगी । दिनके आदिमें रजनीका नाश अवश्यम्भावी है तथारात्रिके प्रारम्भमें दिनका भी अन्त होना निश्चित है । (इसीप्रकार पापका फल भी किसीके टाले नहीं टल सकता) क्रियेत कस्मादपरे च कुर्यु- “यदि यह विश्वास हो जाय तो हम लोभके वश होकर न करनेयोग्य काम क्यों करें और दूसरे भी क्यों करें एवं बुद्धिमान् मनुष्य भी उपार्जित धनका दान क्यों न करें? अर्थके उपयोगका समय प्राप्त होनेपर यदि उसका सदुपयोग न किया जाय तो वह अनर्थका हेतु हो जाता है । अतः विचार करना चाहिये कि उस धनका सदुपयोग क्यों नहीं होता और कैसे हो?
+hi: “निश्चय ही बिना किसी प्रेरणाके भी हवा चलेगी ही, जो गर्भिणी है, वह समयपर अवश्य ही बच्चाजनेगी । दिनके आदिमें रजनीका नाश अवश्यम्भावी है तथारात्रिके प्रारम्भमें दिनका भी अन्त होना निश्चित है । (इसीप्रकार पापका फल भी किसीके टाले नहीं टल सकता) क्रियेत कस्मादपरे च कुर्यु-
 
---- verse 27 ---
+--- verse 26 ---
 deva:
 र्वित्तं न दद्युः पुरुषाः कथंचित् ।
 प्राप्यार्थकालं च भवेदनर्थः ।
-कथं न तत् स्यादिति तत् कुतः स्यात् ।
+कथं न तत् स्यादिति तत् कुतः स्यात् ॥
+iast:
+rvittaṁ na dadyuḥ puruṣāḥ kathaṁcit |
+prāpyārthakālaṁ ca bhavedanarthaḥ |
+kathaṁ na tat syāditi tat kutaḥ syāt ||
+hi: “यदि यह विश्वास हो जाय तो हम लोभके वश होकर न करनेयोग्य काम क्यों करें और दूसरे भी क्यों करें एवं बुद्धिमान् मनुष्य भी उपार्जित धनका दान क्यों न करें? अर्थके उपयोगका समय प्राप्त होनेपर यदि उसका सदुपयोग न किया जाय तो वह अनर्थका हेतु हो जाता है । अतः विचार करना चाहिये कि उस धनका सदुपयोग क्यों नहीं होता और कैसे हो?
+
+--- verse 27 ---
+deva:
 कथं न भिद्येत न च स्रवेत ।
 न च प्रसिच्येदिति रक्षितव्यम् ।
 अरक्ष्यमाणं शतधा प्रकीर्येद् ।
 ध्रुवं न नाशोऽस्ति कृतस्य लोके ॥
 iast:
-rvittaṁ na dadyuḥ puruṣāḥ kathaṁcit |
-prāpyārthakālaṁ ca bhavedanarthaḥ |
-kathaṁ na tat syāditi tat kutaḥ syāt |
 kathaṁ na bhidyeta na ca sraveta |
 na ca prasicyediti rakṣitavyam |
 arakṣyamāṇaṁ śatadhā prakīryed |

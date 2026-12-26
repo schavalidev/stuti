@@ -10,7 +10,7 @@ Sort: 6018
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 18 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 18 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 18, plus the closing colophon printed unnumbered.
 
@@ -116,7 +116,7 @@ deva:
 iast:
 viviṁśatiścitraseno vikarṇaśca mahārathaḥ |
 satyavrataḥ purumitro jayo bhūriśravāḥ śalaḥ ||
-hi: सेनाके मुहानेपर खड़े हुए, वृषभके समान विशाल नेत्रोंवाले वे महाधनुर्धर वीर बड़ी शोभा पा रहे थे । नरेश्वर! भीष्मजीके पृष्ठभागकी रक्षा आपके पुत्र दुःशासन, दुर्विषह, दुर्मुख, दुःसह, विविंशति, चित्रसेन, महारथी विकर्ण, सत्यव्रत, पुरुमित्र, जय, भूरिश्रवा, शल तथा इनके अनुयायी बीस हजार रथी कर रहे थे॥ १०-११ ॥
+hi: सेनाके मुहानेपर खड़े हुए, वृषभके समान विशाल नेत्रोंवाले वे महाधनुर्धर वीर बड़ी शोभा पा रहे थे । नरेश्वर! भीष्मजीके पृष्ठभागकी रक्षा आपके पुत्र दुःशासन, दुर्विषह, दुर्मुख, दुःसह, विविंशति, चित्रसेन, महारथी विकर्ण, सत्यव्रत, पुरुमित्र, जय, भूरिश्रवा, शल तथा इनके अनुयायी बीस हजार रथी कर रहे थे
 
 --- verse 12 ---
 deva:

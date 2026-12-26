@@ -10,9 +10,9 @@ Sort: 12018
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 40 verses here. Verse numbers not found by the reader, to be checked against the page: 30. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 40 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 39, plus the closing colophon printed unnumbered.
+Verse count: 40, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -277,17 +277,22 @@ deva:
 iast:
 gṛhasthebhyo'pi nirmuktā gṛhasthāneva saṁśritāḥ |
 prabhavaṁ ca pratiṣṭhāṁ ca dāntā vindanta āsate ||
-hi: “जितेन्द्रिय संन्यासी गृहस्थ-आश्रमसे अलग होकर भी गृहस्थोंके ही सहारे जीवन धारण करते हैं । वहींसे वह प्रकट होते हैं और वहीं उन्हें प्रतिष्ठा प्राप्त होती है॥ “केवल त्यागसे, मूढ़तासे और याचना करनेसे किसीको भिक्षु नहीं समझना चाहिये । जो सरलभावसे स्वार्थका त्याग करता है और सुखमें आसक्त नहीं होता उसे ही भिक्षु समझिये
+hi: “जितेन्द्रिय संन्यासी गृहस्थ-आश्रमसे अलग होकर भी गृहस्थोंके ही सहारे जीवन धारण करते हैं । वहींसे वह प्रकट होते हैं और वहीं उन्हें प्रतिष्ठा प्राप्त होती है॥
+
+--- verse 30 ---
+deva:
+त्यागान्न भिक्षुकं विद्यान्न मौढ्यान्न च याचनात् ।
+ऋजुस्तु योऽर्थं त्यजति न सुखं विद्धि भिक्षुकम् ॥
+iast:
+tyāgānna bhikṣukaṁ vidyānna mauḍhyānna ca yācanāt |
+ṛjustu yo'rthaṁ tyajati na sukhaṁ viddhi bhikṣukam ||
+hi: “केवल त्यागसे, मूढ़तासे और याचना करनेसे किसीको भिक्षु नहीं समझना चाहिये । जो सरलभावसे स्वार्थका त्याग करता है और सुखमें आसक्त नहीं होता उसे ही भिक्षु समझिये
 
 --- verse 31 ---
 deva:
-त्यागान्न भिक्षुकं विद्यान्न मौढ्यान्न च याचनात् ।
-ऋजुस्तु योऽर्थं त्यजति न सुखं विद्धि भिक्षुकम् ।
 असक्तःसक्तवद्गच्छन्निःसंगोमुक्तबन्धनः ।
 समः शत्रौ च मित्रे च स वै मुक्तो महीपते ॥
 iast:
-tyāgānna bhikṣukaṁ vidyānna mauḍhyānna ca yācanāt |
-ṛjustu yo'rthaṁ tyajati na sukhaṁ viddhi bhikṣukam |
 asaktaḥsaktavadgacchanniḥsaṁgomuktabandhanaḥ |
 samaḥ śatrau ca mitre ca sa vai mukto mahīpate ||
 hi: “पृथ्वीनाथ! जो आसक्तिरहित होकर आसक्तकी भाँति विचरता है, जो संगरहित एवं सब प्रकारके बन्धनोंको तोड़ चुका है तथा शत्रु और मित्रमें जिसका समान भाव है, वह सदा मुक्त ही है

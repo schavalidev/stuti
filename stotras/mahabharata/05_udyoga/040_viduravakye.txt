@@ -10,9 +10,9 @@ Sort: 5040
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Verse numbers not found by the reader, to be checked against the page: 6. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 31, plus the closing colophon printed unnumbered.
+Verse count: 32, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -31,12 +31,12 @@ hi: विदुरजी कहते हैं— राजन्! जो स�
 
 --- verse 2 ---
 deva:
-महान्तमप्यर्थमधर्मयुक्तं ।
+महान्तमप्यर्थमधर्मयुक्तं . ।
 यः संत्यजत्यनपाकृष्ट एव ।
 सुखं सुदुःखान्यवमुच्य शेते ।
 जीर्णां त्वचं सर्प इवावमुच्य ॥
 iast:
-mahāntamapyarthamadharmayuktaṁ |
+mahāntamapyarthamadharmayuktaṁ . |
 yaḥ saṁtyajatyanapākṛṣṭa eva |
 sukhaṁ suduḥkhānyavamucya śete |
 jīrṇāṁ tvacaṁ sarpa ivāvamucya ||
@@ -69,17 +69,22 @@ iast:
 ālasyaṁ madamohau ca cāpalaṁ goṣṭhireva ca |
 stabdhatā cābhimānitvaṁ tathātyāgitvameva ca |
 ete vai sapta doṣāḥ syuḥ sadā vidyārthināṁ matāḥ ||
-hi: आलस्य, मद-मोह, चंचलता, गोष्ठी, उद्दण्डता, अभिमान और स्वार्थत्यागका अभाव—ये सात विद्यार्थियोंके लिये सदा ही दोष माने गये हैं सुख चाहनेवालेको विद्या कहाँसे मिले? विद्या चाहनेवालेके लिये सुख नहीं है; सुखकी चाह हो तो विद्याको छोड़े और विद्या चाहे तो सुखका त्याग करे॥
+hi: आलस्य, मद-मोह, चंचलता, गोष्ठी, उद्दण्डता, अभिमान और स्वार्थत्यागका अभाव—ये सात विद्यार्थियोंके लिये सदा ही दोष माने गये हैं
+
+--- verse 6 ---
+deva:
+सुखार्थिनः कुतो विद्या नास्ति विद्यार्थिनः सुखम् ।
+सुखार्थी वा त्यजेद् विद्यां विद्यार्थी वा त्यजेत् सुखम् ॥
+iast:
+sukhārthinaḥ kuto vidyā nāsti vidyārthinaḥ sukham |
+sukhārthī vā tyajed vidyāṁ vidyārthī vā tyajet sukham ||
+hi: सुख चाहनेवालेको विद्या कहाँसे मिले? विद्या चाहनेवालेके लिये सुख नहीं है; सुखकी चाह हो तो विद्याको छोड़े और विद्या चाहे तो सुखका त्याग करे॥
 
 --- verse 7 ---
 deva:
-सुखार्थिनः कुतो विद्या नास्ति विद्यार्थिनः सुखम् ।
-सुखार्थी वा त्यजेद् विद्यां विद्यार्थी वा त्यजेत् सुखम् ।
 नाग्निस्तृप्यति काष्ठानां नापगानां महोदधिः ।
 नान्तकः सर्वभूतानां न पुंसां वामलोचना ॥
 iast:
-sukhārthinaḥ kuto vidyā nāsti vidyārthinaḥ sukham |
-sukhārthī vā tyajed vidyāṁ vidyārthī vā tyajet sukham |
 nāgnistṛpyati kāṣṭhānāṁ nāpagānāṁ mahodadhiḥ |
 nāntakaḥ sarvabhūtānāṁ na puṁsāṁ vāmalocanā ||
 hi: इर्ंधनसे आगकी, नदियोंसे समुद्रकी, समस्त प्राणियोंसे मृत्युकी और पुरुषोंसे कुलटा स्त्रीकी कभी तृप्ति नहीं होती अपालनं हन्ति पशूंश्च राज-

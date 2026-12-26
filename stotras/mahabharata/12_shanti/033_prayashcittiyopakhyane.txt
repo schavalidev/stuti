@@ -10,9 +10,9 @@ Sort: 12033
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 48 verses here. Verse numbers not found by the reader, to be checked against the page: 10. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 48 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 47, plus the closing colophon printed unnumbered.
+Verse count: 48, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -94,17 +94,22 @@ deva:
 iast:
 apaśyantyaḥ pitṝn bhrātṝn patīn putrāṁśca yoṣitaḥ |
 tyaktvā prāṇān striyaḥ sarvā gamiṣyanti yamakṣayam ||
-hi: अपने पिता, भाई, पति और पुत्रोंको न देखकर वे सारी युवती स्त्रियाँ प्राण त्याग देंगी और यमलोकमें चली जायँगी द्विजश्रेष्ठ! वे अपने सगे-सम्बन्धियोंके प्रति वात्सल्य रखनेके कारण अवश्य ऐसा ही करेंगी, इसमें मुझे संशय नहीं है । धर्मकी गति सूक्ष्म होनेके कारण निश्चय ही हमें नारीहत्याके पापका भागी होना पड़ेगा
+hi: अपने पिता, भाई, पति और पुत्रोंको न देखकर वे सारी युवती स्त्रियाँ प्राण त्याग देंगी और यमलोकमें चली जायँगी
+
+--- verse 10 ---
+deva:
+वत्सलत्वाद् द्विजश्रेष्ठ तत्र मे नास्ति संशयः ।
+व्यक्तं सौक्ष्म्याच्च धर्मस्य प्राप्स्यामः स्त्रीवधं वयम् ॥
+iast:
+vatsalatvād dvijaśreṣṭha tatra me nāsti saṁśayaḥ |
+vyaktaṁ saukṣmyācca dharmasya prāpsyāmaḥ strīvadhaṁ vayam ||
+hi: द्विजश्रेष्ठ! वे अपने सगे-सम्बन्धियोंके प्रति वात्सल्य रखनेके कारण अवश्य ऐसा ही करेंगी, इसमें मुझे संशय नहीं है । धर्मकी गति सूक्ष्म होनेके कारण निश्चय ही हमें नारीहत्याके पापका भागी होना पड़ेगा
 
 --- verse 11 ---
 deva:
-वत्सलत्वाद् द्विजश्रेष्ठ तत्र मे नास्ति संशयः ।
-व्यक्तं सौक्ष्म्याच्च धर्मस्य प्राप्स्यामः स्त्रीवधं वयम् ।
 यद् वयं सुहृदो हत्वा कृत्वा पापमनन्तकम् ।
 नरके निपतिष्यामो ह्यधःशिरस एव ह ॥
 iast:
-vatsalatvād dvijaśreṣṭha tatra me nāsti saṁśayaḥ |
-vyaktaṁ saukṣmyācca dharmasya prāpsyāmaḥ strīvadhaṁ vayam |
 yad vayaṁ suhṛdo hatvā kṛtvā pāpamanantakam |
 narake nipatiṣyāmo hyadhaḥśirasa eva ha ||
 hi: हमने सुहृदोंका वध करके ऐसा पाप कर लिया है, जिसका प्रायश्चित्तसे अन्त नहीं हो सकता; अतः हमें नीचे सिर करके निस्संदेह नरकमें ही गिरना पड़ेगा

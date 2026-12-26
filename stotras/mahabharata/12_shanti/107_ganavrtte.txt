@@ -10,9 +10,9 @@ Sort: 12107
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Verse numbers not found by the reader, to be checked against the page: 29. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 31, plus the closing colophon printed unnumbered.
+Verse count: 32, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -241,7 +241,7 @@ deva:
 iast:
 gaṇamukhyaistu sambhūya kāryaṁ gaṇahitaṁ mithaḥ |
 pṛthaggaṇasya bhinnasya vitatasya tato'nyathā ||
-hi: गणके मुख्य-मुख्य व्यक्तियोंको परस्पर मिलकर समस्त गणराज्यके हितका साधन करना चाहिये; अन्यथा यदि संघमें फूट होकर पृथक्-पृथक् कई दलोंका विस्तार हो जाय तो उसके सभी कार्य बिगड़ जाते और बहुत-से अनर्थ पैदा हो जाते हैं॥२५ ॥
+hi: गणके मुख्य-मुख्य व्यक्तियोंको परस्पर मिलकर समस्त गणराज्यके हितका साधन करना चाहिये; अन्यथा यदि संघमें फूट होकर पृथक्-पृथक् कई दलोंका विस्तार हो जाय तो उसके सभी कार्य बिगड़ जाते और बहुत-से अनर्थ पैदा हो जाते हैं
 
 --- verse 26 ---
 deva:
@@ -250,7 +250,7 @@ deva:
 iast:
 arthāḥ pratyavasīdanti tathānarthā bhavanti ca |
 teṣāmanyonyabhinnānāṁ svaśaktimanutiṣṭhatām ||
-hi: परस्पर फूटकर पृथक्-पृथक् अपनी शक्तिका प्रयोग करनेवाले लोगोंमें जो मुख्य-मुख्य नेता हों, उनका संघराज्यके विद्वान् अधिकारियोंको शीघ्र ही दमन करना चाहिये॥२६ ॥
+hi: परस्पर फूटकर पृथक्-पृथक् अपनी शक्तिका प्रयोग करनेवाले लोगोंमें जो मुख्य-मुख्य नेता हों, उनका संघराज्यके विद्वान् अधिकारियोंको शीघ्र ही दमन करना चाहिये
 
 --- verse 27 ---
 deva:
@@ -259,7 +259,7 @@ deva:
 iast:
 nigrahaḥ paṇḍitaiḥ kāryaḥ kṣiprameva pradhānataḥ |
 kuleṣu kalahā jātāḥ kulavṛddhairupekṣitāḥ ||
-hi: कुलोंमें जो कलह होते हैं, उनकी यदि कुलके वृद्ध पुरुषोंने उपेक्षा कर दी तो वे कलह गणोंमें फूट डालकर समस्त कुलका नाश कर डालते हैं॥२७ ॥
+hi: कुलोंमें जो कलह होते हैं, उनकी यदि कुलके वृद्ध पुरुषोंने उपेक्षा कर दी तो वे कलह गणोंमें फूट डालकर समस्त कुलका नाश कर डालते हैं
 
 --- verse 28 ---
 deva:
@@ -268,17 +268,22 @@ deva:
 iast:
 gotrasya nāśaṁ kurvanti gaṇabhedasya kārakam |
 ābhyantaraṁ bhayaṁ rakṣyamasāraṁ bāhyato bhayam ||
-hi: भीतरी भय दूर करके संघकी रक्षा करनी चाहिये । यदि संघमें एकता बनी रहे तो बाहरका भय उसके लिये निःसार है (वह उसका कुछ भी बिगाड़ नहीं सकता) । राजन्! भीतरका भय तत्काल ही संघराज्यकी जड़ काट डालता है॥२८ ॥ अकस्मात् पैदा हुए क्रोध और मोहसे अथवा स्वाभाविक लोभसे भी जब संघके लोग आपसमें बातचीत करना बंद कर दें, तब यह उनकी पराजयका लक्षण है॥२९ ॥
+hi: भीतरी भय दूर करके संघकी रक्षा करनी चाहिये । यदि संघमें एकता बनी रहे तो बाहरका भय उसके लिये निःसार है (वह उसका कुछ भी बिगाड़ नहीं सकता) । राजन्! भीतरका भय तत्काल ही संघराज्यकी जड़ काट डालता है
+
+--- verse 29 ---
+deva:
+आभ्यन्तरं भयं राजन् सद्यो मूलानि कृन्तति ।
+अकस्मात्क्रोधमोहाभ्यांलोभाद्वापिस्वभावजात् ॥
+iast:
+ābhyantaraṁ bhayaṁ rājan sadyo mūlāni kṛntati |
+akasmātkrodhamohābhyāṁlobhādvāpisvabhāvajāt ||
+hi: अकस्मात् पैदा हुए क्रोध और मोहसे अथवा स्वाभाविक लोभसे भी जब संघके लोग आपसमें बातचीत करना बंद कर दें, तब यह उनकी पराजयका लक्षण है
 
 --- verse 30 ---
 deva:
-आभ्यन्तरं भयं राजन् सद्यो मूलानि कृन्तति ।
-अकस्मात्क्रोधमोहाभ्यांलोभाद्वापिस्वभावजात् ।
 अन्योन्यं नाभिभाषन्ते तत्पराभवलक्षणम् ।
 जात्या च सदृशाः सर्वे कुलेन सदृशास्तथा ॥
 iast:
-ābhyantaraṁ bhayaṁ rājan sadyo mūlāni kṛntati |
-akasmātkrodhamohābhyāṁlobhādvāpisvabhāvajāt |
 anyonyaṁ nābhibhāṣante tatparābhavalakṣaṇam |
 jātyā ca sadṛśāḥ sarve kulena sadṛśāstathā ||
 

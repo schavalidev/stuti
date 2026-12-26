@@ -10,9 +10,9 @@ Sort: 3131
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 34 verses here. Verse numbers not found by the reader, to be checked against the page: 31. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 34 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 33, plus the closing colophon printed unnumbered.
+Verse count: 34, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -294,17 +294,22 @@ deva:
 iast:
 yat te māṁsāni gātrebhya utkṛttāni viśāmpate |
 eṣā te bhāsvatī kīrtirlokānabhibhaviṣyati ||
-hi: प्रजानाथ! आपने अपने अंगोंसे जो मांस काटकर चढ़ाये हैं, उससे फैली हुई आपकी प्रकाशमान कीर्ति सम्पूर्ण लोगोंसे बढ़कर होगी राजन्! संसारके मनुष्य इस जगत्में जबतक आपकी चर्चा करेंगे, तबतक आपकी कीर्ति और सनातन लोक स्थिर रहेंगे
+hi: प्रजानाथ! आपने अपने अंगोंसे जो मांस काटकर चढ़ाये हैं, उससे फैली हुई आपकी प्रकाशमान कीर्ति सम्पूर्ण लोगोंसे बढ़कर होगी
+
+--- verse 31 ---
+deva:
+यावल्लोके मनुष्यास्त्वां कथयिष्यन्ति पार्थिव ।
+तावत् कीर्तिश्च लोकाश्च स्थास्यन्ति तव शाश्वताः ॥
+iast:
+yāvalloke manuṣyāstvāṁ kathayiṣyanti pārthiva |
+tāvat kīrtiśca lokāśca sthāsyanti tava śāśvatāḥ ||
+hi: राजन्! संसारके मनुष्य इस जगत्में जबतक आपकी चर्चा करेंगे, तबतक आपकी कीर्ति और सनातन लोक स्थिर रहेंगे
 
 --- verse 32 ---
 deva:
-यावल्लोके मनुष्यास्त्वां कथयिष्यन्ति पार्थिव ।
-तावत् कीर्तिश्च लोकाश्च स्थास्यन्ति तव शाश्वताः ।
 इत्येवमुक्त्वा राजानमारुरोह दिवं पुनः ।
 उशीनरोऽपि धर्मात्मा धर्मेणावृत्य रोदसी ॥
 iast:
-yāvalloke manuṣyāstvāṁ kathayiṣyanti pārthiva |
-tāvat kīrtiśca lokāśca sthāsyanti tava śāśvatāḥ |
 ityevamuktvā rājānamāruroha divaṁ punaḥ |
 uśīnaro'pi dharmātmā dharmeṇāvṛtya rodasī ||
 

@@ -10,9 +10,9 @@ Sort: 12111
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 90 verses here. Its own count at the foot of the adhyāya is 91. Verse numbers not found by the reader, to be checked against the page: 35. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 90 verses here. Its own count at the foot of the adhyāya is 91. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 89, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 90, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -78,11 +78,11 @@ hi: अब उसने जीवोंकी हिंसा करनी छ�
 
 --- verse none ---
 deva:
-(पर्णाहारः कदाचिच्च नियमव्रतवानपि ।
-कदाचिदुदकेनापि वर्तयन्ननुयन्त्रितः) ॥
+(पर्णाहारः कदाचिच्च नियमव्रतवानपि ।) ।
+)कदाचिदुदकेनापि वर्तयन्ननुयन्त्रितः) ॥
 iast:
-(parṇāhāraḥ kadācicca niyamavratavānapi |
-kadācidudakenāpi vartayannanuyantritaḥ) ||
+(parṇāhāraḥ kadācicca niyamavratavānapi |) |
+)kadācidudakenāpi vartayannanuyantritaḥ) ||
 hi: व्रत और नियमोंके पालनमें तत्पर हो कभी पत्ता चबा लेता और कभी पानी पीकर ही रह जाता था । उसका जीवन संयममें बँध गया था॥
 
 --- verse 7 ---
@@ -338,17 +338,22 @@ deva:
 iast:
 yadi tvetanmayā kāryaṁ mṛgendra yadi manyase |
 samayaṁ kṛtamicchāmi vartitavyaṁ yathā mayi ||
-hi: मृगराज! यदि आप मुझसे मन्त्रित्वका कार्य लेना ही ठीक समझते हैं तो मैं आपसे एक शर्त कराना चाहता हूँ, उसीके अनुसार आपको मेरे साथ बर्ताव करना उचित होगा मेरे आत्मीयजनोंका आपको सम्मान करना होगा । मेरी कही हुई हितकर बातें आपको सुननी होंगी । मेरे लिये जो जीविकाकी व्यवस्था आपने की है, वह आपहीके पास सुस्थिर एवं सुरक्षित रहे
+hi: मृगराज! यदि आप मुझसे मन्त्रित्वका कार्य लेना ही ठीक समझते हैं तो मैं आपसे एक शर्त कराना चाहता हूँ, उसीके अनुसार आपको मेरे साथ बर्ताव करना उचित होगा
+
+--- verse 35 ---
+deva:
+मदीया माननीयास्ते श्रोतव्यं च हितं वचः ।
+कल्पिता या च मे वृत्तिः सा भवेत् त्वयि सुस्थिरा ॥
+iast:
+madīyā mānanīyāste śrotavyaṁ ca hitaṁ vacaḥ |
+kalpitā yā ca me vṛttiḥ sā bhavet tvayi susthirā ||
+hi: मेरे आत्मीयजनोंका आपको सम्मान करना होगा । मेरी कही हुई हितकर बातें आपको सुननी होंगी । मेरे लिये जो जीविकाकी व्यवस्था आपने की है, वह आपहीके पास सुस्थिर एवं सुरक्षित रहे
 
 --- verse 36 ---
 deva:
-मदीया माननीयास्ते श्रोतव्यं च हितं वचः ।
-कल्पिता या च मे वृत्तिः सा भवेत् त्वयि सुस्थिरा ।
 न मन्त्रयेयमन्यैस्ते सचिवैः सह कर्हिचित् ।
 नीतिमन्तः परीप्सन्तो वृथा ब्रूयुः परे मयि ॥
 iast:
-madīyā mānanīyāste śrotavyaṁ ca hitaṁ vacaḥ |
-kalpitā yā ca me vṛttiḥ sā bhavet tvayi susthirā |
 na mantrayeyamanyaiste sacivaiḥ saha karhicit |
 nītimantaḥ parīpsanto vṛthā brūyuḥ pare mayi ||
 hi: मैं आपके दूसरे मन्त्रियोंके साथ बैठकर कभी कोई परामर्श नहीं करूँगा; क्योंकि दूसरे नीतिज्ञ मन्त्री मुझसे ईर्ष्या करते हुए मेरे प्रति व्यर्थकी बातें कहने लगेंगे
@@ -470,7 +475,7 @@ deva:
 iast:
 mṛgarājena cājñaptaṁ dṛśyatāṁ cora ityuta |
 kṛtakaiścāpi tanmāṁsaṁ mṛgendrāyopavarṇitam ||
-hi: तब मृगराजने सेवकोंको आज्ञा दी कि चोरका पता लगाओ । तब जिनकी यह करतूत थी, उन्हीं लोगोंने उस मांसके बारेमें शेरको बताया—“महाराज! अपनेको अत्यन्त बुद्धिमान् और पण्डित माननेवाले आपके मन्त्री महोदयने ही इस मांसका अपहरण किया है”॥४९ ॥
+hi: तब मृगराजने सेवकोंको आज्ञा दी कि चोरका पता लगाओ । तब जिनकी यह करतूत थी, उन्हीं लोगोंने उस मांसके बारेमें शेरको बताया—“महाराज! अपनेको अत्यन्त बुद्धिमान् और पण्डित माननेवाले आपके मन्त्री महोदयने ही इस मांसका अपहरण किया है”
 
 --- verse 50 ---
 deva:
@@ -479,7 +484,7 @@ deva:
 iast:
 sacivenāpanītaṁ te viduṣā prājñamāninā |
 saroṣastvatha śārdūlaḥ śrutvā gomāyucāpalam ||
-hi: सियारकी यह चपलता सुनकर शेर गुस्सेसे भर गया । उससे यह बात सही नहीं गयी; अतः मृगराजने उसका वध करनेका ही विचार कर लिया॥५० ॥
+hi: सियारकी यह चपलता सुनकर शेर गुस्सेसे भर गया । उससे यह बात सही नहीं गयी; अतः मृगराजने उसका वध करनेका ही विचार कर लिया
 
 --- verse 51 ---
 deva:
@@ -532,7 +537,7 @@ deva:
 iast:
 tanmāṁsaṁ caiva gomāyostaiḥ kṣaṇādāśu ḍhaukitam |
 māṁsāpanayanaṁ jñātvā vyāghraḥ śrutvā ca tadvacaḥ ||
-hi: ऐसा कहकर वे क्षणभरमें ही सियारके घरसे उस मांसको उठा लाये । मांसके अपहरणकी बात जानकर और उन सेवकोंकी बातें सुनकर शेरने उस समय यह आज्ञा दे दी कि सियारको प्राणदण्ड दे दिया जाय॥५६ ॥
+hi: ऐसा कहकर वे क्षणभरमें ही सियारके घरसे उस मांसको उठा लाये । मांसके अपहरणकी बात जानकर और उन सेवकोंकी बातें सुनकर शेरने उस समय यह आज्ञा दे दी कि सियारको प्राणदण्ड दे दिया जाय
 
 --- verse 57 ---
 deva:
@@ -567,7 +572,7 @@ deva:
 iast:
 śucerapi hi yuktasya doṣa eva nipātyate |
 munerapi vanasthasya svāni karmāṇi kurvataḥ ||
-hi: “कोई कितना ही शुद्ध और उद्योगी क्यों न हो, लोग उसपर दोषारोपण कर ही देते हैं । अपने धार्मिक कर्मोंमें लगे हुए वनवासी मुनिके भी शत्रु, मित्र और उदासीन—ये तीन पक्ष पैदा हो जाते हैं॥६० ॥
+hi: “कोई कितना ही शुद्ध और उद्योगी क्यों न हो, लोग उसपर दोषारोपण कर ही देते हैं । अपने धार्मिक कर्मोंमें लगे हुए वनवासी मुनिके भी शत्रु, मित्र और उदासीन—ये तीन पक्ष पैदा हो जाते हैं
 
 --- verse 61 ---
 deva:

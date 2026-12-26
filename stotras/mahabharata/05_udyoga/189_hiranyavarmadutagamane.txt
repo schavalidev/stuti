@@ -10,9 +10,9 @@ Sort: 5189
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 23 verses here. Verse numbers not found by the reader, to be checked against the page: 13, 14. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 23 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 21, plus the closing colophon printed unnumbered.
+Verse count: 23, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -130,23 +130,32 @@ deva:
 iast:
 kṛte vivāhe tu tadā sā kanyā rājasattama |
 yauvanaṁ samanuprāptā sā ca kanyā śikhaṇḍinī ||
-hi: नृपश्रेष्ठ! हिरण्यवर्माकी पुत्री भी युवावस्थाको प्राप्त थी । इधर द्रुपदकी कन्या शिखण्डिनी भी पूर्ण युवती हो गयी थी । विवाहकार्य सम्पन्न हो जानेपर पत्नीसहित शिखण्डी पुनः काम्पिल्य नगरमें आया । दशार्णराजकी कन्याने कुछ ही दिनोंमें यह समझ लिया कि शिखण्डी तो स्त्री है हिरण्यवर्माकी पुत्रीने शिखण्डीके यथार्थ स्वरूपको जानकर अपनी धाय तथा सखियोंसे लजाते-लजाते यह गुप्त बात कह दी कि पांचालराजके पुत्र शिखण्डी वास्तवमें पुरुष नहीं, स्त्री हैं
+
+--- verse 13 ---
+deva:
+कृतदारः शिखण्डी च काम्पिल्यं पुनरागमत् ।
+ततः सा वेद तां कन्यां कञ्चित् कालं स्त्रियं किल ॥
+iast:
+kṛtadāraḥ śikhaṇḍī ca kāmpilyaṁ punarāgamat |
+tataḥ sā veda tāṁ kanyāṁ kañcit kālaṁ striyaṁ kila ||
+hi: नृपश्रेष्ठ! हिरण्यवर्माकी पुत्री भी युवावस्थाको प्राप्त थी । इधर द्रुपदकी कन्या शिखण्डिनी भी पूर्ण युवती हो गयी थी । विवाहकार्य सम्पन्न हो जानेपर पत्नीसहित शिखण्डी पुनः काम्पिल्य नगरमें आया । दशार्णराजकी कन्याने कुछ ही दिनोंमें यह समझ लिया कि शिखण्डी तो स्त्री है
+
+--- verse 14 ---
+deva:
+हिरण्यवर्मणः कन्या ज्ञात्वा तां तु शिखण्डिनीम् ।
+धात्रीणां च सखीनां च व्रीडमाना न्यवेदयत् ।
+कन्यां पञ्चालराजस्य सुतां तां वै शिखण्डिनीम् ॥
+iast:
+hiraṇyavarmaṇaḥ kanyā jñātvā tāṁ tu śikhaṇḍinīm |
+dhātrīṇāṁ ca sakhīnāṁ ca vrīḍamānā nyavedayat |
+kanyāṁ pañcālarājasya sutāṁ tāṁ vai śikhaṇḍinīm ||
+hi: हिरण्यवर्माकी पुत्रीने शिखण्डीके यथार्थ स्वरूपको जानकर अपनी धाय तथा सखियोंसे लजाते-लजाते यह गुप्त बात कह दी कि पांचालराजके पुत्र शिखण्डी वास्तवमें पुरुष नहीं, स्त्री हैं
 
 --- verse 15 ---
 deva:
-कृतदारः शिखण्डी च काम्पिल्यं पुनरागमत् ।
-ततः सा वेद तां कन्यां कञ्चित् कालं स्त्रियं किल ।
-हिरण्यवर्मणः कन्या ज्ञात्वा तां तु शिखण्डिनीम् ।
-धात्रीणां च सखीनां च व्रीडमाना न्यवेदयत् ।
-कन्यां पञ्चालराजस्य सुतां तां वै शिखण्डिनीम् ।
 ततस्ता राजशार्दूल धात्र्यो दाशार्णिकास्तदा ।
 जग्मुरार्तिं परां प्रेष्याः प्रेषयामासुरेव च ॥
 iast:
-kṛtadāraḥ śikhaṇḍī ca kāmpilyaṁ punarāgamat |
-tataḥ sā veda tāṁ kanyāṁ kañcit kālaṁ striyaṁ kila |
-hiraṇyavarmaṇaḥ kanyā jñātvā tāṁ tu śikhaṇḍinīm |
-dhātrīṇāṁ ca sakhīnāṁ ca vrīḍamānā nyavedayat |
-kanyāṁ pañcālarājasya sutāṁ tāṁ vai śikhaṇḍinīm |
 tatastā rājaśārdūla dhātryo dāśārṇikāstadā |
 jagmurārtiṁ parāṁ preṣyāḥ preṣayāmāsureva ca ||
 hi: नृपश्रेष्ठ! यह सुनकर दशार्णदेशकी धायोंको बड़ा दुःख हुआ । उन्होंने यह समाचार सूचित करनेके लिये बहुत-सी दासियोंको दशार्णराजके यहाँ भेजा

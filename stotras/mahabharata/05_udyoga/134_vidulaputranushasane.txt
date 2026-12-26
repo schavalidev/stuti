@@ -10,9 +10,9 @@ Sort: 5134
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 41 verses here. Verse numbers not found by the reader, to be checked against the page: 35. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 41 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 40, plus the closing colophon printed unnumbered.
+Verse count: 41, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -210,7 +210,7 @@ deva:
 iast:
 sarve te śatravaḥ śakyā na cejjīvitumicchasi |
 atha cedīdṛśīṁ vṛttiṁ klībāmabhyupapadyase ||
-hi: यदि तुझे जीवनके प्रति अधिक आसक्ति न हो तो तू अपने सभी शत्रुओंको परास्त कर सकता है और यदि इस प्रकार विषादग्रस्त एवं हतोत्साह होकर ऐसी कायरोंकी-सी वृत्ति अपना रहा है तो तुझे इस पापपूर्ण जीविकाको त्याग देना चाहिये॥२२ ॥
+hi: यदि तुझे जीवनके प्रति अधिक आसक्ति न हो तो तू अपने सभी शत्रुओंको परास्त कर सकता है और यदि इस प्रकार विषादग्रस्त एवं हतोत्साह होकर ऐसी कायरोंकी-सी वृत्ति अपना रहा है तो तुझे इस पापपूर्ण जीविकाको त्याग देना चाहिये
 
 --- verse 23 ---
 deva:
@@ -307,7 +307,7 @@ deva:
 iast:
 yuvā rūpeṇa sampanno vidyayābhijanena ca |
 yat tvādṛśo vikurvīta yaśasvī lokaviśrutaḥ ||
-hi: तू रूप, यौवन, विद्या और कुलीनतासे सम्पन्न है, यशस्वी तथा लोकमें विख्यात है । तुझ-जैसा वीर पुरुष यदि पराक्रमके अवसरपर डर जाय, भार ढोनेके समय बिना नथे हुए बैलके समान बैठ रहे या भाग जाय तो मैं इसे तेरा मरण ही समझती हूँ॥ ३३ ॥
+hi: तू रूप, यौवन, विद्या और कुलीनतासे सम्पन्न है, यशस्वी तथा लोकमें विख्यात है । तुझ-जैसा वीर पुरुष यदि पराक्रमके अवसरपर डर जाय, भार ढोनेके समय बिना नथे हुए बैलके समान बैठ रहे या भाग जाय तो मैं इसे तेरा मरण ही समझती हूँ
 
 --- verse 34 ---
 deva:
@@ -316,17 +316,22 @@ deva:
 iast:
 adhuryavacca voḍhavye manye maraṇameva tat |
 yadi tvāmanupaśyāmi parasya priyavādinam ||
-hi: यदि मैं यह देखूँ कि तू शत्रुसे मीठी-मीठी बातें करता तथा उसके पीछे-पीछे जाता है तो मेरे हृदयमें क्या शान्ति मिलेगी?॥ ३४ ॥ इस कुलमें कभी कोई ऐसा पुरुष नहीं उत्पन्न हुआ, जो दूसरेके पीछे-पीछे चला हो । तात! तू दूसरेका सेवक होकर जीवित रहनेके योग्य नहीं है॥३५ ॥
+hi: यदि मैं यह देखूँ कि तू शत्रुसे मीठी-मीठी बातें करता तथा उसके पीछे-पीछे जाता है तो मेरे हृदयमें क्या शान्ति मिलेगी?
+
+--- verse 35 ---
+deva:
+पृष्ठतोऽनुव्रजन्तं वा का शान्तिर्हृदयस्य मे ।
+नास्मिन् जातु कुले जातो गच्छेद् योऽन्यस्य पृष्ठतः ॥
+iast:
+pṛṣṭhato'nuvrajantaṁ vā kā śāntirhṛdayasya me |
+nāsmin jātu kule jāto gacched yo'nyasya pṛṣṭhataḥ ||
+hi: इस कुलमें कभी कोई ऐसा पुरुष नहीं उत्पन्न हुआ, जो दूसरेके पीछे-पीछे चला हो । तात! तू दूसरेका सेवक होकर जीवित रहनेके योग्य नहीं है
 
 --- verse 36 ---
 deva:
-पृष्ठतोऽनुव्रजन्तं वा का शान्तिर्हृदयस्य मे ।
-नास्मिन् जातु कुले जातो गच्छेद् योऽन्यस्य पृष्ठतः ।
 न त्वं परस्यानुचरस्तात जीवितुमर्हसि ।
 अहं हि क्षत्रहृदयं वेद यत् परिशाश्वतम् ॥
 iast:
-pṛṣṭhato'nuvrajantaṁ vā kā śāntirhṛdayasya me |
-nāsmin jātu kule jāto gacched yo'nyasya pṛṣṭhataḥ |
 na tvaṁ parasyānucarastāta jīvitumarhasi |
 ahaṁ hi kṣatrahṛdayaṁ veda yat pariśāśvatam ||
 

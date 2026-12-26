@@ -10,9 +10,9 @@ Sort: 5162
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 63 verses here. Verse numbers not found by the reader, to be checked against the page: 10. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 63 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 62, plus the closing colophon printed unnumbered.
+Verse count: 63, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -96,17 +96,21 @@ deva:
 iast:
 bhūmipānāṁ ca sarveṣāṁ madhye vākyaṁ jagāda ha |
 ulūko'pyarjunaṁ bhūyo yathoktaṁ vākyamabravīt ||
-hi: फिर उ लूकने भी समस्त सृंजयवंशी क्षत्रियसमुदाय, यशस्वी श्रीकृष्ण तथा पुत्रोंसहित द्रुपद और विराटके समीप सम्पूर्ण राजाओंकी मण्डलीमें शेष बातें कहीं । उसने विषधर सर्पके सदृश कुपित हुए अर्जुनको पुनः अपने वाग्बाणोंसे पीड़ा देते हुए दुर्योधनकी कही हुई सब बातें कह सुनायीं । साथ ही श्रीकृष्ण आदि अन्य सब लोगोंसे कहनेके लिये भी उसने जो-जो संदेश दिये थे, उन्हें भी उन सबको यथावत्रूपसे सुना दिया॥८—१०॥
+
+--- verse 10 ---
+deva:
+आशीविषमिव क्रुद्धं तुदन् वाक्यशलाकया ।
+कृष्णादींश्चैव तान् सर्वान् यथोक्तं वाक्यमब्रवीत् ॥
+iast:
+āśīviṣamiva kruddhaṁ tudan vākyaśalākayā |
+kṛṣṇādīṁścaiva tān sarvān yathoktaṁ vākyamabravīt ||
+hi: फिर उलूकने भी समस्त सृंजयवंशी क्षत्रियसमुदाय, यशस्वी श्रीकृष्ण तथा पुत्रोंसहित द्रुपद और विराटके समीप सम्पूर्ण राजाओंकी मण्डलीमें शेष बातें कहीं । उसने विषधर सर्पके सदृश कुपित हुए अर्जुनको पुनः अपने वाग्बाणोंसे पीड़ा देते हुए दुर्योधनकी कही हुई सब बातें कह सुनायीं । साथ ही श्रीकृष्ण आदि अन्य सब लोगोंसे कहनेके लिये भी उसने जो-जो संदेश दिये थे, उन्हें भी उन सबको यथावत्रूपसे सुना दिया॥८—१०॥
 
 --- verse 11 ---
 deva:
-आशीविषमिव क्रुद्धं तुदन् वाक्यशलाकया ।
-कृष्णादींश्चैव तान् सर्वान् यथोक्तं वाक्यमब्रवीत् ।
 उलूकस्य तु तद् वाक्यं पापं दारुणमीरितम् ।
 श्रुत्वा विचुक्षुभे पार्थो ललाटं चाप्यमार्जयत् ॥
 iast:
-āśīviṣamiva kruddhaṁ tudan vākyaśalākayā |
-kṛṣṇādīṁścaiva tān sarvān yathoktaṁ vākyamabravīt |
 ulūkasya tu tad vākyaṁ pāpaṁ dāruṇamīritam |
 śrutvā vicukṣubhe pārtho lalāṭaṁ cāpyamārjayat ||
 hi: उलूकके कहे हुए उस पापपूर्ण दारुण वचनको सुनकर कुन्तीपुत्र अर्जुनको बड़ा क्षोभ हुआ । उन्होंने हाथसे ललाटका पसीना पोंछा
@@ -154,7 +158,7 @@ iast:
 utpeturāsanāt sarve krodhasaṁraktalocanāḥ |
 bāhūn pragṛhya rucirān raktacandanarūṣitān |
 aṅgadaiḥ pārihāryaiśca keyūraiśca vibhūṣitān ||
-hi: धृष्टद्युम्न, शिखण्डी, महारथी सात्यकि, पाँच भाई केकयराजकुमार, राक्षस घटोत्कच, द्रौपदीके पाँचों पुत्र, अभिमन्यु, राजा धृष्टकेतु, पराक्रमी भीमसेन तथा महारथी नकुल-सहदेव—ये सब-के-सब क्रोधसे लाल आँखें किये अपने आसनोंसे उछलकर खड़े हो गये और अंगद, पारिहार्य (मोतियोंके गुच्छों) तथा केयूरोंसे विभूषित एवं लाल चन्दनसे चर्चित अपनी सुन्दर भुजाओंको थामकर दाँतोंपर दाँत रगड़ते हुए ओठोंके दोनों कोने चाटने लगे॥१४—१६ ॥
+hi: धृष्टद्युम्न, शिखण्डी, महारथी सात्यकि, पाँच भाई केकयराजकुमार, राक्षस घटोत्कच, द्रौपदीके पाँचों पुत्र, अभिमन्यु, राजा धृष्टकेतु, पराक्रमी भीमसेन तथा महारथी नकुल-सहदेव—ये सब-के-सब क्रोधसे लाल आँखें किये अपने आसनोंसे उछलकर खड़े हो गये और अंगद, पारिहार्य (मोतियोंके गुच्छों) तथा केयूरोंसे विभूषित एवं लाल चन्दनसे चर्चित अपनी सुन्दर भुजाओंको थामकर दाँतोंपर दाँत रगड़ते हुए ओठोंके दोनों कोने चाटने लगे॥१४—१६॥
 
 --- verse 17 ---
 deva:
@@ -171,7 +175,7 @@ deva:
 iast:
 udatiṣṭhat sa vegena krodhena prajvalanniva |
 udvṛtya sahasā netre dantān kaṭakaṭāyya ca ||
-hi: उनकी आकृति और भावको जानकर कुन्तीपुत्र वृकोदर बड़े वेगसे उठे और क्रोधसे जलते हुएके समान सहसा आँखें फाड़-फाड़कर देखते, दाँत कटकटाते और हाथ-से-हाथ रगड़ते हुए उलूकसे इस प्रकार बोले—॥१७-१८ ॥
+hi: उनकी आकृति और भावको जानकर कुन्तीपुत्र वृकोदर बड़े वेगसे उठे और क्रोधसे जलते हुएके समान सहसा आँखें फाड़-फाड़कर देखते, दाँत कटकटाते और हाथ-से-हाथ रगड़ते हुए उलूकसे इस प्रकार बोले—
 
 --- verse 19 ---
 deva:
@@ -180,7 +184,7 @@ deva:
 iast:
 hastaṁ hastena niṣpiṣya ulūkaṁ vākyamabravīt |
 aśaktānāmivāsmākaṁ protsāhananimittakam ||
-hi: “ओ मूर्ख! दुर्योधनने तुझसे जो कुछ कहा है, वह तेरा वचन हमने सुन लिया । मानो हम असमर्थ हों और तू हमें प्रोत्साहन देनेके निमित्त यह सब कुछ कह रहा हो॥१९ ॥
+hi: “ओ मूर्ख! दुर्योधनने तुझसे जो कुछ कहा है, वह तेरा वचन हमने सुन लिया । मानो हम असमर्थ हों और तू हमें प्रोत्साहन देनेके निमित्त यह सब कुछ कह रहा हो
 
 --- verse 20 ---
 deva:

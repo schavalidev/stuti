@@ -10,9 +10,9 @@ Sort: 3192
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 72 verses here. Verse numbers not found by the reader, to be checked against the page: 14. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 72 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 71, plus the closing colophon printed unnumbered.
+Verse count: 72, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -139,18 +139,23 @@ deva:
 ततस्तत्रैवासीने राजनि सेनान्वगच्छत् ॥
 iast:
 tatastatraivāsīne rājani senānvagacchat ||
-hi: “राजा अभी वहीं बैठे थे, इतनेहीमें उनकी सेना आ पहुँची पर्याश्वस्तश्च राजा तयैव सह शिबिकया प्रायादव- “वह सेना अपने बैठे हुए राजाको चारों ओरसे घेरकर खड़ी हो गयी । अच्छी तरह सुस्ता लेनेके पश्चात् राजा एक साफ-सुथरी चिकनी पालकीमें उसीके साथ बैठकर अपने नगरको चल दिये और वहाँ पहुँचकर उस नवविवाहिता सुन्दरीके साथ एकान्तवास करने लगे तत्राभ्याशस्थोऽपि कश्चिन्नापश्यदथ प्रधानामा-
+hi: “राजा अभी वहीं बैठे थे, इतनेहीमें उनकी सेना आ पहुँची पर्याश्वस्तश्च राजा तयैव सह शिबिकया प्रायादव-
 
---- verse 15 ---
+--- verse 14 ---
 deva:
 सा सेनोपविष्टं राजानं परिवार्यातिष्ठत् ।
 घोटितया स स्वं नगरमनुप्राप्य रहसि तया ।
-सहास्ते ।
-त्योऽभ्याशचरास्तस्य स्त्रियोऽपृच्छत् ॥
+सहास्ते ॥
 iast:
 sā senopaviṣṭaṁ rājānaṁ parivāryātiṣṭhat |
 ghoṭitayā sa svaṁ nagaramanuprāpya rahasi tayā |
-sahāste |
+sahāste ||
+hi: “वह सेना अपने बैठे हुए राजाको चारों ओरसे घेरकर खड़ी हो गयी । अच्छी तरह सुस्ता लेनेके पश्चात् राजा एक साफ-सुथरी चिकनी पालकीमें उसीके साथ बैठकर अपने नगरको चल दिये और वहाँ पहुँचकर उस नवविवाहिता सुन्दरीके साथ एकान्तवास करने लगे तत्राभ्याशस्थोऽपि कश्चिन्नापश्यदथ प्रधानामा-
+
+--- verse 15 ---
+deva:
+त्योऽभ्याशचरास्तस्य स्त्रियोऽपृच्छत् ॥
+iast:
 tyo'bhyāśacarāstasya striyo'pṛcchat ||
 hi: “वहाँ निकट होते हुए भी कोई उनका दर्शन नहीं कर पाता था । तब एक दिन प्रधान मन्त्रीने राजाके पास रहनेवाली स्त्रियोंसे पूछा—
 
@@ -343,13 +348,13 @@ athaināṁ rājñe pitādādabravīccaināmenaṁ rājānaṁ |
 
 --- verse 35 ---
 deva:
-स एवमुक्त्वा दुहितरं क्रुद्धः शशाप यस्मात ।
+स एवमुक्त्वा दुहितरं क्रुद्धः शशाप यस्मात् ।
 त्वया राजानो विप्रलब्धा बहवस्तस्मादब्रह्मण्यानि ।
 तपस्वीके वेशमें मण्डूकराजका राजाको आश्वासन ।
 ययातिसे ब्राह्मणकी याचना ।
 तवापत्यानि भविष्यन्त्यानृतिकत्वात् तवेति ॥
 iast:
-sa evamuktvā duhitaraṁ kruddhaḥ śaśāpa yasmāta |
+sa evamuktvā duhitaraṁ kruddhaḥ śaśāpa yasmāt |
 tvayā rājāno vipralabdhā bahavastasmādabrahmaṇyāni |
 tapasvīke veśameṁ maṇḍūkarājakā rājāko āśvāsana |
 yayātise brāhmaṇakī yācanā |
@@ -602,7 +607,7 @@ vāmadeva uvāca
 nānuyogā brāhmaṇānāṁ bhavanti |
 vācā rājan manasā karmaṇā vā |
 stena śreṣṭho bhavati hi jīvamānaḥ ||
-hi: वामदेवने कहा— राजन्! मन, वाणी अथवा क्रियाद्वारा कोई भी अनुशासन या दण्ड ब्राह्मणोंपर लाग ू नहीं हो सकता । जो इस प्रकार जानकर कष्टसहनपूर्वक ब्राह्मणकी सेवा करता है; वह उस ब्राह्मणसेवारूप कर्मसे ही श्रेष्ठ होता और जीवित रहता है
+hi: वामदेवने कहा— राजन्! मन, वाणी अथवा क्रियाद्वारा कोई भी अनुशासन या दण्ड ब्राह्मणोंपर लागू नहीं हो सकता । जो इस प्रकार जानकर कष्टसहनपूर्वक ब्राह्मणकी सेवा करता है; वह उस ब्राह्मणसेवारूप कर्मसे ही श्रेष्ठ होता और जीवित रहता है
 
 --- verse 57 ---
 deva:

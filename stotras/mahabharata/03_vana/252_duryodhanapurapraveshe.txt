@@ -10,9 +10,9 @@ Sort: 3252
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Verse numbers not found by the reader, to be checked against the page: 12, 19, 32. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Verse numbers not found by the reader, to be checked against the page: 19, 32. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 49, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 50, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -116,15 +116,19 @@ bhīṣmadroṇakṛpādīṁśca pravekṣyantyapare'surāḥ |
 yairāviṣṭā ghṛṇāṁ tyaktvā yotsyante tava vairibhiḥ ||
 hi: दूसरे भी अनेक असुर भीष्म, द्रोणाचार्य और कृपाचार्य आदिके शरीरोंमें प्रवेश करेंगे, जिनसे आविष्ट होकर वे लोग दयाको त्यागकर आपके शत्रुओंके साथ युद्ध करेंगे
 
---- verse 13 ---
+--- verse 12 ---
 deva:
 नैव पुत्रान् न च भ्रातॄन् न पितॄन् न च बान्धवान् ।
-नैव शिष्यान् न च ज्ञातीन् न बालान् स्थविरान् न च ।
+नैव शिष्यान् न च ज्ञातीन् न बालान् स्थविरान् न च ॥
+iast:
+naiva putrān na ca bhrātṝn na pitṝn na ca bāndhavān |
+naiva śiṣyān na ca jñātīn na bālān sthavirān na ca ||
+
+--- verse 13 ---
+deva:
 युधि सम्प्रहरिष्यन्तो मोक्ष्यन्ति कुरुसत्तम ।
 निःस्नेहा दानवाविष्टाः समाक्रान्तेऽन्तरात्मनि ॥
 iast:
-naiva putrān na ca bhrātṝn na pitṝn na ca bāndhavān |
-naiva śiṣyān na ca jñātīn na bālān sthavirān na ca |
 yudhi samprahariṣyanto mokṣyanti kurusattama |
 niḥsnehā dānavāviṣṭāḥ samākrānte'ntarātmani ||
 hi: कुरुश्रेष्ठ! दानवोंका आवेश होनेपर भीष्म, द्रोण आदिकी अन्तरात्मापर भी उन दानवोंका ही अधिकार हो जायगा । उस दशामें युद्धमें स्नेहरहित हो प्रहार करते हुए वे लोग पुत्रों, भाइयों, पितृजनों, बान्धवों, शिष्यों, कुटुम्बीजनों, बालकों तथा बूढ़ोंको भी नहीं छोड़ेंगे॥
@@ -147,7 +151,7 @@ deva:
 iast:
 vyābhāṣamāṇāścānyonyaṁ na me jīvan vimokṣyase |
 sarve śastrāstramokṣeṇa pauruṣe samavasthitāḥ ||
-hi: एक-दूसरेके विरुद्ध भाषण करते हुए वे सब योद्धा कहेंगे—“आज तू मेरे हाथोंसे जीवित नहीं बच सकता ।” कुरुश्रेष्ठ! इस प्रकार सभी अस्त्र-शस्त्रोंकी वर्षा करते हुए पराक्रमपर डटे रहेंगे और परस्पर होड़ लगाकर जनसंहार करेंगे॥१५ ॥
+hi: एक-दूसरेके विरुद्ध भाषण करते हुए वे सब योद्धा कहेंगे—“आज तू मेरे हाथोंसे जीवित नहीं बच सकता ।” कुरुश्रेष्ठ! इस प्रकार सभी अस्त्र-शस्त्रोंकी वर्षा करते हुए पराक्रमपर डटे रहेंगे और परस्पर होड़ लगाकर जनसंहार करेंगे
 
 --- verse 16 ---
 deva:
@@ -156,7 +160,7 @@ deva:
 iast:
 ślāghamānāḥ kuruśreṣṭha kariṣyanti janakṣayam |
 te'pi pañca mahātmānaḥ pratiyotsyanti pāṇḍavāḥ ||
-hi: वे दैवप्रेरित महाबली महात्मा पाँचों पाण्डव भी इन भीष्म आदिका सामना करते हुए इनका वध करेंगे॥१६ ॥
+hi: वे दैवप्रेरित महाबली महात्मा पाँचों पाण्डव भी इन भीष्म आदिका सामना करते हुए इनका वध करेंगे
 
 --- verse 17 ---
 deva:
@@ -292,7 +296,7 @@ deva:
 iast:
 gatāyāmatha tasyāṁ tu rājā duryodhanastadā |
 svapnabhūtamidaṁ sarvamacintayata bhārata ||
-hi: भारत! कृत्याके चले जानेपर राजा दुर्योधनने इन सारी बातोंको स्वप्न समझा । दैत्योंके कहे हुए वचनोंपर विचार करके दुर्बुद्धि दुर्योधनके मनमें यह संकल्पउदित हुआ कि “मैं युद्धमें पाण्डवोंको जीत लूँगा”॥३१ ॥
+hi: भारत! कृत्याके चले जानेपर राजा दुर्योधनने इन सारी बातोंको स्वप्न समझा । दैत्योंके कहे हुए वचनोंपर विचार करके दुर्बुद्धि दुर्योधनके मनमें यह संकल्पउदित हुआ कि “मैं युद्धमें पाण्डवोंको जीत लूँगा”
 
 --- verse none ---
 deva:
@@ -303,7 +307,7 @@ iast:
 (sammṛśya tāni vākyāni dānavoktāni durmatiḥ |) |
 vijeṣyāmi raṇe pāṇḍūniti cāsyābhavanmatiḥ |
 karṇaṁ saṁśaptakāṁścaiva pārthasyāmitraghātinaḥ) ||
-hi: दुर्योधनने यह मान लिया कि संशप्तकगण तथा कर्ण ये शत्रुघाती अर्जुनके वधमें लगे हुए हैं और इसके लिये वे समर्थ हैं॥३२ ॥
+hi: दुर्योधनने यह मान लिया कि संशप्तकगण तथा कर्ण ये शत्रुघाती अर्जुनके वधमें लगे हुए हैं और इसके लिये वे समर्थ हैं
 
 --- verse 33 ---
 deva:
@@ -312,7 +316,7 @@ deva:
 iast:
 amanyata vadhe yuktān samarthāṁśca suyodhanaḥ |
 evamāśā dṛḍhā tasya dhārtarāṣṭrasya durmateḥ ||
-hi: जनमेजय! इस प्रकार उस खोटी बुद्धिवाले धृतराष्ट्रपुत्रके मनमें पाण्डवोंपर विजय पानेकी दृढ़ आशा हो गयी॥३३ ॥
+hi: जनमेजय! इस प्रकार उस खोटी बुद्धिवाले धृतराष्ट्रपुत्रके मनमें पाण्डवोंपर विजय पानेकी दृढ़ आशा हो गयी
 
 --- verse 34 ---
 deva:
@@ -321,7 +325,7 @@ deva:
 iast:
 vinirjaye pāṇḍavānāmabhavad bharatarṣabha |
 karṇo'pyāviṣṭacittātmā narakasyāntarātmanā ||
-hi: इधर कर्ण भी नरकासुरकी अन्तरात्मासे आविष्टचित्त होनेके कारण अर्जुनका वध करनेके लिये क्रूरतापूर्ण संकल्प करने लगा॥३४ ॥
+hi: इधर कर्ण भी नरकासुरकी अन्तरात्मासे आविष्टचित्त होनेके कारण अर्जुनका वध करनेके लिये क्रूरतापूर्ण संकल्प करने लगा
 
 --- verse 35 ---
 deva:
@@ -330,7 +334,7 @@ deva:
 iast:
 arjunasya vadhe krūrāṁ karoti sma tadā matim |
 saṁśaptakāśca te vīrā rākṣasāviṣṭacetasaḥ ||
-hi: इसी प्रकार राक्षसोंसे आविष्टचित्त होकर वेसंशप्तक वीर भी रजोगुण और तमोगुणसे आक्रान्त हो अर्जुनको मार डालनेकी इच्छा रखने लगे॥३५ ॥
+hi: इसी प्रकार राक्षसोंसे आविष्टचित्त होकर वेसंशप्तक वीर भी रजोगुण और तमोगुणसे आक्रान्त हो अर्जुनको मार डालनेकी इच्छा रखने लगे
 
 --- verse 36 ---
 deva:
@@ -339,7 +343,7 @@ deva:
 iast:
 rajastamobhyāmākrāntāḥ phālgunasya vadhaiṣiṇaḥ |
 bhīṣmadroṇakṛpādyāśca dānavākrāntacetasaḥ ||
-hi: राजन्! भीष्म, द्रोण और कृपाचार्य आदिके मनपर भी दानवोंने अधिकार कर लिया था । अतः पाण्डवोंके प्रति उनका भी वैसा स्नेह नहीं रह गया॥३६ ॥
+hi: राजन्! भीष्म, द्रोण और कृपाचार्य आदिके मनपर भी दानवोंने अधिकार कर लिया था । अतः पाण्डवोंके प्रति उनका भी वैसा स्नेह नहीं रह गया
 
 --- verse 37 ---
 deva:
@@ -439,7 +443,7 @@ deva:
 iast:
 śvetacchatraiḥ patākābhiścāmaraiśca supāṇḍuraiḥ |
 rathairnāgaiḥ padātaiśca śuśubhe'tīva saṁkulā ||
-hi: श्वेत छत्र, पताका, शुभ चँवर, रथ, हाथी और पैदल योद्धाओंसे भरी हुई वह कौरव-सेना शरत्कालमें कुछ-कुछ व्यक्त शारदीय सुषमासे सुशोभित आकाशकी भाँति शोभा पा रही थी॥४७ ॥
+hi: श्वेत छत्र, पताका, शुभ चँवर, रथ, हाथी और पैदल योद्धाओंसे भरी हुई वह कौरव-सेना शरत्कालमें कुछ-कुछ व्यक्त शारदीय सुषमासे सुशोभित आकाशकी भाँति शोभा पा रही थी
 
 --- verse 48 ---
 deva:

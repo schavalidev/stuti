@@ -10,9 +10,9 @@ Sort: 12117
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 23 verses here. Its own count at the foot of the adhyāya is 30. 6 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 23 verses here. Its own count at the foot of the adhyāya is 30. 7 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 23, plus 6 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 23, plus 7 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -152,7 +152,7 @@ deva:
 iast:
 taṁ muniḥ śarabhaṁ cakre balotkaṭamariṁdama |
 tataḥ sa śarabho vanyo muneḥ śarabhamagrataḥ ||
-hi: शत्रुदमन युधिष्ठिर! तब मुनिने उसे बलोन्मत्त शरभ बना दिया । जंगली शरभ उस मुनिनिर्मित अत्यन्त भयंकर एवं बलवान् शरभको सामने देखकर भयभीत हो तुरंत ही उस वनसे भाग गया॥१४ ॥
+hi: शत्रुदमन युधिष्ठिर! तब मुनिने उसे बलोन्मत्त शरभ बना दिया । जंगली शरभ उस मुनिनिर्मित अत्यन्त भयंकर एवं बलवान् शरभको सामने देखकर भयभीत हो तुरंत ही उस वनसे भाग गया
 
 --- verse 15 ---
 deva:
@@ -161,7 +161,7 @@ deva:
 iast:
 dṛṣṭvā balinamatyugraṁ drutaṁ samprādravad vanāt |
 sa evaṁ śarabhasthāne saṁnyasto muninā tadā ||
-hi: इस प्रकार मुनिने उस कुत्तेको उस समय शरभके स्थानमें प्रतिष्ठित कर दिया । वह शरभ प्रतिदिन मुनिके पास सुखसे रहने लगा॥१५ ॥
+hi: इस प्रकार मुनिने उस कुत्तेको उस समय शरभके स्थानमें प्रतिष्ठित कर दिया । वह शरभ प्रतिदिन मुनिके पास सुखसे रहने लगा
 
 --- verse 16 ---
 deva:
@@ -170,7 +170,7 @@ deva:
 iast:
 muneḥ pārśvagato nityaṁ śarabhaḥ sukhamāptavān |
 tataḥ śarabhasaṁtrastāḥ sarve mṛgagaṇāstadā ||
-hi: राजन्! उस शरभसे भयभीत हो जंगलके सभी पशु अपनी जान बचानेके लिये डरके मारे सम्पूर्ण दिशाओंमें भाग गये॥१६ ॥
+hi: राजन्! उस शरभसे भयभीत हो जंगलके सभी पशु अपनी जान बचानेके लिये डरके मारे सम्पूर्ण दिशाओंमें भाग गये
 
 --- verse 17 ---
 deva:
@@ -179,7 +179,7 @@ deva:
 iast:
 diśaḥ samprādravan rājan bhayājjīvitakāṁkṣiṇaḥ |
 śarabho'pyatisaṁhṛṣṭo nityaṁ prāṇivadhe rataḥ ||
-hi: शरभ भी अत्यन्त प्रसन्न हो सदा प्राणियोंके वधमें तत्पर रहता था । वह मांसभोजी जीव फल-मूल खानेकी कभी इच्छा नहीं करता था॥१७ ॥
+hi: शरभ भी अत्यन्त प्रसन्न हो सदा प्राणियोंके वधमें तत्पर रहता था । वह मांसभोजी जीव फल-मूल खानेकी कभी इच्छा नहीं करता था
 
 --- verse 18 ---
 deva:
@@ -188,54 +188,58 @@ deva:
 iast:
 phalamūlāśanaṁ kartuṁ naicchat sa piśitāśanaḥ |
 tato rudhiratarṣeṇa balinā śarabho'nvitaḥ ||
-hi: तदनन्तर एक दिन रक्तकी प्रबल प्याससे पीड़ित वह शरभ, जो कुत्तेकी जातिसे पैदा होनेके कारण कृतघ्न बन गया था, मुनिको ही मार डालनेकी इच्छा करने लगा॥१८ ॥ उस पहलेके कुत्ते और वर्तमानकालके शरभनेसोचा कि इन महर्षिके प्रभावसे—इनके वाणीद्वारा केवल कह देनेमात्रसे मैंने परम दुर्लभ शरभका शरीर पा लिया, जो समस्त प्राणियोंके लिये भयंकर है॥
+hi: तदनन्तर एक दिन रक्तकी प्रबल प्याससे पीड़ित वह शरभ, जो कुत्तेकी जातिसे पैदा होनेके कारण कृतघ्न बन गया था, मुनिको ही मार डालनेकी इच्छा करने लगा
 
 --- verse none ---
 deva:
 (इयेष तं मुनिं हन्तुमकृतज्ञः श्वयोनिजः ।
-(चिन्तयामास च तदा शरभः श्वानपूर्वकः ।
-अस्य प्रभावात् सम्प्राप्तो वाङ्मात्रेण तु केवलम् ।
-शरभत्वं सुदुष्प्रापं सर्वभूतभयङ्करम् ।
-अन्येऽप्यत्र भयत्रस्ताः सन्ति हस्तिभयार्दिताः॥) ॥
+(चिन्तयामास च तदा शरभः श्वानपूर्वकः ।) ।
+(अस्य प्रभावात् सम्प्राप्तो वाङ्मात्रेण तु केवलम्॥)) ॥
 iast:
 (iyeṣa taṁ muniṁ hantumakṛtajñaḥ śvayonijaḥ |
-(cintayāmāsa ca tadā śarabhaḥ śvānapūrvakaḥ |
-asya prabhāvāt samprāpto vāṅmātreṇa tu kevalam |
-śarabhatvaṁ suduṣprāpaṁ sarvabhūtabhayaṅkaram |
-anye'pyatra bhayatrastāḥ santi hastibhayārditāḥ||) ||
+(cintayāmāsa ca tadā śarabhaḥ śvānapūrvakaḥ |) |
+(asya prabhāvāt samprāpto vāṅmātreṇa tu kevalam||)) ||
+hi: उस पहलेके कुत्ते और वर्तमानकालके शरभनेसोचा कि इन महर्षिके प्रभावसे—इनके वाणीद्वारा केवल कह देनेमात्रसे मैंने परम दुर्लभ शरभका शरीर पा लिया, जो समस्त प्राणियोंके लिये भयंकर है॥
 
 --- verse none ---
 deva:
-(मुनिमाश्रित्य जीवन्तो मृगाः पक्षिगणास्तथा ।
-तेषामपि कदाचिच्च शरभत्वं प्रयच्छति॥) ॥
+(शरभत्वं सुदुष्प्रापं सर्वभूतभयङ्करम् ।) ।
+)अन्येऽप्यत्र भयत्रस्ताः सन्ति हस्तिभयार्दिताः) ॥
 iast:
-(munimāśritya jīvanto mṛgāḥ pakṣigaṇāstathā |
-teṣāmapi kadācicca śarabhatvaṁ prayacchati||) ||
+(śarabhatvaṁ suduṣprāpaṁ sarvabhūtabhayaṅkaram |) |
+)anye'pyatra bhayatrastāḥ santi hastibhayārditāḥ) ||
+
+--- verse none ---
+deva:
+()मुनिमाश्रित्य जीवन्तो मृगाः पक्षिगणास्तथा ।) ।
+)तेषामपि कदाचिच्च शरभत्वं प्रयच्छति॥)) ॥
+iast:
+()munimāśritya jīvanto mṛgāḥ pakṣigaṇāstathā |) |
+)teṣāmapi kadācicca śarabhatvaṁ prayacchati||)) ||
 hi: इन मुनीश्वरकी शरण लेकर जीवन धारण करनेवाले दूसरे भी बहुत-से मृग और पक्षी हैं, जो हाथी तथा दूसरे भयानक जन्तुओंसे भयभीत रहते हैं । सम्भव है, ये उन्हें भी कदाचित् शरभका शरीर प्रदान कर दें, जहाँ संसारके सभी प्राणियोंसे श्रेष्ठ बल प्रतिष्ठित है॥
 
 --- verse none ---
 deva:
-(सर्वसत्त्वोत्तमं लोके बलं यत्र प्रतिष्ठितम् ।
-पक्षिणामप्ययं दद्यात् कदाचिद् गारुडं बलम्॥) ॥
+()सर्वसत्त्वोत्तमं लोके बलं यत्र प्रतिष्ठितम् ।) ।
+पक्षिणामप्ययं दद्यात् कदाचिद् गारुडं बलम्॥)) ॥
 iast:
-(sarvasattvottamaṁ loke balaṁ yatra pratiṣṭhitam |
-pakṣiṇāmapyayaṁ dadyāt kadācid gāruḍaṁ balam||) ||
+()sarvasattvottamaṁ loke balaṁ yatra pratiṣṭhitam |) |
+pakṣiṇāmapyayaṁ dadyāt kadācid gāruḍaṁ balam||)) ||
 
 --- verse none ---
 deva:
-(यावदन्यस्य सम्प्रीतः कारुण्यं च समाश्रितः ।
-न ददाति बलं तुष्टः सत्त्वस्यान्यस्य कस्यचित्॥) ॥
+(यावदन्यस्य सम्प्रीतः कारुण्यं च समाश्रितः ।) ।
+न ददाति बलं तुष्टः सत्त्वस्यान्यस्य कस्यचित्॥)) ॥
 iast:
-(yāvadanyasya samprītaḥ kāruṇyaṁ ca samāśritaḥ |
-na dadāti balaṁ tuṣṭaḥ sattvasyānyasya kasyacit||) ||
-hi: ज्ञाननेत्रोंसे युक्त उन मुनीश्वरने अपनी तपःशक्तिसे शरभके उस मनोभावको जान लिया । जानकर उनमहाज्ञानी मुनिने उस कुत्तेसे कहा—॥१९ ॥
+(yāvadanyasya samprītaḥ kāruṇyaṁ ca samāśritaḥ |) |
+na dadāti balaṁ tuṣṭaḥ sattvasyānyasya kasyacit||)) ||
 
 --- verse none ---
 deva:
-(तावदेनमहं विप्रं वधिष्यामि च शीघ्रतः ।
+(तावदेनमहं विप्रं वधिष्यामि च शीघ्रतः ।) ।
 स्थातुं मया शक्यमिह मुनिघातान्न संशयः॥)) ॥
 iast:
-(tāvadenamahaṁ vipraṁ vadhiṣyāmi ca śīghrataḥ |
+(tāvadenamahaṁ vipraṁ vadhiṣyāmi ca śīghrataḥ |) |
 sthātuṁ mayā śakyamiha munighātānna saṁśayaḥ||)) ||
 hi: ये चाहें तो कभी पक्षियोंको भी गरुड़का बल दे सकते हैं । अतः दयाके वशीभूत हो जबतक किसी दूसरे जीवपर संतुष्ट या प्रसन्न हो ये उसे ऐसा ही बल नहीं दे देते, तबतक ही इन ब्रह्मर्षिका मैं शीघ्र वध कर डालूँगा । मुनिका वध हो जानेके पश्चात् मैं यहाँ बेखटके रह सकूँगा, इसमें संशय नहीं है॥
 
@@ -244,6 +248,7 @@ deva:
 ततस्तेन तपःशक्त्या विदितो ज्ञानचक्षुषा ॥
 iast:
 tatastena tapaḥśaktyā vidito jñānacakṣuṣā ||
+hi: ज्ञाननेत्रोंसे युक्त उन मुनीश्वरने अपनी तपःशक्तिसे शरभके उस मनोभावको जान लिया । जानकर उनमहाज्ञानी मुनिने उस कुत्तेसे कहा—
 
 --- verse 20 ---
 deva:

@@ -10,9 +10,9 @@ Sort: 4068
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 76 verses here. Its own count at the foot of the adhyāya is 79. Verse numbers not found by the reader, to be checked against the page: 22. 3 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 76 verses here. Its own count at the foot of the adhyāya is 79. 3 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 75, plus 3 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 76, plus 3 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -216,6 +216,7 @@ iast:
 yudhiṣṭhira uvāca
 diṣṭyā vinirjitā gāvaḥ kuravaśca palāyitāḥ |
 nādbhutaṁ tveva manye'haṁ yat te putro'jayat kurūn ||
+hi: युधिष्ठिरने कहा— महाराज! सौभाग्यकी बात है कि गौएँ जीत ली गयीं और कौरव भाग गये । आपके पुत्रने कौरवोंपर जो विजय पायी है, उसे मैं कोई आश्चर्यकी बात नहीं मानता । जिसका सारथि बृहन्नला हो, उसकी विजय तो निश्चित ही है । देवराज इन्द्रका शीघ्रगामी सारथि मातलि तथा श्रीकृष्णका सारथि दारुक—ये दोनों बृहन्नलाकी समानता नहीं कर सकते
 
 --- verse none ---
 deva:
@@ -226,7 +227,7 @@ iast:
 (dhruva eva jayastasya yasya yantā bṛhannalā |
 (devendrasārathiścaiva mātalirlaghuvikramaḥ |
 kṛṣṇasya sārathiścaiva na bṛhannalayā samau||)) ||
-hi: युधिष्ठिरने कहा— महाराज! सौभाग्यकी बात है कि गौएँ जीत ली गयीं और कौरव भाग गये । आपके पुत्रने कौरवोंपर जो विजय पायी है, उसे मैं कोई आश्चर्यकी बात नहीं मानता । जिसका सारथि बृहन्नला हो, उसकी विजय तो निश्चित ही है । देवराज इन्द्रका शीघ्रगामी सारथि मातलि तथा श्रीकृष्णका सारथि दारुक—ये दोनों बृहन्नलाकी समानता नहीं कर सकते॥२० ॥
+hi: “मेरे नगरकी सड़कोंको पताकाओंसे अलंकृत किया जाय । फूलों तथा नाना प्रकारके उपहारोंसे सब देवताओंकी पूजा होनी चाहिये । कुमार, मुख्यमुख्य योद्धा, शृंगारसे सुशोभित वारांगनाएँ और सब प्रकारके बाजे-गाजे मेरे पुत्रकी अगवानीमें भेजे जायँ॥
 
 --- verse 21 ---
 deva:
@@ -235,17 +236,21 @@ deva:
 iast:
 vaiśampāyana uvāca
 tato virāṭo nṛpatiḥ samprahṛṣṭatanūruhaḥ ||
+
+--- verse 22 ---
+deva:
+श्रुत्वा स विजयं तस्य कुमारस्यामितौजसः ।
+आच्छादयित्वा दूतांस्तान् मन्त्रिणं सोऽभ्यचोदयत् ॥
+iast:
+śrutvā sa vijayaṁ tasya kumārasyāmitaujasaḥ |
+ācchādayitvā dūtāṁstān mantriṇaṁ so'bhyacodayat ||
 hi: वैशम्पायनजी कहते हैं— जनमेजय! अपने अमितपराक्रमी कुमारकी विजयका समाचार सुनकर राजा विराट बड़े प्रसन्न हुए । उनके शरीरमें रोमांच हो आया । उन्होंने वस्त्र और आभूषणोंसे उन दूतोंका सत्कार किया और मन्त्रीको आज्ञा दी—
 
 --- verse 23 ---
 deva:
-श्रुत्वा स विजयं तस्य कुमारस्यामितौजसः ।
-आच्छादयित्वा दूतांस्तान् मन्त्रिणं सोऽभ्यचोदयत् ।
 राजमार्गाः क्रियन्तां मे पताकाभिरलंकृताः ।
 पुष्पोपहारैरर्च्यन्तां देवताश्चापि सर्वशः ॥
 iast:
-śrutvā sa vijayaṁ tasya kumārasyāmitaujasaḥ |
-ācchādayitvā dūtāṁstān mantriṇaṁ so'bhyacodayat |
 rājamārgāḥ kriyantāṁ me patākābhiralaṁkṛtāḥ |
 puṣpopahārairarcyantāṁ devatāścāpi sarvaśaḥ ||
 
@@ -256,7 +261,6 @@ deva:
 iast:
 kumārā yodhamukhyāśca gaṇikāśca svalaṁkṛtāḥ |
 vāditrāṇi ca sarvāṇi pratyudyāntu sutaṁ mama ||
-hi: “मेरे नगरकी सड़कोंको पताकाओंसे अलंकृत किया जाय । फूलों तथा नाना प्रकारके उपहारोंसे सब देवताओंकी पूजा होनी चाहिये । कुमार, मुख्यमुख्य योद्धा, शृंगारसे सुशोभित वारांगनाएँ और सब प्रकारके बाजे-गाजे मेरे पुत्रकी अगवानीमें भेजे जायँ॥
 
 --- verse 25 ---
 deva:

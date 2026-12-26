@@ -10,7 +10,7 @@ Sort: 12277
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 39 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 39 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 39, plus the closing colophon printed unnumbered.
 
@@ -184,7 +184,7 @@ deva:
 iast:
 kṛtvā kāryamakāryaṁ vā tuṣṭimeṣāṁ prayacchati |
 taṁ putrapaśusampannaṁ vyāsaktamanasaṁ naram ||
-hi: धर्माचरण करनेसे इस लोकमें प्रसन्नता प्राप्त होती है और मृत्युके पश्चात् परलोकमें अक्षय सुखकी प्राप्ति होती है । जिसपर मोहका आवेश होता है, वही स्त्रीपुत्रोंके लिये तरह-तरहके काम-धंधोंकी खटपटमें लगा रहता है । वह करने और न करने योग्य काम करके भी इन सबको संतोष देता है । पुत्रों और पशुओंसे सम्पन्न हो जब मनुष्यका मन उन्हींमें आसक्त रहता है, उसी समय जैसे नदीका महान् जलप्रवाह अपने तटपर सोये हुए व्याघ्रको बहा ले जाता है, उसी प्रकार मृत्यु उस मनुष्यको लेकर चल देती है॥१६-१७ ॥
+hi: धर्माचरण करनेसे इस लोकमें प्रसन्नता प्राप्त होती है और मृत्युके पश्चात् परलोकमें अक्षय सुखकी प्राप्ति होती है । जिसपर मोहका आवेश होता है, वही स्त्रीपुत्रोंके लिये तरह-तरहके काम-धंधोंकी खटपटमें लगा रहता है । वह करने और न करने योग्य काम करके भी इन सबको संतोष देता है । पुत्रों और पशुओंसे सम्पन्न हो जब मनुष्यका मन उन्हींमें आसक्त रहता है, उसी समय जैसे नदीका महान् जलप्रवाह अपने तटपर सोये हुए व्याघ्रको बहा ले जाता है, उसी प्रकार मृत्यु उस मनुष्यको लेकर चल देती है
 
 --- verse 18 ---
 deva:
@@ -193,7 +193,7 @@ deva:
 iast:
 suptaṁ vyāghraṁ mahaugho vā mṛtyurādāya gacchati |
 saṁcinvānakamevainaṁ kāmānāmavitṛptakam ||
-hi: वह भोग-सामग्रियोंका संयम करता और कामनाओंसे अतृप्त ही रहता है । तभी मृत्यु आकर उसे उसी तरह उठा ले जाती है, जैसे बाघिन भेड़के पास पहुँचकर उसे दबोच लेती है॥१८ ॥
+hi: वह भोग-सामग्रियोंका संयम करता और कामनाओंसे अतृप्त ही रहता है । तभी मृत्यु आकर उसे उसी तरह उठा ले जाती है, जैसे बाघिन भेड़के पास पहुँचकर उसे दबोच लेती है
 
 --- verse 19 ---
 deva:
@@ -202,7 +202,7 @@ deva:
 iast:
 vṛkīvoraṇamāsādya mṛtyurādāya gacchati |
 idaṁ kṛtamidaṁ kāryamidamanyat kṛtākṛtam ||
-hi: मनुष्य सोचता है कि यह काम तो मैंने कर लिया, इस कामको अभी करना है और यह दूसरा कार्य कुछ हदतक हो गया है और शेष बाकी पड़ा है । इस प्रकार मनसूबे बाँधनेमें लगे हुए उस मनुष्यको मौत लेकर चल देती है॥१९ ॥
+hi: मनुष्य सोचता है कि यह काम तो मैंने कर लिया, इस कामको अभी करना है और यह दूसरा कार्य कुछ हदतक हो गया है और शेष बाकी पड़ा है । इस प्रकार मनसूबे बाँधनेमें लगे हुए उस मनुष्यको मौत लेकर चल देती है
 
 --- verse 20 ---
 deva:
@@ -211,7 +211,7 @@ deva:
 iast:
 evamīhāsamāyuktaṁ mṛtyurādāya gacchati |
 kṛtānāṁ phalamaprāptaṁ kāryāṇāṁ karmasaṅginām ||
-hi: वह अपने खेत, दूकान और घरके ही चक्करमें पड़ा रहता है । उनके लिये तरह-तरहके कर्मोंमें फँसता है; परंतु उनका फल मिलने भी नहीं पाता कि मौत उसको इस संसारसे उठा ले जाती है॥२० ॥
+hi: वह अपने खेत, दूकान और घरके ही चक्करमें पड़ा रहता है । उनके लिये तरह-तरहके कर्मोंमें फँसता है; परंतु उनका फल मिलने भी नहीं पाता कि मौत उसको इस संसारसे उठा ले जाती है
 
 --- verse 21 ---
 deva:
@@ -220,7 +220,7 @@ deva:
 iast:
 kṣetrāpaṇagṛhāsaktaṁ mṛtyurādāya gacchati |
 durbalaṁ balavantaṁ ca prājñaṁ śūraṁ jaḍaṁ kavim ||
-hi: मनुष्य दुर्बल हो या बलवान्, बुद्धिमान् हो या शूरवीर अथवा मूर्ख हो या विद्वान्—मृत्यु उसकी समस्त कामनाओंके पूर्ण होनेसे पहले ही उसे उठा ले जाती है॥२१ ॥
+hi: मनुष्य दुर्बल हो या बलवान्, बुद्धिमान् हो या शूरवीर अथवा मूर्ख हो या विद्वान्—मृत्यु उसकी समस्त कामनाओंके पूर्ण होनेसे पहले ही उसे उठा ले जाती है
 
 --- verse 22 ---
 deva:
@@ -229,7 +229,7 @@ deva:
 iast:
 aprāptasarvakāmārthaṁ mṛtyurādāya gacchati |
 mṛtyurjarā ca vyādhiśca duḥkhaṁ cānekakāraṇam ||
-hi: पिताजी! जब इस शरीरमें मृत्यु, जरा, व्याधि और अनेक कारणोंसे होनेवाले दुःखोंका ताँता बँधा ही रहता है और मनुष्य किसी प्रकार भी उनसे अपना पिण्ड नहींछुड़ा सकते, तब ऐसी दशामें आप निश्चिन्त-से क्यों बैठे हैं?॥२२ ॥
+hi: पिताजी! जब इस शरीरमें मृत्यु, जरा, व्याधि और अनेक कारणोंसे होनेवाले दुःखोंका ताँता बँधा ही रहता है और मनुष्य किसी प्रकार भी उनसे अपना पिण्ड नहींछुड़ा सकते, तब ऐसी दशामें आप निश्चिन्त-से क्यों बैठे हैं?
 
 --- verse 23 ---
 deva:
@@ -238,7 +238,7 @@ deva:
 iast:
 asaṁtyājyaṁ yadā martyaiḥ kiṁ svastha iva tiṣṭhasi |
 jātamevāntako'ntāya jarā cābhyeti dehinam ||
-hi: मनुष्यके जन्म लेते ही उसका अन्त कर डालनेके लिये अन्तक (यमराज) उसके पीछे लग जाता है और बुढ़ापा भी देहधारीके पास आता ही है । समस्त चराचर पदार्थ इन दोनोंसे बँधे हुए हैं॥२३ ॥
+hi: मनुष्यके जन्म लेते ही उसका अन्त कर डालनेके लिये अन्तक (यमराज) उसके पीछे लग जाता है और बुढ़ापा भी देहधारीके पास आता ही है । समस्त चराचर पदार्थ इन दोनोंसे बँधे हुए हैं
 
 --- verse 24 ---
 deva:
@@ -256,7 +256,7 @@ deva:
 iast:
 balāt satyamṛte tvekaṁ satye hyamṛtamāśritam |
 mṛtyorvā gṛhametad vai yā grāme vasato ratiḥ ||
-hi: गाँव या नगरमें रहकर स्त्री-पुत्रोंमें आसक्ति रखना—यह मृत्युका घर ही है । “यदरण्यम्” इस श्रुतिके अनुसार जो वानप्रस्थ-आश्रम है, यह देवताओंकी गोशालाके समान है॥२५ ॥
+hi: गाँव या नगरमें रहकर स्त्री-पुत्रोंमें आसक्ति रखना—यह मृत्युका घर ही है । “यदरण्यम्” इस श्रुतिके अनुसार जो वानप्रस्थ-आश्रम है, यह देवताओंकी गोशालाके समान है
 
 --- verse 26 ---
 deva:
@@ -265,7 +265,7 @@ deva:
 iast:
 devānāmeṣa vai goṣṭho yadaraṇyamiti śrutiḥ |
 nibandhanī rajjureṣā yā grāme vasato ratiḥ ||
-hi: गाँवोंमें रहकर विषय-भोगोंमें आसक्त होना—यह जीवको बाँधनेवाली रस्सीके समान है । केवल पुण्यात्मा पुरुष ही इसे काटकर निकल पाते हैं । पापी पुरुष इसे नहीं काट सकते॥२६ ॥
+hi: गाँवोंमें रहकर विषय-भोगोंमें आसक्त होना—यह जीवको बाँधनेवाली रस्सीके समान है । केवल पुण्यात्मा पुरुष ही इसे काटकर निकल पाते हैं । पापी पुरुष इसे नहीं काट सकते
 
 --- verse 27 ---
 deva:
@@ -274,7 +274,7 @@ deva:
 iast:
 chittvaināṁ sukṛto yānti naināṁ chindanti duṣkṛtaḥ |
 yo na hiṁsati sattvāni manovākkarmahetubhiḥ ||
-hi: जो मन, वाणी, क्रिया तथा अन्य कारणोंद्वारा किसी भी प्राणीकी जीविकाका अपहरण करके उसकी हिंसा नहीं करता, उसको दूसरे प्राणी भी वध या बन्धनके कष्टमें नहीं डालते॥२७ ॥
+hi: जो मन, वाणी, क्रिया तथा अन्य कारणोंद्वारा किसी भी प्राणीकी जीविकाका अपहरण करके उसकी हिंसा नहीं करता, उसको दूसरे प्राणी भी वध या बन्धनके कष्टमें नहीं डालते
 
 --- verse 28 ---
 deva:
@@ -283,7 +283,7 @@ deva:
 iast:
 jīvitārthāpanayanaiḥ prāṇibhirna sa baddhyate |
 tasmāt satyavratācāraḥ satyavrataparāyaṇaḥ ||
-hi: अतः मनुष्यको सत्यव्रतका आचरण करना चाहिये । सत्यरूपी व्रतके पालनमें तत्पर रहना चाहिये । वह सत्यकी कामना करे । सबके प्रति समान भाव रखे । जितेन्द्रिय बने और सत्यके द्वारा ही मृत्युपर विजय प्राप्त करे॥२८ ॥
+hi: अतः मनुष्यको सत्यव्रतका आचरण करना चाहिये । सत्यरूपी व्रतके पालनमें तत्पर रहना चाहिये । वह सत्यकी कामना करे । सबके प्रति समान भाव रखे । जितेन्द्रिय बने और सत्यके द्वारा ही मृत्युपर विजय प्राप्त करे
 
 --- verse 29 ---
 deva:
@@ -292,7 +292,7 @@ deva:
 iast:
 satyakāmaḥ samo dāntaḥ satyenaivāntakaṁ jayet |
 amṛtaṁ caiva mṛtyuśca dvayaṁ dehe pratiṣṭhitam ||
-hi: अमृत और मृत्यु—ये दोनों इस शरीरमें ही विद्यमान हैं । मोहसे मृत्यु प्राप्त होती है और सत्यसे अमृतपदकी उपलब्धि होती है॥२९ ॥
+hi: अमृत और मृत्यु—ये दोनों इस शरीरमें ही विद्यमान हैं । मोहसे मृत्यु प्राप्त होती है और सत्यसे अमृतपदकी उपलब्धि होती है
 
 --- verse 30 ---
 deva:
@@ -301,7 +301,7 @@ deva:
 iast:
 mṛtyurāpadyate mohāt satyenāpadyate'mṛtam |
 so'haṁ satyamahiṁsārthī kāmakrodhabahiṣkṛtaḥ ||
-hi: अतः अब मैं काम और क्रोधको त्यागकर अहिंसाधर्मके पालनकी इच्छा करूँगा । सत्यका आश्रय लेकर कल्याणका भागी बनूँगा और अमरकी भाँति मृत्युको दूर हटा दूँगा॥३० ॥
+hi: अतः अब मैं काम और क्रोधको त्यागकर अहिंसाधर्मके पालनकी इच्छा करूँगा । सत्यका आश्रय लेकर कल्याणका भागी बनूँगा और अमरकी भाँति मृत्युको दूर हटा दूँगा
 
 --- verse 31 ---
 deva:
@@ -310,7 +310,7 @@ deva:
 iast:
 samāśritya sukhaṁ kṣemī mṛtyuṁ hāsyāmyamṛtyuvat |
 śāntiyajñarato dānto brahmayajñe sthito muniḥ ||
-hi: सूर्यके उत्तरायण होनेपर शान्तिमय यज्ञमें तत्पर, जितेन्द्रिय, ब्रह्मयज्ञपरायण एवं मननशील होकर मैं जपस्वाध्यायरूप वाग्यज्ञ, ध्यानरूप मनोयज्ञ और शास्त्रविहित कर्मोंका निष्कामभावसे आचरणरूप कर्मयज्ञका अनुष्ठान करूँगा॥३१ ॥
+hi: सूर्यके उत्तरायण होनेपर शान्तिमय यज्ञमें तत्पर, जितेन्द्रिय, ब्रह्मयज्ञपरायण एवं मननशील होकर मैं जपस्वाध्यायरूप वाग्यज्ञ, ध्यानरूप मनोयज्ञ और शास्त्रविहित कर्मोंका निष्कामभावसे आचरणरूप कर्मयज्ञका अनुष्ठान करूँगा
 
 --- verse 32 ---
 deva:
@@ -319,7 +319,7 @@ deva:
 iast:
 vāṅmanaḥkarmayajñaśca bhaviṣyāmyudagāyane |
 paśuyajñaiḥ kathaṁ hiṁsrairmādṛśo yaṣṭumarhati ||
-hi: मेरे-जैसा ज्ञानवान् पुरुष हिंसाप्रधान पशुयज्ञोंद्वारा कैसे यजन कर सकता है? अथवा पिशाचके समान विनाशशील क्षत्रिय—यज्ञोंके अनुष्ठानमें कैसे प्रवृत्त हो सकता है॥३२ ॥
+hi: मेरे-जैसा ज्ञानवान् पुरुष हिंसाप्रधान पशुयज्ञोंद्वारा कैसे यजन कर सकता है? अथवा पिशाचके समान विनाशशील क्षत्रिय—यज्ञोंके अनुष्ठानमें कैसे प्रवृत्त हो सकता है
 
 --- verse 33 ---
 deva:
@@ -328,7 +328,7 @@ deva:
 iast:
 antavadbhiruta prājñaḥ kṣatrayajñaiḥ piśācavat |
 ātmanyevātmanā jāta ātmaniṣṭho'prajaḥ pitaḥ ||
-hi: पिताजी! मैं आत्मासे अपने आपमें ही उत्पन्न हुआ हूँ । अपने आपमें ही स्थित हूँ । मेरे कोई संतान नहीं है । मैं आत्मयज्ञका ही यजमान होऊँगा । मुझे संतान नहीं तार सकती है॥३३ ॥
+hi: पिताजी! मैं आत्मासे अपने आपमें ही उत्पन्न हुआ हूँ । अपने आपमें ही स्थित हूँ । मेरे कोई संतान नहीं है । मैं आत्मयज्ञका ही यजमान होऊँगा । मुझे संतान नहीं तार सकती है
 
 --- verse 34 ---
 deva:
@@ -337,7 +337,7 @@ deva:
 iast:
 ātmayajño bhaviṣyāmi na māṁ tārayati prajā |
 yasya vāṅmanasī syātāṁ samyak praṇihite sadā ||
-hi: जिसकी वाणी और मन सदा एकाग्र रहते हैं तथा जिसमें तप, त्याग और योग—तीनोंका समावेश है, वह उनके द्वारा सब कुछ पा लेता है॥३४ ॥
+hi: जिसकी वाणी और मन सदा एकाग्र रहते हैं तथा जिसमें तप, त्याग और योग—तीनोंका समावेश है, वह उनके द्वारा सब कुछ पा लेता है
 
 --- verse 35 ---
 deva:

@@ -10,9 +10,9 @@ Sort: 13019
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 103 verses here. Its own count at the foot of the adhyāya is 105. Verse numbers not found by the reader, to be checked against the page: 68. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 103 verses here. Its own count at the foot of the adhyāya is 105. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 102, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 104, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -137,24 +137,23 @@ sā tasya dṛṣṭvaiva mano jahāra śubhalocanā |
 vanarājī yathā citrā vasante kusumācitā ||
 hi: जैसे वसंतऋतुमें सुन्दर फूलोंसे सजी हुई विचित्र वनश्रेणी मनुष्यके मनको लुभा लेती है, उसी प्रकार उस शुभलोचना मुनिकुमारीने दर्शनमात्रसे अष्टावक्रका मन चुरा लिया था
 
---- verse none ---
+--- verse 14 ---
 deva:
-(ऋषिस्तमाह देया मे सुता तुभ्यं हि तच्छृणु ।
+ऋषिस्तमाह देया मे सुता तुभ्यं हि तच्छृणु ।
 (अनन्यस्त्रीजनः प्राज्ञो ह्यप्रवासी प्रियंवदः ।
-सुरूपः सम्मतो वीरः शीलवान् भोगभुक्छविः॥) ॥
+सुरूपः सम्मतो वीरः शीलवान् भोगभुक्छविः ॥
 iast:
-(ṛṣistamāha deyā me sutā tubhyaṁ hi tacchṛṇu |
+ṛṣistamāha deyā me sutā tubhyaṁ hi tacchṛṇu |
 (ananyastrījanaḥ prājño hyapravāsī priyaṁvadaḥ |
-surūpaḥ sammato vīraḥ śīlavān bhogabhukchaviḥ||) ||
-hi: वहाँ जो उस पद्मपूर्ण पुष्करिणीकी रक्षा कर रहे थे, वे सब मणिभद्र आदि राक्षस भगवान् अष्टावक्रको देखकर उनके स्वागतके लिये उठकर खड़े हो गये॥
+surūpaḥ sammato vīraḥ śīlavān bhogabhukchaviḥ ||
 
 --- verse none ---
 deva:
 (दारानुमतयज्ञश्च सुनक्षत्रामथोद्वहेत् ।
-स्वभर्त्रा स्वजनोपेत इह प्रेत्य च मोदते॥)) ॥
+स्वभर्त्रा स्वजनोपेत इह प्रेत्य च मोदते॥)४॥) ॥
 iast:
 (dārānumatayajñaśca sunakṣatrāmathodvahet |
-svabhartrā svajanopeta iha pretya ca modate||)) ||
+svabhartrā svajanopeta iha pretya ca modate||)4||) ||
 hi: उस पर्वतका वह दिव्य स्थान भगवान् शंकरको बहुत प्रिय है । यह बात हमारे सुननेमें आयी है । वहाँ महादेवजी तथा उनके पार्षद नित्य निवास करते हैं॥
 
 --- verse 14 ---
@@ -336,6 +335,7 @@ deva:
 iast:
 atha te rākṣasāḥ sarve ye'bhirakṣanti padminīm |
 pratyutthitā bhagavantaṁ maṇibhadrapurogamāḥ ||
+hi: वहाँ जो उस पद्मपूर्ण पुष्करिणीकी रक्षा कर रहे थे, वे सब मणिभद्र आदि राक्षस भगवान् अष्टावक्रको देखकर उनके स्वागतके लिये उठकर खड़े हो गये॥
 
 --- verse 34 ---
 deva:
@@ -511,7 +511,7 @@ deva:
 iast:
 niyogādadya yāsyāmi vṛddhimānṛddhimān bhava |
 atha niṣkramya bhagavān prayayāvuttarāmukhaḥ ||
-hi: “धनाधिप! मैं बहुत प्रसन्न हूँ । आपकी सारी बातें आपके अनुरूप ही हैं । भगवन्! अब मैं आपकी कृपासेउन महात्मा महर्षि वदान्यकी आज्ञाके अनुसार आगे जाऊँगा ।आप अभ्युदयशील एवं समृद्धिशाली हों ।” इतना कहकर भगवान् अष्टावक्र उत्तर दिशाकी ओर मुँह करके चल दिये एवं समूचे कैलास, मन्दराचल और हिमालयपर विचरण करने लगे॥५३ ॥
+hi: “धनाधिप! मैं बहुत प्रसन्न हूँ । आपकी सारी बातें आपके अनुरूप ही हैं । भगवन्! अब मैं आपकी कृपासेउन महात्मा महर्षि वदान्यकी आज्ञाके अनुसार आगे जाऊँगा ।आप अभ्युदयशील एवं समृद्धिशाली हों ।” इतना कहकर भगवान् अष्टावक्र उत्तर दिशाकी ओर मुँह करके चल दिये एवं समूचे कैलास, मन्दराचल और हिमालयपर विचरण करने लगे
 
 --- verse 54 ---
 deva:
@@ -546,7 +546,7 @@ deva:
 iast:
 tato'paraṁ vanoddeśaṁ ramaṇīyamapaśyata |
 sarvartubhirmūlaphalaiḥ pakṣibhiśca samanvitaiḥ ||
-hi: आगे जानेपर उन्हें एक दूसरी रमणीय वनस्थली दिखायी दी, जो सभी ऋतुओंके फल-मूलों, पक्षिसमूहों और मनोरम वनप्रान्तोंसे जहाँ-तहाँ शोभासम्पन्न हो रही थी॥५७ ॥
+hi: आगे जानेपर उन्हें एक दूसरी रमणीय वनस्थली दिखायी दी, जो सभी ऋतुओंके फल-मूलों, पक्षिसमूहों और मनोरम वनप्रान्तोंसे जहाँ-तहाँ शोभासम्पन्न हो रही थी
 
 --- verse 58 ---
 deva:
@@ -634,17 +634,21 @@ deva:
 iast:
 atithiṁ samanuprāptamabhijānantu ye'tra vai |
 atha kanyāḥ parivṛtā gṛhāt tasmād vinirgatāḥ ||
+
+--- verse 68 ---
+deva:
+नानारूपाः सप्त विभो कन्याः सर्वा मनोहराः ।
+यां यामपश्यत् कन्यां वै सा सा तस्य मनोऽहरत् ॥
+iast:
+nānārūpāḥ sapta vibho kanyāḥ sarvā manoharāḥ |
+yāṁ yāmapaśyat kanyāṁ vai sā sā tasya mano'harat ||
 hi: “इस घरमें जो लोग रहते हों, उन्हें यह विदित होना चाहिये कि मैं एक अतिथि यहाँ आया हूँ ।” उनके इस प्रकार कहते ही उस घरसे एक साथ सात कन्याएँ निकलीं । वे सब-की-सब भिन्न-भिन्न रूपवाली तथा बड़ी मनोहर थीं । विभो! अष्टावक्र मुनि उनमेंसे जिसजिस कन्याकीओर देखते, वही-वही उनका मन हर लेती थी
 
 --- verse 69 ---
 deva:
-नानारूपाः सप्त विभो कन्याः सर्वा मनोहराः ।
-यां यामपश्यत् कन्यां वै सा सा तस्य मनोऽहरत् ।
 न च शक्तो वारयितुं मनोऽस्याथावसीदति ।
 ततोधृतिः समुत्पन्ना तस्य विप्रस्य धीमतः ॥
 iast:
-nānārūpāḥ sapta vibho kanyāḥ sarvā manoharāḥ |
-yāṁ yāmapaśyat kanyāṁ vai sā sā tasya mano'harat |
 na ca śakto vārayituṁ mano'syāthāvasīdati |
 tatodhṛtiḥ samutpannā tasya viprasya dhīmataḥ ||
 hi: वे अपने मनको रोक नहीं पाते थे । बलपूर्वक रोकनेपर उनका मन शिथिल होता जाता था । तदनन्तर उन बुद्धिमान् ब्राह्मणके हृदयमें किसी तरह धैर्य उत्पन्न हुआ
@@ -656,7 +660,7 @@ deva:
 iast:
 atha taṁ pramadāḥ prāhurbhagavān praviśatviti |
 sa ca tāsāṁ surūpāṇāṁ tasyaiva bhavanasya hi ||
-hi: तत्पश्चात् वे सातों तरुणी स्त्रियाँ बोलीं— “भगवन्! आप घरके भीतर प्रवेश करें ।” ऋषिके मनमें उन सुन्दरियोंके तथा उस घरके विषयमें कौतूहल पैदा हो गया था; अतः उन्होंने उस घरमें प्रवेश किया॥७० ॥
+hi: तत्पश्चात् वे सातों तरुणी स्त्रियाँ बोलीं— “भगवन्! आप घरके भीतर प्रवेश करें ।” ऋषिके मनमें उन सुन्दरियोंके तथा उस घरके विषयमें कौतूहल पैदा हो गया था; अतः उन्होंने उस घरमें प्रवेश किया
 
 --- verse 71 ---
 deva:
@@ -665,7 +669,7 @@ deva:
 iast:
 kautūhalaṁ samāviṣṭaḥ praviveśa gṛhaṁ dvijaḥ |
 tatrāpaśyajjarāyuktāmarajo'mbaradhāriṇīm ||
-hi: वहाँ उन्होंने एक जराजीर्ण वृद्धा स्त्रीको देखा, जो निर्मल वस्त्र धारण किये समस्त आभूषणोंसे विभूषित हो पलँगपर बैठी हुई थी॥७१ ॥
+hi: वहाँ उन्होंने एक जराजीर्ण वृद्धा स्त्रीको देखा, जो निर्मल वस्त्र धारण किये समस्त आभूषणोंसे विभूषित हो पलँगपर बैठी हुई थी
 
 --- verse 72 ---
 deva:
@@ -674,7 +678,7 @@ deva:
 iast:
 vṛddhāṁ paryaṅkamāsīnāṁ sarvābharaṇabhūṣitām |
 svastīti tena caivoktā sā strī pratyavadat tadā ||
-hi: अष्टावक्रने “स्वस्ति” कहकर उसे आशीर्वाद दिया । वह स्त्री उनके स्वागतके लिये पलँगसे उठकर खड़ी हो गयी और इस प्रकार बोली—“विप्रवर! बैठिये”॥७२ ॥
+hi: अष्टावक्रने “स्वस्ति” कहकर उसे आशीर्वाद दिया । वह स्त्री उनके स्वागतके लिये पलँगसे उठकर खड़ी हो गयी और इस प्रकार बोली—“विप्रवर! बैठिये”
 
 --- verse 73 ---
 deva:
@@ -685,7 +689,7 @@ iast:
 aṣṭāvakra uvāca
 pratyutthāya ca taṁ vipramāsyatāmityuvāca ha |
 sarvāḥ svānālayān yāntu ekā māmupatiṣṭhatu ||
-hi: अष्टावक्रने कहा— “सारी स्त्रियाँ अपने-अपने घरको चली जायँ । केवल एक ही मेरे पास रह जाय । जो ज्ञानवती तथा मन और इन्द्रियोंको शान्त रखनेवाली हो, उसीको यहाँ रहना चाहिये । शेष स्त्रियाँ अपनी इच्छाके अनुसार जा सकती हैं”॥७३ ॥
+hi: अष्टावक्रने कहा— “सारी स्त्रियाँ अपने-अपने घरको चली जायँ । केवल एक ही मेरे पास रह जाय । जो ज्ञानवती तथा मन और इन्द्रियोंको शान्त रखनेवाली हो, उसीको यहाँ रहना चाहिये । शेष स्त्रियाँ अपनी इच्छाके अनुसार जा सकती हैं”
 
 --- verse 74 ---
 deva:
@@ -694,7 +698,7 @@ deva:
 iast:
 prajñātā yā praśāntā yā śeṣā gacchantu cchandataḥ |
 tataḥ pradakṣiṇīkṛtya kanyāstāstamṛṣiṁ tadā ||
-hi: तदनन्तर वे सब कन्याएँ उस समय ऋषिकी परिक्रमा करके उस घरसे निकल गयीं । केवल वह वृद्धा ही वहाँ ठहरी रही॥७४ ॥
+hi: तदनन्तर वे सब कन्याएँ उस समय ऋषिकी परिक्रमा करके उस घरसे निकल गयीं । केवल वह वृद्धा ही वहाँ ठहरी रही
 
 --- verse 75 ---
 deva:
@@ -703,7 +707,7 @@ deva:
 iast:
 niścakramurgṛhāt tasmāt sā vṛddhātha vyatiṣṭhata |
 atha tāṁ saṁviśan prāha śayane bhāsvare tadā ||
-hi: तत्पश्चात् उज्ज्वल एवं प्रकाशमान शय्यापर सोते हुए ऋषिने उस वृद्धासे कहा—“भद्रे! अब तुम भी सो जाओ । रात अधिक बीत चली है”॥७५ ॥
+hi: तत्पश्चात् उज्ज्वल एवं प्रकाशमान शय्यापर सोते हुए ऋषिने उस वृद्धासे कहा—“भद्रे! अब तुम भी सो जाओ । रात अधिक बीत चली है”
 
 --- verse 76 ---
 deva:
@@ -712,7 +716,7 @@ deva:
 iast:
 tvayāpi supyatāṁ bhadre rajanī hyativartate |
 saṁlāpāt tena vipreṇa tathā sā tatra bhāṣitā ||
-hi: बातचीतके प्रसङ्गमें उस ब्राह्मणके ऐसा कहनेपर वह भी दूसरे अत्यन्त प्रकाशमान दिव्य पलँगपर सो रही॥७६ ॥
+hi: बातचीतके प्रसङ्गमें उस ब्राह्मणके ऐसा कहनेपर वह भी दूसरे अत्यन्त प्रकाशमान दिव्य पलँगपर सो रही
 
 --- verse 77 ---
 deva:
@@ -808,7 +812,7 @@ deva:
 iast:
 yathā puruṣasaṁsargaḥ parametaddhi naḥ phalam |
 ātmacchandena vartante nāryo manmathacoditāḥ ||
-hi: “कामसे प्रेरित हुई नारियाँ सदा अपनी इच्छाके अनुसार बर्ताव करती हैं । कामसे संतप्त होनेपर वे तपी हुई धूलमें भी चलती हैं; परंतु इससे उनके पैर नहीं जलते हैं”॥८७ ॥
+hi: “कामसे प्रेरित हुई नारियाँ सदा अपनी इच्छाके अनुसार बर्ताव करती हैं । कामसे संतप्त होनेपर वे तपी हुई धूलमें भी चलती हैं; परंतु इससे उनके पैर नहीं जलते हैं”
 
 --- verse 88 ---
 deva:
@@ -819,7 +823,7 @@ iast:
 aṣṭāvakra uvāca
 na ca dahyanti gacchantyaḥ sutaptairapi pāṁsubhiḥ |
 paradārānahaṁ bhadre na gaccheyaṁ kathaṁcana ||
-hi: अष्टावक्र बोले— भद्रे! मैं परायी स्त्रीके साथ किसी तरह संसर्ग नहीं कर सकता; क्योंकि धर्मशास्त्रके विद्वानोंने परस्त्रीसमागमकी निन्दा की है॥८८ ॥
+hi: अष्टावक्र बोले— भद्रे! मैं परायी स्त्रीके साथ किसी तरह संसर्ग नहीं कर सकता; क्योंकि धर्मशास्त्रके विद्वानोंने परस्त्रीसमागमकी निन्दा की है
 
 --- verse 89 ---
 deva:
@@ -836,7 +840,7 @@ deva:
 iast:
 viṣayeṣvanabhijño'haṁ dharmārthaṁ kila saṁtatiḥ |
 evaṁ lokān gamiṣyāmi putrairiti na saṁśayaḥ ||
-hi: भद्रे! मैं सत्यकी सौगन्ध खाकर कहता हूँ कि एक मनोनीत मुनिकुमारीके साथ विवाह करना चाहता हूँ । तुमइसे ठीक समझो । मैं विषयोंसे अनभिज्ञ हूँ । केवल धर्मकेलिये संतानकी प्राप्ति मुझे अभीष्ट है; अतः यही मेरे विवाहका उद्देश्य है । ऐसा होनेपर मैं पुत्रोंद्वारा अभीष्ट लोकोंमें जाऊँगा । इसमें संशय नहीं है । भद्रे! तुम धर्मको समझो और उसे समझकर इस स्वेच्छाचारसे निवृत्त हो जाओ॥८९-९० ॥ स्त्र्युवाच
+hi: भद्रे! मैं सत्यकी सौगन्ध खाकर कहता हूँ कि एक मनोनीत मुनिकुमारीके साथ विवाह करना चाहता हूँ । तुमइसे ठीक समझो । मैं विषयोंसे अनभिज्ञ हूँ । केवल धर्मकेलिये संतानकी प्राप्ति मुझे अभीष्ट है; अतः यही मेरे विवाहका उद्देश्य है । ऐसा होनेपर मैं पुत्रोंद्वारा अभीष्ट लोकोंमें जाऊँगा । इसमें संशय नहीं है । भद्रे! तुम धर्मको समझो और उसे समझकर इस स्वेच्छाचारसे निवृत्त हो जाओ स्त्र्युवाच
 
 --- verse 91 ---
 deva:
@@ -853,7 +857,7 @@ deva:
 iast:
 priyāḥ strīṇāṁ yathā kāmo ratiśīlā hi yoṣitaḥ |
 sahasre kila nārīṇāṁ prāpyetaikā kadācana ||
-hi: स्त्री बोली— ब्रह्मन्! वायु, अग्नि, वरुण तथा अन्य देवता भी स्त्रियोंको वैसे प्रिय नहीं हैं, जैसा उन्हें कामप्रिय लगता है; क्योंकि स्त्रियाँ स्वभावतः रतिकी इच्छुक होती हैं । सहस्रों नारियोंमें कभी कोई एक ऐसी स्त्री मिलती है जो रतिलोलुप न हो तथा लाखों स्त्रियोंमें शायद ही कोई एक पतिव्रता मिल सके॥९१-९२ ॥
+hi: स्त्री बोली— ब्रह्मन्! वायु, अग्नि, वरुण तथा अन्य देवता भी स्त्रियोंको वैसे प्रिय नहीं हैं, जैसा उन्हें कामप्रिय लगता है; क्योंकि स्त्रियाँ स्वभावतः रतिकी इच्छुक होती हैं । सहस्रों नारियोंमें कभी कोई एक ऐसी स्त्री मिलती है जो रतिलोलुप न हो तथा लाखों स्त्रियोंमें शायद ही कोई एक पतिव्रता मिल सके
 
 --- verse 93 ---
 deva:

@@ -10,23 +10,19 @@ Sort: 3230
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 59 verses here. Verse numbers not found by the reader, to be checked against the page: 16. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 59 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 58, plus the closing colophon printed unnumbered.
+Verse count: 59, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
 --- verse 1 ---
 deva:
 मार्कण्डेय उवाच
-श्रीजुष्टः पञ्चमीं स्कन्दस्तस्माच्छ्रीपञ्चमी स्मृता ।
-षष्ठ्यां कृतार्थोऽभूद् यस्मात् तस्मात् षष्ठी महातिथिः ।
 श्रिया जुष्टं महासेनं देवसेनापतिं कृतम् ।
 सप्तर्षिपत्न्यः षड् देव्यस्तत्सकाशमथागमन् ॥
 iast:
 mārkaṇḍeya uvāca
-śrījuṣṭaḥ pañcamīṁ skandastasmācchrīpañcamī smṛtā |
-ṣaṣṭhyāṁ kṛtārtho'bhūd yasmāt tasmāt ṣaṣṭhī mahātithiḥ |
 śriyā juṣṭaṁ mahāsenaṁ devasenāpatiṁ kṛtam |
 saptarṣipatnyaḥ ṣaḍ devyastatsakāśamathāgaman ||
 hi: मार्कण्डेयजी कहते हैं— राजन्! कुमार महासेनको श्रीसम्पन्न और देवताओंका सेनापति हुआ देख सप्तर्षियोंमेंसे छःकी पत्नियाँ उनके पास आयीं
@@ -167,19 +163,24 @@ iast:
 skanda uvāca
 mātaro hi bhavatyo me bhavatīnāmahaṁ sutaḥ |
 ucyatāṁ yanmayā kāryaṁ bhavatīnāmathepsitam ||
-hi: स्कन्दने कहा— आप मेरी माताएँ हैं । मैं आपलोगोंका पुत्र हूँ । मुझसे सिद्ध होनेयोग्य जो आपका अभीष्ट कार्य हो, उसे बताइये माताओंने कहा— (ब्राह्मी, माहेश्वरी आदि) सुप्रसिद्ध लोकमाताएँ जो पहलेसे इस सम्पूर्ण जगत्की माताओंके स्थानपर प्रतिष्ठित हों, (वे अपना पद छोड़ दें ।) उनके उस स्थानपर अब हमारा अधिकार हो जाय । उनका उसपर कोई अधिकार न रहे
+hi: स्कन्दने कहा— आप मेरी माताएँ हैं । मैं आपलोगोंका पुत्र हूँ । मुझसे सिद्ध होनेयोग्य जो आपका अभीष्ट कार्य हो, उसे बताइये
 
---- verse 17 ---
+--- verse 16 ---
 deva:
 मातर ऊचुः ।
 यास्तु ता मातरः पूर्वं लोकस्यास्य प्रकल्पिताः ।
-अस्माकं तु भवेत् स्थानं तासां चैव न तद् भवेत् ।
-भवेम पूज्या लोकस्य न ताः पूज्याः सुरर्षभ ।
-प्रजाऽस्माकं हृतास्ताभिस्त्वत्कृते ताः प्रयच्छ नः ॥
+अस्माकं तु भवेत् स्थानं तासां चैव न तद् भवेत् ॥
 iast:
 mātara ūcuḥ |
 yāstu tā mātaraḥ pūrvaṁ lokasyāsya prakalpitāḥ |
-asmākaṁ tu bhavet sthānaṁ tāsāṁ caiva na tad bhavet |
+asmākaṁ tu bhavet sthānaṁ tāsāṁ caiva na tad bhavet ||
+hi: माताओंने कहा— (ब्राह्मी, माहेश्वरी आदि) सुप्रसिद्ध लोकमाताएँ जो पहलेसे इस सम्पूर्ण जगत्की माताओंके स्थानपर प्रतिष्ठित हों, (वे अपना पद छोड़ दें ।) उनके उस स्थानपर अब हमारा अधिकार हो जाय । उनका उसपर कोई अधिकार न रहे
+
+--- verse 17 ---
+deva:
+भवेम पूज्या लोकस्य न ताः पूज्याः सुरर्षभ ।
+प्रजाऽस्माकं हृतास्ताभिस्त्वत्कृते ताः प्रयच्छ नः ॥
+iast:
 bhavema pūjyā lokasya na tāḥ pūjyāḥ surarṣabha |
 prajā'smākaṁ hṛtāstābhistvatkṛte tāḥ prayaccha naḥ ||
 hi: सुरश्रेष्ठ! हम सम्पूर्ण जगत्की पूजनीया हों । जो पहले मातृकाएँ थीं, उनकी अब पूजा न हो । उन्होंने तुम्हारे लिये हमपर मिथ्या अपवाद लगाकर हमारे पतियोंको कुपित करके हमारे संतानसुखको छीन लिया है । अतः तुम हमें संतान प्रदान करो (हमारे पतियोंको अनुकूल करके हमें संतान-सुखकी प्राप्ति कराओ)
@@ -373,7 +374,7 @@ deva:
 iast:
 dvipañcarātraṁ tiṣṭhanti satataṁ sūtikāgṛhe |
 kadrūḥ sūkṣmavapurbhūtvā garbhiṇīṁ praviśatyatha ||
-hi: इसीलिये पुत्रार्थी मनुष्य करंजवृक्षपर रहनेवाली उस देवीको नमस्कार करते हैं । ये तथा दूसरे अठारह ग्रह मांस और मधुके प्रेमी हैं और दस राततक सूतिकागृहमें निरन्तर टिके रहते हैं । कद्रू सूक्ष्म शरीर धारण करके गर्भिणी स्त्रीके शरीरके भीतर प्रवेश कर जाती है और वहाँ उस गर्भको खा जाती है । इससे वह गर्भिणी स्त्री सर्प पैदा करती है॥३६-३७ ॥
+hi: इसीलिये पुत्रार्थी मनुष्य करंजवृक्षपर रहनेवाली उस देवीको नमस्कार करते हैं । ये तथा दूसरे अठारह ग्रह मांस और मधुके प्रेमी हैं और दस राततक सूतिकागृहमें निरन्तर टिके रहते हैं । कद्रू सूक्ष्म शरीर धारण करके गर्भिणी स्त्रीके शरीरके भीतर प्रवेश कर जाती है और वहाँ उस गर्भको खा जाती है । इससे वह गर्भिणी स्त्री सर्प पैदा करती है
 
 --- verse 38 ---
 deva:
@@ -382,7 +383,7 @@ deva:
 iast:
 bhuṅkte sā tatra taṁ garbhaṁ sā tu nāgaṁ prasūyate |
 gandharvāṇāṁ tu yā mātā sā garbhaṁ gṛhya gacchati ||
-hi: जो गन्धर्वोंकी माता है, वह गर्भिणी स्त्रीके गर्भको लेकर चल देती है, जिससे उस मानवी स्त्रीका गर्भ विलीन हुआ देखा जाता है॥३८ ॥
+hi: जो गन्धर्वोंकी माता है, वह गर्भिणी स्त्रीके गर्भको लेकर चल देती है, जिससे उस मानवी स्त्रीका गर्भ विलीन हुआ देखा जाता है
 
 --- verse 39 ---
 deva:
@@ -391,7 +392,7 @@ deva:
 iast:
 tato vilīnagarbhā sā mānuṣī bhuvi dṛśyate |
 yā janitrī tvapsarasāṁ garbhamāste pragṛhya sā ||
-hi: जो अप्सराओंकी माता है, वह भी गर्भको पकड़ लेती है, जिससे बुद्धिमान् मनुष्य कहते हैं कि अमुक स्त्रीका गर्भ नष्ट हो गया॥३९ ॥
+hi: जो अप्सराओंकी माता है, वह भी गर्भको पकड़ लेती है, जिससे बुद्धिमान् मनुष्य कहते हैं कि अमुक स्त्रीका गर्भ नष्ट हो गया
 
 --- verse 40 ---
 deva:
@@ -400,7 +401,7 @@ deva:
 iast:
 upanaṣṭaṁ tato garbhaṁ kathayanti manīṣiṇaḥ |
 lohitasyodadheḥ kanyā dhātrī skandasya sā smṛtā ||
-hi: लालसागरकी कन्याका नाम लोहितायनि है, जिसे स्कन्दकी धाय बताया गया है । उसकी कदम्बवृक्षोंमें पूजा की जाती है॥४० ॥
+hi: लालसागरकी कन्याका नाम लोहितायनि है, जिसे स्कन्दकी धाय बताया गया है । उसकी कदम्बवृक्षोंमें पूजा की जाती है
 
 --- verse 41 ---
 deva:
@@ -417,7 +418,7 @@ deva:
 iast:
 āryā mātā kumārasya pṛthak kāmārthamijyate |
 evamete kumārāṇāṁ mayā proktā mahāgrahāḥ ||
-hi: जैसे पुरुषोंमें भगवान् रुद्र श्रेष्ठ हैं, उसी प्रकार स्त्रियोंमें आर्या उत्तम मानी गयी हैं । आर्या कुमार कार्तिकेयकी जननी हैं । लोग अपने अभीष्टकी सिद्धिके लिये उनका उपर्युक्त ग्रहोंसे पृथक् पूजन करते हैं । इस प्रकार मैंने ये कुमारसम्बन्धी महान् ग्रह बताये हैं । जबतक सोलह वर्षकी अवस्था न हो जाय, तबतक ये बालकोंका अमंगल करनेवाले होते हैं॥४१-४२ ॥
+hi: जैसे पुरुषोंमें भगवान् रुद्र श्रेष्ठ हैं, उसी प्रकार स्त्रियोंमें आर्या उत्तम मानी गयी हैं । आर्या कुमार कार्तिकेयकी जननी हैं । लोग अपने अभीष्टकी सिद्धिके लिये उनका उपर्युक्त ग्रहोंसे पृथक् पूजन करते हैं । इस प्रकार मैंने ये कुमारसम्बन्धी महान् ग्रह बताये हैं । जबतक सोलह वर्षकी अवस्था न हो जाय, तबतक ये बालकोंका अमंगल करनेवाले होते हैं
 
 --- verse 43 ---
 deva:
@@ -426,7 +427,7 @@ deva:
 iast:
 yāvat ṣoḍaśa varṣāṇi śiśūnāṁ hyaśivāstataḥ |
 ye ca mātṛgaṇāḥ proktāḥ puruṣāścaiva ye grahāḥ ||
-hi: जो मातृगण और पुरुषग्रह बताये गये हैं, इन सबको समस्त देहधारी मनुष्य सदा “स्कन्दग्रह” के नामसे जाने*॥४३ ॥
+hi: जो मातृगण और पुरुषग्रह बताये गये हैं, इन सबको समस्त देहधारी मनुष्य सदा “स्कन्दग्रह” के नामसे जाने*
 
 --- verse 44 ---
 deva:

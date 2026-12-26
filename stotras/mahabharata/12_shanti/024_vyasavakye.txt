@@ -10,9 +10,9 @@ Sort: 12024
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 34 verses here. Its own count at the foot of the adhyāya is 43. 8 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 34 verses here. Its own count at the foot of the adhyāya is 43. Verse numbers not found by the reader, to be checked against the page: 11. 8 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 34, plus 8 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 33, plus 8 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -34,7 +34,7 @@ deva:
 iast:
 araṇye vasatāṁ tāta bhrātṝṇāṁ te manasvinām |
 manorathā mahārāja ye tatrāsan yudhiṣṭhira ||
-hi: “तात! महाराज युधिष्ठिर! वनमें रहते समयतुम्हारे मनस्वी भाइयोंके मनमें जो-जो मनोरथ उत्पन्न हुए थे, भरतश्रेष्ठ! उन्हें ये महारथी वीर प्राप्त करें॥२ ॥
+hi: “तात! महाराज युधिष्ठिर! वनमें रहते समयतुम्हारे मनस्वी भाइयोंके मनमें जो-जो मनोरथ उत्पन्न हुए थे, भरतश्रेष्ठ! उन्हें ये महारथी वीर प्राप्त करें
 
 --- verse 3 ---
 deva:
@@ -109,49 +109,50 @@ hi: “राजा युधिष्ठिर! विषम भावसे �
 
 --- verse none ---
 deva:
-(प्रत्यक्षमनुमानं च उपमानं तथाऽऽगमः ।
-अर्थापत्तिस्तथैतिह्यं संशयो निर्णयस्तथा) ॥
+(प्रत्यक्षमनुमानं च उपमानं तथाऽऽगमः ।) ।
+(अर्थापत्तिस्तथैतिह्यं संशयो निर्णयस्तथा) ॥
 iast:
-(pratyakṣamanumānaṁ ca upamānaṁ tathā''gamaḥ |
-arthāpattistathaitihyaṁ saṁśayo nirṇayastathā) ||
+(pratyakṣamanumānaṁ ca upamānaṁ tathā''gamaḥ |) |
+(arthāpattistathaitihyaṁ saṁśayo nirṇayastathā) ||
+hi: “महातेजस्वी युधिष्ठिर! दैवका मारा हुआ राजाकार्य करनेके समय जिस कार्यको नहीं सिद्ध कर पाता,उसमें उसका कोई दोष या अपराध नहीं बताया जाता है॥
+
+--- verse none ---
+deva:
+(आकारो हीङ्गितश्चैव गतिश्चेष्टा च भारत ।) ।
+(प्रतिज्ञा चैव हेतुश्च दृष्टान्तोपनयौ तथा) ॥
+iast:
+(ākāro hīṅgitaścaiva gatiśceṣṭā ca bhārata |) |
+(pratijñā caiva hetuśca dṛṣṭāntopanayau tathā) ||
 hi: “मेरी वह बात सुनो, जिसके अनुसार चलनेवाला राजा धर्मसे नीचे नहीं गिरता । धर्मशास्त्रोंकी आज्ञाका उल्लंघन करनेसे राजाका पतन हो जाता है और यदि धर्मशास्त्रका अनुसरण करता है तो वह निर्भय होता है॥
 
 --- verse none ---
 deva:
-(आकारो हीङ्गितश्चैव गतिश्चेष्टा च भारत ।
-प्रतिज्ञा चैव हेतुश्च दृष्टान्तोपनयौ तथा॥) ॥
+(उक्तं निगमनं तेषां प्रमेयं च प्रयोजनम् ।) ।
+(एतानि साधनान्याहुर्बहुवर्गप्रसिद्धये) ॥
 iast:
-(ākāro hīṅgitaścaiva gatiśceṣṭā ca bhārata |
-pratijñā caiva hetuśca dṛṣṭāntopanayau tathā||) ||
-hi: “देश और कालकी प्रतीक्षा करनेवाला जो राजा शास्त्रीय बुद्धिका आश्रय ले लुटेरोंके अपराधको धैर्यपूर्वक सहन करता है अर्थात् उनको दण्ड देनेमें जल्दी नहींकरता, समयकी प्रतीक्षा करता है, वह पापसे लिप्त नहीं होता॥
-
---- verse none ---
-deva:
-(उक्तं निगमनं तेषां प्रमेयं च प्रयोजनम् ।
-एतानि साधनान्याहुर्बहुवर्गप्रसिद्धये॥) ॥
-iast:
-(uktaṁ nigamanaṁ teṣāṁ prameyaṁ ca prayojanam |
-etāni sādhanānyāhurbahuvargaprasiddhaye||) ||
+(uktaṁ nigamanaṁ teṣāṁ prameyaṁ ca prayojanam |) |
+(etāni sādhanānyāhurbahuvargaprasiddhaye) ||
 hi: “भरतनन्दन! प्रत्यक्ष, अनुमान, उपमान, आगम, अर्थापत्ति, ऐतिह्य, संशय, निर्णय, आकृति, संकेत, गति, चेष्टा,प्रतिज्ञा, हेतु, उदाहरण, उपनय और निगमन—इन सबका प्रयोजन है प्रमेयकी सिद्धि । बहुत-से वर्गोंकी प्रसिद्धिके लिये इन सबको साधन बताया गया है॥
 
 --- verse none ---
 deva:
-(प्रत्यक्षमनुमानं च सर्वेषां योनिरिष्यते ।
-प्रमाणज्ञो हि शक्नोति दण्डनीतौ विचक्षणः॥) ॥
+(प्रत्यक्षमनुमानं च सर्वेषां योनिरिष्यते ।) ।
+(प्रमाणज्ञो हि शक्नोति दण्डनीतौ विचक्षणः) ॥
 iast:
-(pratyakṣamanumānaṁ ca sarveṣāṁ yoniriṣyate |
-pramāṇajño hi śaknoti daṇḍanītau vicakṣaṇaḥ||) ||
+(pratyakṣamanumānaṁ ca sarveṣāṁ yoniriṣyate |) |
+(pramāṇajño hi śaknoti daṇḍanītau vicakṣaṇaḥ) ||
 hi: “इनमेंसे प्रत्यक्ष और अनुमान ये दो सभीके लिये निर्णयके आधार माने गये हैं । प्रत्यक्ष आदि प्रमाणोंको जाननेवाला पुरुष दण्डनीतिमें कुशल हो सकता है । जो प्रमाणशून्य हैं, उनके द्वारा प्रयोगमें लाया हुआ दण्ड राजाका विनाश कर सकता है॥
 
---- verse 11 ---
+--- verse none ---
 deva:
-अप्रमाणवतां नीतो दण्डो हन्यान्महीपतिम् ।) ।
+(अप्रमाणवतां नीतो दण्डो हन्यान्महीपतिम् ।) ।
 देशकालप्रतीक्षी यो दस्यून् मर्षयते नृपः ।
-शास्त्रजां बुद्धिमास्थाय युज्यते नैनसा हि सः ॥
+शास्त्रजां बुद्धिमास्थाय युज्यते नैनसा हि सः) ॥
 iast:
-apramāṇavatāṁ nīto daṇḍo hanyānmahīpatim |) |
+(apramāṇavatāṁ nīto daṇḍo hanyānmahīpatim |) |
 deśakālapratīkṣī yo dasyūn marṣayate nṛpaḥ |
-śāstrajāṁ buddhimāsthāya yujyate nainasā hi saḥ ||
+śāstrajāṁ buddhimāsthāya yujyate nainasā hi saḥ) ||
+hi: “देश और कालकी प्रतीक्षा करनेवाला जो राजा शास्त्रीय बुद्धिका आश्रय ले लुटेरोंके अपराधको धैर्यपूर्वक सहन करता है अर्थात् उनको दण्ड देनेमें जल्दी नहींकरता, समयकी प्रतीक्षा करता है, वह पापसे लिप्त नहीं होता॥
 
 --- verse 12 ---
 deva:
@@ -186,7 +187,6 @@ deva:
 iast:
 daivenābhyāhato rājā karmakāle mahādyute |
 na sādhayati yat karma na tatrāhuratikramam ||
-hi: “महातेजस्वी युधिष्ठिर! दैवका मारा हुआ राजाकार्य करनेके समय जिस कार्यको नहीं सिद्ध कर पाता,उसमें उसका कोई दोष या अपराध नहीं बताया जाता है॥
 
 --- verse 16 ---
 deva:
@@ -204,26 +204,21 @@ deva:
 iast:
 śūrāścāryāśca satkāryā vidvāṁsaśca yudhiṣṭhira |
 gomino dhaninaścaiva paripālyā viśeṣataḥ ||
-hi: “युधिष्ठिर! शूरवीरों, श्रेष्ठ पुरुषों तथा विद्वानोंका सत्कार करना बहुत आवश्यक है । अधिक-से-अधिक गौएँ रखनेवाले धनी वैश्योंकी विशेषरूपसे रक्षा करनी चाहिये
+hi: “युधिष्ठिर! शूरवीरों, श्रेष्ठ पुरुषों तथा विद्वानोंका सत्कार करना बहुत आवश्यक है । अधिक-से-अधिक गौएँ रखनेवाले धनी वैश्योंकी विशेषरूपसे रक्षा करनी चाहिये “जो बहुज्ञ विद्वान् हों, उन्हींको धर्म तथा शासनकार्योंमें लगाना चाहिये । भूपाल! जो प्रमाणोंके ज्ञाता, न्यायशास्त्रका अवलम्बन करनेवाले, वेदोंके तत्त्वज्ञ तथा तर्कशास्त्रके बहुश्रुत विद्वान् हों, उन्हींको विज्ञ पुरुष मन्त्रणा तथा शासन-कार्यमें लगाये॥
 
 --- verse none ---
 deva:
-(व्यवहारेषु धर्मेषु योक्तव्याश्च बहुश्रुताः ।
-(प्रमाणज्ञा महीपाल न्यायशास्त्रावलम्बिनः ।
-वेदार्थतत्त्वविद् राजंस्तर्कशास्त्रबहुश्रुताः॥) ॥
-iast:
-(vyavahāreṣu dharmeṣu yoktavyāśca bahuśrutāḥ |
-(pramāṇajñā mahīpāla nyāyaśāstrāvalambinaḥ |
-vedārthatattvavid rājaṁstarkaśāstrabahuśrutāḥ||) ||
-hi: “जो बहुज्ञ विद्वान् हों, उन्हींको धर्म तथा शासनकार्योंमें लगाना चाहिये । भूपाल! जो प्रमाणोंके ज्ञाता, न्यायशास्त्रका अवलम्बन करनेवाले, वेदोंके तत्त्वज्ञ तथा तर्कशास्त्रके बहुश्रुत विद्वान् हों, उन्हींको विज्ञ पुरुष मन्त्रणा तथा शासन-कार्यमें लगाये॥
-
---- verse none ---
-deva:
+(व्यवहारेषु धर्मेषु योक्तव्याश्च बहुश्रुताः ।( ।
+(प्रमाणज्ञा महीपाल न्यायशास्त्रावलम्बिनः ।( ।
+(वेदार्थतत्त्वविद् राजंस्तर्कशास्त्रबहुश्रुताः॥( ।
 (मन्त्रे च व्यवहारे च नियोक्तव्या विजानता ।
-तर्कशास्त्रकृता बुद्धिर्धर्मशास्त्रकृता च या॥) ॥
+तर्कशास्त्रकृता बुद्धिर्धर्मशास्त्रकृता च या) ॥
 iast:
+(vyavahāreṣu dharmeṣu yoktavyāśca bahuśrutāḥ |( |
+(pramāṇajñā mahīpāla nyāyaśāstrāvalambinaḥ |( |
+(vedārthatattvavid rājaṁstarkaśāstrabahuśrutāḥ||( |
 (mantre ca vyavahāre ca niyoktavyā vijānatā |
-tarkaśāstrakṛtā buddhirdharmaśāstrakṛtā ca yā||) ||
+tarkaśāstrakṛtā buddhirdharmaśāstrakṛtā ca yā) ||
 hi: “तर्कशास्त्र, धर्मशास्त्र तथा दण्डनीतिसे प्रभावित हुई बुद्धि तीनों लोकोंकी भी सिद्धि कर सकती है॥
 
 --- verse none ---
@@ -238,11 +233,11 @@ hi: “राजन्! भूपाल! जो वेदोंके तत्�
 --- verse none ---
 deva:
 (वेदज्ञा ये च शास्त्रज्ञास्ते च राजन् सुबुद्धयः ।
-आन्वीक्षिकीत्रयीवार्तादण्डनीतिषु पारगाः ।
+आन्वीक्षिकीत्रयीवार्तादण्डनीतिषु पारगाः ।) ।
 ते तु सर्वत्र योक्तव्यास्ते च बुद्धेः परं गताः॥)) ॥
 iast:
 (vedajñā ye ca śāstrajñāste ca rājan subuddhayaḥ |
-ānvīkṣikītrayīvārtādaṇḍanītiṣu pāragāḥ |
+ānvīkṣikītrayīvārtādaṇḍanītiṣu pāragāḥ |) |
 te tu sarvatra yoktavyāste ca buddheḥ paraṁ gatāḥ||)) ||
 hi: रथो वेदी कामगो युद्धमग्नि-
 

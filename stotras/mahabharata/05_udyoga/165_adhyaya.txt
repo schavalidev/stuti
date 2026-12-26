@@ -10,9 +10,9 @@ Sort: 5165
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 33 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 32, plus the closing colophon printed unnumbered.
+Verse count: 33, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -316,7 +316,16 @@ deva:
 iast:
 etena hi tadā rājaṁstapa āsthāya dāruṇam |
 sudurlabho varo labdhaḥ pāṇḍavān yoddhumāhave ||
-hi: राजन्! उस समय इन्होंने कठोर तपस्या करके युद्धमें पाण्डवोंसे मुठभेड़ कर सकनेका अत्यन्त दुर्लभ वर प्राप्त किया था तात! ये रथियोंमें श्रेष्ठ जयद्रथ युद्धमें उस पुराने वैरको याद करके अपने दुस्त्यज प्राणोंकी भी बाजी लगाकर पाण्डवोंके साथ संग्राम करेंगे
+hi: राजन्! उस समय इन्होंने कठोर तपस्या करके युद्धमें पाण्डवोंसे मुठभेड़ कर सकनेका अत्यन्त दुर्लभ वर प्राप्त किया था
+
+--- verse 33 ---
+deva:
+स एष रथशार्दूलस्तद् वैरं संस्मरन् रणे ।
+योत्स्यते पाण्डवैस्तात प्राणांस्त्यक्त्वा सुदुस्त्यजान् ॥
+iast:
+sa eṣa rathaśārdūlastad vairaṁ saṁsmaran raṇe |
+yotsyate pāṇḍavaistāta prāṇāṁstyaktvā sudustyajān ||
+hi: तात! ये रथियोंमें श्रेष्ठ जयद्रथ युद्धमें उस पुराने वैरको याद करके अपने दुस्त्यज प्राणोंकी भी बाजी लगाकर पाण्डवोंके साथ संग्राम करेंगे
 
 --- verse none ---
 deva:

@@ -10,9 +10,9 @@ Sort: 12089
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 26 verses here. Verse numbers not found by the reader, to be checked against the page: 20. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 26 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 25, plus the closing colophon printed unnumbered.
+Verse count: 26, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -179,7 +179,7 @@ deva:
 iast:
 amātyānāṁ ca sarveṣāṁ madhyasthānāṁ ca sarvaśaḥ |
 ye ca tvābhipraśaṁseyurnindeyurathavā punaḥ ||
-hi: युधिष्ठिर! जो धर्मज्ञ, धैर्यवान् और संग्राममें कभीपीठ न दिखानेवाले शूरवीर हैं, जो राज्यमें रहकर जीविकाचलाते हैं अथवा राजाके आश्रित रहकर जीते हैं तथा जो मन्त्रिगण और तटस्थवर्गके लोग हैं, वे सब तुम्हारी प्रशंसा करें या निन्दा, तुम्हें सबका सत्कार ही करना चाहिये॥१७-१८ ॥
+hi: युधिष्ठिर! जो धर्मज्ञ, धैर्यवान् और संग्राममें कभीपीठ न दिखानेवाले शूरवीर हैं, जो राज्यमें रहकर जीविकाचलाते हैं अथवा राजाके आश्रित रहकर जीते हैं तथा जो मन्त्रिगण और तटस्थवर्गके लोग हैं, वे सब तुम्हारी प्रशंसा करें या निन्दा, तुम्हें सबका सत्कार ही करना चाहिये
 
 --- verse 19 ---
 deva:
@@ -190,19 +190,26 @@ iast:
 sarvān supariṇītāṁstān kārayethā yudhiṣṭhira |
 ekāntena hi sarveṣāṁ na śakyaṁ tāta rocitum |
 mitrāmitramatho madhyaṁ sarvabhūteṣu bhārata ||
-hi: तात! किसीका कोई भी काम सबको सर्वथा अच्छा ही लगे, ऐसा सम्भव नहीं है, भरतनन्दन! सभी प्राणियोंके शत्रु, मित्र और मध्यस्थ होते हैं युधिष्ठिरने पूछा— पितामह! जो बाहुबलमें एक समान हैं और गुणोंमें भी एक समान हैं, उनमेंसे कोई एक मनुष्य सबसे अधिक कैसे हो जाता है, जो अन्य सब मनुष्योंपर शासन करने लगता है?
+hi: तात! किसीका कोई भी काम सबको सर्वथा अच्छा ही लगे, ऐसा सम्भव नहीं है, भरतनन्दन! सभी प्राणियोंके शत्रु, मित्र और मध्यस्थ होते हैं
+
+--- verse 20 ---
+deva:
+युधिष्ठिर उवाच
+तुल्यबाहुबलानां च तुल्यानां च गुणैरपि ।
+कथं स्यादधिकः कश्चित्सच भुञ्जीतमानवान् ॥
+iast:
+yudhiṣṭhira uvāca
+tulyabāhubalānāṁ ca tulyānāṁ ca guṇairapi |
+kathaṁ syādadhikaḥ kaścitsaca bhuñjītamānavān ||
+hi: युधिष्ठिरने पूछा— पितामह! जो बाहुबलमें एक समान हैं और गुणोंमें भी एक समान हैं, उनमेंसे कोई एक मनुष्य सबसे अधिक कैसे हो जाता है, जो अन्य सब मनुष्योंपर शासन करने लगता है?
 
 --- verse 21 ---
 deva:
 भीष्म उवाच
-तुल्यबाहुबलानां च तुल्यानां च गुणैरपि ।
-कथं स्यादधिकः कश्चित्सच भुञ्जीतमानवान् ।
 यच्चरा ह्यचरानद्युरदंष्ट्रान् दंष्ट्रिणस्तथा ।
 आशीविषा इव क्रुद्धा भुजङ्गान् भुजगा इव ॥
 iast:
 bhīṣma uvāca
-tulyabāhubalānāṁ ca tulyānāṁ ca guṇairapi |
-kathaṁ syādadhikaḥ kaścitsaca bhuñjītamānavān |
 yaccarā hyacarānadyuradaṁṣṭrān daṁṣṭriṇastathā |
 āśīviṣā iva kruddhā bhujaṅgān bhujagā iva ||
 hi: भीष्मजीने कहा— राजन्! जैसे क्रोधमें भरे हुए बड़े-बड़े विषधर सर्प दूसरे छोटे सर्पोंको खा जाते हैं, जिस प्रकार पैरोंसे चलनेवाले प्राणी न चलनेवाले प्राणियोंको अपने उपभोगमें लाते हैं और दाढ़वाले जन्तु बिना दाढ़वाले जीवोंको अपना आहार बना लेते हैं (उसी प्राकृतिक नियमके अनुसार बहुसंख्यक दुर्बल मनुष्योंपर एक सबल मनुष्य शासन करने लगताहै)

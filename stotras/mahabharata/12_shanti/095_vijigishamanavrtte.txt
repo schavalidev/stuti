@@ -10,9 +10,9 @@ Sort: 12095
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 22 verses here. Verse numbers not found by the reader, to be checked against the page: 13. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 22 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 21, plus the closing colophon printed unnumbered.
+Verse count: 22, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -131,17 +131,22 @@ deva:
 iast:
 sādhūnāṁ tu mitho bhedātsādhuścedvyasanī bhavet |
 niṣprāṇo nābhihantavyo nānapatyaḥ kathaṁcana ||
-hi: जब श्रेष्ठ पुरुषोंमें परस्पर भेद होनेसे कोई श्रेष्ठ पुरुष संकटमें पड़ जाय, तब उसपर प्रहार नहीं करना चाहिये । जो बलहीन और संतानहीन हो, उसपर तो किसी प्रकार भी आघात न करे जिसके शस्त्र टूट गये हों, जो विपत्तिमें पड़ गया हो, जिसके धनुषकी डोरी कट गयी हो तथा जिसके वाहन मार डाले गये हों, ऐसे मनुष्यपर भी प्रहार न करे । ऐसा पुरुष यदि अपने राज्यमें या अधिकारमें आ जाय तो उसके घावोंकी चिकित्सा करानी चाहिये अथवा उसे उसके घर पहुँचा देना चाहिये
+hi: जब श्रेष्ठ पुरुषोंमें परस्पर भेद होनेसे कोई श्रेष्ठ पुरुष संकटमें पड़ जाय, तब उसपर प्रहार नहीं करना चाहिये । जो बलहीन और संतानहीन हो, उसपर तो किसी प्रकार भी आघात न करे
+
+--- verse 13 ---
+deva:
+भग्नशस्त्रो विपन्नश्च कृत्तज्यो हतवाहनः ।
+चिकित्स्यःस्यात्स्वविषयेप्राप्योवास्वगृहेभवेत् ॥
+iast:
+bhagnaśastro vipannaśca kṛttajyo hatavāhanaḥ |
+cikitsyaḥsyātsvaviṣayeprāpyovāsvagṛhebhavet ||
+hi: जिसके शस्त्र टूट गये हों, जो विपत्तिमें पड़ गया हो, जिसके धनुषकी डोरी कट गयी हो तथा जिसके वाहन मार डाले गये हों, ऐसे मनुष्यपर भी प्रहार न करे । ऐसा पुरुष यदि अपने राज्यमें या अधिकारमें आ जाय तो उसके घावोंकी चिकित्सा करानी चाहिये अथवा उसे उसके घर पहुँचा देना चाहिये
 
 --- verse 14 ---
 deva:
-भग्नशस्त्रो विपन्नश्च कृत्तज्यो हतवाहनः ।
-चिकित्स्यःस्यात्स्वविषयेप्राप्योवास्वगृहेभवेत् ।
 निर्व्रणश्च स मोक्तव्य एष धर्मः सनातनः ।
 तस्माद् धर्मेण योद्धव्यमिति स्वायम्भुवोऽब्रवीत् ॥
 iast:
-bhagnaśastro vipannaśca kṛttajyo hatavāhanaḥ |
-cikitsyaḥsyātsvaviṣayeprāpyovāsvagṛhebhavet |
 nirvraṇaśca sa moktavya eṣa dharmaḥ sanātanaḥ |
 tasmād dharmeṇa yoddhavyamiti svāyambhuvo'bravīt ||
 hi: किंतु जिसके कोई घाव न हो, उसे न छोड़े । यह सनातनधर्म है । अतः धर्मके अनुसार युद्ध करना चाहिये, यह स्वायम्भुव मनुका कथन है
@@ -153,7 +158,7 @@ deva:
 iast:
 satsu nityaḥ satāṁ dharmastamāsthāya na nāśayet |
 yo vai jayatyadharmeṇa kṣatriyo dharmasaṁgaraḥ ||
-hi: सज्जनोंका धर्म सदा सत्पुरुषोंमें ही रहा है । अतः उसका आश्रय लेकर उसे नष्ट न करे । धर्मयुद्धमें तत्पर हुआ जो क्षत्रिय अधर्मसे विजय पाता है, छल-कपटको जीविकाका साधन बनानेवाला वह पापी स्वयं ही अपना नाश करताहै॥१५ ॥
+hi: सज्जनोंका धर्म सदा सत्पुरुषोंमें ही रहा है । अतः उसका आश्रय लेकर उसे नष्ट न करे । धर्मयुद्धमें तत्पर हुआ जो क्षत्रिय अधर्मसे विजय पाता है, छल-कपटको जीविकाका साधन बनानेवाला वह पापी स्वयं ही अपना नाश करताहै
 
 --- verse 16 ---
 deva:
@@ -162,7 +167,7 @@ deva:
 iast:
 ātmānamātmanā hanti pāpo nikṛtijīvanaḥ |
 karma caitadasādhūnāmasādhūn sādhunā jayet ||
-hi: यह तो दुष्टोंका काम है । श्रेष्ठ पुरुषको तो दुष्टोंपर भी धर्मसे ही विजय पानी चाहिये । धर्मपूर्वक युद्ध करते हुए मर जाना भी अच्छा है; परंतु पापकर्मके द्वारा विजय पाना अच्छा नहीं है॥१६ ॥
+hi: यह तो दुष्टोंका काम है । श्रेष्ठ पुरुषको तो दुष्टोंपर भी धर्मसे ही विजय पानी चाहिये । धर्मपूर्वक युद्ध करते हुए मर जाना भी अच्छा है; परंतु पापकर्मके द्वारा विजय पाना अच्छा नहीं है
 
 --- verse 17 ---
 deva:

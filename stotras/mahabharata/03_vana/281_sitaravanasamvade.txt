@@ -10,7 +10,7 @@ Sort: 3281
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 31 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 31 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 31, plus the closing colophon printed unnumbered.
 
@@ -170,14 +170,12 @@ tṛṇamantarataḥ kṛtvā tamuvāca niśācaram ||
 
 --- verse 18 ---
 deva:
-अशिवेनातिवामोरूरजसं ।
-नेत्रवारिणा ।
+अशिवेनातिवामोरूरजस्रं नेत्रवारिणा ।
 स्तनावपतितौ बाला संहतावभिवर्षती ॥
 iast:
-aśivenātivāmorūrajasaṁ |
-netravāriṇā |
+aśivenātivāmorūrajasraṁ netravāriṇā |
 stanāvapatitau bālā saṁhatāvabhivarṣatī ||
-hi: रावणके ऐसा कहनेपर परम सुन्दर जाँघोंसे सुशोभित, पतिको ही देवता माननेवाली विदेहराजकुमारी सुमुखी सीता अपना मुँह फेरकर बीचमें तिनकेकी ओट करके राक्षसोंके लिये अमंगलसूचक आँसुओंद्वारा अपने पीन एवं उन्नत स्तनोंको निरन्तर भिगोती हुई उस नीच निशाचरसे इस प्रकार बोलीं—॥१७-१८ ॥
+hi: रावणके ऐसा कहनेपर परम सुन्दर जाँघोंसे सुशोभित, पतिको ही देवता माननेवाली विदेहराजकुमारी सुमुखी सीता अपना मुँह फेरकर बीचमें तिनकेकी ओट करके राक्षसोंके लिये अमंगलसूचक आँसुओंद्वारा अपने पीन एवं उन्नत स्तनोंको निरन्तर भिगोती हुई उस नीच निशाचरसे इस प्रकार बोलीं—
 
 --- verse 19 ---
 deva:
@@ -221,7 +219,7 @@ deva:
 iast:
 na ca pālayase dharmaṁ lokapālasamaḥ katham |
 bhrātaraṁ rājarājānaṁ maheśvarasakhaṁ prabhum ||
-hi: “तुम भी लोकपालोंके समान हो, फिर धर्मका पालन क्यों नहीं करते? महेश्वरके सखा राजराज धनाध्यक्ष प्रभु कुबेरको अपना भाई बता रहे हो, तो भी यहाँ ऐसा बर्ताव करते हुए तुम्हें लज्जा क्यों नहीं आती?”॥२३ ॥
+hi: “तुम भी लोकपालोंके समान हो, फिर धर्मका पालन क्यों नहीं करते? महेश्वरके सखा राजराज धनाध्यक्ष प्रभु कुबेरको अपना भाई बता रहे हो, तो भी यहाँ ऐसा बर्ताव करते हुए तुम्हें लज्जा क्यों नहीं आती?”
 
 --- verse 24 ---
 deva:
@@ -230,7 +228,7 @@ deva:
 iast:
 dhaneśvaraṁ vyapadiśan kathaṁ tviha na lajjase |
 ityuktvā prārudat sītā kampayantī payodharau ||
-hi: ऐसा कहकर तन्वंगी सीता अपनी गर्दन और मुखको कपडे़से ढककर फूट-फूटकर रोने लगीं । उस समय छाती धड़कनेके कारण उनके स्तन काँप रहे थे॥२४ ॥
+hi: ऐसा कहकर तन्वंगी सीता अपनी गर्दन और मुखको कपडे़से ढककर फूट-फूटकर रोने लगीं । उस समय छाती धड़कनेके कारण उनके स्तन काँप रहे थे
 
 --- verse 25 ---
 deva:
@@ -239,7 +237,7 @@ deva:
 iast:
 śirodharāṁ ca tanvaṅgī mukhaṁ pracchādya vāsasā |
 tasyā rudatyā bhāvinyā dīrghā veṇī susaṁyatā ||
-hi: अच्छी तरह रोती हुई भामिनी सीताके मस्तकपर बँधी हुई स्निग्ध, असित एवं विशाल वेणी काली नागिनके समान दिखायी देती थी॥२५ ॥
+hi: अच्छी तरह रोती हुई भामिनी सीताके मस्तकपर बँधी हुई स्निग्ध, असित एवं विशाल वेणी काली नागिनके समान दिखायी देती थी
 
 --- verse 26 ---
 deva:
@@ -256,7 +254,7 @@ deva:
 iast:
 pratyākhyāto'pi durmedhāḥ punarevābravīd vacaḥ |
 kāmamaṅgāni me sīte dunotu makaradhvajaḥ ||
-hi: सीताके मुखसे यह अत्यन्त निष्ठुर वचन सुनकर और उनके द्वारा कोरा उत्तर पाकर भी दुर्बुद्धि रावण पुनः इस प्रकार कहने लगा—“सीते! भले ही कामदेव मेरे शरीरको पीड़ा देता रहे, परंतु मैं तुम-जैसी मनोहर मुसकानवाली सुन्दरी युवतीको राजी किये बिना तुम्हारे साथ समागम नहीं करूँगा॥२६-२७ ॥
+hi: सीताके मुखसे यह अत्यन्त निष्ठुर वचन सुनकर और उनके द्वारा कोरा उत्तर पाकर भी दुर्बुद्धि रावण पुनः इस प्रकार कहने लगा—“सीते! भले ही कामदेव मेरे शरीरको पीड़ा देता रहे, परंतु मैं तुम-जैसी मनोहर मुसकानवाली सुन्दरी युवतीको राजी किये बिना तुम्हारे साथ समागम नहीं करूँगा
 
 --- verse 28 ---
 deva:

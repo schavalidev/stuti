@@ -10,9 +10,9 @@ Sort: 5021
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 21 verses here. Verse numbers not found by the reader, to be checked against the page: 14. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 21 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 20, plus the closing colophon printed unnumbered.
+Verse count: 21, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -133,17 +133,22 @@ deva:
 iast:
 yadi kāṅkṣanti te rājyaṁ pitṛpaitāmahaṁ punaḥ |
 yathāpratijñaṁ kālaṁ taṁ carantu vanamāśritāḥ ||
-hi: “यदि पाण्डव अपने बाप-दादोंका राज्य लेना चाहते हैं तो पूर्व-प्रतिज्ञाके अनुसार उतने समयतक पुनः वनमें निवास करें “तत्पश्चात् वे दुर्योधनके आश्रयमें निर्भय होकर रह सकते हैं । केवल मूर्खतावश वे अपनी बुद्धिको अधर्मपरायण न बनावें
+hi: “यदि पाण्डव अपने बाप-दादोंका राज्य लेना चाहते हैं तो पूर्व-प्रतिज्ञाके अनुसार उतने समयतक पुनः वनमें निवास करें
+
+--- verse 14 ---
+deva:
+ततो दुर्योधनस्याङ्के वर्तन्तामकुतोभयाः ।
+अधार्मिकीं तु मा बुद्धिं मौर्ख्यात् कुर्वन्तु केवलात् ॥
+iast:
+tato duryodhanasyāṅke vartantāmakutobhayāḥ |
+adhārmikīṁ tu mā buddhiṁ maurkhyāt kurvantu kevalāt ||
+hi: “तत्पश्चात् वे दुर्योधनके आश्रयमें निर्भय होकर रह सकते हैं । केवल मूर्खतावश वे अपनी बुद्धिको अधर्मपरायण न बनावें
 
 --- verse 15 ---
 deva:
-ततो दुर्योधनस्याङ्के वर्तन्तामकुतोभयाः ।
-अधार्मिकीं तु मा बुद्धिं मौर्ख्यात् कुर्वन्तु केवलात् ।
 अथ ते धर्ममुत्सृज्य युद्धमिच्छन्ति पाण्डवाः ।
 आसाद्येमान् कुरुश्रेष्ठान् स्मरिष्यन्ति वचो मम ॥
 iast:
-tato duryodhanasyāṅke vartantāmakutobhayāḥ |
-adhārmikīṁ tu mā buddhiṁ maurkhyāt kurvantu kevalāt |
 atha te dharmamutsṛjya yuddhamicchanti pāṇḍavāḥ |
 āsādyemān kuruśreṣṭhān smariṣyanti vaco mama ||
 hi: “यदि पाण्डव धर्मको त्यागकर युद्ध ही करना चाहते हैं तो इन कुरुश्रेष्ठ वीरोंसे भिड़नेपर मेरी बात याद करेंगे”॥

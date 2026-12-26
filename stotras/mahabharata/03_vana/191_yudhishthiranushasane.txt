@@ -10,9 +10,9 @@ Sort: 3191
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 35 verses here. Verse numbers not found by the reader, to be checked against the page: 9. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 35 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 34, plus the closing colophon printed unnumbered.
+Verse count: 35, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -86,17 +86,21 @@ deva:
 iast:
 ārāmāścaiva caityāśca taṭākāvasathāstathā |
 puṣkariṇyaśca vividhā devatāyatanāni ca ||
+
+--- verse 9 ---
+deva:
+यज्ञक्रियाश्च विविधा भविष्यन्ति कृते युगे ।
+ब्राह्मणाः साधवश्चैव मुनयश्च तपस्विनः ॥
+iast:
+yajñakriyāśca vividhā bhaviṣyanti kṛte yuge |
+brāhmaṇāḥ sādhavaścaiva munayaśca tapasvinaḥ ||
 hi: उस युगमें नये-नये बगीचे लगाये जायँगे । चैत्यवृक्षोंकी स्थापना होगी । पोखरों और धर्मशालाओंका निर्माण होगा । भाँति-भाँतिकी पोखरियाँ तैयार होंगी । कितने ही देवमन्दिर बनेंगे और नाना प्रकारके यज्ञकर्मोंका अनुष्ठान होगा । ब्राह्मण साधु-स्वभावके होंगे । मुनिलोग तपस्यामें तत्पर रहेंगे
 
 --- verse 10 ---
 deva:
-यज्ञक्रियाश्च विविधा भविष्यन्ति कृते युगे ।
-ब्राह्मणाः साधवश्चैव मुनयश्च तपस्विनः ।
 आश्रमा हतपाखण्डाः स्थिताः सत्यरताः प्रजाः ।
 जनिष्यन्ते च बीजानि रोप्यमाणानि चैव ह ॥
 iast:
-yajñakriyāśca vividhā bhaviṣyanti kṛte yuge |
-brāhmaṇāḥ sādhavaścaiva munayaśca tapasvinaḥ |
 āśramā hatapākhaṇḍāḥ sthitāḥ satyaratāḥ prajāḥ |
 janiṣyante ca bījāni ropyamāṇāni caiva ha ||
 hi: आश्रम पाखण्डियोंसे रहित होंगे और सारी प्रजा सत्यपरायण होगी । खेतोंमें बोये जानेवाले सब प्रकारके बीज अच्छी तरह उगेंगे
@@ -126,7 +130,7 @@ deva:
 iast:
 vyavahāraratā vaiśyā bhaviṣyanti kṛte yuge |
 ṣaṭkarmaniratā viprāḥ kṣatriyā vikrame ratāḥ ||
-hi: सत्ययुगके वैश्य सदा न्यायपूर्वक व्यापार करनेवाले होंगे । ब्राह्मण यजन-याजन, अध्ययन-अध्यापन, दान और प्रतिग्रह—इन छः कर्मोंमें तत्पर रहेंगे । क्षत्रिय बलपराक्रममें अनुराग रखेंगे तथा शूद्र ब्राह्मण आदि तीनों वर्णोंकी सेवामें लगे रहेंगे॥१३ ॥
+hi: सत्ययुगके वैश्य सदा न्यायपूर्वक व्यापार करनेवाले होंगे । ब्राह्मण यजन-याजन, अध्ययन-अध्यापन, दान और प्रतिग्रह—इन छः कर्मोंमें तत्पर रहेंगे । क्षत्रिय बलपराक्रममें अनुराग रखेंगे तथा शूद्र ब्राह्मण आदि तीनों वर्णोंकी सेवामें लगे रहेंगे
 
 --- verse 14 ---
 deva:
@@ -188,7 +192,7 @@ deva:
 iast:
 nibodha ca śubhāṁ vāṇīṁ yāṁ pravakṣyāmi te'nagha |
 na brāhmaṇe paribhavaḥ kartavyaste kadācana ||
-hi: निष्पाप नरेश! मेरी इस कल्याणमयी वाणीको समझो, जिसे मैं अभी तुम्हें सुना रहा हूँ । युधिष्ठिर! तुम्हें कभी किसी ब्राह्मणका तिरस्कार नहीं करना चाहिए; क्योंकि यदि ब्राह्मण कुपित हो जाय और किसी बातकी प्रतिज्ञा कर ले, तो वह उस प्रतिज्ञाके अनुसार सम्पूर्ण लोकोंका विनाश कर सकता है॥२० ॥
+hi: निष्पाप नरेश! मेरी इस कल्याणमयी वाणीको समझो, जिसे मैं अभी तुम्हें सुना रहा हूँ । युधिष्ठिर! तुम्हें कभी किसी ब्राह्मणका तिरस्कार नहीं करना चाहिए; क्योंकि यदि ब्राह्मण कुपित हो जाय और किसी बातकी प्रतिज्ञा कर ले, तो वह उस प्रतिज्ञाके अनुसार सम्पूर्ण लोकोंका विनाश कर सकता है
 
 --- verse 21 ---
 deva:
@@ -199,7 +203,7 @@ iast:
 vaiśampāyana uvāca
 brāhmaṇaḥ kupito hanyādapi lokān pratijñayā |
 mārkaṇḍeyavacaḥ śrutvā kurūṇāṁ pravaro nṛpaḥ ||
-hi: वैशम्पायनजी कहते हैं— जनमेजय! मार्कण्डेयजीकी यह बात सुनकर परम तेजस्वी और बुद्धिमान् कुरुकुलरत्न राजा युधिष्ठिरने यह उत्तम वचन कहा—॥२१ ॥
+hi: वैशम्पायनजी कहते हैं— जनमेजय! मार्कण्डेयजीकी यह बात सुनकर परम तेजस्वी और बुद्धिमान् कुरुकुलरत्न राजा युधिष्ठिरने यह उत्तम वचन कहा—
 
 --- verse 22 ---
 deva:
@@ -208,7 +212,7 @@ deva:
 iast:
 uvāca vacanaṁ dhīmān paramaṁ paramadyutiḥ |
 kasmin dharme mayā stheyaṁ prajāḥ saṁrakṣatā mune ||
-hi: “मुने! प्रजाकी रक्षा करते हुए किस धर्ममें स्थित रहना चाहिये । मेरा व्यवहार और बर्ताव कैसा हो, जिससे मैं स्वधर्मसे कभी च्युत न होऊँ?”॥२२ ॥
+hi: “मुने! प्रजाकी रक्षा करते हुए किस धर्ममें स्थित रहना चाहिये । मेरा व्यवहार और बर्ताव कैसा हो, जिससे मैं स्वधर्मसे कभी च्युत न होऊँ?”
 
 --- verse 23 ---
 deva:
@@ -280,7 +284,7 @@ deva:
 iast:
 āśaṅkya madvaco hyetad dharmalopo bhavet tava |
 jāto'si prathite vaṁśe kurūṇāṁ bharatarṣabha ||
-hi: मेरे इस वचनमें संदेह करनेपर तुम्हारे धर्मका लोप होगा । भरतकुलभूषण । तुम कौरवोंके प्रख्यात कुलमें उत्पन्न हुए हो; अतः मन, वाणी और क्रियाद्वारा इन सब बातोंका पालन करो॥३० ॥
+hi: मेरे इस वचनमें संदेह करनेपर तुम्हारे धर्मका लोप होगा । भरतकुलभूषण । तुम कौरवोंके प्रख्यात कुलमें उत्पन्न हुए हो; अतः मन, वाणी और क्रियाद्वारा इन सब बातोंका पालन करो
 
 --- verse 31 ---
 deva:
@@ -299,7 +303,7 @@ deva:
 iast:
 tathā kariṣye yatnena bhavataḥ śāsanaṁ vibho |
 na me lobho'sti viprendra na bhayaṁ na ca matsaraḥ ||
-hi: युधिष्ठिरने कहा— द्विजश्रेष्ठ! आपने मुझे जो उपदेश दिया है, वह मेरे कानोंको मधुर एवं मनको प्रिय लगा है । विभो! मैं आपकी आज्ञाका यत्नपूर्वक पालन करूँगा । ब्राह्मणश्रेष्ठ! मेरे मनमें लोभ, भय और ईर्ष्या नहीं है । प्रभो! आपने मेरे लिये जो कहा है, इसका अवश्य पालन करूँगा॥३१-३२ ॥
+hi: युधिष्ठिरने कहा— द्विजश्रेष्ठ! आपने मुझे जो उपदेश दिया है, वह मेरे कानोंको मधुर एवं मनको प्रिय लगा है । विभो! मैं आपकी आज्ञाका यत्नपूर्वक पालन करूँगा । ब्राह्मणश्रेष्ठ! मेरे मनमें लोभ, भय और ईर्ष्या नहीं है । प्रभो! आपने मेरे लिये जो कहा है, इसका अवश्य पालन करूँगा
 
 --- verse 33 ---
 deva:

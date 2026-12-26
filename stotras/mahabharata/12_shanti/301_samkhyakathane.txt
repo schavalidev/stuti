@@ -10,9 +10,9 @@ Sort: 12301
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 116 verses here. Verse numbers not found by the reader, to be checked against the page: 5, 22, 23, 41, 61, 74. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 116 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 110, plus the closing colophon printed unnumbered.
+Verse count: 116, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -56,15 +56,19 @@ yasmin na vibhramāḥ kecid dṛśyante manujarṣabha |
 guṇāśca yasmin bahavo doṣahāniśca kevalā ||
 hi: नरश्रेष्ठ! इस मतमें किसी प्रकारकी भूल नहीं दिखायी देती । इसमें गुण तो बहुत-से हैं; किंतु दोषोंका सर्वथा अभाव है
 
---- verse 6 ---
+--- verse 5 ---
 deva:
 ज्ञानेन परिसंख्याय सदोषान् विषयान् नृप ।
-मानुषान् दुर्जयान् कृत्स्नान् पैशाचान्विषयांस्तथा ।
+मानुषान् दुर्जयान् कृत्स्नान् पैशाचान्विषयांस्तथा ॥
+iast:
+jñānena parisaṁkhyāya sadoṣān viṣayān nṛpa |
+mānuṣān durjayān kṛtsnān paiśācānviṣayāṁstathā ||
+
+--- verse 6 ---
+deva:
 राक्षसान् विषयान् ज्ञात्वा यक्षाणांविषयांस्तथा ।
 विषयानौरगान् ज्ञात्वा गान्धर्वविषयांस्तथा ॥
 iast:
-jñānena parisaṁkhyāya sadoṣān viṣayān nṛpa |
-mānuṣān durjayān kṛtsnān paiśācānviṣayāṁstathā |
 rākṣasān viṣayān jñātvā yakṣāṇāṁviṣayāṁstathā |
 viṣayānauragān jñātvā gāndharvaviṣayāṁstathā ||
 
@@ -155,7 +159,7 @@ deva:
 iast:
 jñānavijñānasampannāḥ kāraṇairbhāvitāḥ śubhāḥ |
 prāpnuvanti śubhaṁ mokṣaṁ sūkṣmā iva nabhaḥ param ||
-hi: वक्ताओंमें श्रेष्ठ नरेश्वर! जो ज्ञानके द्वारा मनुष्य, पिशाच, राक्षस, यक्ष, सर्प, गन्धर्व, पितर, तिर्यग्योनि, गरुड़, मरुद्ण, राजर्षि, ब्रह्मर्षि, असुर, विश्वेदेव, देवर्षि, योगी, प्रजापति तथा ब्रह्माजीके भी सम्पूर्ण दुर्जय विषयोंको सदोष जानकर, संसारके मनुष्योंका परमायुकाल तथा सुखके परमतत्त्वका ठीक-ठीक ज्ञान प्राप्त कर लेते हैं और विषयोंकी इच्छा रखनेवाले पुरुषोंको समयसमयपर जो दुःख प्राप्त होता है, उसको, तिर्यग्योनि और नरकमें पड़नेवाले जीवोंके दुःखको, स्वर्ग तथा वेदकी फल-श्रुतियोंके सम्पूर्ण गुण-दोषोंको जानकर ज्ञानयोग, सांख्यज्ञान और योगमार्गके गुण-दोषोंको भी समझ लेते हैं तथा भरतनन्दन! सत्त्वगुणके दस , रजोगुणके नौ , तमोगुणके आठ , बुद्धिके सात , मनके १. ज्ञानशक्ति, वैराग्य, स्वामिभाव, तप, सत्य, क्षमा, धैर्य, स्वच्छता, आत्माका बोध और अधिष्ठातृत्व—ये दस सात्त्विक गुण बताये गये हैं । २. असंतोष, पश्चात्ताप, शोक, लोभ, अक्षमा, दमन करनेकी प्रवृत्ति, काम, क्रोध और ईर्ष्या-ये नौ राजस गुण बताये गये हैं । ३. अविवेक, मोह, प्रमाद, स्वप्न, निद्रा, अभिमान, विषाद और प्रीतिका अभावये आठ तामस गुण हैं । ४. महत्, अहंकार, शब्दतन्मात्रा, स्पर्शतन्मात्रा, रूपतन्मात्रा, रसतन्मात्रा और गन्धतन्मात्रा-ये सात गुण बुद्धिके हैं । छः और आकाशके पाँच गुणोंका ज्ञान प्राप्त करके बुद्धिके दूसरे चार , तमोगुणके दूसरे तीन , रजोगुणके दूसरे दो और सत्त्वगुणके पुनः एक गुणको जानकर आत्माकी प्राप्ति करानेवाले मार्ग—प्राकृत प्रलय तथा आत्मविचारको ठीक-ठीक जान लेते हैं, वे ज्ञानविज्ञानसे सम्पन्न तथा मोक्षोपयोगी साधनोंके अनुष्ठानसे शुद्धचित्तहुए कल्याणमय सांख्ययोगी परम आकाशको प्राप्त होनेवालेसूक्ष्म भूतोंके समान मंगलमय मोक्षको प्राप्त कर लेते हैं
+hi: वक्ताओंमें श्रेष्ठ नरेश्वर! जो ज्ञानके द्वारा मनुष्य, पिशाच, राक्षस, यक्ष, सर्प, गन्धर्व, पितर, तिर्यग्योनि, गरुड़, मरुद्ण, राजर्षि, ब्रह्मर्षि, असुर, विश्वेदेव, देवर्षि, योगी, प्रजापति तथा ब्रह्माजीके भी सम्पूर्ण दुर्जय विषयोंको सदोष जानकर, संसारके मनुष्योंका परमायुकाल तथा सुखके परमतत्त्वका ठीक-ठीक ज्ञान प्राप्त कर लेते हैं और विषयोंकी इच्छा रखनेवाले पुरुषोंको समयसमयपर जो दुःख प्राप्त होता है, उसको, तिर्यग्योनि और नरकमें पड़नेवाले जीवोंके दुःखको, स्वर्ग तथा वेदकी फल-श्रुतियोंके सम्पूर्ण गुण-दोषोंको जानकर ज्ञानयोग, सांख्यज्ञान और योगमार्गके गुण-दोषोंको भी समझ लेते हैं तथा भरतनन्दन! सत्त्वगुणके दस, रजोगुणके नौ, तमोगुणके आठ, बुद्धिके सात, मनके १. ज्ञानशक्ति, वैराग्य, स्वामिभाव, तप, सत्य, क्षमा, धैर्य, स्वच्छता, आत्माका बोध और अधिष्ठातृत्व—ये दस सात्त्विक गुण बताये गये हैं । २. असंतोष, पश्चात्ताप, शोक, लोभ, अक्षमा, दमन करनेकी प्रवृत्ति, काम, क्रोध और ईर्ष्या-ये नौ राजस गुण बताये गये हैं । ३. अविवेक, मोह, प्रमाद, स्वप्न, निद्रा, अभिमान, विषाद और प्रीतिका अभावये आठ तामस गुण हैं । ४. महत्, अहंकार, शब्दतन्मात्रा, स्पर्शतन्मात्रा, रूपतन्मात्रा, रसतन्मात्रा और गन्धतन्मात्रा-ये सात गुण बुद्धिके हैं । छः और आकाशके पाँच गुणोंका ज्ञान प्राप्त करके बुद्धिके दूसरे चार, तमोगुणके दूसरे तीन, रजोगुणके दूसरे दो और सत्त्वगुणके पुनः एक गुणको जानकर आत्माकी प्राप्ति करानेवाले मार्ग—प्राकृत प्रलय तथा आत्मविचारको ठीक-ठीक जान लेते हैं, वे ज्ञानविज्ञानसे सम्पन्न तथा मोक्षोपयोगी साधनोंके अनुष्ठानसे शुद्धचित्तहुए कल्याणमय सांख्ययोगी परम आकाशको प्राप्त होनेवालेसूक्ष्म भूतोंके समान मंगलमय मोक्षको प्राप्त कर लेते हैं
 
 --- verse 18 ---
 deva:
@@ -190,21 +194,30 @@ deva:
 iast:
 tejo vāyau tu saṁsaktaṁ vāyuṁ nabhasi cāśritam |
 nabho mahati saṁyuktaṁ mahad buddhau ca saṁśritam ||
-hi: गतिका आधार विष्णु, बलका इन्द्र, उदरका अग्नि तथा पृथ्वीदेवीका आधार जल है । जलका तेज, तेजका वायु, वायुका आकाश, आकाशका आश्रय महत्तत्त्व अर्थात् महत्तत्त्वका कार्य अहंकार है और अहंकारका अधिष्ठान समष्टि बुद्धि है बुद्धिका आश्रय तमोगुण, तमोगुणका आश्रय रजोगुण और रजोगुणका आश्रय सत्त्वगुण है । सत्त्वगुण जीवात्माके आश्रित है । जीवात्माको भगवान् नारायणदेवके आश्रित समझो । भगवान् नारायणका आश्रय है मोक्ष (परब्रह्म), परंतु मोक्षका कोई भी आश्रय नहीं है (वह अपनी ही महिमामें प्रतिष्ठित है)
+hi: गतिका आधार विष्णु, बलका इन्द्र, उदरका अग्नि तथा पृथ्वीदेवीका आधार जल है । जलका तेज, तेजका वायु, वायुका आकाश, आकाशका आश्रय महत्तत्त्व अर्थात् महत्तत्त्वका कार्य अहंकार है और अहंकारका अधिष्ठान समष्टि बुद्धि है
+
+--- verse 22 ---
+deva:
+बुद्धिं तमसि संसक्तां तमो रजसि संश्रितम् ।
+रजः सत्त्वे तथा सक्तं सत्त्वं सक्तंतथाऽऽत्मनि ॥
+iast:
+buddhiṁ tamasi saṁsaktāṁ tamo rajasi saṁśritam |
+rajaḥ sattve tathā saktaṁ sattvaṁ saktaṁtathā''tmani ||
+
+--- verse 23 ---
+deva:
+सक्तमात्मानमीशे च देवे नारायणे तथा ।
+देवं मोक्षे च संसक्तं मोक्षं सक्तं तु न क्वचित् ॥
+iast:
+saktamātmānamīśe ca deve nārāyaṇe tathā |
+devaṁ mokṣe ca saṁsaktaṁ mokṣaṁ saktaṁ tu na kvacit ||
+hi: बुद्धिका आश्रय तमोगुण, तमोगुणका आश्रय रजोगुण और रजोगुणका आश्रय सत्त्वगुण है । सत्त्वगुण जीवात्माके आश्रित है । जीवात्माको भगवान् नारायणदेवके आश्रित समझो । भगवान् नारायणका आश्रय है मोक्ष (परब्रह्म), परंतु मोक्षका कोई भी आश्रय नहीं है (वह अपनी ही महिमामें प्रतिष्ठित है)
 
 --- verse 24 ---
 deva:
-बुद्धिं तमसि संसक्तां तमो रजसि संश्रितम् ।
-रजः सत्त्वे तथा सक्तं सत्त्वं सक्तंतथाऽऽत्मनि ।
-सक्तमात्मानमीशे च देवे नारायणे तथा ।
-देवं मोक्षे च संसक्तं मोक्षं सक्तं तु न क्वचित् ।
 ज्ञात्वा सत्त्वगुणं देहं वृतं षोडशभिर्गुणैः ।
 स्वभावं चेतनां चैव ज्ञात्वा देहसमाश्रिते ॥
 iast:
-buddhiṁ tamasi saṁsaktāṁ tamo rajasi saṁśritam |
-rajaḥ sattve tathā saktaṁ sattvaṁ saktaṁtathā''tmani |
-saktamātmānamīśe ca deve nārāyaṇe tathā |
-devaṁ mokṣe ca saṁsaktaṁ mokṣaṁ saktaṁ tu na kvacit |
 jñātvā sattvaguṇaṁ dehaṁ vṛtaṁ ṣoḍaśabhirguṇaiḥ |
 svabhāvaṁ cetanāṁ caiva jñātvā dehasamāśrite ||
 
@@ -345,17 +358,22 @@ deva:
 iast:
 durlabhatvaṁ ca mokṣasya vijñāya śrutipūrvakam |
 bahumānamalabdheṣu labdhe madhyasthatāṁ punaḥ ||
-hi: वेद-वाक्योंके श्रवणद्वारा मुक्तिकी दुर्लभताको जानकर अभीष्ट वस्तुकी प्राप्ति न होनेपर भी उस परिस्थितिके प्रति अधिक आदर-बुद्धि रखे और मनोवांछित वस्तु प्राप्त हो जाय, तो भी उसकी ओरसे उदासीन ही रहे नरेश्वर! शब्द-स्पर्श आदि विषय दुःखरूप ही हैं, इस बातको जाने । कुन्तीनन्दन! जिनके प्राण चले जाते हैं, उन मनुष्योंके शरीरोंकी जो अशुभ एवं बीभत्स दशा होती है, उसपर भी दृष्टिपात करे
+hi: वेद-वाक्योंके श्रवणद्वारा मुक्तिकी दुर्लभताको जानकर अभीष्ट वस्तुकी प्राप्ति न होनेपर भी उस परिस्थितिके प्रति अधिक आदर-बुद्धि रखे और मनोवांछित वस्तु प्राप्त हो जाय, तो भी उसकी ओरसे उदासीन ही रहे
+
+--- verse 41 ---
+deva:
+विषयाणां च दौरात्म्यं विज्ञाय नृपते पुनः ।
+गतासूनां च कौन्तेय देहान् दृष्ट्वा तथाशुभान् ॥
+iast:
+viṣayāṇāṁ ca daurātmyaṁ vijñāya nṛpate punaḥ |
+gatāsūnāṁ ca kaunteya dehān dṛṣṭvā tathāśubhān ||
+hi: नरेश्वर! शब्द-स्पर्श आदि विषय दुःखरूप ही हैं, इस बातको जाने । कुन्तीनन्दन! जिनके प्राण चले जाते हैं, उन मनुष्योंके शरीरोंकी जो अशुभ एवं बीभत्स दशा होती है, उसपर भी दृष्टिपात करे
 
 --- verse 42 ---
 deva:
-विषयाणां च दौरात्म्यं विज्ञाय नृपते पुनः ।
-गतासूनां च कौन्तेय देहान् दृष्ट्वा तथाशुभान् ।
 वासं कुलेषु जन्तूनां दुःखं विज्ञाय भारत ।
 ब्रह्मघ्नानां गतिं ज्ञात्वा पतितानां सुदारुणाम् ॥
 iast:
-viṣayāṇāṁ ca daurātmyaṁ vijñāya nṛpate punaḥ |
-gatāsūnāṁ ca kaunteya dehān dṛṣṭvā tathāśubhān |
 vāsaṁ kuleṣu jantūnāṁ duḥkhaṁ vijñāya bhārata |
 brahmaghnānāṁ gatiṁ jñātvā patitānāṁ sudāruṇām ||
 hi: भरतनन्दन! प्राणियोंका घरोंमें निवास करना भी दुःखरूप ही है, इस बातको अच्छी तरह समझे तथा ब्रह्मघाती और पतित मनुष्योंकी जो अत्यन्त भयंकर दुर्गति होती है, उसको भी जाने
@@ -516,15 +534,19 @@ iast:
 tamaḥ śvabhranibhaṁ dṛṣṭvā varṣabudbudasaṁnibham |
 nāśaprāyaṁ sukhāddhīnaṁ nāśottaramihāvaśam ||
 
---- verse 62 ---
+--- verse 61 ---
 deva:
 रजस्तमसि सम्मग्नं पङ्के द्विपमिवावशम् ।
-सांख्या राजन् महाप्राज्ञास्त्यक्त्वा स्नेहं प्रजाकृतम् ।
+सांख्या राजन् महाप्राज्ञास्त्यक्त्वा स्नेहं प्रजाकृतम् ॥
+iast:
+rajastamasi sammagnaṁ paṅke dvipamivāvaśam |
+sāṁkhyā rājan mahāprājñāstyaktvā snehaṁ prajākṛtam ||
+
+--- verse 62 ---
+deva:
 ज्ञानयोगेन सांख्येन व्यापिना महता नृप ।
 राजसानशुभान् गन्धांस्तामसांश्च तथाविधान् ॥
 iast:
-rajastamasi sammagnaṁ paṅke dvipamivāvaśam |
-sāṁkhyā rājan mahāprājñāstyaktvā snehaṁ prajākṛtam |
 jñānayogena sāṁkhyena vyāpinā mahatā nṛpa |
 rājasānaśubhān gandhāṁstāmasāṁśca tathāvidhān ||
 
@@ -617,18 +639,23 @@ deva:
 iast:
 tatra tān sukṛtīn sāṁkhyān sūryo vahati raśmibhiḥ |
 padmatantuvadāviśya pravahan viṣayān nṛpa ||
-hi: राजन्! उन पुण्यात्मा सांख्ययोगी सिद्ध पुरुषोंको अपनी रश्मियोंद्वारा उनमें प्रविष्ट हुआ सूर्य अर्चिर्मार्गसे उस ब्रह्मलोकमें ले जानेके लिये ऊपरके लोकोंमें उसी प्रकारवहन करता है, जैसे कमलकी नाल सरोवरके जलको खींच लेती है वहाँ प्रवहनामक वायु-अभिमानी देवता उन वीतराग शक्तिसम्पन्न सिद्ध तपोधन महापुरुषोंको सूर्य-अभिमानी देवतासे अपने अधिकारमें ले लेता है
+hi: राजन्! उन पुण्यात्मा सांख्ययोगी सिद्ध पुरुषोंको अपनी रश्मियोंद्वारा उनमें प्रविष्ट हुआ सूर्य अर्चिर्मार्गसे उस ब्रह्मलोकमें ले जानेके लिये ऊपरके लोकोंमें उसी प्रकारवहन करता है, जैसे कमलकी नाल सरोवरके जलको खींच लेती है
+
+--- verse 74 ---
+deva:
+तत्र तान् प्रवहो वायुः प्रतिगृह्णाति भारत ।
+वीतरागान् यतीन् सिद्धान् वीर्ययुक्तांस्तपोधनान् ॥
+iast:
+tatra tān pravaho vāyuḥ pratigṛhṇāti bhārata |
+vītarāgān yatīn siddhān vīryayuktāṁstapodhanān ||
+hi: वहाँ प्रवहनामक वायु-अभिमानी देवता उन वीतराग शक्तिसम्पन्न सिद्ध तपोधन महापुरुषोंको सूर्य-अभिमानी देवतासे अपने अधिकारमें ले लेता है
 
 --- verse 75 ---
 deva:
-तत्र तान् प्रवहो वायुः प्रतिगृह्णाति भारत ।
-वीतरागान् यतीन् सिद्धान् वीर्ययुक्तांस्तपोधनान् ।
 सूक्ष्मः शीतः सुगन्धी च सुखस्पर्शश्च भारत ।
 सप्तानां मरुतां श्रेष्ठो लोकान् गच्छति यः शुभान् ।
 स तान् वहति कौन्तेय नभसः परमां गतिम् ॥
 iast:
-tatra tān pravaho vāyuḥ pratigṛhṇāti bhārata |
-vītarāgān yatīn siddhān vīryayuktāṁstapodhanān |
 sūkṣmaḥ śītaḥ sugandhī ca sukhasparśaśca bhārata |
 saptānāṁ marutāṁ śreṣṭho lokān gacchati yaḥ śubhān |
 sa tān vahati kaunteya nabhasaḥ paramāṁ gatim ||
@@ -780,10 +807,10 @@ hi: स्वप्नावस्थामें अपने-अपने स�
 
 --- verse 92 ---
 deva:
-सत्त्वस्य च गुणान् कृत्स्नान् रजसश्च गुणान् पुन ।
+सत्त्वस्य च गुणान् कृत्स्नान् रजसश्च गुणान् पुनः ।
 गुणांश्च तमसः सर्वान् गुणान् बुद्धेश्च भारत ॥
 iast:
-sattvasya ca guṇān kṛtsnān rajasaśca guṇān puna |
+sattvasya ca guṇān kṛtsnān rajasaśca guṇān punaḥ |
 guṇāṁśca tamasaḥ sarvān guṇān buddheśca bhārata ||
 
 --- verse 93 ---

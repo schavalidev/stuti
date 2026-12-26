@@ -10,9 +10,9 @@ Sort: 5187
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Verse numbers not found by the reader, to be checked against the page: 15. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 18, plus the closing colophon printed unnumbered.
+Verse count: 19, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -139,17 +139,22 @@ deva:
 शीघ्रास्त्रश्चित्रयोधी च भविष्यसि सुसम्मतः ॥
 iast:
 śīghrāstraścitrayodhī ca bhaviṣyasi susammataḥ ||
-hi: “तु द्रुपदके कुलमें उत्पन्न हो महारथी वीर होगी । तुझे शीघ्रतापूर्वक अस्त्र चलानेकी कलामें निपुणता प्राप्त होगी । साथ ही तू विचित्र प्रकारसे युद्ध करनेवाली सम्मानित योद्धा होगी “कल्याणि! मैंने जो कुछ कहा है, वह सब पूरा होगा । तू पहले तो कन्यारूपमें हीे उत्पन्न होगी; फिर कुछ कालके पश्चात् पुरुष हो जायगी”
+hi: “तु द्रुपदके कुलमें उत्पन्न हो महारथी वीर होगी । तुझे शीघ्रतापूर्वक अस्त्र चलानेकी कलामें निपुणता प्राप्त होगी । साथ ही तू विचित्र प्रकारसे युद्ध करनेवाली सम्मानित योद्धा होगी
+
+--- verse 15 ---
+deva:
+यथोक्तमेव कल्याणि सर्वमेतद् भविष्यति ।
+भविष्यसि पुमान् पश्चात् कस्माच्चित्कालपर्ययात् ॥
+iast:
+yathoktameva kalyāṇi sarvametad bhaviṣyati |
+bhaviṣyasi pumān paścāt kasmāccitkālaparyayāt ||
+hi: “कल्याणि! मैंने जो कुछ कहा है, वह सब पूरा होगा । तू पहले तो कन्यारूपमें हीे उत्पन्न होगी; फिर कुछ कालके पश्चात् पुरुष हो जायगी”
 
 --- verse 16 ---
 deva:
-यथोक्तमेव कल्याणि सर्वमेतद् भविष्यति ।
-भविष्यसि पुमान् पश्चात् कस्माच्चित्कालपर्ययात् ।
 एवमुक्त्वा महादेवः कपर्दी वृषभध्वजः ।
 पश्यतामेव विप्राणां तत्रैवान्तरधीयत ॥
 iast:
-yathoktameva kalyāṇi sarvametad bhaviṣyati |
-bhaviṣyasi pumān paścāt kasmāccitkālaparyayāt |
 evamuktvā mahādevaḥ kapardī vṛṣabhadhvajaḥ |
 paśyatāmeva viprāṇāṁ tatraivāntaradhīyata ||
 hi: ऐसा कहकर जटाजूटधारी वृषभध्वज महादेवजी उन सब ब्राह्मणोंके देखते-देखते वहीं अन्तर्धान हो गये

@@ -10,9 +10,9 @@ Sort: 5080
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 18 verses here. Verse numbers not found by the reader, to be checked against the page: 10. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 18 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 17, plus the closing colophon printed unnumbered.
+Verse count: 18, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -97,17 +97,22 @@ deva:
 iast:
 nivṛttavanavāsān naḥ śrutvā vīra samāgatāḥ |
 akṣauhiṇyo hi saptemāstvatprasādājjanārdana ||
-hi: वीर जनार्दन! हमलोग वनवासकी अवधि पूरी करके आ गये हैं; यह सुनकर आपकी कृपासे ये सात अक्षौहिणी सेनाएँ यहाँ एकत्र हो गयी हैं यहाँ जो पुरुषसिंह वीर उपस्थित हैं, इनके बल और पौरुष अचिन्त्य हैं । रणभूमिमें इन्हें अस्त्र-शस्त्रोंसे सुसज्जित देखकर किस पुरुषका हृदय भयभीत न हो उठेगा?
+hi: वीर जनार्दन! हमलोग वनवासकी अवधि पूरी करके आ गये हैं; यह सुनकर आपकी कृपासे ये सात अक्षौहिणी सेनाएँ यहाँ एकत्र हो गयी हैं
+
+--- verse 10 ---
+deva:
+इमान् हि पुरुषव्याघ्रानचिन्त्यबलपौरुषान् ।
+आत्तशस्त्रान् रणे दृष्ट्वा न व्यथेदिह कः पुमान् ॥
+iast:
+imān hi puruṣavyāghrānacintyabalapauruṣān |
+āttaśastrān raṇe dṛṣṭvā na vyathediha kaḥ pumān ||
+hi: यहाँ जो पुरुषसिंह वीर उपस्थित हैं, इनके बल और पौरुष अचिन्त्य हैं । रणभूमिमें इन्हें अस्त्र-शस्त्रोंसे सुसज्जित देखकर किस पुरुषका हृदय भयभीत न हो उठेगा?
 
 --- verse 11 ---
 deva:
-इमान् हि पुरुषव्याघ्रानचिन्त्यबलपौरुषान् ।
-आत्तशस्त्रान् रणे दृष्ट्वा न व्यथेदिह कः पुमान् ।
 स भवान् कुरुमध्ये तं सान्त्वपूर्वं भयोत्तरम् ।
 ब्रूयाद् वाक्यं यथा मन्दो न व्यथेत सुयोधनः ॥
 iast:
-imān hi puruṣavyāghrānacintyabalapauruṣān |
-āttaśastrān raṇe dṛṣṭvā na vyathediha kaḥ pumān |
 sa bhavān kurumadhye taṁ sāntvapūrvaṁ bhayottaram |
 brūyād vākyaṁ yathā mando na vyatheta suyodhanaḥ ||
 hi: आप कौरवोंके बीचमें उससे पहले सान्त्वनापूर्ण बातें कहियेगा और अन्तमें युद्धका भय भी दिखाइयेगा, जिससे मूर्ख दुर्योधनके मनमें व्यथा न हो

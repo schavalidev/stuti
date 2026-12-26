@@ -10,9 +10,9 @@ Sort: 12098
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 51 verses here. Verse numbers not found by the reader, to be checked against the page: 10. 24 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 51 verses here. 24 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 50, plus 24 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 51, plus 24 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -102,40 +102,39 @@ iast:
 306śrīmahābhārate |
 kṣatradharme sthito bhūtvā yathāśāstraṁ yathāvidhi |
 udīkṣamāṇaḥ pṛtanāṁ jayāmi yudhi vāsava ||
-hi: देवेन्द्र! मैं शास्त्रोक्त विधिके अनुसार क्षत्रियधर्ममें स्थित होकर सेनाकी देख-भाल करता और युद्धमें शत्रुओंपर विजय पाता था देवराज! यह सुदेव पहले मेरा सेनापति था । शान्त स्वभावका एक सैनिक था; फिर यह मुझे लाँघकर कैसे जा रहा है?
+hi: देवेन्द्र! मैं शास्त्रोक्त विधिके अनुसार क्षत्रियधर्ममें स्थित होकर सेनाकी देख-भाल करता और युद्धमें शत्रुओंपर विजय पाता था
+
+--- verse 10 ---
+deva:
+देवराज सुदेवोऽयं मम सेनापतिः पुरा ।
+आसीद् योधः प्रशान्तात्मा सोऽयं कस्मादतीव माम् ॥
+iast:
+devarāja sudevo'yaṁ mama senāpatiḥ purā |
+āsīd yodhaḥ praśāntātmā so'yaṁ kasmādatīva mām ||
+hi: देवराज! यह सुदेव पहले मेरा सेनापति था । शान्त स्वभावका एक सैनिक था; फिर यह मुझे लाँघकर कैसे जा रहा है?
 
 --- verse 11 ---
 deva:
-देवराज सुदेवोऽयं मम सेनापतिः पुरा ।
-आसीद् योधः प्रशान्तात्मा सोऽयं कस्मादतीव माम् ।
 अनेन क्रतुभिर्मुख्यैर्नेष्टं नापि द्विजातयः ।
 तर्पिता विधिवच्छक्र सोऽयं कस्मादतीव माम् ॥
 iast:
-devarāja sudevo'yaṁ mama senāpatiḥ purā |
-āsīd yodhaḥ praśāntātmā so'yaṁ kasmādatīva mām |
 anena kratubhirmukhyairneṣṭaṁ nāpi dvijātayaḥ |
 tarpitā vidhivacchakra so'yaṁ kasmādatīva mām ||
-hi: इन्द्रदेव! इसने न तो बड़े-बड़े यज्ञ किये और न विधिपूर्वक ब्राह्मणोंको ही तृप्त किया । वही यह सुदेव आज मुझको लाँघकर ऊपर-ऊपरसे कैसे जा रहा है? इसे ऐसा ऐश्वर्य कहाँसे प्राप्त हो गया, जो सम्पूर्ण देवताओंके लिये भी अत्यन्त दुर्लभ है?
+hi: इन्द्रदेव! इसने न तो बड़े-बड़े यज्ञ किये और न विधिपूर्वक ब्राह्मणोंको ही तृप्त किया । वही यह सुदेव आज मुझको लाँघकर ऊपर-ऊपरसे कैसे जा रहा है? इसे ऐसा ऐश्वर्य कहाँसे प्राप्त हो गया, जो सम्पूर्ण देवताओंके लिये भी अत्यन्त दुर्लभ है? इन्द्रने कहा— पृथ्वीनाथ! नरेश्वर! पूर्वकालमें जब आप धर्मके अनुसार भलीभाँति इस पृथ्वीका पालन कर रहे थे, उस समय सुदेवने जो पराक्रम किया था, उसे आपने प्रत्यक्ष देखा था॥
 
 --- verse none ---
 deva:
 (शक्र उवाच
-ऐश्वर्यमीदृशं प्राप्तः सर्वदेवैः सुदुर्लभम् ।
-यदनेन कृतं कर्म प्रत्यक्षं ते महीपते) ॥
+ऐश्वर्यमीदृशं प्राप्तः सर्वदेवैः सुदुर्लभम् ।( ।
+(यदनेन कृतं कर्म प्रत्यक्षं ते महीपते॥( ।
+(पुरा पालयतः सम्यक् पृथिवीं धर्मतो नृप ।( ।
+शत्रवो निर्जिताः सर्वे ये तवाहितकारिणः) ॥
 iast:
 (śakra uvāca
-aiśvaryamīdṛśaṁ prāptaḥ sarvadevaiḥ sudurlabham |
-yadanena kṛtaṁ karma pratyakṣaṁ te mahīpate) ||
-hi: इन्द्रने कहा— पृथ्वीनाथ! नरेश्वर! पूर्वकालमें जब आप धर्मके अनुसार भलीभाँति इस पृथ्वीका पालन कर रहे थे, उस समय सुदेवने जो पराक्रम किया था, उसे आपने प्रत्यक्ष देखा था॥
-
---- verse none ---
-deva:
-(पुरा पालयतः सम्यक् पृथिवीं धर्मतो नृप ।
-शत्रवो निर्जिताः सर्वे ये तवाहितकारिणः॥) ॥
-iast:
-(purā pālayataḥ samyak pṛthivīṁ dharmato nṛpa |
-śatravo nirjitāḥ sarve ye tavāhitakāriṇaḥ||) ||
-hi: जो विजयके लिये युद्धमें डटा रहकर शत्रुकीसेनामें घुस जाता है और दूसरे किसी भी सहायककी अपेक्षा नहीं रखता, उसे मेरे समान ही लोक प्राप्त होते हैं॥
+aiśvaryamīdṛśaṁ prāptaḥ sarvadevaiḥ sudurlabham |( |
+(yadanena kṛtaṁ karma pratyakṣaṁ te mahīpate||( |
+(purā pālayataḥ samyak pṛthivīṁ dharmato nṛpa |( |
+śatravo nirjitāḥ sarve ye tavāhitakāriṇaḥ) ||
 
 --- verse none ---
 deva:
@@ -204,7 +203,6 @@ deva:
 iast:
 (bandīmokṣamakṛtvā ca na cāgamanamiṣyate |
 sudevastadvacaḥ śrutvā prasthānamakaronnṛpa||) ||
-hi: जिसके युद्ध-यज्ञकी वेदी नीले चमड़ेकी बनी हुई म्यानके भीतर रखी जानेवाली तलवारों तथा परिघके समान मोटी-मोटी भुजाओंसे बिछ जाती है, उसे वैसे ही लोक प्राप्त होते हैं, जैसे मुझे मिले हैं॥ २९ ॥
 
 --- verse none ---
 deva:
@@ -271,20 +269,23 @@ iast:
 sapāṇiḥ saha śastreṇa dṛṣṭvā cedamuvāca ha |
 kimidaṁ sāhasaṁ putra kartukāmo vadasva me |
 sa uvāca mahādevaṁ śirasā tvavanīṁ gataḥ||) ||
-hi: जो शूरवीर अपने स्वामीके लिये सेनाके मुहानेपर खड़ा होकर पराक्रम प्रकट करता है और भयसे कभी पीठ नहीं दिखाता, उसको मेरे समान लोकोंकी प्राप्ति होती है॥२८ ॥
 
 --- verse none ---
 deva:
 (भगवन् वाहिनीमेनां राक्षसानां सुरेश्वर ।
-अशक्तोऽहं रणे जेतुं तस्मात् त्यक्ष्यामि जीवितम् ।
-गतिर्भव महादेव ममार्तस्य जगत्पते ।
-नागन्तव्यमजित्वा च मामाह जगतीपतिः॥) ॥
+अशक्तोऽहं रणे जेतुं तस्मात् त्यक्ष्यामि जीवितम्॥) ॥
 iast:
 (bhagavan vāhinīmenāṁ rākṣasānāṁ sureśvara |
-aśakto'haṁ raṇe jetuṁ tasmāt tyakṣyāmi jīvitam |
-gatirbhava mahādeva mamārtasya jagatpate |
+aśakto'haṁ raṇe jetuṁ tasmāt tyakṣyāmi jīvitam||) ||
+
+--- verse none ---
+deva:
+(गतिर्भव महादेव ममार्तस्य जगत्पते ।
+नागन्तव्यमजित्वा च मामाह जगतीपतिः॥) ॥
+iast:
+(gatirbhava mahādeva mamārtasya jagatpate |
 nāgantavyamajitvā ca māmāha jagatīpatiḥ||) ||
-hi: जब लुटेरे ब्राह्मणके धनका अपहरण करते हों, उस समय वीर पुरुष उनके साथ किये जानेवाले युद्धमें अपनेप्रिय शरीरके त्यागके लिये जो उद्यम करता है अथवा जो देहरूपी यूपका उत्सर्ग करके प्रहार ही कर बैठता है, उसका वह युद्ध ही अनन्त दक्षिणाओंसे युक्त यज्ञ कहलाताहै॥२७ ॥
+hi: जब अपनी सेना तथा शत्रुसेना एक-दूसरेकेसामने व्यूह बनाकर उपस्थित होती है, उस समय दोनोंमेंसे जिसके सम्मुख केवल जनशून्य आकाश रह जाता है, वह निर्जन आकाश ही उस वीरके लिये युद्ध-यज्ञकी वेदी है । उस स्थानपर मानो सदा यज्ञ होता है तथा तीनों वेद और त्रिविध अग्नि सदा ही प्रतिष्ठित रहते हैं॥
 
 --- verse none ---
 deva:
@@ -295,7 +296,7 @@ iast:
 (ambarīṣo mahādeva kṣāritaḥ sacivaiḥ saha |
 tamuvāca mahādevaḥ sudevaṁ patitaṁ kṣitau |
 adhomukhaṁ mahātmānaṁ sattvānāṁ hitakāmyayā||) ||
-hi: राजन्! वाणीद्वारा ललकारने और महावतोंके अंकुशोंकी मार खानेपर हाथी जो चिग्घाड़ते हैं, कोलाहल और करतलध्वनिके साथ होनेवाली वह चिग्घाड़नेकी आवाज उस यज्ञमें वषट्कार है । नरेश्वर! संग्राममें जिस दुन्दुभिकी गम्भीर ध्वनि होती है, वही सामवेदके तीन मन्त्रोंका पाठ करनेवाला उद्गाता है॥२६ ॥
+hi: जो वीर शत्रुसेना के मुहानेको पत्नीशाला बना लेता है, मनीषी पुरुष उसके लिये अपनी सेनाके प्रमुख भागको युद्ध-यज्ञके हवनीय पदार्थोंके रखनेका पात्र बताते हैं॥
 
 --- verse none ---
 deva:
@@ -304,7 +305,7 @@ deva:
 iast:
 (dhanurvedaṁ samāhūya saguṇaṁ sahavigraham |
 rathanāgāśvakalilaṁ divyāstrasamalaṁkṛtam||) ||
-hi: वीरोंके शरीरसे संग्रामभूमिमें बड़े वेगसे जो रक्तकी धारा बहती है, वही उस युद्धयज्ञके होममें समस्त कामनाओंको पूर्ण करनेवाली समृद्धिशालिनी पूर्णाहुति है॥२१ ॥
+hi: जिस योद्धाके युद्धरूपी यज्ञमें रक्तकी नदी प्रवाहित होती है, उसके लिये वह अवभृथस्नानके समान पुण्यजनक है । रक्त ही उस नदीकी जलराशि है, नगाड़े ही मेढक और कछुओंके समान हैं, वीरोंकी हड्डियाँ ही छोटे-छोटे कंकड़ और बालूके समान हैं, उसमें प्रवेश पानाअत्यन्त कठिन है, मांस और रक्त ही उस नदीकी कीच हैं,ढाल और तलवार ही उसमें नौकाके समान हैं, वह भयानक नदी केशरूपी सेवार और घाससे ढकी हुई है । कटे हुए घोड़े, हाथी और रथ ही उसमें उतरनेके लिये सीढ़ी हैं, ध्वजा-पताका तटवर्ती बेंतकी लताके समान हैं, मारे गये हाथियोंको भीवह बहा ले जानेवाली है, रक्तरूपीजलसे वह लबालब भरीहै, पार जानेकी इच्छावाले मनुष्योंके लिये वह अत्यन्त दुस्तर है, मरे हुए हाथी बड़े-बड़े मगरमच्छके समान हैं, वहपरलोककी ओर प्रवाहित होनेवाली नदी अमंगलमयी प्रतीत होती है, ऋष्टि और खड्ग—ये उससे पार होनेके लिये विशाल नौकाके समान हैं । गीध-कंक और काक छोटी-छोटी नौकाओंके समान हैं, उसके आस-पास राक्षस विचरते हैं तथा वह भीरु पुरुषोंको मोहमें डालनेवाली है॥३१—३५॥
 
 --- verse none ---
 deva:
@@ -313,7 +314,7 @@ deva:
 iast:
 (rathaṁ ca sumahābhāgaṁ yena tat tripuraṁ hatam |
 dhanuḥ pinākaṁ khaḍgaṁ ca raudramastraṁ ca śaṅkaraḥ||) ||
-hi: उज्ज्वल और तेज धारवाले, सम्पूर्णतः लोहेके बने हुए तथा तीखे प्रास, शक्ति, ऋष्टि और परशु आदि अस्त्र-शस्त्रोंद्वारा जो आघात किया जाता है, वही उस युद्धयज्ञका बहुसंख्यक, अधिक समयसाध्य और कुलीन पुरुषद्वारा संगृहीत नाना प्रकारका द्रव्य है॥२० ॥
+hi: जो विजयके लिये युद्धमें डटा रहकर शत्रुकीसेनामें घुस जाता है और दूसरे किसी भी सहायककी अपेक्षा नहीं रखता, उसे मेरे समान ही लोक प्राप्त होते हैं॥
 
 --- verse none ---
 deva:
@@ -446,6 +447,7 @@ deva:
 iast:
 jvalitairniśitaiḥ prāsaśaktyṛṣṭisaparaśvadhaiḥ |
 śaikyāyasamayaistīkṣṇairabhighāto bhaved vasu ||
+hi: उज्ज्वल और तेज धारवाले, सम्पूर्णतः लोहेके बने हुए तथा तीखे प्रास, शक्ति, ऋष्टि और परशु आदि अस्त्र-शस्त्रोंद्वारा जो आघात किया जाता है, वही उस युद्धयज्ञका बहुसंख्यक, अधिक समयसाध्य और कुलीन पुरुषद्वारा संगृहीत नाना प्रकारका द्रव्य है
 
 --- verse 21 ---
 deva:
@@ -454,6 +456,7 @@ deva:
 iast:
 saṁkhyāsamayavistīrṇamabhijātodbhavaṁ bahu |
 āvegād yacca rudhiraṁ saṁgrāme sravate bhuvi ||
+hi: वीरोंके शरीरसे संग्रामभूमिमें बड़े वेगसे जो रक्तकी धारा बहती है, वही उस युद्धयज्ञके होममें समस्त कामनाओंको पूर्ण करनेवाली समृद्धिशालिनी पूर्णाहुति है
 
 --- verse 22 ---
 deva:
@@ -497,6 +500,7 @@ deva:
 iast:
 iḍopahūtāḥ krośanti kuñjarāstvaṁkuśeritāḥ |
 vyāghuṣṭatalanādena vaṣaṭkāreṇa pārthiva ||
+hi: राजन्! वाणीद्वारा ललकारने और महावतोंके अंकुशोंकी मार खानेपर हाथी जो चिग्घाड़ते हैं, कोलाहल और करतलध्वनिके साथ होनेवाली वह चिग्घाड़नेकी आवाज उस यज्ञमें वषट्कार है । नरेश्वर! संग्राममें जिस दुन्दुभिकी गम्भीर ध्वनि होती है, वही सामवेदके तीन मन्त्रोंका पाठ करनेवाला उद्गाता है
 
 --- verse 27 ---
 deva:
@@ -505,6 +509,7 @@ deva:
 iast:
 udgātā tatra saṁgrāme trisāmā dundubhirnṛpa |
 brahmasve hriyamāṇe tu tyaktvā yuddhe priyāṁ tanum ||
+hi: जब लुटेरे ब्राह्मणके धनका अपहरण करते हों, उस समय वीर पुरुष उनके साथ किये जानेवाले युद्धमें अपनेप्रिय शरीरके त्यागके लिये जो उद्यम करता है अथवा जो देहरूपी यूपका उत्सर्ग करके प्रहार ही कर बैठता है, उसका वह युद्ध ही अनन्त दक्षिणाओंसे युक्त यज्ञ कहलाताहै
 
 --- verse 28 ---
 deva:
@@ -513,6 +518,7 @@ deva:
 iast:
 ātmānaṁ yūpamutsṛjya sa yajño'nantadakṣiṇaḥ |
 bharturarthe ca yaḥ śūro vikramed vāhinīmukhe ||
+hi: जो शूरवीर अपने स्वामीके लिये सेनाके मुहानेपर खड़ा होकर पराक्रम प्रकट करता है और भयसे कभी पीठ नहीं दिखाता, उसको मेरे समान लोकोंकी प्राप्ति होती है
 
 --- verse 29 ---
 deva:
@@ -521,6 +527,7 @@ deva:
 iast:
 na bhayād vinivarteta tasya lokā yathā mama |
 nīlacarmāvṛtaiḥ khaḍgairbāhubhiḥ parighopamaiḥ ||
+hi: जिसके युद्ध-यज्ञकी वेदी नीले चमड़ेकी बनी हुई म्यानके भीतर रखी जानेवाली तलवारों तथा परिघके समान मोटी-मोटी भुजाओंसे बिछ जाती है, उसे वैसे ही लोक प्राप्त होते हैं, जैसे मुझे मिले हैं
 
 --- verse 30 ---
 deva:
@@ -569,7 +576,6 @@ deva:
 iast:
 ṛṣṭikhaḍgamahānaukā gṛdhrakaṅkabalaplavā |
 puruṣādānucaritā bhīrūṇāṁ kaśmalāvahā ||
-hi: जिस योद्धाके युद्धरूपी यज्ञमें रक्तकी नदी प्रवाहित होती है, उसके लिये वह अवभृथस्नानके समान पुण्यजनक है । रक्त ही उस नदीकी जलराशि है, नगाड़े ही मेढक और कछुओंके समान हैं, वीरोंकी हड्डियाँ ही छोटे-छोटे कंकड़ और बालूके समान हैं, उसमें प्रवेश पानाअत्यन्त कठिन है, मांस और रक्त ही उस नदीकी कीच हैं,ढाल और तलवार ही उसमें नौकाके समान हैं, वह भयानक नदी केशरूपी सेवार और घाससे ढकी हुई है । कटे हुए घोड़े, हाथी और रथ ही उसमें उतरनेके लिये सीढ़ी हैं, ध्वजा-पताका तटवर्ती बेंतकी लताके समान हैं, मारे गये हाथियोंको भीवह बहा ले जानेवाली है, रक्तरूपीजलसे वह लबालब भरीहै, पार जानेकी इच्छावाले मनुष्योंके लिये वह अत्यन्त दुस्तर है, मरे हुए हाथी बड़े-बड़े मगरमच्छके समान हैं, वहपरलोककी ओर प्रवाहित होनेवाली नदी अमंगलमयी प्रतीत होती है, ऋष्टि और खड्ग—ये उससे पार होनेके लिये विशाल नौकाके समान हैं । गीध-कंक और काक छोटी-छोटी नौकाओंके समान हैं, उसके आस-पास राक्षस विचरते हैं तथा वह भीरु पुरुषोंको मोहमें डालनेवाली है॥३१—३५ ॥
 
 --- verse 36 ---
 deva:
@@ -578,7 +584,7 @@ deva:
 iast:
 nadī yodhasya saṁgrāme tadasyāvabhṛthaṁ smṛtam |
 vediryasya tvamitrāṇāṁ śirobhyaśca prakīryate ||
-hi: जिसके युद्ध-यज्ञकी वेदी शत्रुओंके मस्तकों, घोड़ोंकी गर्दनों और हाथियोंके कंधोंसे बिछ जाती है, उस वीरको मेरे-जैसे ही लोक प्राप्त होते हैं॥३६ ॥
+hi: जिसके युद्ध-यज्ञकी वेदी शत्रुओंके मस्तकों, घोड़ोंकी गर्दनों और हाथियोंके कंधोंसे बिछ जाती है, उस वीरको मेरे-जैसे ही लोक प्राप्त होते हैं
 
 --- verse 37 ---
 deva:
@@ -587,7 +593,6 @@ deva:
 iast:
 aśvaskandhairgajaskandhaistasya lokā yathā mama |
 patnīśālā kṛtā yasya pareṣāṁ vāhinīmukham ||
-hi: जो वीर शत्रुसेना के मुहानेको पत्नीशाला बना लेता है, मनीषी पुरुष उसके लिये अपनी सेनाके प्रमुख भागको युद्ध-यज्ञके हवनीय पदार्थोंके रखनेका पात्र बताते हैं॥
 
 --- verse 38 ---
 deva:
@@ -596,7 +601,7 @@ deva:
 iast:
 havirdhānaṁ svavāhinyāstadasyāhurmanīṣiṇaḥ |
 sadasyā dakṣiṇā yodhā āgnīdhraścottarāṁ diśam ||
-hi: जिस वीरके लिये दक्षिणदिशामें स्थित योद्धा सदस्य हैं, उत्तरदिशावर्ती योद्धा आग्नीध्र (ऋत्विक्) हैं एवं शत्रुसेना पत्नीस्वरूप है, उसके लिये समस्त पुण्यलोक दूर नहीं हैं॥३८ ॥
+hi: जिस वीरके लिये दक्षिणदिशामें स्थित योद्धा सदस्य हैं, उत्तरदिशावर्ती योद्धा आग्नीध्र (ऋत्विक्) हैं एवं शत्रुसेना पत्नीस्वरूप है, उसके लिये समस्त पुण्यलोक दूर नहीं हैं
 
 --- verse 39 ---
 deva:
@@ -605,7 +610,6 @@ deva:
 iast:
 śatrusenākalatrasya sarvalokā na dūrataḥ |
 yadā tūbhayato vyūhe bhavatyākāśamagrataḥ ||
-hi: जब अपनी सेना तथा शत्रुसेना एक-दूसरेकेसामने व्यूह बनाकर उपस्थित होती है, उस समय दोनोंमेंसे जिसके सम्मुख केवल जनशून्य आकाश रह जाता है, वह निर्जन आकाश ही उस वीरके लिये युद्ध-यज्ञकी वेदी है । उस स्थानपर मानो सदा यज्ञ होता है तथा तीनों वेद और त्रिविध अग्नि सदा ही प्रतिष्ठित रहते हैं॥
 
 --- verse 40 ---
 deva:
@@ -616,7 +620,7 @@ iast:
 sāsya vedistadā yajñairnityaṁ vedāstrayo'gnayaḥ |
 310śrīmahābhārate |
 yastu yodhaḥ parāvṛttaḥ saṁtrasto hanyate paraiḥ ||
-hi: जो योद्धा भयभीत हो पीठ दिखाकर भागता है और उसी अवस्थामें शत्रुओंद्वारा मारा जाता है, वह कहीं भी न ठहरकर सीधा नरकमें गिरता है, इसमें संशय नहीं है॥४० ॥
+hi: जो योद्धा भयभीत हो पीठ दिखाकर भागता है और उसी अवस्थामें शत्रुओंद्वारा मारा जाता है, वह कहीं भी न ठहरकर सीधा नरकमें गिरता है, इसमें संशय नहीं है
 
 --- verse 41 ---
 deva:
@@ -625,7 +629,7 @@ deva:
 iast:
 apratiṣṭhaḥ sa narakaṁ yāti nāstyatra saṁśayaḥ |
 yasya śoṇitavegena vediḥ syāt sampariplutā ||
-hi: जिसके रक्तके वेगसे केश, मांस और हड्डियोंसे भरी हुई रणयज्ञकी वेदी आप्लावित हो उठती है, वह वीर योद्धा परम गतिको प्राप्त होता है॥४१ ॥
+hi: जिसके रक्तके वेगसे केश, मांस और हड्डियोंसे भरी हुई रणयज्ञकी वेदी आप्लावित हो उठती है, वह वीर योद्धा परम गतिको प्राप्त होता है
 
 --- verse 42 ---
 deva:
@@ -634,7 +638,7 @@ deva:
 iast:
 keśamāṁsāsthisampūrṇā sa gacchet paramāṁ gatim |
 yastu senāpatiṁ hatvā tadyānamadhirohati ||
-hi: जो योद्धा शत्रुके सेनापतिका वध करके उसके रथपर आरूढ़ हो जाता है, वह भगवान् विष्णुके समानपराक्रमशाली, बृहस्पतिके समान बुद्धिमान् तथा शक्तिशाली वीर समझा जाता है॥४२ ॥
+hi: जो योद्धा शत्रुके सेनापतिका वध करके उसके रथपर आरूढ़ हो जाता है, वह भगवान् विष्णुके समानपराक्रमशाली, बृहस्पतिके समान बुद्धिमान् तथा शक्तिशाली वीर समझा जाता है
 
 --- verse 43 ---
 deva:
@@ -643,7 +647,7 @@ deva:
 iast:
 sa viṣṇuvikramakrāmī bṛhaspatisamaḥ prabhuḥ |
 nāyakaṁ tatkumāraṁ vā yo vā syād yatra pūjitaḥ ||
-hi: जो शत्रुपक्षके सेनापति, उसके पुत्र अथवा उस पक्षके किसी भी सम्मानित वीरको जीते-जी पकड़ लेता है, उसको मेरे-जैसे लोक प्राप्त होते हैं॥४३ ॥
+hi: जो शत्रुपक्षके सेनापति, उसके पुत्र अथवा उस पक्षके किसी भी सम्मानित वीरको जीते-जी पकड़ लेता है, उसको मेरे-जैसे लोक प्राप्त होते हैं
 
 --- verse 44 ---
 deva:
@@ -652,7 +656,7 @@ deva:
 iast:
 jīvagrāhaṁ pragṛhṇāti tasya lokā yathā mama |
 āhave tu hataṁ śūraṁ na śoceta kathaṁcana ||
-hi: युद्धस्थलमें मारे गये शूरवीरके लिये किसी प्रकार भी शोक नहीं करना चाहिये । वह मारा गया शूरवीर स्वर्गलोकमें प्रतिष्ठित होता है, अतः कदापि शोचनीय नहीं है॥४४ ॥
+hi: युद्धस्थलमें मारे गये शूरवीरके लिये किसी प्रकार भी शोक नहीं करना चाहिये । वह मारा गया शूरवीर स्वर्गलोकमें प्रतिष्ठित होता है, अतः कदापि शोचनीय नहीं है
 
 --- verse 45 ---
 deva:
@@ -661,7 +665,7 @@ deva:
 iast:
 aśocyo hi hataḥ śūraḥ svargaloke mahīyate |
 na hyannaṁ nodakaṁ tasya na snānaṁ nāpyaśaucakam ||
-hi: युद्धमें मारे गये वीरके लिये उसके आत्मीयजन न तो स्नान करना चाहते हैं, न अशौचसम्बन्धी कृत्यका पालन, न अन्नदान (श्राद्ध) करनेकी इच्छा करते हैं, और न जलदान (तर्पण) करनेकी । उसे जो लोक प्राप्त होते हैं, उन्हें मुझसे सुनो॥४५ ॥
+hi: युद्धमें मारे गये वीरके लिये उसके आत्मीयजन न तो स्नान करना चाहते हैं, न अशौचसम्बन्धी कृत्यका पालन, न अन्नदान (श्राद्ध) करनेकी इच्छा करते हैं, और न जलदान (तर्पण) करनेकी । उसे जो लोक प्राप्त होते हैं, उन्हें मुझसे सुनो
 
 --- verse 46 ---
 deva:
@@ -670,7 +674,7 @@ deva:
 iast:
 hatasya kartumicchanti tasya lokān śṛṇuṣva me |
 varāpsaraḥsahasrāṇi śūramāyodhane hatam ||
-hi: युद्धस्थलमें मारे गये शूरवीरकी ओर सहस्रों सुन्दरी अप्सराएँ यह आशा लेकर बड़ी उतावलीके साथ दौड़ी जाती हैं कि यह मेरा पति हो जाय॥४६ ॥
+hi: युद्धस्थलमें मारे गये शूरवीरकी ओर सहस्रों सुन्दरी अप्सराएँ यह आशा लेकर बड़ी उतावलीके साथ दौड़ी जाती हैं कि यह मेरा पति हो जाय
 
 --- verse 47 ---
 deva:
@@ -679,7 +683,7 @@ deva:
 iast:
 tvaramāṇābhidhāvanti mama bhartā bhavediti |
 etat tapaśca puṇyaṁ ca dharmaścaiva sanātanaḥ ||
-hi: जो युद्धधर्मका निरन्तर पालन करता है, उसकेलिये यही तपस्या, पुण्य, सनातनधर्म तथा चारों आश्रमोंके नियमोंका पालन है॥४७ ॥
+hi: जो युद्धधर्मका निरन्तर पालन करता है, उसकेलिये यही तपस्या, पुण्य, सनातनधर्म तथा चारों आश्रमोंके नियमोंका पालन है
 
 --- verse 48 ---
 deva:
@@ -688,7 +692,7 @@ deva:
 iast:
 catvāraścāśramāstasya yo yuddhamanupālayet |
 vṛddhabālau na hantavyau na ca strī naiva pṛṣṭhataḥ ||
-hi: युद्धमें वृद्ध, बालक और स्त्रियोंका वध नहीं करना चाहिये, किसी भागते हुएकी पीठमें आघात नहीं करना चाहिये, जो मुँहमें तिनका लिये शरण में आ जाय औरकहने लगे कि मैं आपका ही हूँ, उसका भी वध नहीं करना चाहिये॥४८ ॥
+hi: युद्धमें वृद्ध, बालक और स्त्रियोंका वध नहीं करना चाहिये, किसी भागते हुएकी पीठमें आघात नहीं करना चाहिये, जो मुँहमें तिनका लिये शरण में आ जाय औरकहने लगे कि मैं आपका ही हूँ, उसका भी वध नहीं करना चाहिये
 
 --- verse 49 ---
 deva:

@@ -10,9 +10,9 @@ Sort: 13062
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 96 verses here. Verse numbers not found by the reader, to be checked against the page: 95. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 96 verses here. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 95, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 96, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -90,7 +90,7 @@ deva:
 iast:
 yathā dānaṁ tathā bhoga iti dharmeṣu niścayaḥ |
 saṁgrāme vā tanuṁ jahyād dadyācca pṛthivīmimām ||
-hi: धर्मशास्त्रोंका सिद्धान्त है कि जैसा दान किया जाता है, वैसा ही भोग मिलता है । संग्राममें शरीरका त्याग करना तथा इस पृथ्वीका दान करना—ये दोनों ही कार्य क्षत्रियोंको उत्तम लक्ष्मीकी प्राप्ति करानेवाले होते हैं॥८ ॥
+hi: धर्मशास्त्रोंका सिद्धान्त है कि जैसा दान किया जाता है, वैसा ही भोग मिलता है । संग्राममें शरीरका त्याग करना तथा इस पृथ्वीका दान करना—ये दोनों ही कार्य क्षत्रियोंको उत्तम लक्ष्मीकी प्राप्ति करानेवाले होते हैं
 
 --- verse 9 ---
 deva:
@@ -886,17 +886,22 @@ deva:
 iast:
 ya idaṁ śrāvayecchrāddhe bhūmidānasya sambhavam |
 na tasya rakṣasāṁ bhāgo nāsurāṇāṁ bhavatyuta ||
-hi: जो पुरुष श्राद्धके समय पृथ्वीदानके इस माहात्म्यको सुनता है, उसके श्राद्धकर्ममें अर्पण किये हुए भाग राक्षस और असुर नहीं लेने पाते पितरोंके निमित्त उसका दिया हुआ सारा दान अक्षय होता है, इसमें संशय नहीं है; इसलिये विद्वान् पुरुषको चाहिये कि वह श्राद्धमें भोजन करते हुए ब्राह्मणोंको यह भूमिदानका माहात्म्य अवश्य सुनाये
+hi: जो पुरुष श्राद्धके समय पृथ्वीदानके इस माहात्म्यको सुनता है, उसके श्राद्धकर्ममें अर्पण किये हुए भाग राक्षस और असुर नहीं लेने पाते
+
+--- verse 95 ---
+deva:
+अक्षयं च भवेद् दत्तं पितृभ्यस्तन्न संशयः ।
+तस्माच्छ्राद्धेष्विदंविद्वान्भुञ्जतःश्रावयेद्द्विजान् ॥
+iast:
+akṣayaṁ ca bhaved dattaṁ pitṛbhyastanna saṁśayaḥ |
+tasmācchrāddheṣvidaṁvidvānbhuñjataḥśrāvayeddvijān ||
+hi: पितरोंके निमित्त उसका दिया हुआ सारा दान अक्षय होता है, इसमें संशय नहीं है; इसलिये विद्वान् पुरुषको चाहिये कि वह श्राद्धमें भोजन करते हुए ब्राह्मणोंको यह भूमिदानका माहात्म्य अवश्य सुनाये
 
 --- verse 96 ---
 deva:
-अक्षयं च भवेद् दत्तं पितृभ्यस्तन्न संशयः ।
-तस्माच्छ्राद्धेष्विदंविद्वान्भुञ्जतःश्रावयेद्द्विजान् ।
 इत्येतत् सर्वदानानां श्रेष्ठमुक्तं तवानघ ।
 मया भरतशार्दूल किं भूयः श्रोतुमिच्छसि ॥
 iast:
-akṣayaṁ ca bhaved dattaṁ pitṛbhyastanna saṁśayaḥ |
-tasmācchrāddheṣvidaṁvidvānbhuñjataḥśrāvayeddvijān |
 ityetat sarvadānānāṁ śreṣṭhamuktaṁ tavānagha |
 mayā bharataśārdūla kiṁ bhūyaḥ śrotumicchasi ||
 hi: निष्पाप भरतश्रेष्ठ! इस प्रकार मैंने सब दानोंमें श्रेष्ठ पृथ्वीदानका माहात्म्य तुम्हें बताया है, अब और क्या सुनना चाहते हो?

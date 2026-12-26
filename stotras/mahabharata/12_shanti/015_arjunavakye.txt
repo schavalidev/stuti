@@ -10,9 +10,9 @@ Sort: 12015
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 58 verses here. Verse numbers not found by the reader, to be checked against the page: 40. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 58 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 57, plus the closing colophon printed unnumbered.
+Verse count: 58, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -169,7 +169,7 @@ deva:
 iast:
 hantā kālastathā vāyurmṛtyurvaiśravaṇo raviḥ |
 vasavo marutaḥ sādhyā viśvedevāśca bhārata ||
-hi: जो देवता दूसरोंका वध करनेवाले हैं, उन्हींकी संसार अधिक पूजा करता है । रुद्र, स्कन्द, इन्द्र, अग्नि, वरुण, यम, काल, वायु, मृत्यु, कुबेर, सूर्य, वसु, मरुद्गण, साध्य तथा विश्वेदेव—ये सब देवता दूसरोंका वध करते हैं; इनके प्रतापके सामने नतमस्तक होकर सब लोग इन्हें नमस्कार करते हैं॥१६-१७ ॥
+hi: जो देवता दूसरोंका वध करनेवाले हैं, उन्हींकी संसार अधिक पूजा करता है । रुद्र, स्कन्द, इन्द्र, अग्नि, वरुण, यम, काल, वायु, मृत्यु, कुबेर, सूर्य, वसु, मरुद्गण, साध्य तथा विश्वेदेव—ये सब देवता दूसरोंका वध करते हैं; इनके प्रतापके सामने नतमस्तक होकर सब लोग इन्हें नमस्कार करते हैं
 
 --- verse 18 ---
 deva:
@@ -370,17 +370,22 @@ deva:
 iast:
 na saṁvatsarasatrāṇi tiṣṭheyurakutobhayāḥ |
 vidhivad dakṣiṇāvanti yadi daṇḍo na pālayet ||
-hi: यदि दण्ड धर्मका पालन न करावे तो विधिपूर्वक दक्षिणाओंसे युक्त संवत्सरयज्ञ भी बेखटके न होने पावे यदि दण्ड मर्यादाका पालन न करावे तो लोग आश्रमोंमें रहकर विधिपूर्वक शास्त्रोक्त धर्मका पालन न करें और कोई विद्या भी न पढ़ सके
+hi: यदि दण्ड धर्मका पालन न करावे तो विधिपूर्वक दक्षिणाओंसे युक्त संवत्सरयज्ञ भी बेखटके न होने पावे
+
+--- verse 40 ---
+deva:
+चरेयुर्नाश्रमे धर्मं यथोक्तं विधिमाश्रिताः ।
+नविद्यांप्राप्नुयात्कश्चिद्यदिदण्डोनपालयेत् ॥
+iast:
+careyurnāśrame dharmaṁ yathoktaṁ vidhimāśritāḥ |
+navidyāṁprāpnuyātkaścidyadidaṇḍonapālayet ||
+hi: यदि दण्ड मर्यादाका पालन न करावे तो लोग आश्रमोंमें रहकर विधिपूर्वक शास्त्रोक्त धर्मका पालन न करें और कोई विद्या भी न पढ़ सके
 
 --- verse 41 ---
 deva:
-चरेयुर्नाश्रमे धर्मं यथोक्तं विधिमाश्रिताः ।
-नविद्यांप्राप्नुयात्कश्चिद्यदिदण्डोनपालयेत् ।
 न चोष्ट्रा न बलीवर्दा नाश्वाश्वतरगर्दभाः ।
 युक्ता वहेयुर्यानानि यदि दण्डो न पालयेत् ॥
 iast:
-careyurnāśrame dharmaṁ yathoktaṁ vidhimāśritāḥ |
-navidyāṁprāpnuyātkaścidyadidaṇḍonapālayet |
 na coṣṭrā na balīvardā nāśvāśvataragardabhāḥ |
 yuktā vaheyuryānāni yadi daṇḍo na pālayet ||
 hi: यदि दण्ड कर्तव्यका पालन न करावे तो ऊँट, बैल, घोड़े, खच्चर और गदहे रथोंमें जोत दिये जानेपर भी उन्हें ढोकर ले न जायँ

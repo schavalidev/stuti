@@ -10,9 +10,9 @@ Sort: 6099
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 30 verses here. Verse numbers not found by the reader, to be checked against the page: 17. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 30 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 29, plus the closing colophon printed unnumbered.
+Verse count: 30, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -96,7 +96,7 @@ deva:
 iast:
 tato yudhiṣṭhiro rājā bhīmasenaśca pāṇḍavaḥ |
 nakulaḥ sahadevaśca mādrīputrāvubhāvapi ||
-hi: उधर राजा युधिष्ठिर, पाण्डुकुमार भीमसेन, माद्रीके दोनों पुत्र नकुल और सहदेव सब सेनाओं तथा व्यूहके अग्र भागमें कवच बाँधकर खड़े हुए॥ ९ ॥
+hi: उधर राजा युधिष्ठिर, पाण्डुकुमार भीमसेन, माद्रीके दोनों पुत्र नकुल और सहदेव सब सेनाओं तथा व्यूहके अग्र भागमें कवच बाँधकर खड़े हुए
 
 --- verse 10 ---
 deva:
@@ -105,7 +105,7 @@ deva:
 iast:
 agrataḥ sarvasainyānāṁ sthitā vyūhasya daṁśitāḥ |
 dhṛṣṭadyumno virāṭaśca sātyakiśca mahārathaḥ ||
-hi: धृष्टद्युम्न, राजा विराट और महारथी सात्यकि— ये शत्रुसेनाका विनाश करनेवाले वीर भी विशाल सेनाके साथ व्यूहमें यथास्थान स्थित थे॥ १० ॥
+hi: धृष्टद्युम्न, राजा विराट और महारथी सात्यकि— ये शत्रुसेनाका विनाश करनेवाले वीर भी विशाल सेनाके साथ व्यूहमें यथास्थान स्थित थे
 
 --- verse 11 ---
 deva:
@@ -131,7 +131,7 @@ deva:
 iast:
 abhimanyurmaheṣvāso drupadaśca mahābalaḥ |
 yuyudhāno maheṣvāso yudhāmanyuśca vīryavān ||
-hi: महाधनुर्धर अभिमन्यु, महाबली द्रुपद, विशाल धनुष धारण करनेवाले युयुधान, पराक्रमी युधामन्यु और पाँचों भाई केकयराजकुमार—ये कवच धारण करके युद्धके लिये तैयार खड़े थे॥ १३ ॥
+hi: महाधनुर्धर अभिमन्यु, महाबली द्रुपद, विशाल धनुष धारण करनेवाले युयुधान, पराक्रमी युधामन्यु और पाँचों भाई केकयराजकुमार—ये कवच धारण करके युद्धके लिये तैयार खड़े थे
 
 --- verse 14 ---
 deva:
@@ -140,7 +140,7 @@ deva:
 iast:
 kekayā bhrātaraścaiva sthitā yuddhāya daṁśitāḥ |
 evaṁ te'pi mahāvyūhaṁ prativyūhya sudurjayam ||
-hi: इस प्रकार शूरवीर पाण्डव भी समरांगणमें अत्यन्त दुर्जय महाव्यूहकी रचना करके कवच बाँध युद्धके लिये तैयार थे॥ १४ ॥
+hi: इस प्रकार शूरवीर पाण्डव भी समरांगणमें अत्यन्त दुर्जय महाव्यूहकी रचना करके कवच बाँध युद्धके लिये तैयार थे
 
 --- verse 15 ---
 deva:
@@ -159,15 +159,19 @@ abhyudyayū raṇe pārthān bhīṣmaṁ kṛtvāgrato nṛpa |
 tathaiva pāṇḍavā rājan bhīmasenapurogamāḥ ||
 hi: राजन्! आपकी सेनाके नरेश अपनी-अपनी सेनाओंके साथ युद्धके लिये उद्यत हो भीष्मको आगे करके पाण्डवोंपर चढ़ आये । नरेश्वर! उसी प्रकार भीमसेन आदि पाण्डवोंने भी आपकी सेनापर आक्रमण किया
 
---- verse 18 ---
+--- verse 17 ---
 deva:
 भीष्मं योद्धुमभीप्सन्तः संग्रामे विजयैषिणः ।
-क्ष्वेडाः किलकिलाः शङ्खान् क्रकचान् गोविषाणिकाः ।
+क्ष्वेडाः किलकिलाः शङ्खान् क्रकचान् गोविषाणिकाः ॥
+iast:
+bhīṣmaṁ yoddhumabhīpsantaḥ saṁgrāme vijayaiṣiṇaḥ |
+kṣveḍāḥ kilakilāḥ śaṅkhān krakacān goviṣāṇikāḥ ||
+
+--- verse 18 ---
+deva:
 भेरीमृदङ्गपणवान् नादयन्तश्च पुष्करान् ।
 पाण्डवा अभ्यवर्तन्त नदन्तो भैरवान् रवान् ॥
 iast:
-bhīṣmaṁ yoddhumabhīpsantaḥ saṁgrāme vijayaiṣiṇaḥ |
-kṣveḍāḥ kilakilāḥ śaṅkhān krakacān goviṣāṇikāḥ |
 bherīmṛdaṅgapaṇavān nādayantaśca puṣkarān |
 pāṇḍavā abhyavartanta nadanto bhairavān ravān ||
 hi: संग्राममें भीष्मके साथ युद्धकी इच्छा रखनेवाले विजयाभिलाषी पाण्डव सिंहनाद, किल-किल शब्द, शंखध्वनि, क्रकच, गोशृंग, भेरी, मृदंग, पणव तथा पुष्कर आदि बाजोंको बजाते तथा भैरव-गर्जना करते हुए कौरव-सेनापर चढ़ आये
@@ -240,7 +244,7 @@ deva:
 iast:
 susruvuśca śakṛnmūtraṁ pradhyāyanto viśāmpate |
 antarhitā mahānādāḥ śrūyante bharatarṣabha ||
-hi: प्रजानाथ! वे सारे वाहन भारी चिन्तामें पड़कर मल-मूत्र करने लगे । भरतश्रेष्ठ! भयंकर गर्जना करनेवाले नरभक्षी राक्षसोंके महान् शब्द सुनायी पड़ते थे; परंतु उनके बोलनेवाले अदृश्य थे॥ २६ ॥
+hi: प्रजानाथ! वे सारे वाहन भारी चिन्तामें पड़कर मल-मूत्र करने लगे । भरतश्रेष्ठ! भयंकर गर्जना करनेवाले नरभक्षी राक्षसोंके महान् शब्द सुनायी पड़ते थे; परंतु उनके बोलनेवाले अदृश्य थे
 
 --- verse 27 ---
 deva:
@@ -249,7 +253,7 @@ deva:
 iast:
 rakṣasāṁ puruṣādānāṁ nadatāṁ bhairavān ravān |
 sampatantaśca dṛśyante gomāyubalavāyasāḥ ||
-hi: चारों ओरसे गीदड़ और बलशाली कौए वहाँ टूटे पड़ते थे । आर्य! वहाँ कुत्ते भी नाना प्रकारकी आवाजमें भूँकते देखे जाते थे॥ २७ ॥
+hi: चारों ओरसे गीदड़ और बलशाली कौए वहाँ टूटे पड़ते थे । आर्य! वहाँ कुत्ते भी नाना प्रकारकी आवाजमें भूँकते देखे जाते थे
 
 --- verse 28 ---
 deva:

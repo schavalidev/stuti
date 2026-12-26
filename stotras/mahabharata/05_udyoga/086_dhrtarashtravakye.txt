@@ -10,9 +10,9 @@ Sort: 5086
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 21 verses here. Verse numbers not found by the reader, to be checked against the page: 16. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 21 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 20, plus the closing colophon printed unnumbered.
+Verse count: 21, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -151,17 +151,22 @@ deva:
 iast:
 svalaṁkṛtāśca kalyāṇyaḥ pādaireva sahasraśaḥ |
 vāramukhyā mahābhāgaṁ pratyudyāsyanti keśavam ||
-hi: सहस्रों सुन्दरी वारांगनाएँ सुन्दर वेषभूषासे सजधजकर महाभाग केशवकी अगवानीके लिये पैदल ही जायँगी जनार्दनका दर्शन करनेके लिये इस नगरसे जो भी कोई पर्दा न रखनेवाली कल्याणमयी कन्याएँ जाना चाहेंगी, वे जा सकेंगी
+hi: सहस्रों सुन्दरी वारांगनाएँ सुन्दर वेषभूषासे सजधजकर महाभाग केशवकी अगवानीके लिये पैदल ही जायँगी
+
+--- verse 16 ---
+deva:
+नगरादपि याः काश्चिद् गमिष्यन्ति जनार्दनम् ।
+द्रष्टं ु कन्याश्च कल्याण्यस्ताश्च यास्यन्त्यनावृताः ॥
+iast:
+nagarādapi yāḥ kāścid gamiṣyanti janārdanam |
+draṣṭaṁ  kanyāśca kalyāṇyastāśca yāsyantyanāvṛtāḥ ||
+hi: जनार्दनका दर्शन करनेके लिये इस नगरसे जो भी कोई पर्दा न रखनेवाली कल्याणमयी कन्याएँ जाना चाहेंगी, वे जा सकेंगी
 
 --- verse 17 ---
 deva:
-नगरादपि याः काश्चिद् गमिष्यन्ति जनार्दनम् ।
-द्रष्टं ु कन्याश्च कल्याण्यस्ताश्च यास्यन्त्यनावृताः ।
 सस्त्रीपुरुषबालं च नगरं मधुसूदनम् ।
 उदीक्षतां महात्मानं भानुमन्तमिव प्रजाः ॥
 iast:
-nagarādapi yāḥ kāścid gamiṣyanti janārdanam |
-draṣṭaṁ  kanyāśca kalyāṇyastāśca yāsyantyanāvṛtāḥ |
 sastrīpuruṣabālaṁ ca nagaraṁ madhusūdanam |
 udīkṣatāṁ mahātmānaṁ bhānumantamiva prajāḥ ||
 hi: जैसे प्रजा सूर्यदेवका दर्शन करती है, उसी प्रकार स्त्री, पुरुष और बालकोंसहित यह सारा नगर महात्मा मधुसूदनका दर्शन करे

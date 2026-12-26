@@ -10,9 +10,9 @@ Sort: 14035
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 50 verses here. Verse numbers not found by the reader, to be checked against the page: 29. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 50 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 49, plus the closing colophon printed unnumbered.
+Verse count: 50, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -217,7 +217,7 @@ deva:
 iast:
 ajīvaḥ sarvabhūtānāṁ brahmabījaḥ sanātanaḥ |
 etajjñātvā ca tattvāni jñānena paramāsinā ||
-hi: यह देह एक वृक्षके समान है । अज्ञान इसका मूल अंकुर (जड़) है, बुद्धि स्कन्ध (तना) है, अहंकार शाखा है, इन्द्रियाँ खोखले हैं, पञ्च महाभूत उसके विशेष अवयव हैं और उन भूतोंके विशेष भेद उसकी टहनियाँ हैं । इसमें सदा ही संकल्परूपी पत्ते उगते और कर्मरूपी फूल खिलते रहते हैं । शुभाशुभ कर्मोंसे प्राप्त होनेवाले सुख-दुःखादि ही उसमें सदा लगे रहनेवाले फल हैं । इस प्रकार ब्रह्मरूपी बीजसे प्रकट होकर प्रवाहरूपसे सदा मौजूद रहनेवाला देहरूपी वृक्ष समस्त प्राणियोंके जीवनका आधार है । जो इसके तत्त्वको भलीभाँति जानकर ज्ञानरूपी उत्तम तलवारसे इसे काट डालता है, वह अमरत्वको प्राप्त होकर जन्म-मृत्युके बन्धनसे छुटकारा पा जाता है॥२०—२२ ॥
+hi: यह देह एक वृक्षके समान है । अज्ञान इसका मूल अंकुर (जड़) है, बुद्धि स्कन्ध (तना) है, अहंकार शाखा है, इन्द्रियाँ खोखले हैं, पञ्च महाभूत उसके विशेष अवयव हैं और उन भूतोंके विशेष भेद उसकी टहनियाँ हैं । इसमें सदा ही संकल्परूपी पत्ते उगते और कर्मरूपी फूल खिलते रहते हैं । शुभाशुभ कर्मोंसे प्राप्त होनेवाले सुख-दुःखादि ही उसमें सदा लगे रहनेवाले फल हैं । इस प्रकार ब्रह्मरूपी बीजसे प्रकट होकर प्रवाहरूपसे सदा मौजूद रहनेवाला देहरूपी वृक्ष समस्त प्राणियोंके जीवनका आधार है । जो इसके तत्त्वको भलीभाँति जानकर ज्ञानरूपी उत्तम तलवारसे इसे काट डालता है, वह अमरत्वको प्राप्त होकर जन्म-मृत्युके बन्धनसे छुटकारा पा जाता है॥२०—२२॥
 
 --- verse 23 ---
 deva:
@@ -269,17 +269,22 @@ deva:
 iast:
 taṁ praṇamya mahātmānaṁ sukhāsīnaṁ maharṣayaḥ |
 papracchurvinayopetā naiḥśreyasamidaṁ param ||
-hi: पहलेकी बात है, प्रजापति दक्ष, भरद्वाज, गौतम, भृगुनन्दन शुक्र, वसिष्ठ, कश्यप, विश्वामित्र और अत्रि आदि महर्षि अपने कर्मोंद्वारा समस्त मार्गोंमें भटकतेभटकते जब बहुत थक गये, तब एकत्रित हो आपसमें जिज्ञासा करते हुए परम वृद्ध अंगिरा मुनिको आगे करके ब्रह्मलोकमें गये और वहाँ सुखपूर्वक बैठे हुए पापरहित महात्मा ब्रह्माजीका दर्शन करके उन महर्षि ब्राह्मणोंने विनयपूर्वक उन्हें प्रणाम किया । फिर तुम्हारी ही तरह अपने परम कल्याणके विषयमें पूछा—॥२५—२८॥ “श्रेष्ठ कर्म किस प्रकार करना चाहिये? मनुष्य पापसे किस प्रकार छूटता है? कौन-से मार्ग हमारे लिये कल्याणकारक हैं? सत्य क्या है? और पाप क्या है?
+hi: पहलेकी बात है, प्रजापति दक्ष, भरद्वाज, गौतम, भृगुनन्दन शुक्र, वसिष्ठ, कश्यप, विश्वामित्र और अत्रि आदि महर्षि अपने कर्मोंद्वारा समस्त मार्गोंमें भटकतेभटकते जब बहुत थक गये, तब एकत्रित हो आपसमें जिज्ञासा करते हुए परम वृद्ध अंगिरा मुनिको आगे करके ब्रह्मलोकमें गये और वहाँ सुखपूर्वक बैठे हुए पापरहित महात्मा ब्रह्माजीका दर्शन करके उन महर्षि ब्राह्मणोंने विनयपूर्वक उन्हें प्रणाम किया । फिर तुम्हारी ही तरह अपने परम कल्याणके विषयमें पूछा—॥२५—२८॥
+
+--- verse 29 ---
+deva:
+कथं कर्म क्रियात् साधु कथं मुच्येत किल्बिषात् ।
+केनोमार्गाःशिवाश्चस्युःकिंसत्यंकिंचदुष्कृतम् ॥
+iast:
+kathaṁ karma kriyāt sādhu kathaṁ mucyeta kilbiṣāt |
+kenomārgāḥśivāścasyuḥkiṁsatyaṁkiṁcaduṣkṛtam ||
+hi: “श्रेष्ठ कर्म किस प्रकार करना चाहिये? मनुष्य पापसे किस प्रकार छूटता है? कौन-से मार्ग हमारे लिये कल्याणकारक हैं? सत्य क्या है? और पाप क्या है?
 
 --- verse 30 ---
 deva:
-कथं कर्म क्रियात् साधु कथं मुच्येत किल्बिषात् ।
-केनोमार्गाःशिवाश्चस्युःकिंसत्यंकिंचदुष्कृतम् ।
 कौ चोभौ कर्मणां मार्गौ प्राप्नुयुर्दक्षिणोत्तरौ ।
 प्रलयं चापवर्गं च भूतानां प्रभवाप्ययौ ॥
 iast:
-kathaṁ karma kriyāt sādhu kathaṁ mucyeta kilbiṣāt |
-kenomārgāḥśivāścasyuḥkiṁsatyaṁkiṁcaduṣkṛtam |
 kau cobhau karmaṇāṁ mārgau prāpnuyurdakṣiṇottarau |
 pralayaṁ cāpavargaṁ ca bhūtānāṁ prabhavāpyayau ||
 hi: “तथा कर्मोंके वे दो मार्ग कौन-से हैं, जिनसे मनुष्य दक्षिणायन और उत्तरायण गतिको प्राप्त होते हैं? प्रलय और मोक्ष क्या हैं? एवं प्राणियोंके जन्म और मरण क्या हैं?”

@@ -10,9 +10,9 @@ Sort: 14028
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 28 verses here. Verse numbers not found by the reader, to be checked against the page: 21. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 28 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 27, plus the closing colophon printed unnumbered.
+Verse count: 28, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -213,17 +213,22 @@ deva:
 iast:
 śṛṇoṣyākāśajān śabdān manasā manyase matim |
 sarvāṇyetāni bhūtāni prāṇā iti ca manyase ||
-hi: अध्वर्युने कहा— यते! यह तो तुम मानते ही हो कि सभी भूतोंमें प्राण है, तो भी तुम पृथ्वीके गन्ध गुणोंका उपभोग करते हो, जलमय रसोंको पीते हो, तेजके गुण? रूपका दर्शन करते हो और वायुके गुण स्पर्शको छूते हो, आकाशजनित शब्दोंको सुनते हो और मनसे मतिका मनन करते हो एक ओर तो तुम किसी प्राणीके प्राण लेनेके कार्यसे निवृत्त हो और दूसरी ओर हिंसामें लगे हुए हो । द्विजवर! कोई भी चेष्टा हिंसाके बिना नहीं होती । फिर तुम कैसे समझते हो कि तुम्हारे द्वारा अहिंसाका ही पालन हो रहा है? यतिरुवाच
+hi: अध्वर्युने कहा— यते! यह तो तुम मानते ही हो कि सभी भूतोंमें प्राण है, तो भी तुम पृथ्वीके गन्ध गुणोंका उपभोग करते हो, जलमय रसोंको पीते हो, तेजके गुण? रूपका दर्शन करते हो और वायुके गुण स्पर्शको छूते हो, आकाशजनित शब्दोंको सुनते हो और मनसे मतिका मनन करते हो
+
+--- verse 21 ---
+deva:
+प्राणादाने निवृत्तोऽसि हिंसायां वर्तते भवान् ।
+नास्ति चेष्टा विना हिंसां किं वा त्वं मन्यसे द्विज ॥
+iast:
+prāṇādāne nivṛtto'si hiṁsāyāṁ vartate bhavān |
+nāsti ceṣṭā vinā hiṁsāṁ kiṁ vā tvaṁ manyase dvija ||
+hi: एक ओर तो तुम किसी प्राणीके प्राण लेनेके कार्यसे निवृत्त हो और दूसरी ओर हिंसामें लगे हुए हो । द्विजवर! कोई भी चेष्टा हिंसाके बिना नहीं होती । फिर तुम कैसे समझते हो कि तुम्हारे द्वारा अहिंसाका ही पालन हो रहा है? यतिरुवाच
 
 --- verse 22 ---
 deva:
-प्राणादाने निवृत्तोऽसि हिंसायां वर्तते भवान् ।
-नास्ति चेष्टा विना हिंसां किं वा त्वं मन्यसे द्विज ।
 अक्षरं च क्षरं चैव द्वैधीभावोऽयमात्मनः ।
 अक्षरं तत्र सद्भावः स्वभावः क्षर उच्यते ॥
 iast:
-prāṇādāne nivṛtto'si hiṁsāyāṁ vartate bhavān |
-nāsti ceṣṭā vinā hiṁsāṁ kiṁ vā tvaṁ manyase dvija |
 akṣaraṁ ca kṣaraṁ caiva dvaidhībhāvo'yamātmanaḥ |
 akṣaraṁ tatra sadbhāvaḥ svabhāvaḥ kṣara ucyate ||
 hi: यतिने कहा— आत्माके दो रूप हैं—एक अक्षर और दूसरा क्षर । जिसकी सत्ता तीनों कालोंमें कभी नहींमिटती वह सत्स्वरूप अक्षर (अविनाशी) कहा गया है तथाजिसका सर्वथा और सभी कालोंमें अभाव है, वह क्षर कहलाताहै

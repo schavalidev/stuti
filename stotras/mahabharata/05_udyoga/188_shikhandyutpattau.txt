@@ -10,9 +10,9 @@ Sort: 5188
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 20 verses here. Verse numbers not found by the reader, to be checked against the page: 7. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 20 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 19, plus the closing colophon printed unnumbered.
+Verse count: 20, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -62,7 +62,7 @@ deva:
 iast:
 bhagavan putramicchāmi bhīṣmaṁ praticikīrṣayā |
 ityukto devadevena strīpumāṁste bhaviṣyati ||
-hi: हमलोगोंके वधके लिये पुत्र पानेका निश्चित संकल्प लेकर उन्होंने यह कहते हुए घोर तपस्या की थी कि “महादेव! मुझे कन्या नहीं, पुत्र प्राप्त हो । भगवन्! मैं भीष्मसे बदला लेनेके लिये पुत्र चाहता हूँ” । यह सुनकर देवाधिदेव महादेवजीने कहा—“भूपाल! तुम्हें पहले कन्या प्राप्त होगी, फिर वही पुरुष हो जायगी । अब तुम लौटो । मैंने जो कहा है वह कभी मिथ्या नहीें हो सकता”॥४-५ ॥
+hi: हमलोगोंके वधके लिये पुत्र पानेका निश्चित संकल्प लेकर उन्होंने यह कहते हुए घोर तपस्या की थी कि “महादेव! मुझे कन्या नहीं, पुत्र प्राप्त हो । भगवन्! मैं भीष्मसे बदला लेनेके लिये पुत्र चाहता हूँ” । यह सुनकर देवाधिदेव महादेवजीने कहा—“भूपाल! तुम्हें पहले कन्या प्राप्त होगी, फिर वही पुरुष हो जायगी । अब तुम लौटो । मैंने जो कहा है वह कभी मिथ्या नहीें हो सकता”
 
 --- verse 6 ---
 deva:
@@ -72,15 +72,19 @@ iast:
 nivartasva mahīpāla naitajjātvanyathā bhavet |
 sa tu gatvā ca nagaraṁ bhāryāmidamuvāca ha ||
 
---- verse 8 ---
+--- verse 7 ---
 deva:
 कृतो यत्नो महादेवस्तपसाऽऽराधितो मया ।
-कन्या भूत्वा पुमान् भावी इति चोक्तोऽस्मि शम्भुना ।
+कन्या भूत्वा पुमान् भावी इति चोक्तोऽस्मि शम्भुना ॥
+iast:
+kṛto yatno mahādevastapasā''rādhito mayā |
+kanyā bhūtvā pumān bhāvī iti cokto'smi śambhunā ||
+
+--- verse 8 ---
+deva:
 पुनः पुनर्याच्यमानो दिष्टमित्यब्रवीच्छिवः ।
 न तदन्यच्च भविता भवितव्यं हि तत् तथा ॥
 iast:
-kṛto yatno mahādevastapasā''rādhito mayā |
-kanyā bhūtvā pumān bhāvī iti cokto'smi śambhunā |
 punaḥ punaryācyamāno diṣṭamityabravīcchivaḥ |
 na tadanyacca bhavitā bhavitavyaṁ hi tat tathā ||
 hi: तब राजा द्रुपद नगरको लौट गये और अपनी पत्नीसे इस प्रकार बोले—“देवि! मैंने बड़ा प्रयत्न किया । तपस्याके द्वारा महादेवजीकी आराधना की । तब भगवान् शंकरने प्रसन्न होकर कहा—पहले तुम्हें पुत्री होगी; फिर वही पुत्रके रूपमें परिणत हो जायगी । मैंने बार-बार केवल पुत्रके लिये याचना की; परंतु भगवान् शिवने इसे दैवका विधान बताया है और कहा—“यह बदल नहीं सकता । जो कहा गया है, वही होगा”॥६—८॥
@@ -100,7 +104,7 @@ deva:
 iast:
 lebhe garbhaṁ yathākālaṁ vidhidṛṣṭena karmaṇā |
 pārṣatasya mahīpāla yathā māṁ nārado'bravīt ||
-hi: तदनन्तर द्रुपदराजकी मनस्विनी पत्नीने नियमपूर्वक रहकर द्रुपदके साथ संयोग किया । शास्त्रीय विधिसे गर्भाधान-संस्कार होनेपर यथासमय उसने गर्भ धारण किया । राजन्! जैसा कि मुझसे नारदजीने कहा था । द्रुपदकी कमलनयनी रानीने इसी प्रकार गर्भ धारण किया॥९-१० ॥
+hi: तदनन्तर द्रुपदराजकी मनस्विनी पत्नीने नियमपूर्वक रहकर द्रुपदके साथ संयोग किया । शास्त्रीय विधिसे गर्भाधान-संस्कार होनेपर यथासमय उसने गर्भ धारण किया । राजन्! जैसा कि मुझसे नारदजीने कहा था । द्रुपदकी कमलनयनी रानीने इसी प्रकार गर्भ धारण किया
 
 --- verse 11 ---
 deva:
@@ -126,7 +130,7 @@ deva:
 iast:
 aputrasya sato rājño drupadasya mahīpateḥ |
 yathākālaṁ tu sā devī mahiṣī drupadasya ha ||
-hi: नरेश्वर! पुत्रहीन राजा द्रुपदकी उस महारानीने समय आनेपर एक परम सुन्दरी कन्याको जन्म दिया॥१३ ॥
+hi: नरेश्वर! पुत्रहीन राजा द्रुपदकी उस महारानीने समय आनेपर एक परम सुन्दरी कन्याको जन्म दिया
 
 --- verse 14 ---
 deva:
@@ -135,7 +139,7 @@ deva:
 iast:
 kanyāṁ pravararūpāṁ tu prājāyata narādhipa |
 aputrasya tu rājñaḥ sā drupadasya manasvinī ||
-hi: राजेन्द्र! तब पुत्रहीन राजा द्रुपदकी मनस्विनी रानीने यह घोषणा करा दी कि यह मेरा पुत्र है॥१४ ॥
+hi: राजेन्द्र! तब पुत्रहीन राजा द्रुपदकी मनस्विनी रानीने यह घोषणा करा दी कि यह मेरा पुत्र है
 
 --- verse 15 ---
 deva:

@@ -10,7 +10,7 @@ Sort: 15011
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 25 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 25 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 25, plus the closing colophon printed unnumbered.
 
@@ -60,7 +60,7 @@ deva:
 iast:
 droṇasya somadattasya bāhlīkasya ca dhīmataḥ |
 putrāṇāṁ caiva sarveṣāṁ ye cānye suhṛdo hatāḥ ||
-hi: “कुरुकुलश्रेष्ठ! इस समय वे तुमसे कुछ धन लेना चाहते हैं । उनकी इच्छा है कि महात्मा भीष्म, द्रोणाचार्य, सोमदत्त, बुद्धिमान् बाह्लीक और युद्धमें मारे गये अपने समस्त पुत्रों तथा अन्य सुहृदोंका श्राद्ध करें॥ “यदि तुम्हारी सम्मति हो तो वे उस नराधम सिन्धुराज जयद्रथका भी श्राद्ध करना चाहते हैं”॥५ ॥
+hi: “कुरुकुलश्रेष्ठ! इस समय वे तुमसे कुछ धन लेना चाहते हैं । उनकी इच्छा है कि महात्मा भीष्म, द्रोणाचार्य, सोमदत्त, बुद्धिमान् बाह्लीक और युद्धमें मारे गये अपने समस्त पुत्रों तथा अन्य सुहृदोंका श्राद्ध करें॥ “यदि तुम्हारी सम्मति हो तो वे उस नराधम सिन्धुराज जयद्रथका भी श्राद्ध करना चाहते हैं”
 
 --- verse 6 ---
 deva:
@@ -78,7 +78,7 @@ deva:
 iast:
 hṛṣṭaḥ sampūjayāmāsa guḍākeśaśca pāṇḍavaḥ |
 na ca bhīmo dṛḍhakrodhastad vaco jagṛhe tadā ||
-hi: परंतु महातेजस्वी भीमसेनके हृदयमें उनके प्रति अमिट क्रोध जमा हुआ था । उन्हें दुर्योधनके अत्याचारोंका स्मरण हो आया, अतः उन्होंने विदुरजीकी बात नहीं स्वीकार की॥७ ॥
+hi: परंतु महातेजस्वी भीमसेनके हृदयमें उनके प्रति अमिट क्रोध जमा हुआ था । उन्हें दुर्योधनके अत्याचारोंका स्मरण हो आया, अतः उन्होंने विदुरजीकी बात नहीं स्वीकार की
 
 --- verse 8 ---
 deva:
@@ -87,7 +87,7 @@ deva:
 iast:
 vidurasya mahātejā duryodhanakṛtaṁ smaran |
 abhiprāyaṁ viditvā tu bhīmasenasya phālgunaḥ ||
-hi: भीमसेनके उस अभिप्रायको जानकर किरीटधारी अर्जुन कुछ विनीत हो उन नरश्रेष्ठसे इस प्रकार बोले—॥८ ॥
+hi: भीमसेनके उस अभिप्रायको जानकर किरीटधारी अर्जुन कुछ विनीत हो उन नरश्रेष्ठसे इस प्रकार बोले—
 
 --- verse 9 ---
 deva:
@@ -96,7 +96,7 @@ deva:
 iast:
 kirīṭī kiṁcidānamya tamuvāca nararṣabham |
 bhīma rājā pitā vṛddho vanavāsāya dīkṣitaḥ ||
-hi: “भैया भीम! राजा धृतराष्ट्र हमारे ताऊ और वृद्ध पुरुष हैं । इस समय वे वनवासकी दीक्षा ले चुके हैं और जानेके पहले वे भीष्म आदि समस्त सुहृदोंका और्ध्वदेहिक श्राद्ध कर लेना चाहते हैं॥९ ॥
+hi: “भैया भीम! राजा धृतराष्ट्र हमारे ताऊ और वृद्ध पुरुष हैं । इस समय वे वनवासकी दीक्षा ले चुके हैं और जानेके पहले वे भीष्म आदि समस्त सुहृदोंका और्ध्वदेहिक श्राद्ध कर लेना चाहते हैं
 
 --- verse 10 ---
 deva:
@@ -105,7 +105,7 @@ deva:
 iast:
 dātumicchati sarveṣāṁ suhṛdāmaurdhvadehikam |
 bhavatā nirjitaṁ vittaṁ dātumicchati kauravaḥ ||
-hi: “महाबाहो! कुरुपति धृतराष्ट्र आपके द्वारा जीते गये धनको आपसे माँगकर उसे भीष्म आदिके लिये देना चाहते हैं; अतः आपको इसके लिये स्वीकृति दे देनी चाहिये॥१० ॥
+hi: “महाबाहो! कुरुपति धृतराष्ट्र आपके द्वारा जीते गये धनको आपसे माँगकर उसे भीष्म आदिके लिये देना चाहते हैं; अतः आपको इसके लिये स्वीकृति दे देनी चाहिये
 
 --- verse 11 ---
 deva:
@@ -114,7 +114,7 @@ deva:
 iast:
 bhīṣmādīnāṁ mahābāho tadanujñātumarhasi |
 diṣṭyā tvadya mahābāho dhṛtarāṣṭraḥ prayācate ||
-hi: “महाबाहो! सौभाग्यकी बात है कि आज राजा धृतराष्ट्र हमलोगोंसे धनकी याचना करते हैं । समयका उलट-फेर तो देखिये । पहले हमलोग जिनसे याचना करते थे, आज वे ही हमसे याचना करते हैं॥११ ॥
+hi: “महाबाहो! सौभाग्यकी बात है कि आज राजा धृतराष्ट्र हमलोगोंसे धनकी याचना करते हैं । समयका उलट-फेर तो देखिये । पहले हमलोग जिनसे याचना करते थे, आज वे ही हमसे याचना करते हैं
 
 --- verse 12 ---
 deva:
@@ -123,7 +123,7 @@ deva:
 iast:
 yācito yaḥ purāsmābhiḥ paśya kālasya paryayam |
 yo'sau pṛthivyāḥ kṛtsnāyā bhartā bhūtvā narādhipaḥ ||
-hi: “एक दिन जो सम्पूर्ण भूमण्डलका भरण-पोषण करनेवाले नरेश थे, उनके सारे मन्त्री और सहायक शत्रुओंद्वारा मार डाले गये और आज वे वनमें जाना चाहते हैं॥१२ ॥
+hi: “एक दिन जो सम्पूर्ण भूमण्डलका भरण-पोषण करनेवाले नरेश थे, उनके सारे मन्त्री और सहायक शत्रुओंद्वारा मार डाले गये और आज वे वनमें जाना चाहते हैं
 
 --- verse 13 ---
 deva:
@@ -132,7 +132,7 @@ deva:
 iast:
 parairvinihatāmātyo vanaṁ gantumabhīpsati |
 mā te'nyat puruṣavyāghra dānād bhavatu darśanam ||
-hi: “पुरुषसिंह! अतः आप उन्हें धन देनेके सिवा दूसरा कोई दृष्टिकोण न अपनावें । महाबाहो! उनकी याचना ठुकरा देनेसे बढ़कर हमारे लिये और कोई कलंककी बात न होगी । उन्हें धन न देनेसे हमें अधर्मका भी भागी होना पड़ेगा॥१३ ॥
+hi: “पुरुषसिंह! अतः आप उन्हें धन देनेके सिवा दूसरा कोई दृष्टिकोण न अपनावें । महाबाहो! उनकी याचना ठुकरा देनेसे बढ़कर हमारे लिये और कोई कलंककी बात न होगी । उन्हें धन न देनेसे हमें अधर्मका भी भागी होना पड़ेगा
 
 --- verse 14 ---
 deva:
@@ -141,7 +141,7 @@ deva:
 iast:
 ayaśasyamato'nyat syādadharmaśca mahābhuja |
 rājānamupaśikṣasva jyeṣṭhaṁ bhrātaramīśvaram ||
-hi: “आप अपने बड़े भाई ऐश्वर्यशाली महाराज युधिष्ठिरके बर्तावसे शिक्षा ग्रहण करें । भरतश्रेष्ठ! आप भी दूसरोंको देनेके ही योग्य हैं; दूसरोंसे लेनेके योग्य नहीं”॥१४ ॥
+hi: “आप अपने बड़े भाई ऐश्वर्यशाली महाराज युधिष्ठिरके बर्तावसे शिक्षा ग्रहण करें । भरतश्रेष्ठ! आप भी दूसरोंको देनेके ही योग्य हैं; दूसरोंसे लेनेके योग्य नहीं”
 
 --- verse 15 ---
 deva:
@@ -150,7 +150,7 @@ deva:
 iast:
 arhastvamapi dātuṁ vai nādātuṁ bharatarṣabha |
 evaṁ bruvāṇaṁ bībhatsuṁ dharmarājo'pyapūjayat ||
-hi: ऐसी बात कहते हुए अर्जुनकी धर्मराज युधिष्ठिरने भूरि-भूरि प्रशंसा की । तब भीमसेनने कुपित होकर उनसे यह बात कही—॥१५ ॥
+hi: ऐसी बात कहते हुए अर्जुनकी धर्मराज युधिष्ठिरने भूरि-भूरि प्रशंसा की । तब भीमसेनने कुपित होकर उनसे यह बात कही—
 
 --- verse 16 ---
 deva:
@@ -167,7 +167,7 @@ deva:
 iast:
 somadattasya nṛpaterbhūriśravasa eva ca |
 bāhlīkasya ca rājarṣerdroṇasya ca mahātmanaḥ ||
-hi: “अर्जुन! हमलोग स्वयं ही भीष्म, राजा सोमदत्त, भूरिश्रवा, राजर्षि बाह्लीक, महात्मा द्रोणाचार्य तथा अन्य सब सम्बन्धियोंका श्राद्ध करेंगे । हमारी माता कुन्ती कर्णके लिये पिण्डदान करेगी॥१६-१७ ॥
+hi: “अर्जुन! हमलोग स्वयं ही भीष्म, राजा सोमदत्त, भूरिश्रवा, राजर्षि बाह्लीक, महात्मा द्रोणाचार्य तथा अन्य सब सम्बन्धियोंका श्राद्ध करेंगे । हमारी माता कुन्ती कर्णके लिये पिण्डदान करेगी
 
 --- verse 18 ---
 deva:
@@ -176,7 +176,7 @@ deva:
 iast:
 anyeṣāṁ caiva sarveṣāṁ kuntī karṇāya dāsyati |
 śrāddhāni puruṣavyāghra mā prādāt kauravo nṛpaḥ ||
-hi: “पुरुषसिंह! मेरा यही विचार है कि कुरुवंशी राजा धृतराष्ट्र उक्त महानुभावोंका श्राद्ध न करें । इसके लिये हमारे शत्रु हमारी निन्दा न करें॥१८ ॥
+hi: “पुरुषसिंह! मेरा यही विचार है कि कुरुवंशी राजा धृतराष्ट्र उक्त महानुभावोंका श्राद्ध न करें । इसके लिये हमारे शत्रु हमारी निन्दा न करें
 
 --- verse 19 ---
 deva:
@@ -185,7 +185,7 @@ deva:
 iast:
 iti me vartate buddhirmā no nindantu śatravaḥ |
 kaṣṭāt kaṣṭataraṁ yāntu sarve duryodhanādayaḥ ||
-hi: “जिन कुलांगारोंने इस सारी पृथ्वीका विनाश करा डाला, वे दुर्योधन आदि सब लोग भारी-से-भारी कष्टमें पड़ जायँ”॥१९ ॥
+hi: “जिन कुलांगारोंने इस सारी पृथ्वीका विनाश करा डाला, वे दुर्योधन आदि सब लोग भारी-से-भारी कष्टमें पड़ जायँ”
 
 --- verse 20 ---
 deva:
@@ -194,7 +194,7 @@ deva:
 iast:
 yairiyaṁ pṛthivī kṛtsnā ghātitā kulapāṁsanaiḥ |
 kutastvamasi vismṛtya vairaṁ dvādaśavārṣikam ||
-hi: “तुम वह पुराना वैर, वह बारह वर्षोंका वनवास और द्रौपदीके शोकको बढ़ानेवाला एक वर्षका गहन अज्ञातवास सहसा भूल कैसे गये?॥२० ॥
+hi: “तुम वह पुराना वैर, वह बारह वर्षोंका वनवास और द्रौपदीके शोकको बढ़ानेवाला एक वर्षका गहन अज्ञातवास सहसा भूल कैसे गये?
 
 --- verse 21 ---
 deva:
@@ -211,7 +211,7 @@ deva:
 iast:
 kṛṣṇājinopasaṁvīto hṛtābharaṇabhūṣaṇaḥ |
 sārdhaṁ pāñcālaputryā tvaṁ rājānamupajagmivān ||
-hi: “उन दिनों धृतराष्ट्रका हमारे प्रति स्नेह कहाँ चला गया था? जब तुम्हारे आभरण एवं आभूषण उतार लिये गये और तुम काले मृगचर्मसे अपने शरीरको ढँककर द्रौपदीके साथ राजाके समीप गये, उस समय द्रोणाचार्य और भीष्म कहाँ थे? सोमदत्तजी भी कहाँ चले गये थे॥२१-२२ ॥
+hi: “उन दिनों धृतराष्ट्रका हमारे प्रति स्नेह कहाँ चला गया था? जब तुम्हारे आभरण एवं आभूषण उतार लिये गये और तुम काले मृगचर्मसे अपने शरीरको ढँककर द्रौपदीके साथ राजाके समीप गये, उस समय द्रोणाचार्य और भीष्म कहाँ थे? सोमदत्तजी भी कहाँ चले गये थे
 
 --- verse 23 ---
 deva:
@@ -229,7 +229,7 @@ deva:
 iast:
 na tadā tvāṁ pitā jyeṣṭhaḥ pitṛtvenābhivīkṣate |
 kiṁ te tad vismṛtaṁ pārtha yadeṣa kulapāṁsanaḥ ||
-hi: “पार्थ! क्या तुम उस बातको भूल गये, जब कि यह कुलांगार दुर्बुद्धि धृतराष्ट्र जुआ आरम्भ कराकर विदुरजीसे बार-बार पूछता था कि “इस दाँवमें हमलोगोंने क्या जीता है?”॥२४ ॥
+hi: “पार्थ! क्या तुम उस बातको भूल गये, जब कि यह कुलांगार दुर्बुद्धि धृतराष्ट्र जुआ आरम्भ कराकर विदुरजीसे बार-बार पूछता था कि “इस दाँवमें हमलोगोंने क्या जीता है?”
 
 --- verse 25 ---
 deva:

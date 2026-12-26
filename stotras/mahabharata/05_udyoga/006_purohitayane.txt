@@ -10,7 +10,7 @@ Sort: 5006
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 19, plus the closing colophon printed unnumbered.
 
@@ -70,7 +70,7 @@ deva:
 iast:
 vidureṇānunīto'pi putramevānuvartate |
 śakunirbuddhipūrvaṁ hi kuntīputraṁ samāhvayat ||
-hi: विदुरजीके अनुनय-विनय करनेपर भी धृतराष्ट्र अपने पुत्रका ही अनुसरण करते हैं । शकुनिने स्वयं जूएके खेलमें प्रवीण होकर यह जानते हुए भी कि युधिष्ठिर जूएके खिलाड़ी नहीं हैं, वे क्षत्रियधर्मपर चलनेवाले शुद्धात्मा पुरुष हैं, उन्हें समझ-बूझकर जूएके लिये बुलाया॥६ ॥
+hi: विदुरजीके अनुनय-विनय करनेपर भी धृतराष्ट्र अपने पुत्रका ही अनुसरण करते हैं । शकुनिने स्वयं जूएके खेलमें प्रवीण होकर यह जानते हुए भी कि युधिष्ठिर जूएके खिलाड़ी नहीं हैं, वे क्षत्रियधर्मपर चलनेवाले शुद्धात्मा पुरुष हैं, उन्हें समझ-बूझकर जूएके लिये बुलाया
 
 --- verse 7 ---
 deva:
@@ -88,7 +88,7 @@ deva:
 iast:
 na kasyāñcidavasthāyāṁ rājyaṁ dāsyanti vai svayam |
 bhavāṁstu dharmasaṁyuktaṁ dhṛtarāṣṭraṁ bruvan vacaḥ ||
-hi: परंतु आप राजा धृतराष्ट्रसे धर्मयुक्त बातें कहकर उनके योद्धाओंका मन निश्चय ही अपनी ओर फेर लेंगे॥८ ॥
+hi: परंतु आप राजा धृतराष्ट्रसे धर्मयुक्त बातें कहकर उनके योद्धाओंका मन निश्चय ही अपनी ओर फेर लेंगे
 
 --- verse 9 ---
 deva:
@@ -97,7 +97,7 @@ deva:
 iast:
 manāṁsi tasya yodhānāṁ dhruvamāvartayiṣyati |
 viduraścāpi tad vākyaṁ sādhayiṣyati tāvakam ||
-hi: विदुरजी भी वहाँ आपके वचनोंका समर्थन करेंगे तथा आप भीष्म, द्रोण एवं कृपाचार्य आदिमें भेद उत्पन्न कर देंगे॥९ ॥
+hi: विदुरजी भी वहाँ आपके वचनोंका समर्थन करेंगे तथा आप भीष्म, द्रोण एवं कृपाचार्य आदिमें भेद उत्पन्न कर देंगे
 
 --- verse 10 ---
 deva:
@@ -106,7 +106,7 @@ deva:
 iast:
 bhīṣmadroṇakṛpādīnāṁ bhedaṁ saṁjanayiṣyati |
 amātyeṣu ca bhinneṣu yodheṣu vimukheṣu ca ||
-hi: जब मन्त्रियोंमें फूट पड़ जायगी और योद्धा भी विमुख होकर चल देंगे, तब उनका (प्रधान) कार्य होगा—पुनः नूतन सेनाका संग्रह और संगठन॥ १० ॥
+hi: जब मन्त्रियोंमें फूट पड़ जायगी और योद्धा भी विमुख होकर चल देंगे, तब उनका (प्रधान) कार्य होगा—पुनः नूतन सेनाका संग्रह और संगठन
 
 --- verse 11 ---
 deva:
@@ -115,7 +115,7 @@ deva:
 iast:
 punarekatrakaraṇaṁ teṣāṁ karma bhaviṣyati |
 etasminnantare pārthāḥ sukhamekāgrabuddhayaḥ ||
-hi: इसी बीचमें एकाग्रचित्तवाले कुन्तीकुमार अनायास ही सेनाका संगठन और द्रव्यका संग्रह कर लेंगे॥११ ॥
+hi: इसी बीचमें एकाग्रचित्तवाले कुन्तीकुमार अनायास ही सेनाका संगठन और द्रव्यका संग्रह कर लेंगे
 
 --- verse 12 ---
 deva:
@@ -124,7 +124,7 @@ deva:
 iast:
 senākarma kariṣyanti dravyāṇāṁ caiva saṁcayam |
 vidyamāneṣu ca sveṣu lambamāne tathā tvayi ||
-hi: जब वहाँ हमारे स्वजन उपस्थित रहेंगे और आप भी वहाँ रहकर लौटनेमें विलम्ब करते रहेंगे, तब निस्संदेह वे सैन्यसंग्रहका कार्य उतने अच्छे ढंगसे नहीं कर सकेंगे॥१२ ॥
+hi: जब वहाँ हमारे स्वजन उपस्थित रहेंगे और आप भी वहाँ रहकर लौटनेमें विलम्ब करते रहेंगे, तब निस्संदेह वे सैन्यसंग्रहका कार्य उतने अच्छे ढंगसे नहीं कर सकेंगे
 
 --- verse 13 ---
 deva:
@@ -133,7 +133,7 @@ deva:
 iast:
 na tathā te kariṣyanti senākarma na saṁśayaḥ |
 etat prayojanaṁ cātra prādhānyenopalabhyate ||
-hi: वहाँ आपके जानेका यही प्रयोजन प्रधानरूपसे दिखायी देता है । यह भी सम्भव है कि आपकी संगतिसे धृतराष्ट्रका मन बदल जाय और वे आपकी धर्मानुकूल बात स्वीकार कर लें॥१३ ॥
+hi: वहाँ आपके जानेका यही प्रयोजन प्रधानरूपसे दिखायी देता है । यह भी सम्भव है कि आपकी संगतिसे धृतराष्ट्रका मन बदल जाय और वे आपकी धर्मानुकूल बात स्वीकार कर लें
 
 --- verse 14 ---
 deva:
@@ -150,7 +150,7 @@ deva:
 iast:
 kṛpāluṣu parikleśān pāṇḍavīyān prakīrtayan |
 vṛddheṣu kuladharmaṁ ca bruvan pūrvairanuṣṭhitam ||
-hi: आप धर्मपरायण तो हैं ही, वहाँ धर्मानुकूल बर्ताव करते हुए कौरवकुलमें जो कृपालु वृद्ध पुरुष हैं, उनके समक्ष पूर्वपुरुषोंद्वारा आचरित कुलधर्मका प्रतिपादन एवं पाण्डवोंके क्लेशोंका वर्णन कीजियेगा । इस प्रकार आप उनका मन दुर्योधनकी ओरसे फोड़ लेंगे, इसमें मुझे कोई संशय नहीं है॥१४-१५ ॥
+hi: आप धर्मपरायण तो हैं ही, वहाँ धर्मानुकूल बर्ताव करते हुए कौरवकुलमें जो कृपालु वृद्ध पुरुष हैं, उनके समक्ष पूर्वपुरुषोंद्वारा आचरित कुलधर्मका प्रतिपादन एवं पाण्डवोंके क्लेशोंका वर्णन कीजियेगा । इस प्रकार आप उनका मन दुर्योधनकी ओरसे फोड़ लेंगे, इसमें मुझे कोई संशय नहीं है
 
 --- verse 16 ---
 deva:
@@ -159,7 +159,7 @@ deva:
 iast:
 vibhetsyati manāṁsyeṣāmiti me nātra saṁśayaḥ |
 na ca tebhyo bhayaṁ te'sti brāhmaṇo hyasi vedavit ||
-hi: आपको उनसे कोई भय नहीं है; क्योंकि आप वेदवेत्ता ब्राह्मण हैं । विशेषतः दूतकर्ममें नियुक्त और वृद्ध हैं॥१६ ॥
+hi: आपको उनसे कोई भय नहीं है; क्योंकि आप वेदवेत्ता ब्राह्मण हैं । विशेषतः दूतकर्ममें नियुक्त और वृद्ध हैं
 
 --- verse 17 ---
 deva:

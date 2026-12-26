@@ -10,9 +10,9 @@ Sort: 5145
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 12 verses here. Verse numbers not found by the reader, to be checked against the page: 8, 10. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 12 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 10, plus the closing colophon printed unnumbered.
+Verse count: 12, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -65,12 +65,10 @@ hi: दुर्धर्ष पुत्र! मैंने पिताके
 
 --- verse 6 ---
 deva:
-स त्वं भ्रातृ ।
-नसम्बुद्ध्य मोहाद् यदुपसेवसे ।
+स त्वं भ्रातृनसम्बुद्ध्य मोहाद् यदुपसेवसे ।
 धार्तराष्ट्रान् न तद् युक्तं त्वयि पुत्र विशेषतः ॥
 iast:
-sa tvaṁ bhrātṛ |
-nasambuddhya mohād yadupasevase |
+sa tvaṁ bhrātṛnasambuddhya mohād yadupasevase |
 dhārtarāṣṭrān na tad yuktaṁ tvayi putra viśeṣataḥ ||
 hi: बेटा! तुम जो अपने भाइयोंसे अपरिचित रहकर मोहवश धृतराष्ट्रके पुत्रोंकी सेवा कर रहे हो, वह तुम्हारे लिये कदापि योग्य नहीं है
 
@@ -81,30 +79,40 @@ deva:
 iast:
 etad dharmaphalaṁ putra narāṇāṁ dharmaniścaye |
 yat tuṣyantyasya pitaro mātā cāpyekadarśinī ||
-hi: बेटा! धर्मशास्त्रमें मनुष्योंके लिये यही धर्मका उत्तम फल बताया गया है कि उनके पिता आदि गुरुजन तथा एकमात्र पुत्रपर ही दृष्टि रखनेवाली माता उनसे संतुष्ट रहें अर्जुनने पूर्वकालमें जिसका उपार्जन किया थाऔर दुष्टोंने लोभवश जिसे हर लिया है, युधिष्ठिरकी उस राज्यलक्ष्मीको तुम धृतराष्ट्रपुत्रोंसे छीनकर भाइयोंसहित उसका उपभोग करो
+hi: बेटा! धर्मशास्त्रमें मनुष्योंके लिये यही धर्मका उत्तम फल बताया गया है कि उनके पिता आदि गुरुजन तथा एकमात्र पुत्रपर ही दृष्टि रखनेवाली माता उनसे संतुष्ट रहें
+
+--- verse 8 ---
+deva:
+अर्जुनेनार्जितां पूर्वं हृतां लोभादसाधुभिः ।
+आच्छिद्य धार्तराष्ट्रेभ्यो भुङ्क्ष्व यौधिष्ठिरीं श्रियम् ॥
+iast:
+arjunenārjitāṁ pūrvaṁ hṛtāṁ lobhādasādhubhiḥ |
+ācchidya dhārtarāṣṭrebhyo bhuṅkṣva yaudhiṣṭhirīṁ śriyam ||
+hi: अर्जुनने पूर्वकालमें जिसका उपार्जन किया थाऔर दुष्टोंने लोभवश जिसे हर लिया है, युधिष्ठिरकी उस राज्यलक्ष्मीको तुम धृतराष्ट्रपुत्रोंसे छीनकर भाइयोंसहित उसका उपभोग करो
 
 --- verse 9 ---
 deva:
-अर्जुनेनार्जितां पूर्वं हृतां लोभादसाधुभिः ।
-आच्छिद्य धार्तराष्ट्रेभ्यो भुङ्क्ष्व यौधिष्ठिरीं श्रियम् ।
 अद्य पश्यन्ति कुरवः कर्णार्जुनसमागमम् ।
 सौभ्रात्रेण समालक्ष्य संनमन्तामसाधवः ॥
 iast:
-arjunenārjitāṁ pūrvaṁ hṛtāṁ lobhādasādhubhiḥ |
-ācchidya dhārtarāṣṭrebhyo bhuṅkṣva yaudhiṣṭhirīṁ śriyam |
 adya paśyanti kuravaḥ karṇārjunasamāgamam |
 saubhrātreṇa samālakṣya saṁnamantāmasādhavaḥ ||
-hi: आज उत्तम बन्धुजनोचित स्नेहके साथ कर्ण और अर्जुनका मिलन कौरवलोग देखें और इसे देखकर दुष्टलोग नतमस्तक हों कर्ण और अर्जुन दोनों मिलकर वैसे ही बलशाली हैं जैसे बलराम और श्रीकृष्ण । बेटा! तुम दोनों हृदयसे संगठित हो जाओ तो इस जगत्में तुम्हारे लिये कौनसा कार्य असाध्य होगा?
+hi: आज उत्तम बन्धुजनोचित स्नेहके साथ कर्ण और अर्जुनका मिलन कौरवलोग देखें और इसे देखकर दुष्टलोग नतमस्तक हों
+
+--- verse 10 ---
+deva:
+कर्णार्जुनौ वै भवेतां यथा रामजनार्दनौ ।
+असाध्यं किं तु लोके स्याद् युवयोः संहितात्मनोः ॥
+iast:
+karṇārjunau vai bhavetāṁ yathā rāmajanārdanau |
+asādhyaṁ kiṁ tu loke syād yuvayoḥ saṁhitātmanoḥ ||
+hi: कर्ण और अर्जुन दोनों मिलकर वैसे ही बलशाली हैं जैसे बलराम और श्रीकृष्ण । बेटा! तुम दोनों हृदयसे संगठित हो जाओ तो इस जगत्में तुम्हारे लिये कौनसा कार्य असाध्य होगा?
 
 --- verse 11 ---
 deva:
-कर्णार्जुनौ वै भवेतां यथा रामजनार्दनौ ।
-असाध्यं किं तु लोके स्याद् युवयोः संहितात्मनोः ।
 कर्ण शोभिष्यसे नूनं पञ्चभिर्भ्रातृभिर्वृतः ।
 देवैः परिवृतो ब्रह्मा वेद्यामिव महाध्वरे ॥
 iast:
-karṇārjunau vai bhavetāṁ yathā rāmajanārdanau |
-asādhyaṁ kiṁ tu loke syād yuvayoḥ saṁhitātmanoḥ |
 karṇa śobhiṣyase nūnaṁ pañcabhirbhrātṛbhirvṛtaḥ |
 devaiḥ parivṛto brahmā vedyāmiva mahādhvare ||
 hi: कर्ण! जिस प्रकार महान् यज्ञकी वेदीपर देवगणोंसे घिरे हुए ब्रह्माजी सुशोभित होते हैं, उसी प्रकार अपने पाँचों भाइयोंसे घिरे हुए तुम भी शोभा पाओगे

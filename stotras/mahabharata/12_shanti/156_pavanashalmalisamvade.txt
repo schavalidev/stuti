@@ -10,9 +10,9 @@ Sort: 12156
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Verse numbers not found by the reader, to be checked against the page: 17. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 18, plus the closing colophon printed unnumbered.
+Verse count: 19, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -130,7 +130,7 @@ deva:
 iast:
 balādhiko'haṁ tvattaśca na bhīḥ kāryā mayātava |
 ye tu buddhyā hi balinaste bhavanti balīyasaḥ ||
-hi: “मैं बलमें तुमसे बहुत बढ़-चढ़कर हूँ; अतः मुझे तुमसे भय नहीं मानना चाहिये । जो बुद्धिके बली होते हैं, वे ही बलिष्ठ माने जाते हैं । जिनमें केवल शारीरिक बल होता है, वे वास्तवमें बलवान् नहीं समझे जाते”॥१२ ॥
+hi: “मैं बलमें तुमसे बहुत बढ़-चढ़कर हूँ; अतः मुझे तुमसे भय नहीं मानना चाहिये । जो बुद्धिके बली होते हैं, वे ही बलिष्ठ माने जाते हैं । जिनमें केवल शारीरिक बल होता है, वे वास्तवमें बलवान् नहीं समझे जाते”
 
 --- verse 13 ---
 deva:
@@ -139,7 +139,7 @@ deva:
 iast:
 prāṇamātrabalā ye vai naiva te balino matāḥ |
 ityevamuktaḥ pavanaḥ śva ityevābravīd vacaḥ ||
-hi: सेमलके ऐसा कहनेपर वायुने कहा—“अच्छा, कल मैं तुम्हें अपना पराक्रम दिखाऊँगा ।” इतनेमें ही रात आ गयी॥१३ ॥
+hi: सेमलके ऐसा कहनेपर वायुने कहा—“अच्छा, कल मैं तुम्हें अपना पराक्रम दिखाऊँगा ।” इतनेमें ही रात आ गयी
 
 --- verse 14 ---
 deva:
@@ -148,7 +148,7 @@ deva:
 iast:
 darśayiṣyāmi te tejastato rātrirupāgamat |
 atha niścitya manasā śālmalirvātakāritam ||
-hi: उस समय सेमलने वायुके द्वारा जो कुछ किया जानेवाला था, उसपर मन-ही-मन विचार करके तथाअपने आपको वायुके समान बलवान् न देखकर सोचा—॥१४ ॥
+hi: उस समय सेमलने वायुके द्वारा जो कुछ किया जानेवाला था, उसपर मन-ही-मन विचार करके तथाअपने आपको वायुके समान बलवान् न देखकर सोचा—
 
 --- verse 15 ---
 deva:
@@ -157,7 +157,7 @@ deva:
 iast:
 paśyamānastadā''tmānamasamaṁ mātariśvanā |
 nārade yanmayā proktaṁ vacanaṁ prati tanmṛṣā ||
-hi: “अहो! मैंने नारदजीसे जो बातें कही थीं, वे सब झूठी थीं । मैं वायुका सामना करनेमें असमर्थ हूँ; क्योंकि वे बलमें मुझसे बढ़े हुए हैं॥१५ ॥
+hi: “अहो! मैंने नारदजीसे जो बातें कही थीं, वे सब झूठी थीं । मैं वायुका सामना करनेमें असमर्थ हूँ; क्योंकि वे बलमें मुझसे बढ़े हुए हैं
 
 --- verse 16 ---
 deva:
@@ -166,20 +166,24 @@ deva:
 iast:
 asamartho hyahaṁ vāyorbalena balavān hi saḥ |
 māruto balavān nityaṁ yathā vai nārado'bravīt ||
+
+--- verse 17 ---
+deva:
+अहं तु दुर्बलोऽन्येभ्यो वृक्षेभ्यो नात्र संशयः ।
+किंतुबुद्ध्यासमो नास्तिमयाकश्चिद्वनस्पतिः ॥
+iast:
+ahaṁ tu durbalo'nyebhyo vṛkṣebhyo nātra saṁśayaḥ |
+kiṁtubuddhyāsamo nāstimayākaścidvanaspatiḥ ||
 hi: “जैसा कि नारदजीने कहा था, वायुदेव नित्य बलवान् हैं । मैं तो दूसरे वृक्षोंसे भी दुर्बल हूँ, इसमें संशय नहीं है; परंतु बुद्धिमें कोई भी वृक्ष मेरे समान नहीं है
 
 --- verse 18 ---
 deva:
-अहं तु दुर्बलोऽन्येभ्यो वृक्षेभ्यो नात्र संशयः ।
-किंतुबुद्ध्यासमो नास्तिमयाकश्चिद्वनस्पतिः ।
 तदहं बुद्धिमास्थाय भयं मोक्ष्ये समीरणात् ।
 यदि तां बुद्धिमास्थाय तिष्ठेयुः पर्णिनो वने ॥
 iast:
-ahaṁ tu durbalo'nyebhyo vṛkṣebhyo nātra saṁśayaḥ |
-kiṁtubuddhyāsamo nāstimayākaścidvanaspatiḥ |
 tadahaṁ buddhimāsthāya bhayaṁ mokṣye samīraṇāt |
 yadi tāṁ buddhimāsthāya tiṣṭheyuḥ parṇino vane ||
-hi: “मैं बुद्धिका आश्रय लेकर वायुके भयसे छुटकारा पाऊँगा । यदि वनमें रहनेवाले दूसरे वृक्ष भी उसी बुद्धिका सहारा लेकर रहें तो निःसंदेह कुपित वायुसे उनका केाई अनिष्ट नहीं होगा॥१८ ॥
+hi: “मैं बुद्धिका आश्रय लेकर वायुके भयसे छुटकारा पाऊँगा । यदि वनमें रहनेवाले दूसरे वृक्ष भी उसी बुद्धिका सहारा लेकर रहें तो निःसंदेह कुपित वायुसे उनका केाई अनिष्ट नहीं होगा
 
 --- verse 19 ---
 deva:

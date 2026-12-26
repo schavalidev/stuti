@@ -10,9 +10,9 @@ Sort: 12013
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 13 verses here. Verse numbers not found by the reader, to be checked against the page: 2, 3. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 13 verses here. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 11, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 13, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -25,21 +25,31 @@ iast:
 sahadeva uvāca
 na bāhyaṁ dravyamutsṛjya siddhirbhavati bhārata |
 śārīraṁ dravyamutsṛjya siddhirbhavati vā na vā ||
-hi: सहदेव बोले— भरतनन्दन! केवल बाहरी द्रव्यका त्याग कर देनेसे सिद्धि नहीं मिलती, शरीरसम्बन्धी द्रव्यका त्याग करनेसे भी सिद्धि मिलती है या नहीं; इसमें संदेह है बाहरी द्रव्योंसे दूर होकर दैहिक सुख-भोगोंमें आसक्त रहनेवालेको जो धर्म अथवा जो सुख प्राप्त होता हो, वह उस रूपमें हमारे शत्रुओंको ही मिले परंतु शरीरके उपयोगमें आनेवाले द्रव्योंकी ममता त्यागकर अनासक्तभावसे पृथिवीका शासन करनेवाले राजाको जिस धर्म अथवा जिस सुखकी प्राप्ति होती हो, वह हमारे हितैषी सुहृदोंको मिले
+hi: सहदेव बोले— भरतनन्दन! केवल बाहरी द्रव्यका त्याग कर देनेसे सिद्धि नहीं मिलती, शरीरसम्बन्धी द्रव्यका त्याग करनेसे भी सिद्धि मिलती है या नहीं; इसमें संदेह है
+
+--- verse 2 ---
+deva:
+बाह्यद्रव्यविमुक्तस्य शारीरेष्वनुगृध्यतः ।
+यो धर्मो यत् सुखं वा स्याद् द्विषतां तत् तथास्तु नः ॥
+iast:
+bāhyadravyavimuktasya śārīreṣvanugṛdhyataḥ |
+yo dharmo yat sukhaṁ vā syād dviṣatāṁ tat tathāstu naḥ ||
+hi: बाहरी द्रव्योंसे दूर होकर दैहिक सुख-भोगोंमें आसक्त रहनेवालेको जो धर्म अथवा जो सुख प्राप्त होता हो, वह उस रूपमें हमारे शत्रुओंको ही मिले
+
+--- verse 3 ---
+deva:
+शारीरं द्रव्यमुत्सृज्य पृथिवीमनुशासतः ।
+यो धर्मो यत् सुखं वास्यात् सुहृदां तत् तथास्तु नः ॥
+iast:
+śārīraṁ dravyamutsṛjya pṛthivīmanuśāsataḥ |
+yo dharmo yat sukhaṁ vāsyāt suhṛdāṁ tat tathāstu naḥ ||
+hi: परंतु शरीरके उपयोगमें आनेवाले द्रव्योंकी ममता त्यागकर अनासक्तभावसे पृथिवीका शासन करनेवाले राजाको जिस धर्म अथवा जिस सुखकी प्राप्ति होती हो, वह हमारे हितैषी सुहृदोंको मिले
 
 --- verse 4 ---
 deva:
-बाह्यद्रव्यविमुक्तस्य शारीरेष्वनुगृध्यतः ।
-यो धर्मो यत् सुखं वा स्याद् द्विषतां तत् तथास्तु नः ।
-शारीरं द्रव्यमुत्सृज्य पृथिवीमनुशासतः ।
-यो धर्मो यत् सुखं वास्यात् सुहृदां तत् तथास्तु नः ।
 द्व्यक्षरस्तु भवेन्मृत्युस्त्र्यक्षरं ब्रह्म शाश्वतम् ।
 ममेति च भवेन्मृत्युर्न ममेति च शाश्वतम् ॥
 iast:
-bāhyadravyavimuktasya śārīreṣvanugṛdhyataḥ |
-yo dharmo yat sukhaṁ vā syād dviṣatāṁ tat tathāstu naḥ |
-śārīraṁ dravyamutsṛjya pṛthivīmanuśāsataḥ |
-yo dharmo yat sukhaṁ vāsyāt suhṛdāṁ tat tathāstu naḥ |
 dvyakṣarastu bhavenmṛtyustryakṣaraṁ brahma śāśvatam |
 mameti ca bhavenmṛtyurna mameti ca śāśvatam ||
 hi: दो अक्षरोंका “मम” (यह मेरा है—ऐसा भाव) मृत्यु है, और तीन अक्षरोंका “न मम” ( यह मेरा नहीं है—ऐसा भाव) अमृत—सनातन ब्रह्म है
@@ -91,10 +101,10 @@ hi: यदि आपकी दृष्टिमें गृहस्थ-धर
 
 --- verse none ---
 deva:
-(कृतत्रेतादियुक्तानि गुणवन्ति च भारत ।
+(कृतत्रेतादियुक्तानि गुणवन्ति च भारत ।) ।
 युगानि बहुशस्तैश्च भुक्तेयमवनी नृप॥)) ॥
 iast:
-(kṛtatretādiyuktāni guṇavanti ca bhārata |
+(kṛtatretādiyuktāni guṇavanti ca bhārata |) |
 yugāni bahuśastaiśca bhukteyamavanī nṛpa||)) ||
 hi: भरतवंशी नरेश! उन नरपतियोंने उत्तम गुणवाले सत्ययुग-त्रेता आदि अनेक युगोंतक इस पृथ्वीका उपभोग किया है॥
 

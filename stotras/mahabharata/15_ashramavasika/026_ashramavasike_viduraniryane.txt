@@ -10,9 +10,9 @@ Sort: 15026
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 38 verses here. Verse numbers not found by the reader, to be checked against the page: 17. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 38 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 37, plus the closing colophon printed unnumbered.
+Verse count: 38, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -79,7 +79,7 @@ deva:
 iast:
 atithīnannapānena kaccidarcasi bhārata |
 kaccinnayapathe viprāḥ svakarmaniratāstava ||
-hi: भारत! क्या तुम अन्न और जलके द्वारा अतिथियोंका सत्कार करते हो? क्या तुम्हारे राज्यमें ब्राह्मण, क्षत्रिय, वैश्य, शूद्र अथवा कुटुम्बीजन न्यायमार्गका अवलम्बन करते हुए अपने कर्तव्यके पालनमें तत्पर रहते हैं?॥७ ॥
+hi: भारत! क्या तुम अन्न और जलके द्वारा अतिथियोंका सत्कार करते हो? क्या तुम्हारे राज्यमें ब्राह्मण, क्षत्रिय, वैश्य, शूद्र अथवा कुटुम्बीजन न्यायमार्गका अवलम्बन करते हुए अपने कर्तव्यके पालनमें तत्पर रहते हैं?
 
 --- verse 8 ---
 deva:
@@ -88,7 +88,7 @@ deva:
 iast:
 kṣatriyā vaiśyavargā vā śūdrā vāpi kuṭumbinaḥ |
 kaccit strībālavṛddhaṁ te na śocati na yācate ||
-hi: नरश्रेष्ठ! तुम्हारे राज्यमें स्त्रियों, बालकों और वृद्धोंको दुःख तो नहीं भोगना पड़ता? वे जीविकाके लिये भीख तो नहीं माँगते हैं? तुम्हारे घरमें सौभाग्यवती बहू-बेटियोंका आदर-सत्कार तो होता है न?॥८ ॥
+hi: नरश्रेष्ठ! तुम्हारे राज्यमें स्त्रियों, बालकों और वृद्धोंको दुःख तो नहीं भोगना पड़ता? वे जीविकाके लिये भीख तो नहीं माँगते हैं? तुम्हारे घरमें सौभाग्यवती बहू-बेटियोंका आदर-सत्कार तो होता है न?
 
 --- verse 9 ---
 deva:
@@ -97,7 +97,7 @@ deva:
 iast:
 jāmayaḥ pūjitāḥ kaccit tava gehe nararṣabha |
 kaccid rājarṣivaṁśo'yaṁ tvāmāsādya mahīpatim ||
-hi: महाराज! राजर्षियोंका यह वंश तुम-जैसे राजाको पाकर यथोचित प्रतिष्ठाको प्राप्त होता है न? इसे यशसे वंचित होकर अपयशका भागी तो नहीें होना पड़ताहै?॥९ ॥
+hi: महाराज! राजर्षियोंका यह वंश तुम-जैसे राजाको पाकर यथोचित प्रतिष्ठाको प्राप्त होता है न? इसे यशसे वंचित होकर अपयशका भागी तो नहीें होना पड़ताहै?
 
 --- verse 10 ---
 deva:
@@ -108,7 +108,7 @@ iast:
 vaiśampāyana uvāca
 yathocitaṁ mahārāja yaśasā nāvasīdati |
 ityevaṁvādinaṁ taṁ sa nyāyavit pratyabhāṣata ||
-hi: वैशम्पायनजी कहते हैं— जनमेजय! धृतराष्ट्रके इस प्रकार कुशल-समाचार पूछनेपर बातचीत करनेमें कुशल न्याय-वेत्ता राजा युधिष्ठिरने इस प्रकार कहा— ॥१० ॥
+hi: वैशम्पायनजी कहते हैं— जनमेजय! धृतराष्ट्रके इस प्रकार कुशल-समाचार पूछनेपर बातचीत करनेमें कुशल न्याय-वेत्ता राजा युधिष्ठिरने इस प्रकार कहा—
 
 --- verse 11 ---
 deva:
@@ -166,17 +166,22 @@ iast:
 vaiśampāyana uvāca
 ityuktaḥ pratyuvācedaṁ dhṛtarāṣṭro janādhipam |
 kuśalī viduraḥ putra tapo ghoraṁ samāśritaḥ ||
-hi: वैशम्पायनजी कहते हैं— राजा युधिष्ठिरके इस प्रकार पूछनेपर धृतराष्ट्रने उनसे कहा—“बेटा! विदुरजी कुशलपूर्वक हैं । वे बड़ी कठोर तपस्यामें लगे हैं “वे निरन्तर उपवास करते और वायु पीकर रहते हैं, इसलिये अत्यन्त दुर्बल हो गये हैं । उनके सारे शरीरमें व्याप्त हुई नस-नाड़ियाँ स्पष्ट दिखायी देती हैं । इस सूने वनमें ब्राह्मणोंको कभी-कभी कहीं उनके दर्शन हो जाया करते हैं”
+hi: वैशम्पायनजी कहते हैं— राजा युधिष्ठिरके इस प्रकार पूछनेपर धृतराष्ट्रने उनसे कहा—“बेटा! विदुरजी कुशलपूर्वक हैं । वे बड़ी कठोर तपस्यामें लगे हैं
+
+--- verse 17 ---
+deva:
+वायुभक्षो निराहारः कृशो धमनिसन्ततः ।
+कदाचिद् दृश्यते विप्रैः शून्येऽस्मिन् कानने क्वचित् ॥
+iast:
+vāyubhakṣo nirāhāraḥ kṛśo dhamanisantataḥ |
+kadācid dṛśyate vipraiḥ śūnye'smin kānane kvacit ||
+hi: “वे निरन्तर उपवास करते और वायु पीकर रहते हैं, इसलिये अत्यन्त दुर्बल हो गये हैं । उनके सारे शरीरमें व्याप्त हुई नस-नाड़ियाँ स्पष्ट दिखायी देती हैं । इस सूने वनमें ब्राह्मणोंको कभी-कभी कहीं उनके दर्शन हो जाया करते हैं”
 
 --- verse 18 ---
 deva:
-वायुभक्षो निराहारः कृशो धमनिसन्ततः ।
-कदाचिद् दृश्यते विप्रैः शून्येऽस्मिन् कानने क्वचित् ।
 इत्येवं ब्रुवतस्तस्य जटी वीटामुखः कृशः ।
 दिग्वासा मलदिग्धाङ्गो वनरेणुसमुक्षितः ॥
 iast:
-vāyubhakṣo nirāhāraḥ kṛśo dhamanisantataḥ |
-kadācid dṛśyate vipraiḥ śūnye'smin kānane kvacit |
 ityevaṁ bruvatastasya jaṭī vīṭāmukhaḥ kṛśaḥ |
 digvāsā maladigdhāṅgo vanareṇusamukṣitaḥ ||
 

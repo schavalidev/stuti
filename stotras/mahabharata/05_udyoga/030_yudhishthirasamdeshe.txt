@@ -10,9 +10,9 @@ Sort: 5030
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 49 verses here. Verse numbers not found by the reader, to be checked against the page: 10, 12, 48. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 49 verses here. Verse numbers not found by the reader, to be checked against the page: 10, 12. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 46, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 47, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -68,16 +68,18 @@ iast:
 kalyāṇavāk śīlavāṁstṛptimāṁśca |
 na muhyestvaṁ saṁjaya jātu matyā |
 na ca kruddhyerucyamāno duruktaiḥ ||
-hi: संजय! तुम विश्वसनीय दूत और हमारे अत्यन्त प्रिय हो । तुम्हारी बातें कल्याणकारिणी होती हैं । तुम शीलवान् और संतोषी हो । तुम्हारी बुद्धि कभी मोहित नहीं होती और कटु वचन सुनकर भी तुम कभी क्रोध नहीं करते हो धर्मारामामर्थवतीमहिंस्रा-
+hi: संजय! तुम विश्वसनीय दूत और हमारे अत्यन्त प्रिय हो । तुम्हारी बातें कल्याणकारिणी होती हैं । तुम शीलवान् और संतोषी हो । तुम्हारी बुद्धि कभी मोहित नहीं होती और कटु वचन सुनकर भी तुम कभी क्रोध नहीं करते हो
 
 --- verse 5 ---
 deva:
 न मर्मगां जातु वक्तासि रूक्षां ।
 नोपश्रुतिं कटुकां नोत मुक्ताम् ।
+धर्मारामामर्थवतीमहिंस्रा- . ।
 मेतां वाचं तव जानीम सूत ॥
 iast:
 na marmagāṁ jātu vaktāsi rūkṣāṁ |
 nopaśrutiṁ kaṭukāṁ nota muktām |
+dharmārāmāmarthavatīmahiṁsrā- . |
 metāṁ vācaṁ tava jānīma sūta ||
 hi: सूत! तुम्हारे मुखसे कभी कोई ऐसी बात नहीं निकलती, जो कड़वी होनेके साथ ही मर्मपर आघात करनेवाली हो । तुम नीरस और अप्रासंगिक बात भी नहीं बोलते । हम अच्छी तरह जानते हैं कि तुम्हारा यह कथन धर्मानुकूल होनेके कारण मनोहर, अर्थयुक्त तथा हिंसाकी भावनासे रहित है
 
@@ -98,12 +100,12 @@ hi: संजय! तुम्हीं हमारे अत्यन्त �
 deva:
 इतो गत्वा संजय क्षिप्रमेव ।
 उपातिष्ठेथा ब्राह्मणान् ये तदर्हाः ।
-विशुद्धवीर्याश्चरणोपपन्नाः ।
+विशुद्धवीर्याश्चरणोपपन्नाः . ।
 कुले जाताः सर्वधर्मोपपन्नाः ॥
 iast:
 ito gatvā saṁjaya kṣiprameva |
 upātiṣṭhethā brāhmaṇān ye tadarhāḥ |
-viśuddhavīryāścaraṇopapannāḥ |
+viśuddhavīryāścaraṇopapannāḥ . |
 kule jātāḥ sarvadharmopapannāḥ ||
 hi: संजय! यहाँसे जाकर तुम शीघ्र ही जो आदर और सम्मानके योग्य हैं, उन विशुद्ध शक्तिशाली, ब्रह्मचर्य-पालनपूर्वक वेदोंके स्वाध्यायमें संलग्न, कुलीन तथा सर्वधर्म-सम्पन्न ब्राह्मणोंको हमारी ओरसे प्रणाम कहना अभिवाद्या वै मद्वचनेन वृद्धा-
 
@@ -135,16 +137,16 @@ deva:
 कुर्या नमो मद्वचनेन तेभ्यः ।) ।
 अश्रोत्रिया ये च वसन्ति वृद्धा ।
 मनस्विनः शीलबलोपपन्नाः ।
-आशंसन्तोऽस्माकमनुस्मरन्तो ।
+आशंसन्तोऽस्माकमनुस्मरन्तो . ।
 यथाशक्ति धर्ममात्रां चरन्तः) ॥
 iast:
 (tato'vyagrastanmanāḥ prāñjaliśca |
 kuryā namo madvacanena tebhyaḥ |) |
 aśrotriyā ye ca vasanti vṛddhā |
 manasvinaḥ śīlabalopapannāḥ |
-āśaṁsanto'smākamanusmaranto |
+āśaṁsanto'smākamanusmaranto . |
 yathāśakti dharmamātrāṁ carantaḥ) ||
-hi: तात! जो अश्रोत्रिय (शूद्र) वृद्ध पुरुष मनस्वी तथा शील और बलसे सम्पन्न हैं एवं हस्तिनापुरमें निवास करते हैं, जो यथाशक्ति कुछ धर्मका आचरण करते हुए हमलोगोंके प्रति शुभ कामना रखते हैं और बारंबार हमें याद करते हैं, उन सबसे हमलोगोंका कुशल-समाचार निवेदन करना । तत्पश्चात् उनके स्वास्थ्यका समाचार पूछना॥ १० ॥
+hi: तात! जो अश्रोत्रिय (शूद्र) वृद्ध पुरुष मनस्वी तथा शील और बलसे सम्पन्न हैं एवं हस्तिनापुरमें निवास करते हैं, जो यथाशक्ति कुछ धर्मका आचरण करते हुए हमलोगोंके प्रति शुभ कामना रखते हैं और बारंबार हमें याद करते हैं, उन सबसे हमलोगोंका कुशल-समाचार निवेदन करना । तत्पश्चात् उनके स्वास्थ्यका समाचार पूछना
 
 --- verse 11 ---
 deva:
@@ -178,12 +180,12 @@ hi: जिन्होंने वेदोंकी शिक्षा प्�
 
 --- verse 13 ---
 deva:
-अधीतविद्यश्चरणोपपन्नो ।
+अधीतविद्यश्चरणोपपन्नो . ।
 योऽस्त्रं चतुष्पात् पुनरेव चक्रे ।
 गन्धर्वपुत्रप्रतिमं तरस्विनं ।
 तमश्वत्थामानं कुशलं स्म पृच्छेः ॥
 iast:
-adhītavidyaścaraṇopapanno |
+adhītavidyaścaraṇopapanno . |
 yo'straṁ catuṣpāt punareva cakre |
 gandharvaputrapratimaṁ tarasvinaṁ |
 tamaśvatthāmānaṁ kuśalaṁ sma pṛccheḥ ||
@@ -607,22 +609,27 @@ na hīdṛśāḥ santyapare pṛthivyāṁ |
 ye yodhakā dhārtarāṣṭreṇa labdhāḥ |
 dharmastu nityo mama dharma eva |
 mahābalaḥ śatrunibarhaṇāya ||
-hi: यद्यपि दुर्योधनने जिन योद्धाओंका संग्रह किया है, वैसे वीर इस भूमण्डलमें दूसरे नहीं हैं, तथापि धर्म ही नित्य है और मेरे पास शत्रुओंका नाश करनेके लिये धर्मका ही सबसे महान् बल है न विद्यते युक्तिरेतस्य काचि-
+hi: यद्यपि दुर्योधनने जिन योद्धाओंका संग्रह किया है, वैसे वीर इस भूमण्डलमें दूसरे नहीं हैं, तथापि धर्म ही नित्य है और मेरे पास शत्रुओंका नाश करनेके लिये धर्मका ही सबसे महान् बल है
 
---- verse 49 ---
+--- verse 48 ---
 deva:
 इदं पुनर्वचनं धार्तराष्ट्रं ।
 सुयोधनं संजय श्रावयेथाः ।
 यस्ते शरीरे हृदयं दुनोति ।
-कामः कुरूनसपत्नोऽनुशिष्याम् ।
-न्नैवंविधाः स्याम यथा प्रियं ते ।
-ददस्व वा शक्रपुरीं ममैव ।
-युध्यस्व वा भारतमुख्य वीर ॥
+कामः कुरूनसपत्नोऽनुशिष्याम् ॥
 iast:
 idaṁ punarvacanaṁ dhārtarāṣṭraṁ |
 suyodhanaṁ saṁjaya śrāvayethāḥ |
 yaste śarīre hṛdayaṁ dunoti |
-kāmaḥ kurūnasapatno'nuśiṣyām |
+kāmaḥ kurūnasapatno'nuśiṣyām ||
+hi: न विद्यते युक्तिरेतस्य काचि-
+
+--- verse 49 ---
+deva:
+न्नैवंविधाः स्याम यथा प्रियं ते ।
+ददस्व वा शक्रपुरीं ममैव ।
+युध्यस्व वा भारतमुख्य वीर ॥
+iast:
 nnaivaṁvidhāḥ syāma yathā priyaṁ te |
 dadasva vā śakrapurīṁ mamaiva |
 yudhyasva vā bhāratamukhya vīra ||

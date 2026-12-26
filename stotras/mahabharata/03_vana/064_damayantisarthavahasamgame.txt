@@ -10,9 +10,9 @@ Sort: 3064
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 132 verses here. Verse numbers not found by the reader, to be checked against the page: 50. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 132 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 131, plus the closing colophon printed unnumbered.
+Verse count: 132, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -280,7 +280,7 @@ deva:
 iast:
 abhirūpaṁ mahātmānaṁ paravyūhavināśanam |
 yamanveṣasi rājānaṁ nalaṁ padmanibhekṣaṇam ||
-hi: “शत्रुओंके व्यूहका नाश करनेवाले जिन परम सुन्दर कमलनयन महात्मा राजा नलको तू खोज रही है, वे यही तो हैं, ऐसी मधुर वाणी आज मैं किसके मुखसे सुनूँगी?”॥३० ॥
+hi: “शत्रुओंके व्यूहका नाश करनेवाले जिन परम सुन्दर कमलनयन महात्मा राजा नलको तू खोज रही है, वे यही तो हैं, ऐसी मधुर वाणी आज मैं किसके मुखसे सुनूँगी?”
 
 --- verse 31 ---
 deva:
@@ -450,17 +450,22 @@ deva:
 iast:
 tasya rājñaḥ suto vīraḥ śrīmān satyaparākramaḥ |
 kramaprāptaṁ pituḥ svaṁ yo rājyaṁ samanuśāsti ha ||
-hi: “उन्हीं महाराज वीरसेनके एक वीर पुत्र हैं, जो बड़े ही सुन्दर और सत्यपराक्रमी हैं । वे वंशपरम्परासे प्राप्त अपने पिताके राज्यका पालन करते हैं “उनका नाम नल है । शत्रुदमन, श्यामसुन्दर राजा नल पुण्यश्लोक कहे जाते हैं । वे बड़े ब्राह्मणभक्त, वेदवेत्ता, वक्ता, पुण्यात्मा, सोमपान करनेवाले और अग्निहोत्री हैं
+hi: “उन्हीं महाराज वीरसेनके एक वीर पुत्र हैं, जो बड़े ही सुन्दर और सत्यपराक्रमी हैं । वे वंशपरम्परासे प्राप्त अपने पिताके राज्यका पालन करते हैं
+
+--- verse 50 ---
+deva:
+नलो नामारिहा श्यामः पुण्यश्लोक इति श्रुतः ।
+ब्रह्मण्यो वेदविद् वाग्मी पुण्यकृत् सोमपोऽग्निमान् ॥
+iast:
+nalo nāmārihā śyāmaḥ puṇyaśloka iti śrutaḥ |
+brahmaṇyo vedavid vāgmī puṇyakṛt somapo'gnimān ||
+hi: “उनका नाम नल है । शत्रुदमन, श्यामसुन्दर राजा नल पुण्यश्लोक कहे जाते हैं । वे बड़े ब्राह्मणभक्त, वेदवेत्ता, वक्ता, पुण्यात्मा, सोमपान करनेवाले और अग्निहोत्री हैं
 
 --- verse 51 ---
 deva:
-नलो नामारिहा श्यामः पुण्यश्लोक इति श्रुतः ।
-ब्रह्मण्यो वेदविद् वाग्मी पुण्यकृत् सोमपोऽग्निमान् ।
 यष्टा दाता च योद्धा च सम्यक् चैव प्रशासिता ।
 तस्य मामबलां श्रेष्ठां विद्धि भार्यामिहागताम् ॥
 iast:
-nalo nāmārihā śyāmaḥ puṇyaśloka iti śrutaḥ |
-brahmaṇyo vedavid vāgmī puṇyakṛt somapo'gnimān |
 yaṣṭā dātā ca yoddhā ca samyak caiva praśāsitā |
 tasya māmabalāṁ śreṣṭhāṁ viddhi bhāryāmihāgatām ||
 
@@ -497,7 +502,7 @@ deva:
 iast:
 niṣadhānāmadhipatiḥ kaccid dṛṣṭastvayā nalaḥ |
 vilapatīṁ kimekāṁ māṁ parvataśreṣṭha vihvalām ||
-hi: “मेरे महायशस्वी स्वामी निषधराज नल गजराजकीसी चालसे चलते हैं । वे बड़े बुद्धिमान्, महाबाहु, अमर्षशील (दुःखको न सह सकनेवाले), पराक्रमी, धैर्यवान् तथा वीर हैं । क्या आपने कहीं उन्हें देखा है? गिरिश्रेष्ठ! मैं आपकी पुत्रीके समान हूँ और (पतिके वियोगसे बहुत ही) दुःखी हूँ । क्या आप व्याकुल होकर अकेली विलाप करती हुई मुझ अबलाको आज अपनी वाणीद्वारा आश्वासन न देंगे?”॥५४-५५ ॥
+hi: “मेरे महायशस्वी स्वामी निषधराज नल गजराजकीसी चालसे चलते हैं । वे बड़े बुद्धिमान्, महाबाहु, अमर्षशील (दुःखको न सह सकनेवाले), पराक्रमी, धैर्यवान् तथा वीर हैं । क्या आपने कहीं उन्हें देखा है? गिरिश्रेष्ठ! मैं आपकी पुत्रीके समान हूँ और (पतिके वियोगसे बहुत ही) दुःखी हूँ । क्या आप व्याकुल होकर अकेली विलाप करती हुई मुझ अबलाको आज अपनी वाणीद्वारा आश्वासन न देंगे?”
 
 --- verse 56 ---
 deva:
@@ -506,7 +511,7 @@ deva:
 iast:
 girā nāśvāsayasyadya svāṁ sutāmiva duḥkhitām |
 vīra vikrānta dharmajña satyasaṁdha mahīpate ||
-hi: वीर! धर्मज्ञ! सत्यप्रतिज्ञ और पराक्रमी महीपाल! यदि आप इसी वनमें हैं तो राजन्! अपने-आपको प्रकट करके मुझे दर्शन दीजिये॥५६ ॥
+hi: वीर! धर्मज्ञ! सत्यप्रतिज्ञ और पराक्रमी महीपाल! यदि आप इसी वनमें हैं तो राजन्! अपने-आपको प्रकट करके मुझे दर्शन दीजिये
 
 --- verse 57 ---
 deva:
@@ -523,7 +528,7 @@ deva:
 iast:
 śroṣyāmi naiṣadhasyāhaṁ vācaṁ tāmamṛtopamām |
 vaidarbhītyeva vispaṣṭāṁ śubhāṁ rājño mahātmanaḥ ||
-hi: मैं कब निषधराज नलकी मेघ-गर्जनाके समान स्निग्ध, गम्भीर, अमृतोपम वह मधुर वाणी सुनूँगी । उन महामना राजाके मुखसे “वैदर्भि!” इस सम्बोधनसे युक्त शुभ, स्पष्ट, वेदके अनुकूल, सुन्दर पद और अर्थसे युक्त तथा मेरे शोकका विनाश करनेवाली वाणी मुझे कब सुनायी देगी॥५७-५८ ॥
+hi: मैं कब निषधराज नलकी मेघ-गर्जनाके समान स्निग्ध, गम्भीर, अमृतोपम वह मधुर वाणी सुनूँगी । उन महामना राजाके मुखसे “वैदर्भि!” इस सम्बोधनसे युक्त शुभ, स्पष्ट, वेदके अनुकूल, सुन्दर पद और अर्थसे युक्त तथा मेरे शोकका विनाश करनेवाली वाणी मुझे कब सुनायी देगी
 
 --- verse 59 ---
 deva:

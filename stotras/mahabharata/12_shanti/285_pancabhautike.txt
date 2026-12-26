@@ -10,9 +10,9 @@ Sort: 12285
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 46 verses here. Verse numbers not found by the reader, to be checked against the page: 34. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 46 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 45, plus the closing colophon printed unnumbered.
+Verse count: 46, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -243,7 +243,7 @@ deva:
 iast:
 pravartamānaṁ tu rajastadbhāvenānuvartate |
 praharṣaḥ prītirānandaḥ sukhaṁ saṁśāntacittatā ||
-hi: जब रजोगुणकी प्रवृत्ति होती है तब बुद्धि राजसिक भावका अनुसरण करती है । यदि पुरुषमें किसी प्रकार अधिक हर्ष, प्रीति, आनन्द, सुख और चित्तमें शान्ति उपलब्ध हो तो ये सात्त्विक गुण हैं॥२५ ॥
+hi: जब रजोगुणकी प्रवृत्ति होती है तब बुद्धि राजसिक भावका अनुसरण करती है । यदि पुरुषमें किसी प्रकार अधिक हर्ष, प्रीति, आनन्द, सुख और चित्तमें शान्ति उपलब्ध हो तो ये सात्त्विक गुण हैं
 
 --- verse 26 ---
 deva:
@@ -252,7 +252,7 @@ deva:
 iast:
 kathaṁcidupapadyante puruṣe sāttvikā guṇāḥ |
 paridāhastathā śokaḥ saṁtāpo'pūrtirakṣamā ||
-hi: जब शरीर या मनमें किसी कारणसे या अकारण ही दाह, शोक, संताप, अपूर्णता (लोभ-लिप्सा) और असहनशीलताके भाव दिखायी देते हों तो उन्हें रजोगुणके चिह्न समझना चाहिये॥ २६ ॥
+hi: जब शरीर या मनमें किसी कारणसे या अकारण ही दाह, शोक, संताप, अपूर्णता (लोभ-लिप्सा) और असहनशीलताके भाव दिखायी देते हों तो उन्हें रजोगुणके चिह्न समझना चाहिये
 
 --- verse 27 ---
 deva:
@@ -314,17 +314,22 @@ deva:
 iast:
 sattvakṣetrajñayoretadantaraṁ viddhi sūkṣmayoḥ |
 sṛjate'tra guṇāneka eko na sṛjate guṇān ||
-hi: बुद्धि और क्षेत्रज्ञ (आत्मा)—ये दोनों सूक्ष्मतत्त्व हैं । इन दोनोंमें जो अन्तर है, उसे समझो । इनमेंसे एक अर्थात् बुद्धि तो गुणोंकी सृष्टि करती है और दूसरा (आत्मा) गुणोंकी सृष्टि नहीं करता—केवल साक्षीभावसे देखता रहता है वे दोनों बुद्धि और क्षेत्रज्ञ स्वभावतः एक-दूसरेसे भिन्न हैं, परंतु सदा परस्पर मिले हुए-से प्रतीत होते हैं । जैसे मछली जलसे भिन्न है तो भी उससे सदा संयुक्त रहती है, उसी प्रकार बुद्धि और आत्मा परस्पर भिन्न होते हुए भी अभिन्न रहते हैं
+hi: बुद्धि और क्षेत्रज्ञ (आत्मा)—ये दोनों सूक्ष्मतत्त्व हैं । इन दोनोंमें जो अन्तर है, उसे समझो । इनमेंसे एक अर्थात् बुद्धि तो गुणोंकी सृष्टि करती है और दूसरा (आत्मा) गुणोंकी सृष्टि नहीं करता—केवल साक्षीभावसे देखता रहता है
+
+--- verse 34 ---
+deva:
+पृथग्भूतौ प्रकृत्या तु सम्प्रयुक्तौ च सर्वदा ।
+यथा मत्स्योऽद्भिरन्यः स्यात् सम्प्रयुक्तो भवेत् तथा ॥
+iast:
+pṛthagbhūtau prakṛtyā tu samprayuktau ca sarvadā |
+yathā matsyo'dbhiranyaḥ syāt samprayukto bhavet tathā ||
+hi: वे दोनों बुद्धि और क्षेत्रज्ञ स्वभावतः एक-दूसरेसे भिन्न हैं, परंतु सदा परस्पर मिले हुए-से प्रतीत होते हैं । जैसे मछली जलसे भिन्न है तो भी उससे सदा संयुक्त रहती है, उसी प्रकार बुद्धि और आत्मा परस्पर भिन्न होते हुए भी अभिन्न रहते हैं
 
 --- verse 35 ---
 deva:
-पृथग्भूतौ प्रकृत्या तु सम्प्रयुक्तौ च सर्वदा ।
-यथा मत्स्योऽद्भिरन्यः स्यात् सम्प्रयुक्तो भवेत् तथा ।
 न गुणा विदुरात्मानं स गुणान् वेद सर्वतः ।
 परिद्रष्टा गुणानां तु संस्रष्टा मन्यते यथा ॥
 iast:
-pṛthagbhūtau prakṛtyā tu samprayuktau ca sarvadā |
-yathā matsyo'dbhiranyaḥ syāt samprayukto bhavet tathā |
 na guṇā vidurātmānaṁ sa guṇān veda sarvataḥ |
 paridraṣṭā guṇānāṁ tu saṁsraṣṭā manyate yathā ||
 hi: सत्त्व आदि गुण जड होनेके कारण आत्माको नहीं जानते; परंतु आत्मा चेतन है, इसलिये गुणोंको पूर्णरूपसे जानता है । वह गुणोंका साक्षी है तथापि मूढ़ मनुष्य उसे गुणोंसे संश्लिष्ट या संयुक्त समझते हैं

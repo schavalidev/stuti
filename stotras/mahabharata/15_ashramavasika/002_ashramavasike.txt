@@ -10,9 +10,9 @@ Sort: 15002
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 30 verses here. Verse numbers not found by the reader, to be checked against the page: 11. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 30 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 29, plus the closing colophon printed unnumbered.
+Verse count: 30, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -51,7 +51,7 @@ deva:
 iast:
 mayā caiva bhavadbhiśca mānya eṣa narādhipaḥ |
 nideśe dhṛtarāṣṭrasya yastiṣṭhati sa me suhṛt ||
-hi: राजा युधिष्ठिर बड़े दयालु थे । वे सदा प्रसन्न रहकर अपने भाइयों और मन्त्रियोंसे कहा करते थे कि “ये राजा धृतराष्ट्र मेरे और आपलोगोंके माननीय हैं । जो इनकी आज्ञाके अधीन रहता है, वही मेरा सुहृद् है । विपरीत आचरण करनेवाला मेरा शत्रु है । वह मेरे दण्डका भागी होगा॥३-४ ॥
+hi: राजा युधिष्ठिर बड़े दयालु थे । वे सदा प्रसन्न रहकर अपने भाइयों और मन्त्रियोंसे कहा करते थे कि “ये राजा धृतराष्ट्र मेरे और आपलोगोंके माननीय हैं । जो इनकी आज्ञाके अधीन रहता है, वही मेरा सुहृद् है । विपरीत आचरण करनेवाला मेरा शत्रु है । वह मेरे दण्डका भागी होगा
 
 --- verse 5 ---
 deva:
@@ -60,7 +60,7 @@ deva:
 iast:
 viparītaśca me śatrurniyamyaśca bhavennaraḥ |
 pitṛvṛtteṣu cāhaḥsu putrāṇāṁ śrāddhakarmaṇi ||
-hi: “पिता आदिकी क्षयाह तिथियोंपर तथा पुत्रों और समस्त सुहृदोंके श्राद्धकर्ममें राजा धृतराष्ट्र जितना धन खर्च करना चाहें, वह सब इन्हें मिलना चाहिये”॥५ ॥
+hi: “पिता आदिकी क्षयाह तिथियोंपर तथा पुत्रों और समस्त सुहृदोंके श्राद्धकर्ममें राजा धृतराष्ट्र जितना धन खर्च करना चाहें, वह सब इन्हें मिलना चाहिये”
 
 --- verse 6 ---
 deva:
@@ -86,7 +86,7 @@ deva:
 iast:
 tat sarvamanvavartanta tasya priyacikīrṣayā |
 kathaṁ nu rājā vṛddhaḥ sa putrapautravadhārditaḥ ||
-hi: उन्हें सदा इस बातकी चिन्ता बनी रहती थी कि पुत्र-पौत्रोंके वधसे पीड़ित हुए बूढ़े राजा धृतराष्ट्र हमारी ओरसे शोक पाकर कहीं अपने प्राण न त्याग दें॥८ ॥
+hi: उन्हें सदा इस बातकी चिन्ता बनी रहती थी कि पुत्र-पौत्रोंके वधसे पीड़ित हुए बूढ़े राजा धृतराष्ट्र हमारी ओरसे शोक पाकर कहीं अपने प्राण न त्याग दें
 
 --- verse 9 ---
 deva:
@@ -95,7 +95,7 @@ deva:
 iast:
 śokamasmatkṛtaṁ prāpya na mriyeteti cintyate |
 yāvaddhi kuruvīrasya jīvatputrasya vai sukham ||
-hi: अपने पुत्रोंकी जीवितावस्थामें कुरुवीर धृतराष्ट्रको जितने सुख और भोग प्राप्त थे, वे अब भी उन्हें मिलते रहें—इसके लिये पाण्डवोंने पूरी व्यवस्था की थी॥९ ॥
+hi: अपने पुत्रोंकी जीवितावस्थामें कुरुवीर धृतराष्ट्रको जितने सुख और भोग प्राप्त थे, वे अब भी उन्हें मिलते रहें—इसके लिये पाण्डवोंने पूरी व्यवस्था की थी
 
 --- verse 10 ---
 deva:
@@ -104,20 +104,25 @@ deva:
 iast:
 babhūva tadavāpnoti bhogāṁśceti vyavasthitāḥ |
 tataste sahitāḥ pañca bhrātaraḥ pāṇḍunandanāḥ ||
-hi: इस प्रकारके शील और बर्तावसे युक्त होकर वे पाँचों भाई पाण्डव एक साथ धृतराष्ट्रकी आज्ञाके अधीन रहते थे॥१० ॥ धृतराष्ट्र भी उन सबको परम विनीत, अपनी आज्ञाके अनुसार चलनेवाले और शिष्य-भावसे सेवामें संलग्न जानकर पिताकी भाँति उनसे स्नेह रखते थे॥
+hi: इस प्रकारके शील और बर्तावसे युक्त होकर वे पाँचों भाई पाण्डव एक साथ धृतराष्ट्रकी आज्ञाके अधीन रहते थे
+
+--- verse 11 ---
+deva:
+तथाशीलाः समातस्थुर्धृतराष्ट्रस्य शासने ।
+धृतराष्ट्रश्च तान् सर्वान् विनीतान् नियमे स्थितान् ॥
+iast:
+tathāśīlāḥ samātasthurdhṛtarāṣṭrasya śāsane |
+dhṛtarāṣṭraśca tān sarvān vinītān niyame sthitān ||
+hi: धृतराष्ट्र भी उन सबको परम विनीत, अपनी आज्ञाके अनुसार चलनेवाले और शिष्य-भावसे सेवामें संलग्न जानकर पिताकी भाँति उनसे स्नेह रखते थे॥
 
 --- verse 12 ---
 deva:
-तथाशीलाः समातस्थुर्धृतराष्ट्रस्य शासने ।
-धृतराष्ट्रश्च तान् सर्वान् विनीतान् नियमे स्थितान् ।
 शिष्यवृत्तिं समापन्नान् गुरुवत् प्रत्यपद्यत ।
 गान्धारी चैव पुत्राणां विविधैः श्राद्धकर्मभिः ॥
 iast:
-tathāśīlāḥ samātasthurdhṛtarāṣṭrasya śāsane |
-dhṛtarāṣṭraśca tān sarvān vinītān niyame sthitān |
 śiṣyavṛttiṁ samāpannān guruvat pratyapadyata |
 gāndhārī caiva putrāṇāṁ vividhaiḥ śrāddhakarmabhiḥ ||
-hi: गान्धारी देवीने भी अपने पुत्रोंके निमित्त नाना प्रकारके श्राद्धकर्मका अनुष्ठान करके ब्राह्मणोंको उनकी इच्छाके अनुसार धन दान किया और ऐसा करके वे पुत्रोंके ऋणसे मुक्त हो गयीं॥१२ ॥
+hi: गान्धारी देवीने भी अपने पुत्रोंके निमित्त नाना प्रकारके श्राद्धकर्मका अनुष्ठान करके ब्राह्मणोंको उनकी इच्छाके अनुसार धन दान किया और ऐसा करके वे पुत्रोंके ऋणसे मुक्त हो गयीं
 
 --- verse 13 ---
 deva:
@@ -126,7 +131,7 @@ deva:
 iast:
 ānṛṇyamagamat kāmān viprebhyaḥpratipādya sā |
 evaṁ dharmabhṛtāṁ śreṣṭho dharmarājo yudhiṣṭhiraḥ ||
-hi: इस प्रकार धर्मात्माओंमें श्रेष्ठ बुद्धिमान् धर्मराज युधिष्ठिर अपने भाइयोंके साथ रहकर सदा राजा धृतराष्ट्रका आदर-सत्कार करते रहते थे॥१३ ॥
+hi: इस प्रकार धर्मात्माओंमें श्रेष्ठ बुद्धिमान् धर्मराज युधिष्ठिर अपने भाइयोंके साथ रहकर सदा राजा धृतराष्ट्रका आदर-सत्कार करते रहते थे
 
 --- verse 14 ---
 deva:
@@ -135,7 +140,7 @@ deva:
 iast:
 bhrātṛbhiḥ sahito dhīmān pūjayāmāsa taṁ nṛpam |
 sa rājā sumahātejā vṛddhaḥ kurukulodvahaḥ ||
-hi: कुरुकुलशिरोमणि महातेजस्वी बूढ़े राजा धृतराष्ट्रने पाण्डुनन्दन युधिष्ठिरका कोई ऐसा बर्ताव नहीं देखा, जो उनके मनको अप्रिय लगनेवाला हो॥१४ ॥
+hi: कुरुकुलशिरोमणि महातेजस्वी बूढ़े राजा धृतराष्ट्रने पाण्डुनन्दन युधिष्ठिरका कोई ऐसा बर्ताव नहीं देखा, जो उनके मनको अप्रिय लगनेवाला हो
 
 --- verse 15 ---
 deva:
@@ -144,7 +149,7 @@ deva:
 iast:
 na dadarśa tadā kiṁcidapriyaṁ pāṇḍunandane |
 vartamāneṣu sadvṛttiṁ pāṇḍaveṣu mahātmasu ||
-hi: महात्मा पाण्डव सदा अच्छा बर्ताव करते थे; इसलिये अम्बिकानन्दन राजा धृतराष्ट्र उनके ऊपर बहुत प्रसन्न रहते थे॥१५ ॥
+hi: महात्मा पाण्डव सदा अच्छा बर्ताव करते थे; इसलिये अम्बिकानन्दन राजा धृतराष्ट्र उनके ऊपर बहुत प्रसन्न रहते थे
 
 --- verse 16 ---
 deva:
@@ -153,7 +158,7 @@ deva:
 iast:
 prītimānabhavad rājā dhṛtarāṣṭro'mbikāsutaḥ |
 saubaleyī ca gāndhārī putraśokamapāsya tam ||
-hi: सुबलपुत्री गान्धारी भी अपने पुत्रोंका शोक छोड़कर पाण्डवोंपर सदा अपने सगे पुत्रोंके समान प्रेम करती थीं॥१६ ॥
+hi: सुबलपुत्री गान्धारी भी अपने पुत्रोंका शोक छोड़कर पाण्डवोंपर सदा अपने सगे पुत्रोंके समान प्रेम करती थीं
 
 --- verse 17 ---
 deva:
@@ -162,7 +167,7 @@ deva:
 iast:
 sadaiva prītimatyāsīt tanayeṣu nijeṣviva |
 priyāṇyeva tu kauravyo nāpriyāṇi kurūdvahaḥ ||
-hi: पराक्रमी कुरुकुलतिलक राजा युधिष्ठिर महाराज धृतराष्ट्रका सदा प्रिय ही करते थे, अप्रिय नहीं करते थे॥१७ ॥
+hi: पराक्रमी कुरुकुलतिलक राजा युधिष्ठिर महाराज धृतराष्ट्रका सदा प्रिय ही करते थे, अप्रिय नहीं करते थे
 
 --- verse 18 ---
 deva:
@@ -179,7 +184,7 @@ deva:
 iast:
 guru vā laghu vā kāryaṁ gāndhārī ca tapasvinī |
 taṁ sa rājā mahārāja pāṇḍavānāṁ dhuraṁdharaḥ ||
-hi: महाराज! राजा धृतराष्ट्र और तपस्विनी गान्धारी देवी ये दोनों जो कोई भी छोटा या बड़ा कार्य करनेके लिये कहते, पाण्डवधुरन्धर शत्रुसूदन राजा युधिष्ठिर उनके उस आदेशको सादर शिरोधार्य करके वह सारा कार्य पूर्ण करते थे॥१८-१९ ॥
+hi: महाराज! राजा धृतराष्ट्र और तपस्विनी गान्धारी देवी ये दोनों जो कोई भी छोटा या बड़ा कार्य करनेके लिये कहते, पाण्डवधुरन्धर शत्रुसूदन राजा युधिष्ठिर उनके उस आदेशको सादर शिरोधार्य करके वह सारा कार्य पूर्ण करते थे
 
 --- verse 20 ---
 deva:
@@ -188,7 +193,7 @@ deva:
 iast:
 pūjayitvā vacastat tadakārṣīt paravīrahā |
 tena tasyābhavat prīto vṛttena sa narādhipaḥ ||
-hi: उनके उस बर्तावसे राजा धृतराष्ट्र सदा प्रसन्न रहते और अपने उस मन्दबुद्धि दुर्योधनको याद करके पछताया करते थे॥२० ॥
+hi: उनके उस बर्तावसे राजा धृतराष्ट्र सदा प्रसन्न रहते और अपने उस मन्दबुद्धि दुर्योधनको याद करके पछताया करते थे
 
 --- verse 21 ---
 deva:
@@ -206,7 +211,7 @@ deva:
 iast:
 āśāste pāṇḍuputrāṇāṁ samareṣvaparājayam |
 brāhmaṇān svasti vācyātha hutvā caiva hutāśanam ||
-hi: ब्राह्मणोंसे स्वस्तिवाचन कराकर अग्निमें हवन करनेके पश्चात् राजा धृतराष्ट्र सदा यह शुभकामना करते थे कि पाण्डवोंकी आयु बढ़े॥२२ ॥
+hi: ब्राह्मणोंसे स्वस्तिवाचन कराकर अग्निमें हवन करनेके पश्चात् राजा धृतराष्ट्र सदा यह शुभकामना करते थे कि पाण्डवोंकी आयु बढ़े
 
 --- verse 23 ---
 deva:
@@ -215,7 +220,7 @@ deva:
 iast:
 āyūṁṣi pāṇḍuputrāṇāmāśaṁsata narādhipaḥ |
 na tāṁ prītiṁ parāmāpa putrebhyaḥ sa kurūdvahaḥ ||
-hi: राजा धृतराष्ट्रको सदा पाण्डवोंके बर्तावसे जितनी प्रसन्नता होती थी, उतनी उत्कृष्ट प्रीति उन्हें अपने पुत्रोंसे भी कभी प्राप्त नहीं हुई थी॥२३ ॥
+hi: राजा धृतराष्ट्रको सदा पाण्डवोंके बर्तावसे जितनी प्रसन्नता होती थी, उतनी उत्कृष्ट प्रीति उन्हें अपने पुत्रोंसे भी कभी प्राप्त नहीं हुई थी
 
 --- verse 24 ---
 deva:
@@ -233,7 +238,7 @@ deva:
 iast:
 tathā viṭśūdrasaṁghānāmabhavat sa priyastadā |
 yacca kiṁcit tadā pāpaṁ dhṛtarāṣṭrasutaiḥ kṛtam ||
-hi: धृतराष्ट्रके पुत्रोंने उनके साथ जो कुछ बुराई की थी, उसे अपने हृदयमें स्थान न देकर वे युधिष्ठिर राजा धृतराष्ट्रकी सेवामें संलग्न रहते थे॥२५ ॥
+hi: धृतराष्ट्रके पुत्रोंने उनके साथ जो कुछ बुराई की थी, उसे अपने हृदयमें स्थान न देकर वे युधिष्ठिर राजा धृतराष्ट्रकी सेवामें संलग्न रहते थे
 
 --- verse 26 ---
 deva:
@@ -242,7 +247,7 @@ deva:
 iast:
 akṛtvā hṛdi tat pāpaṁ taṁ nṛpaṁ so'nvavartata |
 yaśca kaścinnaraḥ kiṁcidapriyaṁ vāmbikāsute ||
-hi: जो कोई मनुष्य राजा धृतराष्ट्रका थोड़ा-सा भी अप्रिय कर देता, वह बुद्धिमान् कुन्तीकुमार युधिष्ठिरके द्वेषका पात्र बन जाता था॥२६ ॥
+hi: जो कोई मनुष्य राजा धृतराष्ट्रका थोड़ा-सा भी अप्रिय कर देता, वह बुद्धिमान् कुन्तीकुमार युधिष्ठिरके द्वेषका पात्र बन जाता था
 
 --- verse 27 ---
 deva:
@@ -260,7 +265,7 @@ deva:
 iast:
 uvāca duṣkṛtaṁ kaścid yudhiṣṭhirabhayānnaraḥ |
 dhṛtyā tuṣṭo narendraḥ sa gāndhārī vidurastathā ||
-hi: शत्रुसूदन जनमेजय! राजा धृतराष्ट्र, गान्धारी और विदुरजी अजातशत्रु युधिष्ठिरके धैर्र्य और शुद्ध व्यवहारसे विशेष प्रसन्न थे, किंतु भीमसेनके बर्तावसे उन्हें संतोष नहीं था॥२८ ॥
+hi: शत्रुसूदन जनमेजय! राजा धृतराष्ट्र, गान्धारी और विदुरजी अजातशत्रु युधिष्ठिरके धैर्र्य और शुद्ध व्यवहारसे विशेष प्रसन्न थे, किंतु भीमसेनके बर्तावसे उन्हें संतोष नहीं था
 
 --- verse 29 ---
 deva:
@@ -269,7 +274,7 @@ deva:
 iast:
 śaucena cājātaśatrorna tu bhīmasya śatruhan |
 anvavartata bhīmo'pi niścito dharmajaṁ nṛpam ||
-hi: यद्यपि भीमसेन भी दृढ़ निश्चयके साथ युधिष्ठिरके ही पथका अनुसरण करते थे, तथापि धृतराष्ट्रकोदेखकर उनके मनमें सदा ही दुर्भावना जाग उठती थी॥२९ ॥
+hi: यद्यपि भीमसेन भी दृढ़ निश्चयके साथ युधिष्ठिरके ही पथका अनुसरण करते थे, तथापि धृतराष्ट्रकोदेखकर उनके मनमें सदा ही दुर्भावना जाग उठती थी
 
 --- verse 30 ---
 deva:

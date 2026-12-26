@@ -10,9 +10,9 @@ Sort: 13157
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Verse numbers not found by the reader, to be checked against the page: 15. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 26, plus the closing colophon printed unnumbered.
+Verse count: 27, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -145,19 +145,24 @@ deva:
 iast:
 etaiścānyaiśca bahubhirguṇairyuktān kathaṁ kapān |
 vijeṣyatha nivartadhvaṁ nivṛttānāṁ sukhaṁ hi vaḥ ||
-hi: “इनसे तथा अन्य बहुत-से गुणोंद्वारा संयुक्त हुए कप नामक दानवोंको आपलोग क्यों पराजित करना चाहते हैं? इस अवांछनीय कार्यसे निवृत्त होइये, क्योंकि निवृत्त होनेसे ही आपलोगोंको सुख मिलेगा” तब ब्राह्मणोंने कहा— जो देवता हैं, वे हमलोग हैं; अतः देवद्रोही कप हमारे लिये वध्य हैं । इसलिये हम कपोंके कुलको पराजित करेंगे । धनी! तुम जैसे आये हो उसी तरह लौट जाओ
+hi: “इनसे तथा अन्य बहुत-से गुणोंद्वारा संयुक्त हुए कप नामक दानवोंको आपलोग क्यों पराजित करना चाहते हैं? इस अवांछनीय कार्यसे निवृत्त होइये, क्योंकि निवृत्त होनेसे ही आपलोगोंको सुख मिलेगा”
 
---- verse 16 ---
+--- verse 15 ---
 deva:
 ब्राह्मणा ऊचुः ।
 कपान्वयं विजेष्यामो ये देवास्ते वयं स्मृताः ।
-तस्माद् वध्याः कपाऽस्माकं धनिन् याहि यथाऽऽगतम् ।
-धनी गत्वा कपानाह न वो विप्राः प्रियंकराः ।
-गृहीत्वास्त्राण्यतोविप्रान्कपाःसर्वेसमाद्रवन् ॥
+तस्माद् वध्याः कपाऽस्माकं धनिन् याहि यथाऽऽगतम् ॥
 iast:
 brāhmaṇā ūcuḥ |
 kapānvayaṁ vijeṣyāmo ye devāste vayaṁ smṛtāḥ |
-tasmād vadhyāḥ kapā'smākaṁ dhanin yāhi yathā''gatam |
+tasmād vadhyāḥ kapā'smākaṁ dhanin yāhi yathā''gatam ||
+hi: तब ब्राह्मणोंने कहा— जो देवता हैं, वे हमलोग हैं; अतः देवद्रोही कप हमारे लिये वध्य हैं । इसलिये हम कपोंके कुलको पराजित करेंगे । धनी! तुम जैसे आये हो उसी तरह लौट जाओ
+
+--- verse 16 ---
+deva:
+धनी गत्वा कपानाह न वो विप्राः प्रियंकराः ।
+गृहीत्वास्त्राण्यतोविप्रान्कपाःसर्वेसमाद्रवन् ॥
+iast:
 dhanī gatvā kapānāha na vo viprāḥ priyaṁkarāḥ |
 gṛhītvāstrāṇyatoviprānkapāḥsarvesamādravan ||
 hi: धनीने जाकर कपोंसे कहा—“ब्राह्मणलोग आपका प्रिय करनेको उद्यत नहीं हैं ।” यह सुनकर अस्त्र-शस्त्र हाथमें ले सभी कप ब्राह्मणोंपर टूट पड़े

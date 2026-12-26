@@ -10,9 +10,9 @@ Sort: 12305
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 39 verses here. Verse numbers not found by the reader, to be checked against the page: 5, 19. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 39 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 37, plus the closing colophon printed unnumbered.
+Verse count: 39, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -53,15 +53,19 @@ iast:
 ratyarthamabhisambandhādanyonyaguṇasaṁśrayāt |
 ṛtau nirvartyate rūpaṁ tad vakṣyāmi nidarśanam ||
 
---- verse 6 ---
+--- verse 5 ---
 deva:
 ये गुणाः पुरुषस्येह ये च मातृगुणास्तथा ।
-अस्थि स्नायुश्च मज्जा च जानीमः पितृतोगुणाः ।
+अस्थि स्नायुश्च मज्जा च जानीमः पितृतोगुणाः ॥
+iast:
+ye guṇāḥ puruṣasyeha ye ca mātṛguṇāstathā |
+asthi snāyuśca majjā ca jānīmaḥ pitṛtoguṇāḥ ||
+
+--- verse 6 ---
+deva:
 त्वङ्मांसं शोणितं चेति मातृजान्यपि शुश्रुम ।
 एवमेतद् द्विजश्रेष्ठ वेदे शास्त्रे च पठ्यते ॥
 iast:
-ye guṇāḥ puruṣasyeha ye ca mātṛguṇāstathā |
-asthi snāyuśca majjā ca jānīmaḥ pitṛtoguṇāḥ |
 tvaṅmāṁsaṁ śoṇitaṁ ceti mātṛjānyapi śuśruma |
 evametad dvijaśreṣṭha vede śāstre ca paṭhyate ||
 hi: जब स्त्री ऋतुमती होती है, उस समय रतिके लिये पुरुषके साथ उसका सम्बन्ध होनेसे दोनोंके गुणोंका मिश्रण होनेपर शरीरकी उत्पत्ति होती है । शरीरमें पुरुष अर्थात् पिताके जो गुण हैं तथा माताके जो गुण हैं, उन्हें मैं दृष्टान्तके तौरपर बता रहा हूँ । हड्डी, स्नायु और मज्जा—इन्हें मैं पितासे प्राप्त हुए गुण समझता हूँ तथा त्वचा, मांस और रक्त-ये मातासे पैदा हुए गुण हैं, ऐसा मैंने सुना है । द्विजश्रेष्ठ! यही बात वेद और शास्त्रमें भी पढ़ी जाती है॥४—६॥
@@ -82,7 +86,7 @@ deva:
 iast:
 anyonyaguṇasaṁrodhādanyonyaguṇasaṁśrayāt |
 evamevābhisambaddhau nityaṁ prakṛtipūruṣau ||
-hi: भगवन्! इस प्रकार प्रकृति और पुरुष दोनों ही एक दूसरेके गुणोंको आच्छादित करके एक दूसरेके गुणोंका आश्रय* लेते हुए सृष्टि करते हैं । इस तरह मैं इन दोनोंको सदा एक दूसरेसे सम्बद्ध देखता हूँ । अतः पुरुषके लिये मोक्षधर्मकी सिद्धि असम्भव जान पड़ती है॥८ ॥
+hi: भगवन्! इस प्रकार प्रकृति और पुरुष दोनों ही एक दूसरेके गुणोंको आच्छादित करके एक दूसरेके गुणोंका आश्रय* लेते हुए सृष्टि करते हैं । इस तरह मैं इन दोनोंको सदा एक दूसरेसे सम्बद्ध देखता हूँ । अतः पुरुषके लिये मोक्षधर्मकी सिद्धि असम्भव जान पड़ती है
 
 --- verse 9 ---
 deva:
@@ -91,7 +95,7 @@ deva:
 iast:
 paśyāmi bhagavaṁstasmānmokṣadharmo na vidyate |
 athavānantarakṛtaṁ kiṁcideva nidarśanam ||
-hi: अथवा पुरुषके मोक्षका साक्षात्कार करानेवाला कोई दृष्टान्त हो तो आप उसे बताइये और मुझे ठीकठीक समझा दीजिये; क्योंकि आपको सदा सब कुछ प्रत्यक्ष है॥९ ॥
+hi: अथवा पुरुषके मोक्षका साक्षात्कार करानेवाला कोई दृष्टान्त हो तो आप उसे बताइये और मुझे ठीकठीक समझा दीजिये; क्योंकि आपको सदा सब कुछ प्रत्यक्ष है
 
 --- verse 10 ---
 deva:
@@ -176,17 +180,22 @@ deva:
 iast:
 tasmāt tvaṁ śṛṇu rājendra yathaitadanudṛśyate |
 yāthātathyena sāṁkhyeṣu yogeṣu ca mahātmasu ||
-hi: इसलिये राजेन्द्र! सांख्य और योगके ज्ञाता महात्मा पुरुषोंके मतमें मोक्षका जैसा स्वरूप देखा जाता है, उसे मैं तुम्हें यथार्थरूपसे बताता हूँ, सुनो योगी जिस तत्त्वका साक्षात्कार करते हैं; सांख्यवेत्ता विद्वान् भी उसीका ज्ञान प्राप्त करते हैं । जो सांख्य और योगको फलकी दृष्टिसे एक समझता है, वही बुद्धिमान् है
+hi: इसलिये राजेन्द्र! सांख्य और योगके ज्ञाता महात्मा पुरुषोंके मतमें मोक्षका जैसा स्वरूप देखा जाता है, उसे मैं तुम्हें यथार्थरूपसे बताता हूँ, सुनो
+
+--- verse 19 ---
+deva:
+यदेव योगाः पश्यन्ति सांख्यैस्तदनुगम्यते ।
+एकं सांख्यं च योगं च यः पश्यति स बुद्धिमान् ॥
+iast:
+yadeva yogāḥ paśyanti sāṁkhyaistadanugamyate |
+ekaṁ sāṁkhyaṁ ca yogaṁ ca yaḥ paśyati sa buddhimān ||
+hi: योगी जिस तत्त्वका साक्षात्कार करते हैं; सांख्यवेत्ता विद्वान् भी उसीका ज्ञान प्राप्त करते हैं । जो सांख्य और योगको फलकी दृष्टिसे एक समझता है, वही बुद्धिमान् है
 
 --- verse 20 ---
 deva:
-यदेव योगाः पश्यन्ति सांख्यैस्तदनुगम्यते ।
-एकं सांख्यं च योगं च यः पश्यति स बुद्धिमान् ।
 त्वङ्मांसं रुधिरं मेदः पित्तं मज्जा च स्नायुच ।
 अथ चैन्द्रियकं तात तद् भवानिदमाह माम् ॥
 iast:
-yadeva yogāḥ paśyanti sāṁkhyaistadanugamyate |
-ekaṁ sāṁkhyaṁ ca yogaṁ ca yaḥ paśyati sa buddhimān |
 tvaṅmāṁsaṁ rudhiraṁ medaḥ pittaṁ majjā ca snāyuca |
 atha caindriyakaṁ tāta tad bhavānidamāha mām ||
 hi: तात! तुम मुझसे कह चुके हो कि शरीरमें जो त्वचा, मांस, रुधिर, मेदा, पित्त, मज्जा, स्नायु और इन्द्रियसमुदाय हैं (वे सब माता-पिताके सम्बन्धसे प्रकट हुए हैं)

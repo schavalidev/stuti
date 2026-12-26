@@ -10,9 +10,9 @@ Sort: 13031
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 36 verses here. Verse numbers not found by the reader, to be checked against the page: 25. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 36 verses here. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 35, plus the closing colophon printed unnumbered.
+Verse count: 36, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -234,17 +234,22 @@ deva:
 iast:
 ayonīnagniyonīṁśca brahmayonīṁstathaiva ca |
 sarvabhūtātmayonīṁśca tān namasyāmyahaṁ sadā ||
-hi: जो स्त्री नहीं रखते अर्थात् ब्रह्मचर्यका पालन करते हैं, जो अग्निहोत्रसे युक्त हैं तथा जो वेदोंको धारण करनेवाले हैं और समस्त प्राणियोंके आत्मस्वरूप परमात्माको ही सबका कारण माननेवाले हैं उनकी मैं सदा वन्दना करता हूँ श्रीकृष्ण! जो लोकोंकी सृष्टि करनेवाले, संसारमें सबसे श्रेष्ठ, उत्तम कुलमें उत्पन्न, अज्ञानान्धकारका नाश करनेवाले तथा सूर्यके समान जगत्को ज्ञानालोक प्रदान करनेवाले हैं उन ऋषियोंको मैं सदा मस्तक झुकाता हूँ
+hi: जो स्त्री नहीं रखते अर्थात् ब्रह्मचर्यका पालन करते हैं, जो अग्निहोत्रसे युक्त हैं तथा जो वेदोंको धारण करनेवाले हैं और समस्त प्राणियोंके आत्मस्वरूप परमात्माको ही सबका कारण माननेवाले हैं उनकी मैं सदा वन्दना करता हूँ
+
+--- verse 25 ---
+deva:
+नित्यमेतान् नमस्यामि कृष्ण लोककरानृषीन् ।
+लोकज्येष्ठान्कुलज्येष्ठांस्तमोघ्नाँल्लोकभास्करान् ॥
+iast:
+nityametān namasyāmi kṛṣṇa lokakarānṛṣīn |
+lokajyeṣṭhānkulajyeṣṭhāṁstamoghnām̐llokabhāskarān ||
+hi: श्रीकृष्ण! जो लोकोंकी सृष्टि करनेवाले, संसारमें सबसे श्रेष्ठ, उत्तम कुलमें उत्पन्न, अज्ञानान्धकारका नाश करनेवाले तथा सूर्यके समान जगत्को ज्ञानालोक प्रदान करनेवाले हैं उन ऋषियोंको मैं सदा मस्तक झुकाता हूँ
 
 --- verse 26 ---
 deva:
-नित्यमेतान् नमस्यामि कृष्ण लोककरानृषीन् ।
-लोकज्येष्ठान्कुलज्येष्ठांस्तमोघ्नाँल्लोकभास्करान् ।
 तस्मात् त्वमपि वार्ष्णेय द्विजान् पूजय नित्यदा ।
 पूजिताः पूजनार्हा हि सुखं दास्यन्ति तेऽनघ ॥
 iast:
-nityametān namasyāmi kṛṣṇa lokakarānṛṣīn |
-lokajyeṣṭhānkulajyeṣṭhāṁstamoghnām̐llokabhāskarān |
 tasmāt tvamapi vārṣṇeya dvijān pūjaya nityadā |
 pūjitāḥ pūjanārhā hi sukhaṁ dāsyanti te'nagha ||
 hi: वार्ष्णेय! अतः आप भी सदा ब्राह्मणोंका पूजन करें । निष्पाप श्रीकृष्ण! वे पूजनीय ब्राह्मण पूजित होनेपर आपको अपने आशीर्वादसे सुख प्रदान करेंगे

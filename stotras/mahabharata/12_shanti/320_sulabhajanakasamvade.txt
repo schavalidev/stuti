@@ -10,9 +10,9 @@ Sort: 12320
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 193 verses here. Verse numbers not found by the reader, to be checked against the page: 37. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 193 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 192, plus the closing colophon printed unnumbered.
+Verse count: 193, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -342,17 +342,22 @@ deva:
 iast:
 yaśca me dakṣiṇaṁ bāhuṁ candanena samukṣayet |
 savyaṁ vāsyāpi yastakṣet samāvetāvubhau mama ||
-hi: जो मेरी दाहिनी बाँहपर चन्दन छिड़के और जो बायीं बाँहको बँसूलेसे काटे तो ये दोनों ही मनुष्य मेरे लिये एक समान हैं मैं आप्तकाम होकर सदा सुखका अनुभव करता हूँ । मेरी दृष्टिमें मिट्टीके ढेले, पत्थर और सुवर्ण सब एक-से हैं । मैं आसक्तिरहित होकर राजाके पदपर प्रतिष्ठित हूँ । अतः अन्य त्रिदण्डी साधुओंसे मेरा स्थान विशिष्ट है
+hi: जो मेरी दाहिनी बाँहपर चन्दन छिड़के और जो बायीं बाँहको बँसूलेसे काटे तो ये दोनों ही मनुष्य मेरे लिये एक समान हैं
+
+--- verse 37 ---
+deva:
+सुखी सोऽहमवाप्तार्थः समलोष्टाश्मकाञ्चनः ।
+मुक्तसङ्गः स्थितो राज्ये विशिष्टोऽन्यैस्त्रिदण्डिभिः ॥
+iast:
+sukhī so'hamavāptārthaḥ samaloṣṭāśmakāñcanaḥ |
+muktasaṅgaḥ sthito rājye viśiṣṭo'nyaistridaṇḍibhiḥ ||
+hi: मैं आप्तकाम होकर सदा सुखका अनुभव करता हूँ । मेरी दृष्टिमें मिट्टीके ढेले, पत्थर और सुवर्ण सब एक-से हैं । मैं आसक्तिरहित होकर राजाके पदपर प्रतिष्ठित हूँ । अतः अन्य त्रिदण्डी साधुओंसे मेरा स्थान विशिष्ट है
 
 --- verse 38 ---
 deva:
-सुखी सोऽहमवाप्तार्थः समलोष्टाश्मकाञ्चनः ।
-मुक्तसङ्गः स्थितो राज्ये विशिष्टोऽन्यैस्त्रिदण्डिभिः ।
 मोक्षे हि त्रिविधा निष्ठा दृष्टान्यैर्मोक्षवित्तमैः ।
 ज्ञानं लोकोत्तरं यच्च सर्वत्यागश्च कर्मणाम् ॥
 iast:
-sukhī so'hamavāptārthaḥ samaloṣṭāśmakāñcanaḥ |
-muktasaṅgaḥ sthito rājye viśiṣṭo'nyaistridaṇḍibhiḥ |
 mokṣe hi trividhā niṣṭhā dṛṣṭānyairmokṣavittamaiḥ |
 jñānaṁ lokottaraṁ yacca sarvatyāgaśca karmaṇām ||
 hi: अलौकिक जो ज्ञान है, अलौकिक जो संन्यास हैतथा जो कर्मोंका अलौकिक अनुष्ठान है अर्थात् निष्काम भावसे कर्मोंका करना है—इन तीन प्रकारकी निष्ठाओंको ही मोक्षवेत्ता विद्वानोंने मोक्षका उपाय देखा और समझा है
@@ -898,7 +903,7 @@ deva:
 iast:
 śabdaḥ sparśo raso rūpaṁ gandhaḥ pañcendriyāṇi ca |
 pṛthagātmāna ātmānaṁ saṁśliṣṭā jatukāṣṭhavat ||
-hi: शब्द, स्पर्श, रूप, रस और गन्ध तथा पाँचों ज्ञानेन्द्रियाँ—ये आत्मासे पृथक् होनेपर भी काष्ठमें सटे हुए लाहके समान आत्माके साथ जुडे़ हुए हैं; परंतु इनमें स्वतन्त्र कोई प्रेरणा-शक्ति नहीं है । यही विद्वानोंका निश्चय है॥९८ ॥
+hi: शब्द, स्पर्श, रूप, रस और गन्ध तथा पाँचों ज्ञानेन्द्रियाँ—ये आत्मासे पृथक् होनेपर भी काष्ठमें सटे हुए लाहके समान आत्माके साथ जुडे़ हुए हैं; परंतु इनमें स्वतन्त्र कोई प्रेरणा-शक्ति नहीं है । यही विद्वानोंका निश्चय है
 
 --- verse 99 ---
 deva:
@@ -907,7 +912,7 @@ deva:
 iast:
 na caiṣāṁ codanā kācidastītyeṣa viniścayaḥ |
 ekaikasyeha vijñānaṁ nāstyātmani tathā pare ||
-hi: इनमेंसे एक-एक इन्द्रियको न तो अपना ज्ञान है और न दूसरेका । नेत्र अपने नेत्रत्वको नहीं जानता । इसी प्रकार कान भी अपने विषयमें कुछ नहीं जानता॥९९ ॥
+hi: इनमेंसे एक-एक इन्द्रियको न तो अपना ज्ञान है और न दूसरेका । नेत्र अपने नेत्रत्वको नहीं जानता । इसी प्रकार कान भी अपने विषयमें कुछ नहीं जानता
 
 --- verse 100 ---
 deva:
@@ -916,7 +921,7 @@ deva:
 iast:
 na veda cakṣuścakṣuṣṭvaṁ śrotraṁ nātmani vartate |
 tathaiva vyabhicāreṇa na vartante parasparam ||
-hi: इसी तरह ये इन्द्रियाँ और विषय परस्पर एकदूसरेसे मिल-जुलकर भी नहीं जान सकते । जैसे कि जल और धूल परस्पर मिलकर भी अपने सम्मिश्रणको नहीं जानते॥१०० ॥
+hi: इसी तरह ये इन्द्रियाँ और विषय परस्पर एकदूसरेसे मिल-जुलकर भी नहीं जान सकते । जैसे कि जल और धूल परस्पर मिलकर भी अपने सम्मिश्रणको नहीं जानते
 
 --- verse 101 ---
 deva:
@@ -925,7 +930,7 @@ deva:
 iast:
 praśliṣṭaṁ ca na jānanti yathā''pa iva pāṁsavaḥ |
 bāhyānanyānapekṣante guṇāṁstānapi me śṛṇu ||
-hi: शरीरस्थ इन्द्रियाँ विषयोंका प्रत्यक्ष अनुभव करते समय अन्यान्य बाह्य गुणोंकी अपेक्षा रखती हैं । उन गुणोंको आप मुझसे सुनिये । रूप, नेत्र और प्रकाश— ये तीन किसी वस्तुको प्रत्यक्ष देखनेमें हेतु हैं॥१०१ ॥
+hi: शरीरस्थ इन्द्रियाँ विषयोंका प्रत्यक्ष अनुभव करते समय अन्यान्य बाह्य गुणोंकी अपेक्षा रखती हैं । उन गुणोंको आप मुझसे सुनिये । रूप, नेत्र और प्रकाश— ये तीन किसी वस्तुको प्रत्यक्ष देखनेमें हेतु हैं
 
 --- verse 102 ---
 deva:
@@ -978,7 +983,7 @@ deva:
 iast:
 atha pañcadaśo rājan guṇastatrāparaḥ smṛtaḥ |
 pṛthakkalāsamūhasya sāmagryaṁ tadihocyate ||
-hi: राजन्! उस अहंकारमें वासना नामक एक गुण और माना गया है, जो पंद्रहवाँ है । वहाँ पृथक्पृथक् कलाओंके समूहकी जो समग्रता है, वह एक अन्य गुण है । वह संघातकी भाँति यहाँ सोलहवाँ कहा जाता है॥१०७ ॥
+hi: राजन्! उस अहंकारमें वासना नामक एक गुण और माना गया है, जो पंद्रहवाँ है । वहाँ पृथक्पृथक् कलाओंके समूहकी जो समग्रता है, वह एक अन्य गुण है । वह संघातकी भाँति यहाँ सोलहवाँ कहा जाता है
 
 --- verse 108 ---
 deva:
@@ -1014,7 +1019,7 @@ deva:
 iast:
 viṁśakaścaiṣa saṁghāto mahābhūtāni pañca ca |
 sadasadbhāvayogau tu guṇāvanyau prakāśakau ||
-hi: इन बीस गुणोंका समुदाय एवं पाँच महाभूत तथा सद्भावयोग और असद्भावयोग —ये दो अन्य प्रकाशक गुण, ये सब मिलकर सत्ताईस हैं
+hi: इन बीस गुणोंका समुदाय एवं पाँच महाभूत तथा सद्भावयोग और असद्भावयोग—ये दो अन्य प्रकाशक गुण, ये सब मिलकर सत्ताईस हैं
 
 --- verse 112 ---
 deva:
@@ -1023,7 +1028,7 @@ deva:
 iast:
 ityevaṁ viṁśakaścaiva guṇāḥ sapta ca ye smṛtāḥ |
 vidhiḥ śukraṁ balaṁ ceti traya ete guṇāḥ pare ||
-hi: ये जो बीस और सात गुण बताये गये हैं, इनके सिवा तीन गुण और हैं—विधि , शुक्र और बल ॥
+hi: ये जो बीस और सात गुण बताये गये हैं, इनके सिवा तीन गुण और हैं—विधि, शुक्र और बल॥
 
 --- verse 113 ---
 deva:

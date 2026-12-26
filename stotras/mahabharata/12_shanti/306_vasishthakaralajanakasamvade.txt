@@ -10,9 +10,9 @@ Sort: 12306
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 50 verses here. Verse numbers not found by the reader, to be checked against the page: 5, 43. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 50 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 48, plus the closing colophon printed unnumbered.
+Verse count: 50, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -52,19 +52,24 @@ deva:
 iast:
 tadetacchrotumicchāmi nānātvaikatvadarśanam |
 buddhaṁ cāpratibuddhaṁ ca budhyamānaṁ ca tattvataḥ ||
-hi: इसलिये इस नानात्व और एकत्व-रूप दर्शनको मैं पुनः सुनना चाहता हूँ । बुद्ध (ज्ञानवान्) क्या है? अप्रतिबुद्ध (ज्ञानहीन) क्या है? तथा बुद्ध्यमान (ज्ञेय) क्या है? यह ठीक-ठीक बताइये भगवन्! मैं विद्या, अविद्या, अक्षर और क्षर तथा सांख्य और योगको पृथक्-पृथक् पूर्णरूपसे समझना चाहता हूँ
+hi: इसलिये इस नानात्व और एकत्व-रूप दर्शनको मैं पुनः सुनना चाहता हूँ । बुद्ध (ज्ञानवान्) क्या है? अप्रतिबुद्ध (ज्ञानहीन) क्या है? तथा बुद्ध्यमान (ज्ञेय) क्या है? यह ठीक-ठीक बताइये
+
+--- verse 5 ---
+deva:
+विद्याविद्ये च भगवन्नक्षरं क्षरमेव च ।
+साङ्ख्यं योगं च कार्त्स्न्येन पृथक् चैवापृथक् च ह ॥
+iast:
+vidyāvidye ca bhagavannakṣaraṁ kṣarameva ca |
+sāṅkhyaṁ yogaṁ ca kārtsnyena pṛthak caivāpṛthak ca ha ||
+hi: भगवन्! मैं विद्या, अविद्या, अक्षर और क्षर तथा सांख्य और योगको पृथक्-पृथक् पूर्णरूपसे समझना चाहता हूँ
 
 --- verse 6 ---
 deva:
 वसिष्ठ उवाच
-विद्याविद्ये च भगवन्नक्षरं क्षरमेव च ।
-साङ्ख्यं योगं च कार्त्स्न्येन पृथक् चैवापृथक् च ह ।
 हन्त ते सम्प्रवक्ष्यामि यदेतदनुपृच्छसि ।
 योगकृत्यं महाराज पृथगेव शृणुष्व मे ॥
 iast:
 vasiṣṭha uvāca
-vidyāvidye ca bhagavannakṣaraṁ kṣarameva ca |
-sāṅkhyaṁ yogaṁ ca kārtsnyena pṛthak caivāpṛthak ca ha |
 hanta te sampravakṣyāmi yadetadanupṛcchasi |
 yogakṛtyaṁ mahārāja pṛthageva śṛṇuṣva me ||
 hi: वसिष्ठजीने कहा— महाराज! तुम जो-जो बातेंपूछ रहे हो, मैं उन सबका भलीभाँति उत्तर दूँगा । इस समय योगसम्बन्धी कृत्यका पृथक् ही वर्णन कर रहा हूँ, सुनो॥
@@ -384,17 +389,22 @@ deva:
 iast:
 sāṁkhyadarśanametāvat parisaṁkhyānudarśanam |
 sāṁkhyāḥ prakurvate caiva prakṛtiṁ ca pracakṣate ||
-hi: इतना ही सांख्यदर्शन है । सांख्यके विद्वान् तत्त्वोंकी संख्या (गणना) करते और प्रकृतिको ही जगत्काकारण बताते हैं । इसीलिये इस दर्शनका नाम सांख्यदर्शन है॥ सांख्यवेत्ता पुरुष प्रकृतिसहित चौबीस तत्त्वोंकी परिगणना करके परमपुरुषको जड तत्त्वोंसे भिन्न पचीसवाँ निश्चित करते हैं
+hi: इतना ही सांख्यदर्शन है । सांख्यके विद्वान् तत्त्वोंकी संख्या (गणना) करते और प्रकृतिको ही जगत्काकारण बताते हैं । इसीलिये इस दर्शनका नाम सांख्यदर्शन है॥
+
+--- verse 43 ---
+deva:
+तत्त्वानि च चतुर्विंशत् परिसंख्याय तत्त्वतः ।
+सांख्याः सह प्रकृत्या तु निस्तत्त्वः पञ्चविंशकः ॥
+iast:
+tattvāni ca caturviṁśat parisaṁkhyāya tattvataḥ |
+sāṁkhyāḥ saha prakṛtyā tu nistattvaḥ pañcaviṁśakaḥ ||
+hi: सांख्यवेत्ता पुरुष प्रकृतिसहित चौबीस तत्त्वोंकी परिगणना करके परमपुरुषको जड तत्त्वोंसे भिन्न पचीसवाँ निश्चित करते हैं
 
 --- verse 44 ---
 deva:
-तत्त्वानि च चतुर्विंशत् परिसंख्याय तत्त्वतः ।
-सांख्याः सह प्रकृत्या तु निस्तत्त्वः पञ्चविंशकः ।
 पञ्चविंशोऽप्रकृत्यात्मा बुध्यमान इति स्मृतः ।
 यदा तु बुध्यतेऽऽत्मानं तदा भवति केवलः ॥
 iast:
-tattvāni ca caturviṁśat parisaṁkhyāya tattvataḥ |
-sāṁkhyāḥ saha prakṛtyā tu nistattvaḥ pañcaviṁśakaḥ |
 pañcaviṁśo'prakṛtyātmā budhyamāna iti smṛtaḥ |
 yadā tu budhyate''tmānaṁ tadā bhavati kevalaḥ ||
 hi: वह पचीसवाँ प्रकृतिरूप नहीं है । उससे सर्वथा भिन्न ज्ञानस्वरूप माना गया है । जब वह अपने-आपको प्रकृतिसे भिन्न नित्यचिन्मय जान लेता है, उस समय केवल हो जाता है अर्थात् अपने विशुद्ध परब्रह्मरूपमें स्थित हो जाता है

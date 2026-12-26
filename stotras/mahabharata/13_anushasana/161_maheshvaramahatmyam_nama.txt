@@ -10,9 +10,9 @@ Sort: 13161
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 29 verses here. Verse numbers not found by the reader, to be checked against the page: 10. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 29 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 28, plus the closing colophon printed unnumbered.
+Verse count: 29, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -96,17 +96,22 @@ deva:
 iast:
 dhūmrarūpaṁ ca yattasya dhūrjaṭītyata ucyate |
 samedhayati yannityaṁ sarvān vai sarvakarmabhiḥ ||
-hi: अथवा उनकी जटाका रूप धूम्र वर्णका है, इसलिये उन्हें “धूर्जटि” कहते हैं । सब प्रकारके कर्मोंद्वारा सब लोगोंकी उन्नति करते हैं और सबका कल्याण चाहते हैं; इसलिये इनका नाम “शिव” है॥९ ॥ ये ऊर्ध्वभागमें स्थित होकर देहधारियोंके प्राणोंका नाश करते हैं । सदा स्थिर रहते हैं और जिनका लिंग-विग्रह सदा स्थिर रहता है । इसलिये ये “स्थाणु” कहलाते हैं॥१० ॥
+hi: अथवा उनकी जटाका रूप धूम्र वर्णका है, इसलिये उन्हें “धूर्जटि” कहते हैं । सब प्रकारके कर्मोंद्वारा सब लोगोंकी उन्नति करते हैं और सबका कल्याण चाहते हैं; इसलिये इनका नाम “शिव” है
+
+--- verse 10 ---
+deva:
+मनुष्यान् शिवमन्विच्छंस्तस्मादेष शिवः स्मृतः ।
+दहत्यूर्ध्वंस्थितो यच्च प्राणान् नॄणां स्थिरश्च यत् ॥
+iast:
+manuṣyān śivamanvicchaṁstasmādeṣa śivaḥ smṛtaḥ |
+dahatyūrdhvaṁsthito yacca prāṇān nṝṇāṁ sthiraśca yat ||
+hi: ये ऊर्ध्वभागमें स्थित होकर देहधारियोंके प्राणोंका नाश करते हैं । सदा स्थिर रहते हैं और जिनका लिंग-विग्रह सदा स्थिर रहता है । इसलिये ये “स्थाणु” कहलाते हैं
 
 --- verse 11 ---
 deva:
-मनुष्यान् शिवमन्विच्छंस्तस्मादेष शिवः स्मृतः ।
-दहत्यूर्ध्वंस्थितो यच्च प्राणान् नॄणां स्थिरश्च यत् ।
 स्थिरलिंगश्चयन्नित्यं तस्मात् स्थाणुरिति स्मृतः ।
 यदस्य बहुधा रूपं भूतं भव्यं भवत्तथा ॥
 iast:
-manuṣyān śivamanvicchaṁstasmādeṣa śivaḥ smṛtaḥ |
-dahatyūrdhvaṁsthito yacca prāṇān nṝṇāṁ sthiraśca yat |
 sthiraliṁgaścayannityaṁ tasmāt sthāṇuriti smṛtaḥ |
 yadasya bahudhā rūpaṁ bhūtaṁ bhavyaṁ bhavattathā ||
 
@@ -242,7 +247,7 @@ deva:
 iast:
 vimuñcati na puṇyātmā śaraṇyaḥ śaraṇāgatān |
 āyurārogyamaiśvaryaṁ vittaṁ kāmāṁśca puṣkalān ||
-hi: पुण्यात्मा और शरणागतवत्सल तो वे इतने हैं कि शरणमें आये हुए किसी प्राणीका त्याग नहीं करते । वे ही मनुष्योंको आयु, आरोग्य, ऐश्वर्य, धन और सम्पूर्ण कामनाएँ प्रदान करते हैं और वे ही पुनः उन्हें छीन लेते हैं॥२६ ॥
+hi: पुण्यात्मा और शरणागतवत्सल तो वे इतने हैं कि शरणमें आये हुए किसी प्राणीका त्याग नहीं करते । वे ही मनुष्योंको आयु, आरोग्य, ऐश्वर्य, धन और सम्पूर्ण कामनाएँ प्रदान करते हैं और वे ही पुनः उन्हें छीन लेते हैं
 
 --- verse 27 ---
 deva:
@@ -251,7 +256,7 @@ deva:
 iast:
 sa dadāti manuṣyebhyaḥ sa evākṣipate punaḥ |
 śakrādiṣu ca deveṣu tasyaiśvaryamihocyate ||
-hi: इन्द्र आदि देवताओंके पास उन्हींका दिया हुआ ऐश्वर्य बताया जाता है । तीनों लोकोंके शुभाशुभ कर्मोंका फल देनेके लिये वे ही सदा तत्पर रहते हैं॥२७ ॥
+hi: इन्द्र आदि देवताओंके पास उन्हींका दिया हुआ ऐश्वर्य बताया जाता है । तीनों लोकोंके शुभाशुभ कर्मोंका फल देनेके लिये वे ही सदा तत्पर रहते हैं
 
 --- verse 28 ---
 deva:
@@ -260,7 +265,7 @@ deva:
 iast:
 sa eva vyāpṛto nityaṁ trailokyasya śubhāśubhe |
 aiśvaryāccaiva kāmānāmīśvaraḥ punarucyate ||
-hi: समस्त कामनाओंके अधीश्वर होनेके कारण उन्हें “ईश्वर” कहते हैं और महान् लोकोंके ईश्वर होनेके कारण उनका नाम “महेश्वर” हुआ है॥२८ ॥
+hi: समस्त कामनाओंके अधीश्वर होनेके कारण उन्हें “ईश्वर” कहते हैं और महान् लोकोंके ईश्वर होनेके कारण उनका नाम “महेश्वर” हुआ है
 
 --- verse 29 ---
 deva:

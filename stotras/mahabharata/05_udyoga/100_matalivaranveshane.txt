@@ -10,9 +10,9 @@ Sort: 5100
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Verse numbers not found by the reader, to be checked against the page: 7. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 19 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 18, plus the closing colophon printed unnumbered.
+Verse count: 19, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -69,17 +69,22 @@ deva:
 iast:
 daṁṣṭriṇo bhīmavegāśca vātavegaparākramāḥ |
 māyāvīryopasampannā nivasantyatra mātale ||
-hi: मातले! भगवान् विष्णुके चरणोंसे उत्पन्न हुए कालखंज नामक असुर तथा ब्रह्माजीके पैरोंसे प्रकट हुए बड़ी-बड़ी दाढ़ोंवाले, भयंकर वेगसे युक्त, प्रगतिशील पवनके समान पराक्रमी एवं मायाबलसे सम्पन्न नैर्ऋत और यातुधान इस नगरमें निवास करते हैं यहीं निवातकवच नामक दानव निवास करते हैं, जो युद्धमें उन्मत्त होकर लड़ते हैं । तुम तो जानते ही हो कि इन्द्र भी इन्हें पराजित करनेमें समर्थ नहीं हो रहे हैं
+hi: मातले! भगवान् विष्णुके चरणोंसे उत्पन्न हुए कालखंज नामक असुर तथा ब्रह्माजीके पैरोंसे प्रकट हुए बड़ी-बड़ी दाढ़ोंवाले, भयंकर वेगसे युक्त, प्रगतिशील पवनके समान पराक्रमी एवं मायाबलसे सम्पन्न नैर्ऋत और यातुधान इस नगरमें निवास करते हैं
+
+--- verse 7 ---
+deva:
+निवातकवचा नाम दानवा युद्धदुर्मदाः ।
+जानासि च यथा शक्रो नैतान् शक्नोति बाधितुम् ॥
+iast:
+nivātakavacā nāma dānavā yuddhadurmadāḥ |
+jānāsi ca yathā śakro naitān śaknoti bādhitum ||
+hi: यहीं निवातकवच नामक दानव निवास करते हैं, जो युद्धमें उन्मत्त होकर लड़ते हैं । तुम तो जानते ही हो कि इन्द्र भी इन्हें पराजित करनेमें समर्थ नहीं हो रहे हैं
 
 --- verse 8 ---
 deva:
-निवातकवचा नाम दानवा युद्धदुर्मदाः ।
-जानासि च यथा शक्रो नैतान् शक्नोति बाधितुम् ।
 बहुशो मातले त्वं च तव पुत्रश्च गोमुखः ।
 निर्भग्नो देवराजश्च सहपुत्रः शचीपतिः ॥
 iast:
-nivātakavacā nāma dānavā yuddhadurmadāḥ |
-jānāsi ca yathā śakro naitān śaknoti bādhitum |
 bahuśo mātale tvaṁ ca tava putraśca gomukhaḥ |
 nirbhagno devarājaśca sahaputraḥ śacīpatiḥ ||
 hi: मातले! तुम, तुम्हारा पुत्र गोमुख तथा पुत्रसहित शचीपति देवराज इन्द्र अनेक बार इनके सामनेसे मैदान छोड़कर भाग चुके हैं

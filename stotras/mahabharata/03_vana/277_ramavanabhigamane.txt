@@ -10,9 +10,9 @@ Sort: 3277
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 56 verses here. Verse numbers not found by the reader, to be checked against the page: 22. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 56 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 55, plus the closing colophon printed unnumbered.
+Verse count: 56, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -79,7 +79,7 @@ deva:
 iast:
 tataḥ sa rājā matimān matvā''tmānaṁ vayo'dhikam |
 mantrayāmāsa sacivairdharmajñaiśca purohitaiḥ ||
-hi: युधिष्ठिर! राजा दशरथ बड़े बुद्धिमान् थे । उन्होंने यह सोचकर कि अब मेरी अवस्था बहुत अधिक हो गयी; अतः श्रीरामको युवराजपदपर अभिषिक्त कर देना चाहिये; इस विषयमें अपने मन्त्री और धर्मज्ञ पुरोहितोंसे सलाह ली॥७१ ॥
+hi: युधिष्ठिर! राजा दशरथ बड़े बुद्धिमान् थे । उन्होंने यह सोचकर कि अब मेरी अवस्था बहुत अधिक हो गयी; अतः श्रीरामको युवराजपदपर अभिषिक्त कर देना चाहिये; इस विषयमें अपने मन्त्री और धर्मज्ञ पुरोहितोंसे सलाह ली
 
 --- verse 8 ---
 deva:
@@ -200,15 +200,19 @@ satyapratijña yanme tvaṁ kāmamekaṁ nisṛṣṭavān |
 upākuruṣva tad rājaṁstasmānmucyasva saṁkaṭāt ||
 hi: “सच्ची प्रतिज्ञा करनेवाले महाराज! आपने पहले जो “तेरा मनोरथ सफल करूँगा” ऐसा वर दिया था, उसे आज पूर्ण कीजिये और उस संकटसे मुक्त हो जाइये” राजोवाच
 
---- verse 23 ---
+--- verse 22 ---
 deva:
 वरं ददानि ते हन्त तद् गृहाण यदिच्छसि ।
-अवध्यो वध्यतां कोऽद्य वध्यः कोऽद्य विमुच्यताम् ।
+अवध्यो वध्यतां कोऽद्य वध्यः कोऽद्य विमुच्यताम् ॥
+iast:
+varaṁ dadāni te hanta tad gṛhāṇa yadicchasi |
+avadhyo vadhyatāṁ ko'dya vadhyaḥ ko'dya vimucyatām ||
+
+--- verse 23 ---
+deva:
 धनं ददानि कस्याद्य ह्रियतां कस्य वा पुनः ।
 ब्राह्मणस्वादिहान्यत्र यत् किंचिद् वित्तमस्ति मे ॥
 iast:
-varaṁ dadāni te hanta tad gṛhāṇa yadicchasi |
-avadhyo vadhyatāṁ ko'dya vadhyaḥ ko'dya vimucyatām |
 dhanaṁ dadāni kasyādya hriyatāṁ kasya vā punaḥ |
 brāhmaṇasvādihānyatra yat kiṁcid vittamasti me ||
 hi: राजाने कहा— प्रिये! यह तो बड़े हर्षकी बात है । मैं अभी तुम्हें वर देता हूँ । तुम्हारी जो इच्छा हो, ले लो । आज मैं तुम्हारे कहनेसे किस कैद करनेके अयोग्यको कैद कर दूँ अथवा किस कैद करनेयोग्यको मुक्त कर दूँ? किसे धन दे दूँ अथवा किसका सर्वस्व हरण कर लूँ? ब्राह्मणधनके अतिरिक्त यहाँ अथवा अन्यत्र जो कुछ भी मेरे पास धन है, उसपर तुम्हारा अधिकार है
@@ -388,12 +392,10 @@ hi: वहाँ रहते समय शूर्पणखाके (ना�
 --- verse 43 ---
 deva:
 रक्षार्थं तापसानां तु राघवो धर्मवत्सलः ।
-चतुर्दश सहस ।
-ाणि जघान भुवि रक्षसाम् ॥
+चतुर्दश सहसाणि जघान भुवि रक्षसाम् ॥
 iast:
 rakṣārthaṁ tāpasānāṁ tu rāghavo dharmavatsalaḥ |
-caturdaśa sahasa |
-ṇi jaghāna bhuvi rakṣasām ||
+caturdaśa sahasāṇi jaghāna bhuvi rakṣasām ||
 
 --- verse 44 ---
 deva:
@@ -460,12 +462,10 @@ hi: “कौन अत्यन्त भयंकर विषधर सर्
 
 --- verse 51 ---
 deva:
-इत्येवं ब्रुवतस्तस्य स ।
-ोतोभ्यस्तेजसोऽर्चिषः ।
+इत्येवं ब्रुवतस्तस्य सोतोभ्यस्तेजसोऽर्चिषः ।
 निश्चेरुर्दह्यतो रात्रौ वृक्षस्येव स्वरन्ध्रतः ॥
 iast:
-ityevaṁ bruvatastasya sa |
-tobhyastejaso'rciṣaḥ |
+ityevaṁ bruvatastasya sotobhyastejaso'rciṣaḥ |
 niścerurdahyato rātrau vṛkṣasyeva svarandhrataḥ ||
 hi: इस प्रकार बोलते हुए रावणके कान, नाक एवं आँख आदि छिद्रोंसे उसी प्रकार आगकी चिनगारियाँ निकलने लगीं, जिस प्रकार रातको जलते हुए वृक्षके छेदोंसे आगकी लपटें निकलती हैं
 

@@ -10,9 +10,9 @@ Sort: 13086
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 35 verses here. Verse numbers not found by the reader, to be checked against the page: 14. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 35 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 34, plus the closing colophon printed unnumbered.
+Verse count: 35, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -135,17 +135,22 @@ deva:
 iast:
 dadṛśuḥ kṛttikāstaṁ tu bālamarkasamadyutim |
 jātasnehācca sauhārdāt pupuṣuḥ stanyavisravaiḥ ||
-hi: कृत्तिकाओंने देखा वह बालक अपनी कान्तिसे सूर्यके समान प्रकाशित हो रहा है । इससे उनके हृदयमें स्नेह उमड़ आया और वे सौहार्दवश अपने स्तनोंका दूध पिलाकर उसका पोषण करने लगीं इसीसे चराचर प्राणियोंसहित त्रिलोकीमें वह कार्तिकेयके नामसे प्रसिद्ध हुआ । स्कन्दन (स्खलन) के कारण वह “स्कन्द” कहलाया और गुहामें वास करनेसे “गुह” नामसे विख्यात हुआ
+hi: कृत्तिकाओंने देखा वह बालक अपनी कान्तिसे सूर्यके समान प्रकाशित हो रहा है । इससे उनके हृदयमें स्नेह उमड़ आया और वे सौहार्दवश अपने स्तनोंका दूध पिलाकर उसका पोषण करने लगीं
+
+--- verse 14 ---
+deva:
+अभवत् कार्तिकेयः स त्रैलोक्ये सचराचरे ।
+स्कन्नत्वात्स्कन्दतांप्राप्तोगुहावासाद्गुहोऽभवत् ॥
+iast:
+abhavat kārtikeyaḥ sa trailokye sacarācare |
+skannatvātskandatāṁprāptoguhāvāsādguho'bhavat ||
+hi: इसीसे चराचर प्राणियोंसहित त्रिलोकीमें वह कार्तिकेयके नामसे प्रसिद्ध हुआ । स्कन्दन (स्खलन) के कारण वह “स्कन्द” कहलाया और गुहामें वास करनेसे “गुह” नामसे विख्यात हुआ
 
 --- verse 15 ---
 deva:
-अभवत् कार्तिकेयः स त्रैलोक्ये सचराचरे ।
-स्कन्नत्वात्स्कन्दतांप्राप्तोगुहावासाद्गुहोऽभवत् ।
 ततो देवास्त्रयस्त्रिंशद् दिशश्च सदिगीश्वराः ।
 रुद्रो धाता च विष्णुश्च यमः पूषार्यमा भगः ॥
 iast:
-abhavat kārtikeyaḥ sa trailokye sacarācare |
-skannatvātskandatāṁprāptoguhāvāsādguho'bhavat |
 tato devāstrayastriṁśad diśaśca sadigīśvarāḥ |
 rudro dhātā ca viṣṇuśca yamaḥ pūṣāryamā bhagaḥ ||
 
@@ -234,7 +239,7 @@ deva:
 iast:
 varuṇo vāruṇān divyān sagajān pradadau śubhān |
 siṁhān surendro vyāghrāṁśca dvipānanyāṁśca pakṣiṇaḥ ||
-hi: वरुणने वरुणलोकके अनेक सुन्दर एवं दिव्य हाथी दिये । देवराज इन्द्रने सिंह, व्याघ्र, हाथी, अन्यान्य पक्षी, बहुत-से भयानक हिंसक जीव तथा नाना प्रकारके छत्र भेंट किये॥२५ ॥
+hi: वरुणने वरुणलोकके अनेक सुन्दर एवं दिव्य हाथी दिये । देवराज इन्द्रने सिंह, व्याघ्र, हाथी, अन्यान्य पक्षी, बहुत-से भयानक हिंसक जीव तथा नाना प्रकारके छत्र भेंट किये
 
 --- verse 26 ---
 deva:

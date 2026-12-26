@@ -10,9 +10,9 @@ Sort: 13145
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 64 verses here. Its own count at the foot of the adhyāya is 1273. 1342 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 64 verses here. Its own count at the foot of the adhyāya is 1273. 1344 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 64, plus 1342 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 64, plus 1344 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -5159,7 +5159,7 @@ deva:
 iast:
 (vahanti te kvacinmohādanyaṁ martyaṁ tu dhārmikāḥ |
 nirvikāraṁ hi tat sarvaṁ yamo veda kṛtākṛtam||) ||
-hi: श्रीमहेश्वरने कहा— शोभने! वह कारण मैं बताता हूँ, सुनो । प्राणी बहुत हैं और मृत्युकाल आनेपर सभीका अपने प्राणोंसे वियोग हो जाता है । धार्मिक यमदूत कभी-कभी कई मनुष्योंके एक ही नाम होने क े कारण मोहवश एकके बदले दूसरेको पकड़ ले जाते हैं, परंतु यमराज निर्विकार भावसे दूतोंके द्वारा किये गये और नहीं किये गये, सभी कार्योंको जानते हैं॥
+hi: श्रीमहेश्वरने कहा— शोभने! वह कारण मैं बताता हूँ, सुनो । प्राणी बहुत हैं और मृत्युकाल आनेपर सभीका अपने प्राणोंसे वियोग हो जाता है । धार्मिक यमदूत कभी-कभी कई मनुष्योंके एक ही नाम होनेके कारण मोहवश एकके बदले दूसरेको पकड़ ले जाते हैं, परंतु यमराज निर्विकार भावसे दूतोंके द्वारा किये गये और नहीं किये गये, सभी कार्योंको जानते हैं॥
 
 --- verse none ---
 deva:
@@ -5736,7 +5736,6 @@ deva:
 iast:
 (adhamān pāśasaṁyuktān yamo nāvekṣate gatān |
 yamasya puruṣā ghorāścaṇḍālasamadarśanāḥ||) ||
-hi: दूसरे पापियोंको यमदूत घोर असिपत्रवनमें घुमाते हैं । वहाँ तीखी दाढ़ोंवाले कुत्ते कुछ पापियोंको काट खाते हैं॥
 
 --- verse none ---
 deva:
@@ -5766,13 +5765,18 @@ hi: प्रिये! फिर उनके सिरपर ऊपरसे �
 --- verse none ---
 deva:
 (असिपत्रवने घोरे चारयन्ति तथा परान् ।
-तीक्ष्णदंष्ट्रास्तथा श्वानः कांश्चित् तत्र ह्यदन्ति वै ।
-तत्र वैतरणी नाम नदी ग्राहसमाकुला ।
-दुष्प्रवेशा च घोरा च मूत्रशोणितवाहिनी॥) ॥
+तीक्ष्णदंष्ट्रास्तथा श्वानः कांश्चित् तत्र ह्यदन्ति वै॥) ॥
 iast:
 (asipatravane ghore cārayanti tathā parān |
-tīkṣṇadaṁṣṭrāstathā śvānaḥ kāṁścit tatra hyadanti vai |
-tatra vaitaraṇī nāma nadī grāhasamākulā |
+tīkṣṇadaṁṣṭrāstathā śvānaḥ kāṁścit tatra hyadanti vai||) ||
+hi: दूसरे पापियोंको यमदूत घोर असिपत्रवनमें घुमाते हैं । वहाँ तीखी दाढ़ोंवाले कुत्ते कुछ पापियोंको काट खाते हैं॥
+
+--- verse none ---
+deva:
+(तत्र वैतरणी नाम नदी ग्राहसमाकुला ।
+दुष्प्रवेशा च घोरा च मूत्रशोणितवाहिनी॥) ॥
+iast:
+(tatra vaitaraṇī nāma nadī grāhasamākulā |
 duṣpraveśā ca ghorā ca mūtraśoṇitavāhinī||) ||
 hi: यमलोकमें वैतरणी नामवाली एक नदी है, जो पानीकी जगह मूत और रक्त बहाती है । ग्राहोंसे भरी होनेके कारण वह बड़ी भयंकर जान पड़ती है । उसमें प्रवेश करना अत्यन्त कठिन है॥
 
@@ -7041,7 +7045,7 @@ iast:
 (śrīmaheśvara uvāca
 gurupūjāṁ pravakṣyāmi yathāvat tava śobhane |
 kṛtajñānāṁ paro dharma iti vedānuśāsanam||) ||
-hi: श्रीमहेश्वरने कहा— शोभने! अब मैं तुम्हें यथावत ् रूपसे गुरुजनोंकी पूजाकी विधि बता रहा हूँ । वेदकी यह आज्ञा है कि कृतज्ञ पुरुषोंके लिये गुरुजनोंकी पूजा परम धर्म है॥
+hi: श्रीमहेश्वरने कहा— शोभने! अब मैं तुम्हें यथावत् रूपसे गुरुजनोंकी पूजाकी विधि बता रहा हूँ । वेदकी यह आज्ञा है कि कृतज्ञ पुरुषोंके लिये गुरुजनोंकी पूजा परम धर्म है॥
 
 --- verse none ---
 deva:
@@ -7901,7 +7905,7 @@ deva:
 iast:
 (sarvakāmaphalāścātra vṛkṣā bhavanasaṁsthitāḥ |
 vāpyo bahvyaśca kūpāśca dīrghikāśca sahasraśaḥ||) ||
-hi: उन भव्य भवनोंमें सैकड़ों तल्ले हैं । उनके भीतर जल और वन हैं । वे वैदूर्यमणिके तेजसे प्रकाशित होते हैं । उनमें सोने और चाँदी-जैसी चमक है । उन गृहों क े अनेक रूप हैं । नाना प्रकारके रत्नोंसे उनका निर्माण हुआ है । वे चन्द्रमण्डलके समान उज्ज्वल और क्षुद्र घण्टिकाओंकी झालरोंसे सुशोभित हैं । किन्हीं-किन्हींकी कान्ति प्रातःकालके सूर्यकी भाँति प्रकाशित होती है । उन महात्माओंके वे भवन स्थावर भी हैं और जंगम भी हैं । उनमें इच्छानुसार भक्ष्य-भोज्य पदार्थ उपलब्ध होते हैं । उत्तम शय्या और आसन बिछे रहते हैं । वहाँ सम्पूर्ण मनोवांछित फल देनेवाले कल्पवृक्ष प्रत्येक घरमें विराजमान हैं । वहाँ बहुत-सी बावड़ियाँ, कुएँ और सहस्रों जलाशय हैं॥
+hi: उन भव्य भवनोंमें सैकड़ों तल्ले हैं । उनके भीतर जल और वन हैं । वे वैदूर्यमणिके तेजसे प्रकाशित होते हैं । उनमें सोने और चाँदी-जैसी चमक है । उन गृहोंके अनेक रूप हैं । नाना प्रकारके रत्नोंसे उनका निर्माण हुआ है । वे चन्द्रमण्डलके समान उज्ज्वल और क्षुद्र घण्टिकाओंकी झालरोंसे सुशोभित हैं । किन्हीं-किन्हींकी कान्ति प्रातःकालके सूर्यकी भाँति प्रकाशित होती है । उन महात्माओंके वे भवन स्थावर भी हैं और जंगम भी हैं । उनमें इच्छानुसार भक्ष्य-भोज्य पदार्थ उपलब्ध होते हैं । उत्तम शय्या और आसन बिछे रहते हैं । वहाँ सम्पूर्ण मनोवांछित फल देनेवाले कल्पवृक्ष प्रत्येक घरमें विराजमान हैं । वहाँ बहुत-सी बावड़ियाँ, कुएँ और सहस्रों जलाशय हैं॥
 
 --- verse none ---
 deva:
@@ -8043,7 +8047,7 @@ deva:
 iast:
 (lokān sisṛkṣuṇā pūrvaṁ gāvaḥ sṛṣṭāḥ svayambhuvā |
 vṛttyarthaṁ sarvabhūtānāṁ tasmāt tā mātaraḥ smṛtāḥ||) ||
-hi: पूर्वकालमें लोकसृष्टिकी इच्छावाले स्वयम्भ ू ब्रह्माजीने समस्त प्राणियोंकी जीवन-वृत्तिके लिये गौओंकी सृष्टि की थी । इसलिये वे सबकी माताएँ मानी गयीहैं॥
+hi: पूर्वकालमें लोकसृष्टिकी इच्छावाले स्वयम्भू ब्रह्माजीने समस्त प्राणियोंकी जीवन-वृत्तिके लिये गौओंकी सृष्टि की थी । इसलिये वे सबकी माताएँ मानी गयीहैं॥
 
 --- verse none ---
 deva:
@@ -9738,12 +9742,16 @@ hi: शुभे! इस प्रकार शरीरका त्याग �
 
 --- verse none ---
 deva:
-(सोऽपि लोकान् यथान्यायं प्राप्नुयात् पुण्यकर्मणाम् ।
-जलावगाहनं चेच्छेत् तेनैव विधिना शुभे ।
+(सोऽपि लोकान् यथान्यायं प्राप्नुयात् पुण्यकर्मणाम्॥) ॥
+iast:
+(so'pi lokān yathānyāyaṁ prāpnuyāt puṇyakarmaṇām||) ||
+
+--- verse none ---
+deva:
+(जलावगाहनं चेच्छेत् तेनैव विधिना शुभे ।
 ख्याते पुण्यतमे तीर्थे निमज्जेत् सुकृतं स्मरन्॥) ॥
 iast:
-(so'pi lokān yathānyāyaṁ prāpnuyāt puṇyakarmaṇām |
-jalāvagāhanaṁ cecchet tenaiva vidhinā śubhe |
+(jalāvagāhanaṁ cecchet tenaiva vidhinā śubhe |
 khyāte puṇyatame tīrthe nimajjet sukṛtaṁ smaran||) ||
 
 --- verse none ---
@@ -10710,7 +10718,7 @@ deva:
 iast:
 (sravanti na nivartante srotāṁsi saritāmiva |
 āyurādāya martyānāmahorātreṣu saṁtatam||) ||
-hi: देवता, दानव, गन्धर्व, किन्नर, नाग तथा राक्षसोंको भी काल अपने वशमें कर लेता है । कोई भी कालकी पहुँचसे परे नहीं है । गये हुए दिन, मास और रात्रियाँ फिर नहीं लौटती हैं । यह जीवात्मा उस निरन्तर चाल ू रहनेवाले अटल और अविनाशी मार्गको ग्रहण करता है । सरिताओंके स्रोतकी भाँति बीतती हुई आयुके दिन वापस नहीं लौटते हैं । दिन और रातोंमें व्याप्त हुई मनुष्योंकी आयु लेकर काल यहाँसे चल देता है॥
+hi: देवता, दानव, गन्धर्व, किन्नर, नाग तथा राक्षसोंको भी काल अपने वशमें कर लेता है । कोई भी कालकी पहुँचसे परे नहीं है । गये हुए दिन, मास और रात्रियाँ फिर नहीं लौटती हैं । यह जीवात्मा उस निरन्तर चालू रहनेवाले अटल और अविनाशी मार्गको ग्रहण करता है । सरिताओंके स्रोतकी भाँति बीतती हुई आयुके दिन वापस नहीं लौटते हैं । दिन और रातोंमें व्याप्त हुई मनुष्योंकी आयु लेकर काल यहाँसे चल देता है॥
 
 --- verse none ---
 deva:

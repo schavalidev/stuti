@@ -10,9 +10,9 @@ Sort: 6044
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 30 verses here. Verse numbers not found by the reader, to be checked against the page: 20. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 30 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 29, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 30, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -197,17 +197,22 @@ deva:
 iast:
 dhārtarāṣṭrān pratiyayurardayantaḥ śitaiḥ śaraiḥ |
 vajrairiva mahāvegaiḥ śikharāṇi dharābhṛtām ||
-hi: तदनन्तर द्रौपदीके पाँचों पुत्र, महारथी अभिमन्यु, नकुल, सहदेव तथा द्रुपदपुत्र धृष्टद्युम्न—ये सभी योद्धा वज्रके समान महान् वेगशाली तीक्ष्ण बाणोंद्वारा पर्वतशिखरोंकी भाँति धृतराष्ट्रपुत्रोंको पीड़ा देते हुए उनपर चढ़ आये उस प्रथम संग्राममें जब भयानक धनुषोंकी टंकार तथा ताल ठोंकनेकी आवाज हो रही थी, आपके तथा पाण्डवोंके दलमें भी कोई युद्धसे विमुख नहीं हुआ
+hi: तदनन्तर द्रौपदीके पाँचों पुत्र, महारथी अभिमन्यु, नकुल, सहदेव तथा द्रुपदपुत्र धृष्टद्युम्न—ये सभी योद्धा वज्रके समान महान् वेगशाली तीक्ष्ण बाणोंद्वारा पर्वतशिखरोंकी भाँति धृतराष्ट्रपुत्रोंको पीड़ा देते हुए उनपर चढ़ आये
+
+--- verse 20 ---
+deva:
+तस्मिन् प्रथमसंग्रामे भीमज्यातलनिःस्वने ।
+तावकानां परेषां च नासीत् कश्चित् पराङ्मुखः ॥
+iast:
+tasmin prathamasaṁgrāme bhīmajyātalaniḥsvane |
+tāvakānāṁ pareṣāṁ ca nāsīt kaścit parāṅmukhaḥ ||
+hi: उस प्रथम संग्राममें जब भयानक धनुषोंकी टंकार तथा ताल ठोंकनेकी आवाज हो रही थी, आपके तथा पाण्डवोंके दलमें भी कोई युद्धसे विमुख नहीं हुआ
 
 --- verse 21 ---
 deva:
-तस्मिन् प्रथमसंग्रामे भीमज्यातलनिःस्वने ।
-तावकानां परेषां च नासीत् कश्चित् पराङ्मुखः ।
 लाघवं द्रोणशिष्याणामपश्यं भरतर्षभ ।
 निमित्तवेधिनां चैव शरानुत्सृजतां भृशम् ॥
 iast:
-tasmin prathamasaṁgrāme bhīmajyātalaniḥsvane |
-tāvakānāṁ pareṣāṁ ca nāsīt kaścit parāṅmukhaḥ |
 lāghavaṁ droṇaśiṣyāṇāmapaśyaṁ bharatarṣabha |
 nimittavedhināṁ caiva śarānutsṛjatāṁ bhṛśam ||
 hi: भरतश्रेष्ठ! उस समय मैंने द्रोणाचार्यके उन शिष्योंकी फुर्ती देखी । वे बड़ी तीव्र गतिसे बाण छोड़ते और लक्ष्यको बींध डालते थे

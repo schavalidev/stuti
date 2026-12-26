@@ -10,9 +10,9 @@ Sort: 12075
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 37 verses here. Verse numbers not found by the reader, to be checked against the page: 5. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 37 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 36, plus the closing colophon printed unnumbered.
+Verse count: 37, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -54,17 +54,22 @@ deva:
 iast:
 rājñā hi pūjito dharmastataḥ sarvatra pūjyate |
 yad yadācarate rājā tat prajānāṁ sma rocate ||
-hi: राजाद्वारा जब जिस धर्मका आदर किया जाता हैउसका फिर सर्वत्र आदर होने लगता है; क्योंकि राजा जो-जो कार्य करता है, प्रजावर्गको वही करना अच्छा लगता है राजाको चाहिये कि वह शत्रुओंको यमराजकी भाँति सदा दण्ड देनेके लिये उद्यत रहे । वह डाकुओं और लुटेरोंको सब ओरसे पकड़कर मार डाले ।स्वार्थवश किसी दुष्टके अपराधको क्षमा न करे
+hi: राजाद्वारा जब जिस धर्मका आदर किया जाता हैउसका फिर सर्वत्र आदर होने लगता है; क्योंकि राजा जो-जो कार्य करता है, प्रजावर्गको वही करना अच्छा लगता है
+
+--- verse 5 ---
+deva:
+नित्यमुद्यतदण्डश्च भवेन्मृत्युरिवारिषु ।
+निहन्यात् सर्वतो दस्यून् न कामात् कस्यचित् क्षमेत् ॥
+iast:
+nityamudyatadaṇḍaśca bhavenmṛtyurivāriṣu |
+nihanyāt sarvato dasyūn na kāmāt kasyacit kṣamet ||
+hi: राजाको चाहिये कि वह शत्रुओंको यमराजकी भाँति सदा दण्ड देनेके लिये उद्यत रहे । वह डाकुओं और लुटेरोंको सब ओरसे पकड़कर मार डाले ।स्वार्थवश किसी दुष्टके अपराधको क्षमा न करे
 
 --- verse 6 ---
 deva:
-नित्यमुद्यतदण्डश्च भवेन्मृत्युरिवारिषु ।
-निहन्यात् सर्वतो दस्यून् न कामात् कस्यचित् क्षमेत् ।
 यं हि धर्मं चरन्तीह प्रजा राज्ञा सुरक्षिताः ।
 चतुर्थं तस्य धर्मस्य राजा भारत विन्दति ॥
 iast:
-nityamudyatadaṇḍaśca bhavenmṛtyurivāriṣu |
-nihanyāt sarvato dasyūn na kāmāt kasyacit kṣamet |
 yaṁ hi dharmaṁ carantīha prajā rājñā surakṣitāḥ |
 caturthaṁ tasya dharmasya rājā bhārata vindati ||
 hi: भारत! राजाद्वारा सुरक्षित हुई प्रजा यहाँ जिस धर्मका आचरण करती है, उसका चौथा भाग राजाको भी मिल जाता है

@@ -10,9 +10,9 @@ Sort: 12327
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Verse numbers not found by the reader, to be checked against the page: 10. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 51, plus the closing colophon printed unnumbered.
+Verse count: 52, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -74,7 +74,7 @@ deva:
 iast:
 pakṣirājo garutmāṁśca yaṁ nityamadhitiṣṭhati |
 catvāro lokapālāśca devāḥ sarṣigaṇāstathā ||
-hi: पक्षिराज गरुड उस पर्वतपर नित्य विराजमान होते हैं । चारों लोकपाल, देवता तथा ऋषिगण सम्पूर्ण जगत्के हितकी कामनासे वहाँ सदा आते रहते हैं॥७ ॥
+hi: पक्षिराज गरुड उस पर्वतपर नित्य विराजमान होते हैं । चारों लोकपाल, देवता तथा ऋषिगण सम्पूर्ण जगत्के हितकी कामनासे वहाँ सदा आते रहते हैं
 
 --- verse 8 ---
 deva:
@@ -93,15 +93,19 @@ tatraiva ca kumāreṇa bālye kṣiptā divaukasaḥ |
 śaktirnyastā kṣititale trailokyamavamanya vai ||
 hi: वहीं महात्मा श्रीविष्णु (श्रीकृष्ण) ने पुत्रके लिये तप किया था । वहीं कुमार कार्तिकेयने बाल्यावस्थामें देवताओंपर आक्षेप किया था और त्रिलोकीका अपमान करके पृथ्वीमें अपनी शक्ति गाड़ दी थी
 
---- verse 11 ---
+--- verse 10 ---
 deva:
 तत्रोवाच जगत् स्कन्दः क्षिपन् वाक्यमिदं तदा ।
-योऽन्योऽस्ति मत्तोऽभ्यधिको विप्रा यस्याधिकं प्रियाः ।
+योऽन्योऽस्ति मत्तोऽभ्यधिको विप्रा यस्याधिकं प्रियाः ॥
+iast:
+tatrovāca jagat skandaḥ kṣipan vākyamidaṁ tadā |
+yo'nyo'sti matto'bhyadhiko viprā yasyādhikaṁ priyāḥ ||
+
+--- verse 11 ---
+deva:
 यो ब्रह्मण्यो द्वितीयोऽस्ति त्रिषु लोकेषु वीर्यवान् ।
 सोऽभ्युद्धरत् त्विमां शक्तिमथवा कम्पयत्विति ॥
 iast:
-tatrovāca jagat skandaḥ kṣipan vākyamidaṁ tadā |
-yo'nyo'sti matto'bhyadhiko viprā yasyādhikaṁ priyāḥ |
 yo brahmaṇyo dvitīyo'sti triṣu lokeṣu vīryavān |
 so'bhyuddharat tvimāṁ śaktimathavā kampayatviti ||
 hi: उस समय वहाँ स्कन्दने सम्पूर्ण जगत्पर आक्षेप करते हुए यह बात कही थी-“जो कोई भी दूसरा पुरुष मुझसे अधिक बलवान् हो, जिसे ब्राह्मण अधिक प्रिय हों, जो दूसरा व्यक्ति मुझसे भी अधिक ब्राह्मणभक्त तथा तीनों लोकोंमें पराक्रमशाली हो, वह इस शक्तिको उखाड़ दे अथवा हिला दे”
@@ -130,7 +134,7 @@ deva:
 iast:
 anāmṛṣya tataḥ kṣepamavaikṣata ca pāvakim |
 sampragṛhya viśuddhātmā śaktiṁ prajvalitāṁ tadā ||
-hi: तब उस आक्षेपको सहन न करके विशुद्धात्मा भगवान् विष्णुने अग्निकुमार स्कन्दकी ओर देखा । फिर उन पुरुषोत्तमने उस समय उस प्रज्वलित शक्तिको बायें हाथसे पकड़कर हिला दिया॥१४ ॥
+hi: तब उस आक्षेपको सहन न करके विशुद्धात्मा भगवान् विष्णुने अग्निकुमार स्कन्दकी ओर देखा । फिर उन पुरुषोत्तमने उस समय उस प्रज्वलित शक्तिको बायें हाथसे पकड़कर हिला दिया
 
 --- verse 15 ---
 deva:
@@ -139,7 +143,7 @@ deva:
 iast:
 kampayāmāsa savyena pāṇinā puruṣottamaḥ |
 śaktyāṁ tu kampyamānāyāṁ viṣṇunā balinā tadā ||
-hi: बलवान् भगवान् विष्णुके द्वारा उस शक्तिके कम्पित किये जानेपर पर्वत, वन और काननोंसहित सारी पृथ्वी काँप उठी॥१५ ॥
+hi: बलवान् भगवान् विष्णुके द्वारा उस शक्तिके कम्पित किये जानेपर पर्वत, वन और काननोंसहित सारी पृथ्वी काँप उठी
 
 --- verse 16 ---
 deva:
@@ -148,7 +152,7 @@ deva:
 iast:
 medinī kampitā sarvā saśailavanakānanā |
 śaktenāpi samuddhartuṁ kampitā sābhavat tadā ||
-hi: यद्यपि प्रभावशाली भगवान् विष्णु उसे उखाड़ फेंकनेमें समर्थ थे तो भी उन्होंने कुमार स्कन्दकातिरस्कार नहीं होने दिया । उन्हें अपमानसे बचा लिया॥१६ ॥
+hi: यद्यपि प्रभावशाली भगवान् विष्णु उसे उखाड़ फेंकनेमें समर्थ थे तो भी उन्होंने कुमार स्कन्दकातिरस्कार नहीं होने दिया । उन्हें अपमानसे बचा लिया
 
 --- verse 17 ---
 deva:
@@ -157,7 +161,7 @@ deva:
 iast:
 rakṣitā skandarājasya dharṣaṇā prabhaviṣṇunā |
 tāṁ kampayitvā bhagavān prahlādamidamabravīt ||
-hi: उस शक्तिको हिलाकर भगवान्ने प्रह्लादसे कहा— “देखो, कुमारमें कितना बल है? यह कार्य दूसरा कोई नहीं कर सकेगा”॥१७ ॥
+hi: उस शक्तिको हिलाकर भगवान्ने प्रह्लादसे कहा— “देखो, कुमारमें कितना बल है? यह कार्य दूसरा कोई नहीं कर सकेगा”
 
 --- verse 18 ---
 deva:
@@ -166,7 +170,7 @@ deva:
 iast:
 paśya vīryaṁ kumārasya naitadanyaḥ kariṣyati |
 so'mṛṣyamāṇastadvākyaṁ samuddharaṇaniścitaḥ ||
-hi: भगवान्के इस कथनको सहन न कर सकनेके कारण प्रह्लादने स्वयं ही उस शक्तिको उखाड़ फेंकनेका दृढ़ निश्चय कर लिया और उस शक्तिको पकड़कर खींचा; परंतु वे उसे हिला भी न सके॥१८ ॥
+hi: भगवान्के इस कथनको सहन न कर सकनेके कारण प्रह्लादने स्वयं ही उस शक्तिको उखाड़ फेंकनेका दृढ़ निश्चय कर लिया और उस शक्तिको पकड़कर खींचा; परंतु वे उसे हिला भी न सके
 
 --- verse 19 ---
 deva:
@@ -175,7 +179,7 @@ deva:
 iast:
 jagrāha tāṁ tadā śaktiṁ na caināṁ sa vyakampayat |
 nādaṁ mahāntaṁ muktvā sa mūrcchito girimūrdhani ||
-hi: हिरण्यकशिपुकुमार प्रह्लाद बडे़ जोरसे चिग्घाड़कर मूर्च्छित एवं व्याकुल हो उस पर्वतशिखरकी भूमिपर गिर पडे़॥१९ ॥
+hi: हिरण्यकशिपुकुमार प्रह्लाद बडे़ जोरसे चिग्घाड़कर मूर्च्छित एवं व्याकुल हो उस पर्वतशिखरकी भूमिपर गिर पडे़
 
 --- verse 20 ---
 deva:
@@ -184,7 +188,7 @@ deva:
 iast:
 vihvalaḥ prāpatad bhūmau hiraṇyakaśipoḥ sutaḥ |
 tatrottarāṁ diśaṁ gatvā śailarājasya pārśvataḥ ||
-hi: तात! उसी गिरिराज हिमालयके पार्श्वभागमें उत्तर दिशाकी ओर जाकर भगवान् वृषध्वज शिवने नित्यनिरन्तर दुर्धर्ष तपस्या की है॥२० ॥
+hi: तात! उसी गिरिराज हिमालयके पार्श्वभागमें उत्तर दिशाकी ओर जाकर भगवान् वृषध्वज शिवने नित्यनिरन्तर दुर्धर्ष तपस्या की है
 
 --- verse 21 ---
 deva:
@@ -219,7 +223,7 @@ deva:
 iast:
 sarvān vighnān praśamayan mahādevasya dhīmataḥ |
 divyaṁ varṣasahasraṁ hi pādenaikena tiṣṭhataḥ ||
-hi: परम बुद्धिमान् महादेवजी सहस्र दिव्य वर्षोंतक वहाँ एक पैरसे खडे़ रहे और उनकी तपस्याके सम्पूर्ण विघ्नोंका निवारण करते हुए अग्निदेव वहीं विराजमान थे । महान् व्रतधारी महादेवजी वहाँ देवताओंको संतप्त करते हुए महान् तपमें प्रवृत्त थे॥२४ ॥
+hi: परम बुद्धिमान् महादेवजी सहस्र दिव्य वर्षोंतक वहाँ एक पैरसे खडे़ रहे और उनकी तपस्याके सम्पूर्ण विघ्नोंका निवारण करते हुए अग्निदेव वहीं विराजमान थे । महान् व्रतधारी महादेवजी वहाँ देवताओंको संतप्त करते हुए महान् तपमें प्रवृत्त थे
 
 --- verse 25 ---
 deva:
@@ -262,7 +266,7 @@ deva:
 iast:
 āraṇeyo viśuddhātmā nabhasīva divākaraḥ |
 atha vyāsaḥ parikṣiptaṁ jvalantamiva pāvakam ||
-hi: उस समय विशुद्ध अन्तःकरणवाले अरणीनन्दन शुकदेव आकाशमें स्थित सूर्यके समान प्रकाशित हो रहे थे, इतनेहीमें व्यासजीने भी प्रज्वलित अग्नि तथा सूर्यके समान तेजस्वी पुत्रको सब ओर अपनी प्रभा बिखेरते हुए आते देखा॥२९ ॥
+hi: उस समय विशुद्ध अन्तःकरणवाले अरणीनन्दन शुकदेव आकाशमें स्थित सूर्यके समान प्रकाशित हो रहे थे, इतनेहीमें व्यासजीने भी प्रज्वलित अग्नि तथा सूर्यके समान तेजस्वी पुत्रको सब ओर अपनी प्रभा बिखेरते हुए आते देखा
 
 --- verse 30 ---
 deva:
@@ -381,7 +385,7 @@ deva:
 iast:
 śiṣyāṇāṁ vacanaṁ śrutvā vyāso vedārthatattvavit |
 parāśarātmajo dhīmān paralokārthacintakaḥ ||
-hi: शिष्योंकी यह बात सुनकर वेदार्थके तत्त्वज्ञ, पारलौकिक अर्थका चिन्तन करनेवाले, धर्मात्मा, पराशरनन्दन बुद्धिमान् व्यासजीने अपने समस्त शिष्योंसे यह धर्मानुकूल कल्याणकारी वचन कहा—॥४२ ॥
+hi: शिष्योंकी यह बात सुनकर वेदार्थके तत्त्वज्ञ, पारलौकिक अर्थका चिन्तन करनेवाले, धर्मात्मा, पराशरनन्दन बुद्धिमान् व्यासजीने अपने समस्त शिष्योंसे यह धर्मानुकूल कल्याणकारी वचन कहा—
 
 --- verse 43 ---
 deva:
@@ -390,7 +394,7 @@ deva:
 iast:
 uvāca śiṣyān dharmātmā dharmyaṁ naiḥśreyasaṁ vacaḥ |
 brāhmaṇāya sadā deyaṁ brahma śuśrūṣave tathā ||
-hi: “शिष्यगण! जो ब्रह्मलोकमें अटल निवास चाहता हो, उसका कर्तव्य है कि वह पढ़नेकी इच्छासे आये हुए ब्राह्मणको सदा ही वेद पढ़ावे॥४३ ॥
+hi: “शिष्यगण! जो ब्रह्मलोकमें अटल निवास चाहता हो, उसका कर्तव्य है कि वह पढ़नेकी इच्छासे आये हुए ब्राह्मणको सदा ही वेद पढ़ावे
 
 --- verse 44 ---
 deva:
@@ -399,7 +403,7 @@ deva:
 iast:
 brahmaloke nivāsaṁ yo dhruvaṁ samabhikāṅkṣate |
 bhavanto bahulāḥ santu vedo vistāryatāmayam ||
-hi: “तुमलोग बहुसंख्यक हो जाओ और इस वेदका विस्तार करो । जिसका मन वशमें न हो, जो ब्रह्मचर्यव्रतका पालन न करता हो तथा जो शिष्यभावसे पढ़ने न आया हो, उसे वेदाध्ययन नहीं कराना चाहये॥४४ ॥
+hi: “तुमलोग बहुसंख्यक हो जाओ और इस वेदका विस्तार करो । जिसका मन वशमें न हो, जो ब्रह्मचर्यव्रतका पालन न करता हो तथा जो शिष्यभावसे पढ़ने न आया हो, उसे वेदाध्ययन नहीं कराना चाहये
 
 --- verse 45 ---
 deva:
@@ -408,7 +412,7 @@ deva:
 iast:
 nāśiṣye sampradātavyo nāvrate nākṛtātmani |
 ete śiṣyaguṇāḥ sarve vijñātavyā yathārthataḥ ||
-hi: “ये सभी शिष्यके गुण हैं । किसीको शिष्य बनानेसे पहले उसके इन गुणोंको यथार्थरूपसे परख लेना चाहिये । जिसके सदाचारकी परीक्षा न ली गयी हो, उसे किसी प्रकार विद्यादान नहीं देना चाहिये॥४५ ॥
+hi: “ये सभी शिष्यके गुण हैं । किसीको शिष्य बनानेसे पहले उसके इन गुणोंको यथार्थरूपसे परख लेना चाहिये । जिसके सदाचारकी परीक्षा न ली गयी हो, उसे किसी प्रकार विद्यादान नहीं देना चाहिये
 
 --- verse 46 ---
 deva:
@@ -452,7 +456,7 @@ deva:
 iast:
 stutyarthamiha devānāṁ vedāḥ sṛṣṭāḥ svayambhuvā |
 yo nirvadeta sammohād brāhmaṇaṁ vedapāragam ||
-hi: “स्वयम्भू ब्रह्माने यहाँ देवताओंकी स्तुतिके लिये वेदोंकी सृष्टि की है । जो मोहवश वेदके पारंगत ब्राह्मणकी निन्दा करता है, वह उसके अनिष्ट-चिन्तनके कारण निस्संदेह पराभवको प्राप्त होता है॥५० ॥
+hi: “स्वयम्भू ब्रह्माने यहाँ देवताओंकी स्तुतिके लिये वेदोंकी सृष्टि की है । जो मोहवश वेदके पारंगत ब्राह्मणकी निन्दा करता है, वह उसके अनिष्ट-चिन्तनके कारण निस्संदेह पराभवको प्राप्त होता है
 
 --- verse 51 ---
 deva:
@@ -461,7 +465,7 @@ deva:
 iast:
 so'bhidhyānād brāhmaṇasya parābhūyādasaṁśayam |
 yaścādharmeṇa vibrūyād yaścādharmeṇa pṛcchati ||
-hi: “जो धार्मिक विधिका उल्लंघन करके प्रश्न करता है और जो अधर्मपूर्वक उसका उत्तर देता है, उन दोनोंमेंसे एककी मृत्यु हो जाती है अथवा एक दूसरेके द्वेषका पात्र बन जाता है॥५१ ॥
+hi: “जो धार्मिक विधिका उल्लंघन करके प्रश्न करता है और जो अधर्मपूर्वक उसका उत्तर देता है, उन दोनोंमेंसे एककी मृत्यु हो जाती है अथवा एक दूसरेके द्वेषका पात्र बन जाता है
 
 --- verse 52 ---
 deva:

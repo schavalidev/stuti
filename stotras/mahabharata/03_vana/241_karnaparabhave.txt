@@ -10,7 +10,7 @@ Sort: 3241
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 32 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 32, plus the closing colophon printed unnumbered.
 
@@ -78,7 +78,7 @@ deva:
 iast:
 tānanādṛtya gandharvāṁstad vanaṁ viviśurmahat |
 yadā vācā na tiṣṭhanti dhārtarāṣṭrāḥ sarājakāḥ ||
-hi: राजन्! उस समय दूसरे-दूसरे गन्धर्वोंने शान्तिपूर्ण वचनोंद्वारा ही कौरव सैनिकोंको रोका । रोकनेपर भी उन गन्धर्वोंकी अवहेलना करके वे समस्त सैनिक उसमहान् वनके भीतर प्रविष्ट हो गये । जब राजा दुर्योधनसहित समस्त कौरव वाणीद्वारा मना करनेपर न रुके, तब आकाशमें विचरनेवाले उन सभी गन्धर्वोंने राजा चित्रसेनसे यह सारा समाचार निवेदन किया॥६-७ ॥
+hi: राजन्! उस समय दूसरे-दूसरे गन्धर्वोंने शान्तिपूर्ण वचनोंद्वारा ही कौरव सैनिकोंको रोका । रोकनेपर भी उन गन्धर्वोंकी अवहेलना करके वे समस्त सैनिक उसमहान् वनके भीतर प्रविष्ट हो गये । जब राजा दुर्योधनसहित समस्त कौरव वाणीद्वारा मना करनेपर न रुके, तब आकाशमें विचरनेवाले उन सभी गन्धर्वोंने राजा चित्रसेनसे यह सारा समाचार निवेदन किया
 
 --- verse 8 ---
 deva:
@@ -87,7 +87,7 @@ deva:
 iast:
 tataste khecarāḥ sarve citrasene nyavedayan |
 gandharvarājastān sarvānabravīt kauravān prati ||
-hi: यह सुनकर गन्धर्वराज चित्रसेनको बड़ा अमर्ष हुआ । उन्होंने कौरवोंको लक्ष्य करके समस्त गन्धर्वोंको आज्ञा दी, “अरे! इन दुष्टोंका दमन करो”॥८ ॥
+hi: यह सुनकर गन्धर्वराज चित्रसेनको बड़ा अमर्ष हुआ । उन्होंने कौरवोंको लक्ष्य करके समस्त गन्धर्वोंको आज्ञा दी, “अरे! इन दुष्टोंका दमन करो”
 
 --- verse 9 ---
 deva:
@@ -96,7 +96,7 @@ deva:
 iast:
 anāryāñchāsatetyetāṁścitraseno'tyamarṣaṇaḥ |
 anujñātāśca gandharvāścitrasenena bhārata ||
-hi: भारत! चित्रसेनकी आज्ञा पाते ही सब गन्धर्व अस्त्र-शस्त्र लेकर कौरवोंकी ओर दौड़े॥९ ॥
+hi: भारत! चित्रसेनकी आज्ञा पाते ही सब गन्धर्व अस्त्र-शस्त्र लेकर कौरवोंकी ओर दौड़े
 
 --- verse 10 ---
 deva:
@@ -105,7 +105,7 @@ deva:
 iast:
 pragṛhītāyudhāḥ sarve dhārtarāṣṭrānabhidravan |
 tān dṛṣṭvā patataḥ śīghrān gandharvānudyatāyudhān ||
-hi: गन्धर्वोंको अस्त्र-शस्त्र लिये तीव्र वेगसे अपनीओर आते देख वे सभी कौरव सैनिक दुर्योधनके देखतेदेखते चारों ओर भागने लगे॥१० ॥
+hi: गन्धर्वोंको अस्त्र-शस्त्र लिये तीव्र वेगसे अपनीओर आते देख वे सभी कौरव सैनिक दुर्योधनके देखतेदेखते चारों ओर भागने लगे
 
 --- verse 11 ---
 deva:
@@ -123,7 +123,7 @@ deva:
 iast:
 rādheyastu tadā vīro nāsīt tatra parāṅmukhaḥ |
 āpatantīṁ tu samprekṣya gandharvāṇāṁ mahācamūm ||
-hi: गन्धर्वोंकी उस विशाल सेनाको अपनी ओर आती देख कर्णने भारी बाणवर्षा करके उसे आगे बढ़नेसे रोक दिया॥१२ ॥
+hi: गन्धर्वोंकी उस विशाल सेनाको अपनी ओर आती देख कर्णने भारी बाणवर्षा करके उसे आगे बढ़नेसे रोक दिया
 
 --- verse 13 ---
 deva:
@@ -132,7 +132,7 @@ deva:
 iast:
 mahatā śaravarṣeṇa rādheyaḥ pratyavārayat |
 kṣuraprairviśikhairbhallairvatsadantaistathā''yasaiḥ ||
-hi: सूतपुत्र कर्णने अपने हाथोंकी फुर्तीके कारणलोहेके क्षुरप्र, विशिख, भल्ल और वत्सदन्त नामक बाणोंकीवर्षा करके सैकड़ों गन्धर्वोंको घायल कर दिया॥१३ ॥
+hi: सूतपुत्र कर्णने अपने हाथोंकी फुर्तीके कारणलोहेके क्षुरप्र, विशिख, भल्ल और वत्सदन्त नामक बाणोंकीवर्षा करके सैकड़ों गन्धर्वोंको घायल कर दिया
 
 --- verse 14 ---
 deva:
@@ -141,7 +141,7 @@ deva:
 iast:
 gandharvāñchataśo'bhyaghnam̐llaghutvāt sūtanandana |
 pātayannuttamāṅgāni gandharvāṇāṁ mahārathaḥ ||
-hi: गन्धर्वोंके मस्तक काटकर गिराते हुए महारथी कर्णने चित्रसेनकी सारी सेनाको क्षणभरमें छिन्न-भिन्न कर डाला॥१४ ॥
+hi: गन्धर्वोंके मस्तक काटकर गिराते हुए महारथी कर्णने चित्रसेनकी सारी सेनाको क्षणभरमें छिन्न-भिन्न कर डाला
 
 --- verse 15 ---
 deva:
@@ -158,7 +158,7 @@ deva:
 iast:
 bhūya evābhyavartanta śataśo'tha sahasraśaḥ |
 gandharvabhūtā pṛthivī kṣaṇena samapadyata ||
-hi: परम बुद्धिमान् सूतपुत्र कर्णके द्वारा ज्यों-ज्यों गन्धर्वोंपर मार पड़ने लगी, त्यों-ही-त्यों वे सैकड़ों और हजारोंकी संख्यामें वहाँ आ-आकर एकत्र होने लगे । इस प्रकार चित्रसेनके अत्यन्त वेगशाली सैनिकोंके आनेसे क्षणभरमें वहाँकी सारी पृथ्वी गन्धर्वमयी हो गयी॥१५-१६ ॥
+hi: परम बुद्धिमान् सूतपुत्र कर्णके द्वारा ज्यों-ज्यों गन्धर्वोंपर मार पड़ने लगी, त्यों-ही-त्यों वे सैकड़ों और हजारोंकी संख्यामें वहाँ आ-आकर एकत्र होने लगे । इस प्रकार चित्रसेनके अत्यन्त वेगशाली सैनिकोंके आनेसे क्षणभरमें वहाँकी सारी पृथ्वी गन्धर्वमयी हो गयी
 
 --- verse 17 ---
 deva:
@@ -184,7 +184,7 @@ deva:
 iast:
 bhūyaśca yodhayāmāsuḥ kṛtvā karṇamathāgrataḥ |
 mahatā rathasaṅghena rathacāreṇa cāpyuta ||
-hi: उन्होंने कर्णको आगे करके पुनः बड़े वेगसेगन्धर्वोंका सामना किया । उनके साथ रथोंका विशाल समूह था । वे रथोंको विचित्र गतियोंसे चलाते हुए कर्णकी रक्षा करने और गन्धर्वोंपर बाण बरसाने लगे॥१९ ॥
+hi: उन्होंने कर्णको आगे करके पुनः बड़े वेगसेगन्धर्वोंका सामना किया । उनके साथ रथोंका विशाल समूह था । वे रथोंको विचित्र गतियोंसे चलाते हुए कर्णकी रक्षा करने और गन्धर्वोंपर बाण बरसाने लगे
 
 --- verse 20 ---
 deva:
@@ -201,7 +201,7 @@ deva:
 iast:
 tadā sutumulaṁ yuddhamabhavallomaharṣaṇam |
 tataste mṛdavo'bhūvan gandharvāḥ śarapīḍitāḥ ||
-hi: तत्पश्चात् सारे गन्धर्व संगठित हो कौरवोंके साथ भिड़ गये । उस समय उनमें घमासान युद्ध होने लगा, जो रोंगटे खड़े कर देनेवाला था । तदनन्तर कौरवोंके बाणोंसे पीड़ित हो गन्धर्व कुछ ढीले पड़ने लगे और उन्हें कष्ट पाते देख कौरव-योद्धा जोर-जोरसे गरजने लगे॥२०-२१ ॥
+hi: तत्पश्चात् सारे गन्धर्व संगठित हो कौरवोंके साथ भिड़ गये । उस समय उनमें घमासान युद्ध होने लगा, जो रोंगटे खड़े कर देनेवाला था । तदनन्तर कौरवोंके बाणोंसे पीड़ित हो गन्धर्व कुछ ढीले पड़ने लगे और उन्हें कष्ट पाते देख कौरव-योद्धा जोर-जोरसे गरजने लगे
 
 --- verse 22 ---
 deva:
@@ -210,7 +210,7 @@ deva:
 iast:
 uccukruśuśca kauravyā gandharvān prekṣya pīḍitān |
 gandharvāṁstrāsitān dṛṣṭvā citraseno hyamarṣaṇaḥ ||
-hi: गन्धर्वोंको भयभीत देखकर गन्धर्वराज चित्रसेनको बड़ा क्रोध हुआ । वे शत्रुओंके वधका दृढ़ संकल्पलेकर अपने आसनसे उछल पड़े॥२२ ॥
+hi: गन्धर्वोंको भयभीत देखकर गन्धर्वराज चित्रसेनको बड़ा क्रोध हुआ । वे शत्रुओंके वधका दृढ़ संकल्पलेकर अपने आसनसे उछल पड़े
 
 --- verse 23 ---
 deva:

@@ -10,19 +10,17 @@ Sort: 5033
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 123 verses here. Verse numbers not found by the reader, to be checked against the page: 79. 6 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 123 verses here. 6 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 122, plus 6 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 123, plus 6 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
 --- verse 1 ---
 deva:
-वैशम्पायन उवाच
 द्वाःस्थं प्राह महाप्राज्ञो धृतराष्ट्रो महीपतिः ।
 विदुरं द्रष्टुमिच्छामि तमिहानय मा चिरम् ॥
 iast:
-vaiśampāyana uvāca
 dvāḥsthaṁ prāha mahāprājño dhṛtarāṣṭro mahīpatiḥ |
 viduraṁ draṣṭumicchāmi tamihānaya mā ciram ||
 hi: वैशम्पायनजी कहते हैं— जनमेजय! [संजयकेचले जानेपर] महाबुद्धिमान् राजा धृतराष्ट्रने द्वारपालसे कहा— “मैं विदुरसे मिलना चाहता हूँ । उन्हें यहाँ शीघ्र बुला लाओ”॥
@@ -810,15 +808,19 @@ iast:
 nidrā tandrā bhayaṁ krodha ālasyaṁ dīrghasūtratā ||
 hi: ऐश्वर्य या उन्नति चाहनेवाले पुरुषोंको नींद, तन्द्रा (ऊँघना), डर, क्रोध, आलस्य तथा दीर्घसूत्रता (जल्दी हो जानेवाले काममें अधिक देर लगानेकी आदत)— इन छः दुर्गुणोंको त्याग देना चाहिये
 
---- verse 80 ---
+--- verse 79 ---
 deva:
 षडिमान् पुरुषो जह्याद् भिन्नां नावमिवार्णवे ।
-अप्रवक्तारमाचार्यमनधीयानमृत्विजम् ।
+अप्रवक्तारमाचार्यमनधीयानमृत्विजम् . ॥
+iast:
+ṣaḍimān puruṣo jahyād bhinnāṁ nāvamivārṇave |
+apravaktāramācāryamanadhīyānamṛtvijam . ||
+
+--- verse 80 ---
+deva:
 अरक्षितारं राजानं भार्यां चाप्रियवादिनीम् ।
 ग्रामकामं च गोपालं वनकामं च नापितम् ॥
 iast:
-ṣaḍimān puruṣo jahyād bhinnāṁ nāvamivārṇave |
-apravaktāramācāryamanadhīyānamṛtvijam |
 arakṣitāraṁ rājānaṁ bhāryāṁ cāpriyavādinīm |
 grāmakāmaṁ ca gopālaṁ vanakāmaṁ ca nāpitam ||
 hi: उपदेश न देनेवाले आचार्य, मन्त्रोच्चारण न करनेवाले होता, रक्षा करनेमें असमर्थ राजा, कटु वचन बोलनेवाली स्त्री, ग्राममें रहनेकी इच्छावाले ग्वाले तथा वनमें रहनेकी इच्छावाले नाई—इन छःको उसी भाँति छोड़ दे, जैसे समुद्रकी सैर करनेवाला मनुष्य छिद्रयुक्त नावका परित्याग कर देता है
@@ -899,12 +901,12 @@ hi: ये छः प्रायः सदा अपने पूर्व उ�
 
 --- verse 89 ---
 deva:
-आरोग्यमानृण्यमविप्रवासः ।
+आरोग्यमानृण्यमविप्रवासः . ।
 सद्भिर्मनुष्यैः सह सम्प्रयोगः ।
 स्वप्रत्यया वृत्तिरभीतवासः ।
 षड् जीवलोकस्य सुखानि राजन् ॥
 iast:
-ārogyamānṛṇyamavipravāsaḥ |
+ārogyamānṛṇyamavipravāsaḥ . |
 sadbhirmanuṣyaiḥ saha samprayogaḥ |
 svapratyayā vṛttirabhītavāsaḥ |
 ṣaḍ jīvalokasya sukhāni rājan ||

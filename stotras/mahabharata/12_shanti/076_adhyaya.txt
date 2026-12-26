@@ -10,9 +10,9 @@ Sort: 12076
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 13 verses here. 4 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 14 verses here. 4 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 13, plus 4 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 14, plus 4 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -162,19 +162,24 @@ deva:
 iast:
 avṛttyā yo bhavet steno vedavit snātakastathā |
 rājan sa rājñā bhartavya iti vedavido viduḥ ||
-hi: नरेश्वर! यदि कोई वेदवेत्ता अथवा स्नातक ब्राह्मण जीविकाके अभावमें चोरी करता हो तो राजाको उचित है कि उसके भरण-पोषणकी व्यवस्था करे; यह वेदवेत्ताओंका मत है परंतप! यदि जीविकाका प्रबन्ध कर देनेपर भी उस ब्राह्मणमें कोई परिवर्तन न हो—वह पूर्ववत् चोरी करता ही रह जाय तो उसे बन्धु-बान्धवोंसहित उस देशसे निर्वासित कर देना चाहिये
+hi: नरेश्वर! यदि कोई वेदवेत्ता अथवा स्नातक ब्राह्मण जीविकाके अभावमें चोरी करता हो तो राजाको उचित है कि उसके भरण-पोषणकी व्यवस्था करे; यह वेदवेत्ताओंका मत है
+
+--- verse 14 ---
+deva:
+स चेन्नो परिवर्तेत कृतवृत्तिः परंतप ।
+ततोनिर्वासनीयःस्यात्तस्माद्देशात्सबान्धवः ॥
+iast:
+sa cenno parivarteta kṛtavṛttiḥ paraṁtapa |
+tatonirvāsanīyaḥsyāttasmāddeśātsabāndhavaḥ ||
+hi: परंतप! यदि जीविकाका प्रबन्ध कर देनेपर भी उस ब्राह्मणमें कोई परिवर्तन न हो—वह पूर्ववत् चोरी करता ही रह जाय तो उसे बन्धु-बान्धवोंसहित उस देशसे निर्वासित कर देना चाहिये
 
 --- verse none ---
 deva:
-(स चेन्नो परिवर्तेत कृतवृत्तिः परंतप ।
-ततोनिर्वासनीयःस्यात्तस्माद्देशात्सबान्धवः ।
 (यज्ञः श्रुतमपैशुन्यमहिंसातिथिपूजनम् ।
-दमः सत्यं तपो दानमेतद् ब्राह्मणलक्षणम्॥)) ॥
+दमः सत्यं तपो दानमेतद् ब्राह्मणलक्षणम्) ॥
 iast:
-(sa cenno parivarteta kṛtavṛttiḥ paraṁtapa |
-tatonirvāsanīyaḥsyāttasmāddeśātsabāndhavaḥ |
 (yajñaḥ śrutamapaiśunyamahiṁsātithipūjanam |
-damaḥ satyaṁ tapo dānametad brāhmaṇalakṣaṇam||)) ||
+damaḥ satyaṁ tapo dānametad brāhmaṇalakṣaṇam) ||
 hi: यज्ञ, वेदोंका अध्ययन, किसीकी चुगली न करना, किसी भी प्राणीको मन, वाणी और क्रियाद्वारा क्लेश न पहुँचाना, अतिथियोंका पूजन करना, इन्द्रियोंको संयममें रखना, सच बोलना, तप करना और दान देना, यह सब ब्राह्मणका लक्षण है॥
 
 --- verse none ---

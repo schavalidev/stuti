@@ -10,9 +10,9 @@ Sort: 4021
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 51 verses here. Its own count at the foot of the adhyāya is 53. Verse numbers not found by the reader, to be checked against the page: 8. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 51 verses here. Its own count at the foot of the adhyāya is 53. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 50, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 51, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -80,17 +80,22 @@ iast:
 duḥśāsanasya pāpasya yanmayā nāhṛtaṁ śiraḥ |
 tanme dahati gātrāṇi hṛdi śalyamivārpitam |
 mā dharmaṁ jahi suśroṇi krodhaṁ jahi mahāmate ||
-hi: जिस दिन हमें राज्यसे वञ्चित किया गया, उसी दिन जो कौरवोंका वध नहीं हुआ, दुर्योधन, कर्ण, सुबलपुत्र शकुनि तथा पापी दुःशासनके मस्तक मैंने नहीं काट डाले, यह सब सोचकर मेरे हृदयमें काँटासा चुभ जाता है और शरीरमें आग लग जाती है । सुश्रोणि! तुम बड़ी बुद्धिमती हो, धर्मको न छोड़ो; क्रोधका त्याग करो कल्याणी! यदि राजा युधिष्ठिर तुम्हारे मुखसे यह सारा उपालम्भ सुन लेंगे तो प्राण त्याग देंगे
+hi: जिस दिन हमें राज्यसे वञ्चित किया गया, उसी दिन जो कौरवोंका वध नहीं हुआ, दुर्योधन, कर्ण, सुबलपुत्र शकुनि तथा पापी दुःशासनके मस्तक मैंने नहीं काट डाले, यह सब सोचकर मेरे हृदयमें काँटासा चुभ जाता है और शरीरमें आग लग जाती है । सुश्रोणि! तुम बड़ी बुद्धिमती हो, धर्मको न छोड़ो; क्रोधका त्याग करो
+
+--- verse 8 ---
+deva:
+इमं तु समुपालम्भं त्वत्तो राजा युधिष्ठिरः ।
+शृणुयाद् वापि कल्याणि कृत्स्नं जह्यात् स जीवितम् ॥
+iast:
+imaṁ tu samupālambhaṁ tvatto rājā yudhiṣṭhiraḥ |
+śṛṇuyād vāpi kalyāṇi kṛtsnaṁ jahyāt sa jīvitam ||
+hi: कल्याणी! यदि राजा युधिष्ठिर तुम्हारे मुखसे यह सारा उपालम्भ सुन लेंगे तो प्राण त्याग देंगे
 
 --- verse 9 ---
 deva:
-इमं तु समुपालम्भं त्वत्तो राजा युधिष्ठिरः ।
-शृणुयाद् वापि कल्याणि कृत्स्नं जह्यात् स जीवितम् ।
 धनंजयो वा सुश्रोणि यमौ वा तनुमध्यमे ।
 लोकान्तरगतेष्वेषु नाहं शक्ष्यामि जीवितुम् ॥
 iast:
-imaṁ tu samupālambhaṁ tvatto rājā yudhiṣṭhiraḥ |
-śṛṇuyād vāpi kalyāṇi kṛtsnaṁ jahyāt sa jīvitam |
 dhanaṁjayo vā suśroṇi yamau vā tanumadhyame |
 lokāntaragateṣveṣu nāhaṁ śakṣyāmi jīvitum ||
 hi: सुश्रोणि! तनुमध्यमे! धनंजय अथवा नकुलसहदेव भी इसे सुनकर जीवित नहीं रह सकते । इन सबके परलोकवासी हो जानेपर मैं भी नहीं जी सकूँगा॥

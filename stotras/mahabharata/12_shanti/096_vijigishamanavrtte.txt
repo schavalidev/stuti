@@ -10,9 +10,9 @@ Sort: 12096
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 24 verses here. Verse numbers not found by the reader, to be checked against the page: 11. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 24 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 23, plus the closing colophon printed unnumbered.
+Verse count: 24, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -92,12 +92,12 @@ hi: दोनों ओरकी सेनाओंके भिड़ जान
 
 --- verse 9 ---
 deva:
-मर्यादां शाश्वतीं भिन्द्याद् ब्राह्मणं योऽभिलङ्घयेत ।
+मर्यादां शाश्वतीं भिन्द्याद् ब्राह्मणं योऽभिलङ्घयेत ।् ।
 अथ चेल्लङ्घयेदेव मर्यादां क्षत्रियब्रुवः ॥
 iast:
-maryādāṁ śāśvatīṁ bhindyād brāhmaṇaṁ yo'bhilaṅghayeta |
+maryādāṁ śāśvatīṁ bhindyād brāhmaṇaṁ yo'bhilaṅghayeta | |
 atha cellaṅghayedeva maryādāṁ kṣatriyabruvaḥ ||
-hi: इन दोनोंमेंसे जो कोई भी पक्ष ब्राह्मणका तिरस्कार करता है, वह सनातनकालसे चली आयी हुई मर्यादाको तोड़ता है । यदि अपनेको क्षत्रिय कहनेवाला अधम योद्धा उस मर्यादाका उल्लंघन कर ही डाले तो उसके बादसे उसे क्षत्रियजातिके अंदर नहीं गिनना चाहिये और क्षत्रियोंकी सभामें उसे स्थान भी नहीं देना चाहिये॥९ ॥
+hi: इन दोनोंमेंसे जो कोई भी पक्ष ब्राह्मणका तिरस्कार करता है, वह सनातनकालसे चली आयी हुई मर्यादाको तोड़ता है । यदि अपनेको क्षत्रिय कहनेवाला अधम योद्धा उस मर्यादाका उल्लंघन कर ही डाले तो उसके बादसे उसे क्षत्रियजातिके अंदर नहीं गिनना चाहिये और क्षत्रियोंकी सभामें उसे स्थान भी नहीं देना चाहिये
 
 --- verse 10 ---
 deva:
@@ -108,17 +108,21 @@ iast:
 asaṁkhyeyastadūrdhvaṁ syādanādeyaśca saṁsadi |
 302śrīmahābhārate |
 yastu dharmavilopena maryādābhedanena ca ||
+
+--- verse 11 ---
+deva:
+तां वृत्तिं नानुवर्तेत विजिगीषुर्महीपतिः ।
+धर्मलब्धाद्धिविजयाल्लाभःकोऽभ्यधिकोभवेत् ॥
+iast:
+tāṁ vṛttiṁ nānuvarteta vijigīṣurmahīpatiḥ |
+dharmalabdhāddhivijayāllābhaḥko'bhyadhikobhavet ||
 hi: जो कोई धर्मका लोप और मर्यादाको भंग करके विजय पाता है, उसके इस बर्तावका विजयाभिलाषी नरेशको अनुसरण नहीं करना चाहिये । धर्मके द्वारा प्राप्त हुई विजयसे बढ़कर दूसरा कौन-सा लाभ हो सकताहै?॥
 
 --- verse 12 ---
 deva:
-तां वृत्तिं नानुवर्तेत विजिगीषुर्महीपतिः ।
-धर्मलब्धाद्धिविजयाल्लाभःकोऽभ्यधिकोभवेत् ।
 सहसानार्यभूतानि क्षिप्रमेव प्रसादयेत् ।
 सान्त्वेन भोगदानेन स राज्ञां परमो नयः ॥
 iast:
-tāṁ vṛttiṁ nānuvarteta vijigīṣurmahīpatiḥ |
-dharmalabdhāddhivijayāllābhaḥko'bhyadhikobhavet |
 sahasānāryabhūtāni kṣiprameva prasādayet |
 sāntvena bhogadānena sa rājñāṁ paramo nayaḥ ||
 hi: विजयी राजाको चाहिये कि वह मधुर वचन बोलकर और उपभोगकी वस्तुएँ देकर अनार्य (म्लेच्छ आदि) प्रजाको शीघ्रतापूर्वक प्रसन्न कर ले । यही राजाओंकी सर्वोत्तम नीति है

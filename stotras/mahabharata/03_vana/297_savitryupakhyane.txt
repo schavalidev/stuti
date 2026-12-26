@@ -10,9 +10,9 @@ Sort: 3297
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 111 verses here. Its own count at the foot of the adhyāya is 112. Verse numbers not found by the reader, to be checked against the page: 3, 78, 101. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 111 verses here. Its own count at the foot of the adhyāya is 112. Verse numbers not found by the reader, to be checked against the page: 3, 101. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 108, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 109, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -34,7 +34,7 @@ deva:
 iast:
 tasya pāṭayataḥ kāṣṭhaṁ svedo vai samajāyata |
 vyāyāmena ca tenāsya jajñe śirasi vedanā ||
-hi: लकड़ी चीरते समय परिश्रमके कारण उनके शरीरसे पसीना निकल आया और उसी परिश्रमसे उनके सिरमें दर्द होने लगा । तब वे श्रमसे पीड़ित हो अपनी प्यारी पत्नीके पास जाकर बोले—॥२ ॥ सत्यवानुवाच व्यायामेन ममानेन जाता शिरसि वेदना
+hi: लकड़ी चीरते समय परिश्रमके कारण उनके शरीरसे पसीना निकल आया और उसी परिश्रमसे उनके सिरमें दर्द होने लगा । तब वे श्रमसे पीड़ित हो अपनी प्यारी पत्नीके पास जाकर बोले— सत्यवानुवाच व्यायामेन ममानेन जाता शिरसि वेदना
 
 --- verse 4 ---
 deva:
@@ -400,7 +400,7 @@ yama uvāca
 stathā tvayā vākyamidaṁ samīritam |
 vinā punaḥ satyavato'sya jīvitaṁ |
 varaṁ vṛṇīṣveha śubhe yadicchasi ||
-hi: यमराज बोले— शुभे! जैसे प्यासे मनुष्यको प्राप्त हुआ जल आनन्ददायक होता है, उसी प्रकार तेरी कही हुई यह बात मुझे अत्यन्त सुख दे रही है । अतः तू सत्यवान्के जीवनके सिवा और कोई वर, जिसे त ू लेना चाहे, माँग ले सावित्र्युवाच
+hi: यमराज बोले— शुभे! जैसे प्यासे मनुष्यको प्राप्त हुआ जल आनन्ददायक होता है, उसी प्रकार तेरी कही हुई यह बात मुझे अत्यन्त सुख दे रही है । अतः तू सत्यवान्के जीवनके सिवा और कोई वर, जिसे तू लेना चाहे, माँग ले सावित्र्युवाच
 
 --- verse 38 ---
 deva:
@@ -823,17 +823,22 @@ deva:
 iast:
 vanaṁ pratibhayākāraṁ ghanena tamasā''vṛtam |
 na vijñāsyasi panthānaṁ gantuṁ caiva na śakṣyasi ||
-hi: सत्यवान् बोले— प्रिये! यह वन गाढ अंधकारसे आच्छादित होकर अत्यन्त भयंकर दिखायी दे रहा है । इस समय न तो तुम्हें रास्ता सूझेगा और न तुम चल ही सकोगी सावित्र्युवाच सावित्रीने कहा— आज इस वनमें आग लगीथी । इसमें एक सूखा वृक्ष खड़ा है, जो जल रहा है । हवा लगनेसे उसमें कहीं-कहीं आग दिखायी देती है
+hi: सत्यवान् बोले— प्रिये! यह वन गाढ अंधकारसे आच्छादित होकर अत्यन्त भयंकर दिखायी दे रहा है । इस समय न तो तुम्हें रास्ता सूझेगा और न तुम चल ही सकोगी सावित्र्युवाच
+
+--- verse 78 ---
+deva:
+अस्मिन्नद्य वने दग्धे शुष्कवृक्षः स्थितो ज्वलन् ।
+वायुना धम्यमानोऽत्र दृश्यतेऽग्निः क्वचित् क्वचित् ॥
+iast:
+asminnadya vane dagdhe śuṣkavṛkṣaḥ sthito jvalan |
+vāyunā dhamyamāno'tra dṛśyate'gniḥ kvacit kvacit ||
+hi: सावित्रीने कहा— आज इस वनमें आग लगीथी । इसमें एक सूखा वृक्ष खड़ा है, जो जल रहा है । हवा लगनेसे उसमें कहीं-कहीं आग दिखायी देती है
 
 --- verse 79 ---
 deva:
-अस्मिन्नद्य वने दग्धे शुष्कवृक्षः स्थितो ज्वलन् ।
-वायुना धम्यमानोऽत्र दृश्यतेऽग्निः क्वचित् क्वचित् ।
 ततोऽग्निमानयित्वेह ज्वालयिष्यामि सर्वतः ।
 काष्ठानीमानि सन्तीह जहि सन्तापमात्मनः ॥
 iast:
-asminnadya vane dagdhe śuṣkavṛkṣaḥ sthito jvalan |
-vāyunā dhamyamāno'tra dṛśyate'gniḥ kvacit kvacit |
 tato'gnimānayitveha jvālayiṣyāmi sarvataḥ |
 kāṣṭhānīmāni santīha jahi santāpamātmanaḥ ||
 hi: वहींसे आग ले आकर मैं सब ओर लकड़ियाँ जलाऊँगी । यहाँ बहुत-से काठ-कबाड़ पड़े हैं । आप मनसे चिन्ता निकाल दीजिये
@@ -979,7 +984,7 @@ deva:
 iast:
 matkṛtena hi tāvadya santāpaṁ parameṣyataḥ |
 jīvantāvanujīvāmi bhartavyau tau mayeti ha ||
-hi: मेरे कारण आज मेरे माता-पिता बहुत संतप्तहोंगे । उन्हें जीवित देखकर ही मैं जी रहा हूँ । मुझे उन दोनोंका भरण-पोषण करना चाहिये । मैं यह भी जानता हूँ कि माता-पिताका प्रिय करना ही मेरा कर्तव्य है॥९५ ॥
+hi: मेरे कारण आज मेरे माता-पिता बहुत संतप्तहोंगे । उन्हें जीवित देखकर ही मैं जी रहा हूँ । मुझे उन दोनोंका भरण-पोषण करना चाहिये । मैं यह भी जानता हूँ कि माता-पिताका प्रिय करना ही मेरा कर्तव्य है
 
 --- verse 96 ---
 deva:
@@ -990,7 +995,7 @@ iast:
 mārkaṇḍeya uvāca
 tayoḥ priyaṁ me kartavyamiti jānāmi cāpyaham |
 evamuktvā sa dharmātmā gurubhakto gurupriyaḥ ||
-hi: मार्कण्डेयजी कहते हैं— युधिष्ठिर! यों कहकर धर्मात्मा, गुरुभक्त एवं गुरुजनोंके प्रिय सत्यवान् दोनों बाँहें ऊपर उठाकर दुःखसे आतुर हो फूट-फूटकर रोने लगे॥९६ ॥
+hi: मार्कण्डेयजी कहते हैं— युधिष्ठिर! यों कहकर धर्मात्मा, गुरुभक्त एवं गुरुजनोंके प्रिय सत्यवान् दोनों बाँहें ऊपर उठाकर दुःखसे आतुर हो फूट-फूटकर रोने लगे
 
 --- verse 97 ---
 deva:
@@ -1007,7 +1012,7 @@ deva:
 iast:
 pramṛjyāśrūṇi netrābhyāṁ sāvitrī dharmacāriṇī |
 yadi me'sti tapastaptaṁ yadi dattaṁ hutaṁ yadi ||
-hi: अपने पतिको इस प्रकार शोकसे कातर हुआ देख धर्मका पालन करनेवाली सावित्रीने नेत्रोंसे बहते हुए आँसुओंको पोंछकर कहा—“यदि मैंने कोई तपस्या की हो, यदि दान दिया हो और होम किया हो तो मेरे सास-ससुर और पतिके लिये यह रात पुण्यमयी हो॥९७-९८ ॥
+hi: अपने पतिको इस प्रकार शोकसे कातर हुआ देख धर्मका पालन करनेवाली सावित्रीने नेत्रोंसे बहते हुए आँसुओंको पोंछकर कहा—“यदि मैंने कोई तपस्या की हो, यदि दान दिया हो और होम किया हो तो मेरे सास-ससुर और पतिके लिये यह रात पुण्यमयी हो
 
 --- verse 99 ---
 deva:
@@ -1016,7 +1021,7 @@ deva:
 iast:
 śvaśrūśvaśurabhartṝṇāṁ mama puṇyāstu śarvarī |
 na smarāmyuktapūrvaṁ vai svaireṣvapyanṛtāṁ giram ||
-hi: “मैंने पहले कभी इच्छानुसार किये जानेवाले क्रीडा-विनोदमें भी झूठी बात कही हो, मुझे इसका स्मरण नहीं है । उस सत्यके प्रभावसे इस समय मेरे सास-ससुर जीवित रहें॥९९ ॥ सत्यवानुवाच
+hi: “मैंने पहले कभी इच्छानुसार किये जानेवाले क्रीडा-विनोदमें भी झूठी बात कही हो, मुझे इसका स्मरण नहीं है । उस सत्यके प्रभावसे इस समय मेरे सास-ससुर जीवित रहें सत्यवानुवाच
 
 --- verse 100 ---
 deva:
@@ -1119,7 +1124,7 @@ deva:
 iast:
 palāśakhaṇḍe caitasmin panthā vyāvartate dvidhā |
 tasyottareṇa yaḥ panthāstena gaccha tvarasva ca ||
-hi: पलाश-वृक्षोंके इस वनप्रदेशमें यह मार्ग अलगअलग दो दिशाओंकी ओर मुड़ जाता है । इन दोनोंमेंसे जो मार्ग उत्तरकी ओरसे जाता है, उसीसे चलो और शीघ्रतापूर्वक पैर बढ़ाओ । अब मैं स्वस्थ हूँ, बलवान् हूँ और अपने माता तथा पिता दोनोंको देखनेके लिये उत्सुक हूँ॥ ११० ॥
+hi: पलाश-वृक्षोंके इस वनप्रदेशमें यह मार्ग अलगअलग दो दिशाओंकी ओर मुड़ जाता है । इन दोनोंमेंसे जो मार्ग उत्तरकी ओरसे जाता है, उसीसे चलो और शीघ्रतापूर्वक पैर बढ़ाओ । अब मैं स्वस्थ हूँ, बलवान् हूँ और अपने माता तथा पिता दोनोंको देखनेके लिये उत्सुक हूँ
 
 --- verse 111 ---
 deva:

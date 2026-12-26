@@ -10,9 +10,9 @@ Sort: 13033
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 27, plus the closing colophon printed unnumbered.
+Verse count: 27, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -36,7 +36,7 @@ iast:
 bhīṣma uvāca
 etad rājñaḥ kṛtyatamamabhiṣiktasya bhārata |
 brāhmaṇānāmanuṣṭhānamatyantaṁ sukhamicchatā ||
-hi: भीष्मजीने कहा— भारत! राजसिंहासनपर अभिषिक्त होकर राज्यशासन करनेवाले राजाका सबसे प्रधान कर्तव्य यही है कि वह ब्राह्मणोंकी सेवा-पूजा करे । भरतश्रेष्ठ! अक्षय सुखकी इच्छा रखनेवाले नरेशको ऐसा ही करना चाहिये॥२ ॥
+hi: भीष्मजीने कहा— भारत! राजसिंहासनपर अभिषिक्त होकर राज्यशासन करनेवाले राजाका सबसे प्रधान कर्तव्य यही है कि वह ब्राह्मणोंकी सेवा-पूजा करे । भरतश्रेष्ठ! अक्षय सुखकी इच्छा रखनेवाले नरेशको ऐसा ही करना चाहिये
 
 --- verse 3 ---
 deva:
@@ -109,14 +109,18 @@ bibhyatyeṣāṁ sāhasikā guṇāsteṣāmatīva hi |
 kūpā iva tṛṇacchannā viśuddhā dyaurivāpare ||
 hi: बड़े-बडे़ साहसी भी इनसे भय मानते हैं; क्योंकि इनके भीतर गुण ही अधिक होते हैं । इन ब्राह्मणोंमेंसे कुछ तो घास-फूससे ढके हुए कूपकी तरह अपने तेजको छिपाए रखते हैं और कुछ निर्मल आकाशकी भाँति प्रकाशित होते रहते हैं
 
+--- verse none ---
+deva:
+(प्रसह्यकारिणः केचित् कार्पासमृदवो परे ।
+(मान्यास्तेषां साधवो ये न निन्द्याश्चाप्यसाधवः ।) ।११॥) ॥
+iast:
+(prasahyakāriṇaḥ kecit kārpāsamṛdavo pare |
+(mānyāsteṣāṁ sādhavo ye na nindyāścāpyasādhavaḥ |) |11||) ||
+
 --- verse 11 ---
 deva:
-प्रसह्यकारिणः केचित् कार्पासमृदवो परे ।
-(मान्यास्तेषां साधवो ये न निन्द्याश्चाप्यसाधवः ।) ।
 सन्ति चैषामतिशठास्तथैवान्ये तपस्विनः ॥
 iast:
-prasahyakāriṇaḥ kecit kārpāsamṛdavo pare |
-(mānyāsteṣāṁ sādhavo ye na nindyāścāpyasādhavaḥ |) |
 santi caiṣāmatiśaṭhāstathaivānye tapasvinaḥ ||
 hi: कुछ हठी होते हैं और कुछ रूईकी तरह कोमल । इनमें जो श्रेष्ठ पुरुष हों, उनका सम्मान करना चाहिये; परंतु जो श्रेष्ठ न हों, उनकी भी निन्दा नहीं करनी चाहिये । इन ब्राह्मणोंमें कुछ तो अत्यन्त शठ होते हैं और दूसरे महान् तपस्वी
 

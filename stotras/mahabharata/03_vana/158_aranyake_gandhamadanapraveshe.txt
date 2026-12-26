@@ -10,9 +10,9 @@ Sort: 3158
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 103 verses here. Verse numbers not found by the reader, to be checked against the page: 93. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Structure note: parvan carried forward. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 103 verses here. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Structure note: parvan carried forward. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 102, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 103, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -232,7 +232,7 @@ deva:
 iast:
 pāribarhaṁ ca taṁ śeṣaṁ paridāya mahātmane |
 tataste yajñapātrāṇi ratnānyābharaṇāni ca ||
-hi: अपने साथ आये हुए ब्राह्मणोंको उन्होंने एक-एक करके वृषपर्वाके यहाँ धरोहरकी भाँति सौंपा । उन सबका पाण्डवोंने समय-समयपर सगे बन्धुकी भाँति सत्कार किया था । ब्राह्मणोंको सौंपनेके पश्चात् पाण्डवोंने अपनी शेष सामग्री भी उन्हीं महामनाको दे दी ।तदनन्तर पाण्डुपुत्रोंने वृषपर्वाके ही आश्रममें अपने यज्ञपात्र तथा रत्नमय आभूषण भी रख दिये॥२४-२५ ॥
+hi: अपने साथ आये हुए ब्राह्मणोंको उन्होंने एक-एक करके वृषपर्वाके यहाँ धरोहरकी भाँति सौंपा । उन सबका पाण्डवोंने समय-समयपर सगे बन्धुकी भाँति सत्कार किया था । ब्राह्मणोंको सौंपनेके पश्चात् पाण्डवोंने अपनी शेष सामग्री भी उन्हीं महामनाको दे दी ।तदनन्तर पाण्डुपुत्रोंने वृषपर्वाके ही आश्रममें अपने यज्ञपात्र तथा रत्नमय आभूषण भी रख दिये
 
 --- verse 26 ---
 deva:
@@ -398,12 +398,10 @@ sarvartuphalabhārāḍhyān sarvartukusumojjvalān ||
 --- verse 44 ---
 deva:
 पश्यन्तः पादपांश्चापि फलभारावनामितान् ।
-आम्रानाम्रातकान् भव्यान् नारिकेलान् सतिन्दुकान ।
-् ॥
+आम्रानाम्रातकान् भव्यान् नारिकेलान् सतिन्दुकान् ॥
 iast:
 paśyantaḥ pādapāṁścāpi phalabhārāvanāmitān |
-āmrānāmrātakān bhavyān nārikelān satindukāna |
- ||
+āmrānāmrātakān bhavyān nārikelān satindukān ||
 
 --- verse 45 ---
 deva:
@@ -460,7 +458,7 @@ deva:
 iast:
 pārijātān kovidārān devadārudrumāṁstathā |
 śālāṁstālāṁstamālāṁśca pippalān hiṅgukāṁstathā ||
-hi: उनके साथ द्रौपदी तथा पूर्वोक्त महामना ब्राह्मण भी थे । वे सब लोग विहंगोंके मुखसे निकले हुए अत्यन्त मधुर सुन्दर, श्रवण-सुखद मादक एवं मोदजनक शुभ शब्द सुनते हुए तथा सभी ऋतुओंके पुष्पों और फलोंसे सुशोभित एवं उनके भारसे झुके वृक्षोंको देखते हुए आगे बढ़ रहे थे । आम, आमड़ा,भव्य नारियल, तेंदू, मुंजातक, अंजीर, अनार, नीबू, कटहल, लकुच (बड़हर), मोच (केला), खजूर, अम्लवेंत, पारावत, क्षौद्र, सुन्दर कदम्ब, बेल, कैथ, जामुन, गम्भारी, बेर, पाकड़, गूलर, बरगद, पीपल, पिंड खजूर, भिलावा, आँवला, हर्रै, बहेड़ा, इंगुद, करौंदा तथा बड़े-बड़े फलवाले तिंदुक— ये और दूसरे भी नाना प्रकारके वृक्ष गन्धमादनके शिखरोंपर लहलहा रहे थे,जो अमृतके समान स्वादिष्ट फलोंसे लदे हुए थे । (इन सबको देखते हुए पाण्डवलोग आगे बढ़ने लगे ।) इसी प्रकार चम्पा, अशोक, केतकी, बकुल (मौलशिरी), पुन्नाग (सुल्ताना चंपा), सप्तपर्ण (छितवन), कनेर,केवड़ा, पाटल (पाड़रि या गुलाब), कुटज, सुन्दर मन्दार,इन्दीवर (नीलकमल), पारिजात, कोविदार, देवदारु, शाल,ताल, तमाल, पिप्पल, हिंगुक (हींगका वृक्ष), सेमल, पलाश, अशोक, शीशम तथा सरल आदि वृक्षोंको देखते हुए पाण्डवलोग अग्रसर हो रहे थे॥४२—५२ )
+hi: उनके साथ द्रौपदी तथा पूर्वोक्त महामना ब्राह्मण भी थे । वे सब लोग विहंगोंके मुखसे निकले हुए अत्यन्त मधुर सुन्दर, श्रवण-सुखद मादक एवं मोदजनक शुभ शब्द सुनते हुए तथा सभी ऋतुओंके पुष्पों और फलोंसे सुशोभित एवं उनके भारसे झुके वृक्षोंको देखते हुए आगे बढ़ रहे थे । आम, आमड़ा,भव्य नारियल, तेंदू, मुंजातक, अंजीर, अनार, नीबू, कटहल, लकुच (बड़हर), मोच (केला), खजूर, अम्लवेंत, पारावत, क्षौद्र, सुन्दर कदम्ब, बेल, कैथ, जामुन, गम्भारी, बेर, पाकड़, गूलर, बरगद, पीपल, पिंड खजूर, भिलावा, आँवला, हर्रै, बहेड़ा, इंगुद, करौंदा तथा बड़े-बड़े फलवाले तिंदुक— ये और दूसरे भी नाना प्रकारके वृक्ष गन्धमादनके शिखरोंपर लहलहा रहे थे,जो अमृतके समान स्वादिष्ट फलोंसे लदे हुए थे । (इन सबको देखते हुए पाण्डवलोग आगे बढ़ने लगे ।) इसी प्रकार चम्पा, अशोक, केतकी, बकुल (मौलशिरी), पुन्नाग (सुल्ताना चंपा), सप्तपर्ण (छितवन), कनेर,केवड़ा, पाटल (पाड़रि या गुलाब), कुटज, सुन्दर मन्दार,इन्दीवर (नीलकमल), पारिजात, कोविदार, देवदारु, शाल,ताल, तमाल, पिप्पल, हिंगुक (हींगका वृक्ष), सेमल, पलाश, अशोक, शीशम तथा सरल आदि वृक्षोंको देखते हुए पाण्डवलोग अग्रसर हो रहे थे॥४२—५२)
 
 --- verse 52 ---
 deva:
@@ -540,12 +538,10 @@ meghatūryaravoddāmamadanākulitān bhṛśam ||
 --- verse 61 ---
 deva:
 कृत्वैव केकामधुरं संगीतं मधुरस्वरम् ।
-चित्रान् कलापान् विस्तीर्य सविलासान् मदालसान ।
-् ॥
+चित्रान् कलापान् विस्तीर्य सविलासान् मदालसान् ॥
 iast:
 kṛtvaiva kekāmadhuraṁ saṁgītaṁ madhurasvaram |
-citrān kalāpān vistīrya savilāsān madālasāna |
- ||
+citrān kalāpān vistīrya savilāsān madālasān ||
 
 --- verse 62 ---
 deva:
@@ -742,7 +738,7 @@ deva:
 iast:
 amānuṣagatiṁ prāptāḥ saṁsiddhāḥ sma vṛkodara |
 latābhiḥ puṣpitāgrābhiḥ puṣpitāḥ pādapottamāḥ ||
-hi: “वृकोदर! हमलोग ऐसे स्थानपर आ गये हैं, जो मानवोंके लिये अगम्य है । जान पड़ता है हम सिद्ध हो गये हैं । कुन्तीनन्दन! गन्धमादनके शिखरोंपर ये फूलोंसे भरे हुए उत्तम वृक्ष इन पुष्पित लताओंसे अलंकृत होकर कैसी शोभा पा रहे हैं?॥८४ ॥
+hi: “वृकोदर! हमलोग ऐसे स्थानपर आ गये हैं, जो मानवोंके लिये अगम्य है । जान पड़ता है हम सिद्ध हो गये हैं । कुन्तीनन्दन! गन्धमादनके शिखरोंपर ये फूलोंसे भरे हुए उत्तम वृक्ष इन पुष्पित लताओंसे अलंकृत होकर कैसी शोभा पा रहे हैं?
 
 --- verse 85 ---
 deva:
@@ -751,7 +747,7 @@ deva:
 iast:
 saṁśliṣṭāḥ pārtha śobhante gandhamādanasānuṣu |
 śikhaṇḍinībhiścaratāṁ sahitānāṁ śikhaṇḍinām ||
-hi: “भीम! इन पर्वतशिखरोंपर मोरिनियोंके साथ विचरते बोलते हुए मोरोंका यह मधुर केकारव तो सुनो॥८५ ॥
+hi: “भीम! इन पर्वतशिखरोंपर मोरिनियोंके साथ विचरते बोलते हुए मोरोंका यह मधुर केकारव तो सुनो
 
 --- verse 86 ---
 deva:
@@ -760,7 +756,7 @@ deva:
 iast:
 nadatāṁ śṛṇu nirghoṣaṁ bhīma parvatasānuṣu |
 cakorāḥ śatapatrāśca mattakokilasārikāḥ ||
-hi: “ये चकोर, शतपत्र, मदोन्मत्त कोकिल और सारिका आदि पक्षी इन पुष्पमण्डित विशाल वृक्षोंकी ओर कैसे उड़े जा रहे हैं?॥८६ ॥
+hi: “ये चकोर, शतपत्र, मदोन्मत्त कोकिल और सारिका आदि पक्षी इन पुष्पमण्डित विशाल वृक्षोंकी ओर कैसे उड़े जा रहे हैं?
 
 --- verse 87 ---
 deva:
@@ -769,7 +765,7 @@ deva:
 iast:
 patriṇaḥ puṣpitānetān saṁpatanti mahādrumān |
 raktapītāruṇāḥ pārtha pādapāgragatāḥ khagāḥ ||
-hi: “पार्थ! वृक्षोंकी ऊँची शिखाओंपर बैठे हुए लाल, गुलाबी और पीले रंगके चकोर पक्षी एक-दूसरेकी ओर देख रहे हैं॥८७ ॥
+hi: “पार्थ! वृक्षोंकी ऊँची शिखाओंपर बैठे हुए लाल, गुलाबी और पीले रंगके चकोर पक्षी एक-दूसरेकी ओर देख रहे हैं
 
 --- verse 88 ---
 deva:
@@ -778,7 +774,7 @@ deva:
 iast:
 parasparamudīkṣante bahavo jīvajīvakāḥ |
 haritāruṇavarṇānāṁ śādvalānāṁ samīpataḥ ||
-hi: उधर हरी और लाल घासोंके समीप पर्वतीय झरनोंके पास सारस दिखायी देते हैं॥८८ ॥
+hi: उधर हरी और लाल घासोंके समीप पर्वतीय झरनोंके पास सारस दिखायी देते हैं
 
 --- verse 89 ---
 deva:
@@ -787,7 +783,7 @@ deva:
 iast:
 sārasāḥ pratidṛśyante śailaprasravaṇeṣvapi |
 vadanti madhurā vācaḥ sarvabhūtamanoramāḥ ||
-hi: “भृंगराज, उपचक्र (चक्रवाक) और लोहपृष्ठ (कंक) नामक पक्षी ऐसी मीठी बोली बोलते हैं, जो समस्त प्राणियोंके मनको मोह लेती है॥८९ ॥
+hi: “भृंगराज, उपचक्र (चक्रवाक) और लोहपृष्ठ (कंक) नामक पक्षी ऐसी मीठी बोली बोलते हैं, जो समस्त प्राणियोंके मनको मोह लेती है
 
 --- verse 90 ---
 deva:
@@ -796,7 +792,7 @@ deva:
 iast:
 bhṛṅgarājopacakrāśca lohapṛṣṭhāḥ patattriṇaḥ |
 caturviṣāṇāḥ padmābhāḥ kuñjarāḥ sakareṇavaḥ ||
-hi: “इधर देखो, ये कमलके समान कान्तिवालेगजराज, जिनके चार दाँत शोभा पा रहे हैं, हथिनियोंके साथ आकर वैदूर्यमणिके समान सुशोभित इस महान् सरोवरको मथे डालते हैं॥९० ॥
+hi: “इधर देखो, ये कमलके समान कान्तिवालेगजराज, जिनके चार दाँत शोभा पा रहे हैं, हथिनियोंके साथ आकर वैदूर्यमणिके समान सुशोभित इस महान् सरोवरको मथे डालते हैं
 
 --- verse 91 ---
 deva:
@@ -805,7 +801,7 @@ deva:
 iast:
 ete vaidūryavarṇābhaṁ kṣobhayanti mahat saraḥ |
 bahutālasamutsedhāḥ śailaśṛṅgaparicyutāḥ ||
-hi: “अनेक झरनोंसे जलकी धाराएँ गिर रही हैं । जिनकी ऊँचाई कई ताड़के बराबर है और ये पर्वतके सर्वोच्च शिखरसे नीचे गिरती हैं॥९१ ॥
+hi: “अनेक झरनोंसे जलकी धाराएँ गिर रही हैं । जिनकी ऊँचाई कई ताड़के बराबर है और ये पर्वतके सर्वोच्च शिखरसे नीचे गिरती हैं
 
 --- verse 92 ---
 deva:
@@ -814,17 +810,21 @@ deva:
 iast:
 nānāprasravaṇebhyaśca vāridhārāḥ patanti ca |
 bhāskarābhāḥ prabhābhiśca śāradābhraghanopamāḥ ||
+
+--- verse 93 ---
+deva:
+शोभयन्ति महाशैलं नानारजतधातवः ।
+क्वचिदञ्जनवर्णाभाः क्वचित् काञ्चनसन्निभाः ॥
+iast:
+śobhayanti mahāśailaṁ nānārajatadhātavaḥ |
+kvacidañjanavarṇābhāḥ kvacit kāñcanasannibhāḥ ||
 hi: “नाना प्रकारके रजतमय धातु इस महान् पर्वतकी शोभा बढ़ा रहे हैं । इनमेंसे कुछ तो अपनी प्रभाओंसे भगवान् भास्करके समान प्रकाशित होते हैं और कुछ शरद्-ऋतुके श्वेत बादलोंके समान सुशोभित हो रहे हैं । कहीं काजलके समान काले और सुवर्णके समान पीले रंगके धातु दीख पड़ते हैं
 
 --- verse 94 ---
 deva:
-शोभयन्ति महाशैलं नानारजतधातवः ।
-क्वचिदञ्जनवर्णाभाः क्वचित् काञ्चनसन्निभाः ।
 धातवो हरितालस्य क्वचिद्धिङ्गुलकस्य च ।
 मनःशिलागुहाश्चैव सन्ध्याभ्रनिकरोपमाः ॥
 iast:
-śobhayanti mahāśailaṁ nānārajatadhātavaḥ |
-kvacidañjanavarṇābhāḥ kvacit kāñcanasannibhāḥ |
 dhātavo haritālasya kvaciddhiṅgulakasya ca |
 manaḥśilāguhāścaiva sandhyābhranikaropamāḥ ||
 hi: “कहीं हरितालसम्बन्धी धातु हैं और कहीं हिंगुलसम्बन्धी । कहीं मैनसिलकी गुफाएँ हैं, जो संध्याकालीन लाल बादलोंके समान जान पड़ती हैं
@@ -845,7 +845,7 @@ deva:
 iast:
 ete bahuvidhāḥ śailaṁ śobhayanti mahāprabhāḥ |
 gandharvāḥ saha kāntābhiryathoktaṁ vṛṣaparvaṇā ||
-hi: “ये नाना प्रकारकी परम कान्तिमान् धातु समूचे शैलकी शोभा बढाती हैं । पार्थ! जिस प्रकार वृषपर्वाने कहा था उसी प्रकार इन पर्वतीय शिखरोंपर अपनी प्रेयसी अप्सराओं तथा किम्पुरुषोंके साथ गन्धर्व दृष्टिगोचर होते हैं॥९६ ॥
+hi: “ये नाना प्रकारकी परम कान्तिमान् धातु समूचे शैलकी शोभा बढाती हैं । पार्थ! जिस प्रकार वृषपर्वाने कहा था उसी प्रकार इन पर्वतीय शिखरोंपर अपनी प्रेयसी अप्सराओं तथा किम्पुरुषोंके साथ गन्धर्व दृष्टिगोचर होते हैं
 
 --- verse 97 ---
 deva:
@@ -879,7 +879,7 @@ deva:
 iast:
 gandharvairapsarobhiśca kānanaiśca manoramaiḥ |
 vyālaiśca vividhākāraiḥ śataśīrṣaiḥ samantataḥ ||
-hi: “यहाँ हंसोंके समुदाय निवास करते हैं तथा ऋषि एवं किन्नरगण सदा इन (गंगाजीे)-का सेवन करते हैं । शत्रुदमन भीम! भाँति-भाँतिके धातुओं, नदियों, किन्नरों, मृगों,पक्षियों, गन्धर्वों, अप्सराओं, मनोरम काननों तथा सौ मस्तकवाले भाँति-भाँतिके सर्पोंसे सम्पन्न इस पर्वतराजका दर्शन करो”॥९९-१०० ॥
+hi: “यहाँ हंसोंके समुदाय निवास करते हैं तथा ऋषि एवं किन्नरगण सदा इन (गंगाजीे)-का सेवन करते हैं । शत्रुदमन भीम! भाँति-भाँतिके धातुओं, नदियों, किन्नरों, मृगों,पक्षियों, गन्धर्वों, अप्सराओं, मनोरम काननों तथा सौ मस्तकवाले भाँति-भाँतिके सर्पोंसे सम्पन्न इस पर्वतराजका दर्शन करो”
 
 --- verse 101 ---
 deva:
@@ -899,7 +899,7 @@ deva:
 iast:
 nātṛpyan parvatendrasya darśanena parantapāḥ |
 upetamatha mālyaiśca phalavadbhiśca pādapaiḥ ||
-hi: गिरिराज गन्धमादनका दर्शन करनेसे उन्हें तृप्ति नहीं होती थी । तदनन्तर परंतप पाण्डवोंने पुष्पमालाओं तथा फलवान् वृक्षोंसे सम्पन्न राजर्षि आर्ष्टिषेणका आश्रम देखा॥१०२ ॥
+hi: गिरिराज गन्धमादनका दर्शन करनेसे उन्हें तृप्ति नहीं होती थी । तदनन्तर परंतप पाण्डवोंने पुष्पमालाओं तथा फलवान् वृक्षोंसे सम्पन्न राजर्षि आर्ष्टिषेणका आश्रम देखा
 
 --- verse 103 ---
 deva:

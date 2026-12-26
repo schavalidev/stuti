@@ -10,9 +10,9 @@ Sort: 4047
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 34 verses here. Verse numbers not found by the reader, to be checked against the page: 17. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 34 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 33, plus the closing colophon printed unnumbered.
+Verse count: 34, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -164,17 +164,21 @@ deva:
 iast:
 atha kasmāt sthitā hyete ratheṣu rathasattamāḥ |
 bhīṣmo droṇaḥ kṛpaścaiva vikarṇo drauṇireva ca ||
+
+--- verse 17 ---
+deva:
+सम्भ्रान्तमनसः सर्वे काले ह्यस्मिन् महारथाः ।
+नान्यत्र युद्धाच्छ्रेयोऽस्ति तथाऽऽत्मा प्रणिधीयताम् ॥
+iast:
+sambhrāntamanasaḥ sarve kāle hyasmin mahārathāḥ |
+nānyatra yuddhācchreyo'sti tathā''tmā praṇidhīyatām ||
 hi: “फिर वे हमारे श्रेष्ठ रथी-महारथी भीष्म, द्रोण, कृप, विकर्ण और अश्वत्थामा आदि इस समयभ्रान्तचित्त हो रथोंमें चुपचाप क्यों बैठे हैं? युद्धके सिवा और किसी बातमें कल्याण नहीं है । यह समझकर अपनेआपको इस परिस्थितिके अनुकूल बनाना चाहिये॥
 
 --- verse 18 ---
 deva:
-सम्भ्रान्तमनसः सर्वे काले ह्यस्मिन् महारथाः ।
-नान्यत्र युद्धाच्छ्रेयोऽस्ति तथाऽऽत्मा प्रणिधीयताम् ।
 आच्छिन्ने गोधनेऽस्माकमपि देवेन वज्रिणा ।
 यमेन वापि संग्रामे को हास्तिनपुरं व्रजेत् ॥
 iast:
-sambhrāntamanasaḥ sarve kāle hyasmin mahārathāḥ |
-nānyatra yuddhācchreyo'sti tathā''tmā praṇidhīyatām |
 ācchinne godhane'smākamapi devena vajriṇā |
 yamena vāpi saṁgrāme ko hāstinapuraṁ vrajet ||
 hi: “यदि स्वयं वज्रधारी इन्द्र अथवा यमराज ही युद्धमें आकर हमसे गोधन छीन लें, तो भी ऐसा कौन होगा, जो उनका सामना करना छोड़कर हस्तिनापुरको लौट जाय?

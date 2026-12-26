@@ -163,6 +163,10 @@ def write_adhyaya(a, vol, dry=False):
     if any(v.get('hi_range') for v in verses):
         notes.append('Where the print translates several verses together, the Hindi stands under '
                      'the last verse of the group.')
+    pfix = sum(v.get('page_fixes', 0) for v in verses)
+    if pfix:
+        notes.append(f'In {pfix} place(s) the two digital files of the Gītā Press volume disagreed, '
+                     f'and the word was settled by reading the page image.')
     nfix = sum(v.get('wit_fixes', 0) for v in verses)
     if nfix:
         notes.append(f'In {nfix} place(s) the reading of the Chanakya text layer was malformed '
@@ -197,6 +201,10 @@ def write_adhyaya(a, vol, dry=False):
         '',
     ]
     body = '\n'.join(head) + '\n' + '\n'.join(units)
+    if units and 'श्लोक-संख्या' in units[0] and not a.get('colophon'):
+        return None, 0, 0, []          # the print's verse-count table at the end of a parvan
+    if not numbered and not a.get('colophon'):
+        return None, 0, 0, []          # end-of-volume back matter (निवेदन, महाभारत-सार), not an adhyāya
     if not dry:
         os.makedirs(folder, exist_ok=True)
         if os.path.exists(path):
@@ -221,5 +229,7 @@ if __name__ == '__main__':
                 else:
                     continue
             path, nv, ne, miss = write_adhyaya(a, vol, dry)
+            if not path:
+                continue
             tot[0] += 1; tot[1] += nv; tot[2] += ne; tot[3] += len(miss)
     print(f'{tot[0]} files, {tot[1]} numbered verses, {tot[2]} bracketed, {tot[3]} missing numbers')

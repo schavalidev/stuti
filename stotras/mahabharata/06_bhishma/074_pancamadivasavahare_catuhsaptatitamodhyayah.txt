@@ -10,9 +10,9 @@ Sort: 6074
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 39 verses here. Verse numbers not found by the reader, to be checked against the page: 3. 2 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 39 verses here. Verse numbers not found by the reader, to be checked against the page: 3. 3 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 38, plus 2 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 38, plus 3 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -25,7 +25,7 @@ iast:
 saṁjaya uvāca
 atha rājan mahābāhuḥ sātyakiryuddhadurmadaḥ |
 vikṛṣya cāpaṁ samare bhārasāhamanuttamam ||
-hi: संजय कहते हैं— राजन्! महाबाहु सात्यकि युद्धमें उन्मत्त होकर लड़नेवाले थे । उन्होंने युद्धमें भार सहन करनेमें समर्थ और परम उत्तम धनुषको बलपूर्वक खींचकर विषधर सर्पके समान भयानक पंखयुक्त बाण छोड़े॥ १ ॥
+hi: संजय कहते हैं— राजन्! महाबाहु सात्यकि युद्धमें उन्मत्त होकर लड़नेवाले थे । उन्होंने युद्धमें भार सहन करनेमें समर्थ और परम उत्तम धनुषको बलपूर्वक खींचकर विषधर सर्पके समान भयानक पंखयुक्त बाण छोड़े
 
 --- verse 2 ---
 deva:
@@ -45,7 +45,7 @@ iast:
 (yat tat sakhyustu pūrveṇa arjunādupaśikṣitam |) |
 tasya vikṣipataścāpaṁ śarānanyāṁśca muñcataḥ |
 ādadānasya bhūyaśca saṁdadhānasya cāparān) ||
-hi: उसका विशाल धनुष इन्द्रधनुषके समान बहुरंगा था । महाराज! उसे खींचकर भूरिश्रवाने अपने हस्तलाघवका परिचय देते हुए वज्रके समान दुःसह और विषैले सर्पोंके तुल्य भयंकर सहस्रों बाण छोड़े॥ ९ ॥
+hi: उन बाणोंका स्पर्श मृत्युके तुल्य था । राजन्! उस समय सात्यकिके साथ आये हुए सैनिक उन सायकोंका वेग न सह सके । नरेश्वर! युद्धभूमिमें वे रण-दुर्मद सात्यकिको वहीं छोड़कर सब ओर भाग निकले॥
 
 --- verse 4 ---
 deva:
@@ -99,6 +99,7 @@ deva:
 iast:
 indrāyudhasavarṇaṁ tu visphārya sumahad dhanuḥ |
 sṛṣṭavān vajrasaṁkāśān śarānāśīviṣopamān ||
+hi: उसका विशाल धनुष इन्द्रधनुषके समान बहुरंगा था । महाराज! उसे खींचकर भूरिश्रवाने अपने हस्तलाघवका परिचय देते हुए वज्रके समान दुःसह और विषैले सर्पोंके तुल्य भयंकर सहस्रों बाण छोड़े
 
 --- verse 10 ---
 deva:
@@ -115,7 +116,6 @@ deva:
 iast:
 na viṣehustadā rājan dudruvuste samantataḥ |
 vihāya sātyakiṁ rājan samare yuddhadurmadam ||
-hi: उन बाणोंका स्पर्श मृत्युके तुल्य था । राजन्! उस समय सात्यकिके साथ आये हुए सैनिक उन सायकोंका वेग न सह सके । नरेश्वर! युद्धभूमिमें वे रण-दुर्मद सात्यकिको वहीं छोड़कर सब ओर भाग निकले॥
 
 --- verse 12 ---
 deva:
@@ -249,7 +249,7 @@ deva:
 iast:
 te hatā nyapatan rājan vajrabhagnā iva drumāḥ |
 tān dṛṣṭvā nihatān vīro raṇe putrān mahābalān ||
-hi: राजन्! वे दसों वीर वज्रके मारे हुए वृक्षोंकी भाँति रणभूमिमें मरकर गिर पड़े । उन महाबली पुत्रोंको संग्राममें मारा गया देख वीरवर सात्यकिने गर्जना करते हुए वहाँ भूरिश्रवापर आक्रमण किया॥ २६ ॥
+hi: राजन्! वे दसों वीर वज्रके मारे हुए वृक्षोंकी भाँति रणभूमिमें मरकर गिर पड़े । उन महाबली पुत्रोंको संग्राममें मारा गया देख वीरवर सात्यकिने गर्जना करते हुए वहाँ भूरिश्रवापर आक्रमण किया
 
 --- verse 27 ---
 deva:
@@ -280,14 +280,19 @@ hi: वे दोनों पुरुषसिंह हाथमें बड
 --- verse none ---
 deva:
 (खड्गप्रहारैः सुभृशं जघ्नतुश्च परस्परम् ।
-पीडितौ खड्गघाताभ्यां स्रवद् रक्तौ क्षितौ भृशम् ।
-शुशुभाते महावीर्यावुभौ समरदुर्जयौ ।
-असृगुक्षितसर्वाङ्गौ पुष्पिताविव किंशुकौ) ॥
+पीडितौ खड्गघाताभ्यां स्रवद् रक्तौ क्षितौ भृशम्) ॥
 iast:
 (khaḍgaprahāraiḥ subhṛśaṁ jaghnatuśca parasparam |
-pīḍitau khaḍgaghātābhyāṁ sravad raktau kṣitau bhṛśam |
-śuśubhāte mahāvīryāvubhau samaradurjayau |
-asṛgukṣitasarvāṅgau puṣpitāviva kiṁśukau) ||
+pīḍitau khaḍgaghātābhyāṁ sravad raktau kṣitau bhṛśam) ||
+hi: जब सूर्य अस्ताचलके पास पहुँचकर लाल होने लगे, उस समय अर्जुनने बड़ी उतावलीके साथ बाणवर्षा करके पचीस हजार महारथियोंको मार डाला॥
+
+--- verse none ---
+deva:
+(शुशुभाते महावीर्यावुभौ समरदुर्जयौ ।
+असृगुक्षितसर्वाङ्गौ पुष्पिताविव किंशुकौ॥)) ॥
+iast:
+(śuśubhāte mahāvīryāvubhau samaradurjayau |
+asṛgukṣitasarvāṅgau puṣpitāviva kiṁśukau||)) ||
 hi: वे तलवारोंकी मारसे एक-दूसरेको अत्यन्त घायल करने लगे । खड्गके आघातसे पीड़ित हो दोनों ही पृथ्वीपर रक्त बहाने लगे । उनके सारे अंग रक्तरंजितहो रहे थे । अतः वे रणदुर्जय महापराक्रमी वीर खिले हुए दो पलाश-वृक्षोंकी भाँति अत्यन्त सुशोभित होने लगे ।
 
 --- verse 30 ---
@@ -324,7 +329,6 @@ deva:
 iast:
 lohitāyati cāditye tvaramāṇo dhanaṁjayaḥ |
 pañcaviṁśatisāhasrān nijaghāna mahārathān ||
-hi: जब सूर्य अस्ताचलके पास पहुँचकर लाल होने लगे, उस समय अर्जुनने बड़ी उतावलीके साथ बाणवर्षा करके पचीस हजार महारथियोंको मार डाला॥
 
 --- verse 34 ---
 deva:

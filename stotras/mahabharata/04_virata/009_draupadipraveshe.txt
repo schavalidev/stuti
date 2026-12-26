@@ -10,26 +10,30 @@ Sort: 4009
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 37 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 37 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 36, plus the closing colophon printed unnumbered.
+Verse count: 37, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
---- verse 2 ---
+--- verse 1 ---
 deva:
 वैशम्पायन उवाच
 ततः केशान् समुत्क्षिप्य वेल्लिताग्राननिन्दितान् ।
-कृष्णान् सूक्ष्मान् मृदून् दीर्घान् समुद्ग्रथ्य शुचिस्मिता ।
-जुगूहे दक्षिणे पार्श्वे मृदूनसितलोचना ।
-वासश्च परिधायैकं कृष्णा सुमलिनं महत् ॥
+कृष्णान् सूक्ष्मान् मृदून् दीर्घान् समुद्ग्रथ्य शुचिस्मिता ॥
 iast:
 vaiśampāyana uvāca
 tataḥ keśān samutkṣipya vellitāgrānaninditān |
-kṛṣṇān sūkṣmān mṛdūn dīrghān samudgrathya śucismitā |
+kṛṣṇān sūkṣmān mṛdūn dīrghān samudgrathya śucismitā ||
+
+--- verse 2 ---
+deva:
+जुगूहे दक्षिणे पार्श्वे मृदूनसितलोचना ।
+वासश्च परिधायैकं कृष्णा सुमलिनं महत् ॥
+iast:
 jugūhe dakṣiṇe pārśve mṛdūnasitalocanā |
 vāsaśca paridhāyaikaṁ kṛṣṇā sumalinaṁ mahat ||
-hi: वैशम्पायनजी कहते हैं— जनमेजय! तदनन्तर पवित्र मन्द मुसकान और कजरारे नेत्रोंवाली द्रौपदीने अपने सुन्दर, महीन, कोमल और बड़े-बड़े, काले एवं घुँघराले केशोंकी चोटी गूँथकर उन मृदुल अलकोंको दाहिने भागमें छिपा दिया और एक अत्यन्त मलिन वस्त्र धारण करके सैरन्ध्रीका वेश बनाये वह दीनदुःखियोंकी भाँति नगरमें विचरने लगी॥१-२ ॥
+hi: वैशम्पायनजी कहते हैं— जनमेजय! तदनन्तर पवित्र मन्द मुसकान और कजरारे नेत्रोंवाली द्रौपदीने अपने सुन्दर, महीन, कोमल और बड़े-बड़े, काले एवं घुँघराले केशोंकी चोटी गूँथकर उन मृदुल अलकोंको दाहिने भागमें छिपा दिया और एक अत्यन्त मलिन वस्त्र धारण करके सैरन्ध्रीका वेश बनाये वह दीनदुःखियोंकी भाँति नगरमें विचरने लगी
 
 --- verse 3 ---
 deva:
@@ -38,7 +42,7 @@ deva:
 iast:
 kṛtvā veṣaṁ ca sairandhrayāstato vyacaradārtavat |
 tāṁ narāḥ paridhāvantīṁ striyaśca samupādravan ||
-hi: उसे इधर-उधर भटकती देख बहुत-सी स्त्रियाँ और पुरुष उसके पास दौडे़ आये तथा पूछने लगे— “तुम कौन हो? और क्या करना चाहती हो?”॥३ ॥
+hi: उसे इधर-उधर भटकती देख बहुत-सी स्त्रियाँ और पुरुष उसके पास दौडे़ आये तथा पूछने लगे— “तुम कौन हो? और क्या करना चाहती हो?”
 
 --- verse 4 ---
 deva:
@@ -173,7 +177,7 @@ deva:
 iast:
 keśān jānāmyahaṁ kartuṁ piṁṣe sādhu vilepanam |
 mallikotpalapadmānāṁ campakānāṁ tathā śubhe ||
-hi: मैं केशोंका शृंगार करना जानती हूँ तथा उबटनया अंगराग बहुत अच्छा पीस लेती हूँ । शुभे! मैं मल्लिका, उत्पल, कमल और चम्पा आदि फूलोंके बहुत सुन्दर एवं विचित्र हार भी गूँथ सकती हूँ॥१८ ॥
+hi: मैं केशोंका शृंगार करना जानती हूँ तथा उबटनया अंगराग बहुत अच्छा पीस लेती हूँ । शुभे! मैं मल्लिका, उत्पल, कमल और चम्पा आदि फूलोंके बहुत सुन्दर एवं विचित्र हार भी गूँथ सकती हूँ
 
 --- verse 19 ---
 deva:
@@ -182,7 +186,7 @@ deva:
 iast:
 grathayiṣye vicitrāśca srajaḥ paramaśobhanāḥ |
 ārādhayaṁ satyabhāmāṁ kṛṣṇasya mahiṣīṁ priyām ||
-hi: पहले मैं श्रीकृष्णकी प्यारी रानी सत्यभामा तथा कुरुकुलकी एकमात्र सुन्दरी पाण्डवोंकी धर्मपत्नी द्रौपदीकी सेवामें रह चुकी हूँ॥१९ ॥
+hi: पहले मैं श्रीकृष्णकी प्यारी रानी सत्यभामा तथा कुरुकुलकी एकमात्र सुन्दरी पाण्डवोंकी धर्मपत्नी द्रौपदीकी सेवामें रह चुकी हूँ
 
 --- verse 20 ---
 deva:
@@ -318,7 +322,7 @@ deva:
 iast:
 na cāpyahaṁ cālayituṁ śakyā kenacidaṅgane |
 duḥkhaśīlā hi gandharvāste ca me balinaḥ priyāḥ ||
-hi: अतः कल्याणि! मुझे कोई भी सतीत्वसे विचलित नहीं कर सकता । शुचिस्मिते! यद्यपि मेरे पति गन्धर्वगण इस समय दुःखमें पड़े हैं; तथापि वे बड़े बलवान् हैं और गुप्तरूपसे सदा मेरी रक्षा करते रहते हैं॥३४ ॥ सुदेष्णोवाच
+hi: अतः कल्याणि! मुझे कोई भी सतीत्वसे विचलित नहीं कर सकता । शुचिस्मिते! यद्यपि मेरे पति गन्धर्वगण इस समय दुःखमें पड़े हैं; तथापि वे बड़े बलवान् हैं और गुप्तरूपसे सदा मेरी रक्षा करते रहते हैं सुदेष्णोवाच
 
 --- verse 35 ---
 deva:
@@ -327,7 +331,7 @@ deva:
 iast:
 pracchannāścāpi rakṣanti te māṁ nityaṁ śucismite |
 evaṁ tvāṁ vāsayiṣyāmi yathā tvaṁ nandinīcchasi ||
-hi: सुदेष्णाने कहा— आनन्ददायिनी सुन्दरी! यदि (तुम्हारा शील-स्वभाव) ऐसा है, तो मैं जैसी तुम्हारीइच्छा है, उसके अनुसार तुम्हें अवश्य अपने घरमें ठहराऊँगी । तुम्हें किसी प्रकार पैर या जूँठन नहीं छूने पड़ेंगे॥३५ ॥
+hi: सुदेष्णाने कहा— आनन्ददायिनी सुन्दरी! यदि (तुम्हारा शील-स्वभाव) ऐसा है, तो मैं जैसी तुम्हारीइच्छा है, उसके अनुसार तुम्हें अवश्य अपने घरमें ठहराऊँगी । तुम्हें किसी प्रकार पैर या जूँठन नहीं छूने पड़ेंगे
 
 --- verse 36 ---
 deva:

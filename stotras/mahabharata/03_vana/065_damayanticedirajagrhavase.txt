@@ -10,9 +10,9 @@ Sort: 3065
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 76 verses here. Verse numbers not found by the reader, to be checked against the page: 12. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 76 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 75, plus the closing colophon printed unnumbered.
+Verse count: 76, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -113,17 +113,21 @@ deva:
 iast:
 te taṁ mamarduḥ sahasā ceṣṭamānaṁ mahītale |
 hāhākāraṁ pramuñcantaḥ sārthikāḥ śaraṇārthinaḥ ||
+
+--- verse 12 ---
+deva:
+वनगुल्मांश्च धावन्तो निद्रान्धा बहवोऽभवन् ।
+केचिद् दन्तैः करैः केचित् केचित् पद्भ्यां हता गजैः ॥
+iast:
+vanagulmāṁśca dhāvanto nidrāndhā bahavo'bhavan |
+kecid dantaiḥ karaiḥ kecit kecit padbhyāṁ hatā gajaiḥ ||
 hi: उन हाथियोंने सहसा पहुँचकर समूचे दलको कुचल दिया । कितने ही मनुष्य धरतीपर पड़े-पड़े छटपटा रहे थे । उस दलके कितने ही पुरुष हाहाकार करते हुए बचावकी जगह खोजते हुए जंगलके पौधोंके समूहमें भाग गये । बहुत-से मनुष्य तो नींदके मारे अन्धे हो रहे थे । हाथियोंने किन्हींको दाँतोंसे, किन्हींको सूड़ोंसे और कितनोंको पैरोंसे घायल कर दिया
 
 --- verse 13 ---
 deva:
-वनगुल्मांश्च धावन्तो निद्रान्धा बहवोऽभवन् ।
-केचिद् दन्तैः करैः केचित् केचित् पद्भ्यां हता गजैः ।
 निहतोष्ट्राश्वबहुलाः पदातिजनसंकुलाः ।
 भयादाधावमानाश्च परस्परहतास्तदा ॥
 iast:
-vanagulmāṁśca dhāvanto nidrāndhā bahavo'bhavan |
-kecid dantaiḥ karaiḥ kecit kecit padbhyāṁ hatā gajaiḥ |
 nihatoṣṭrāśvabahulāḥ padātijanasaṁkulāḥ |
 bhayādādhāvamānāśca parasparahatāstadā ||
 
@@ -152,7 +156,7 @@ deva:
 iast:
 ārāvaḥ sumahāṁścāsīt trailokyabhayakārakaḥ |
 eṣo'gnirutthitaḥ kaṣṭastrāyadhvaṁ dhāvatādhunā ||
-hi: उस समय वहाँ तीनों लोकोंको भयमें डालनेवाला महान् आर्तनाद एवं चीत्कार हो रहा था । कोई कहता— “अरे! इधर बड़े जोरकी आग प्रज्वलित हो उठी है ।यह भारी संकट आ गया (अब) दौड़ो और बचाओ ।” दूसरा कहता—“अरे! ये ढेर-के-ढेर रत्न बिखरे पड़े हैं, इन्हें सँभालकर रखो । इधर-उधर भागते क्यों हो?”॥१६ ॥
+hi: उस समय वहाँ तीनों लोकोंको भयमें डालनेवाला महान् आर्तनाद एवं चीत्कार हो रहा था । कोई कहता— “अरे! इधर बड़े जोरकी आग प्रज्वलित हो उठी है ।यह भारी संकट आ गया (अब) दौड़ो और बचाओ ।” दूसरा कहता—“अरे! ये ढेर-के-ढेर रत्न बिखरे पड़े हैं, इन्हें सँभालकर रखो । इधर-उधर भागते क्यों हो?”
 
 --- verse 17 ---
 deva:
@@ -254,7 +258,7 @@ deva:
 iast:
 paśyāmo yadi tāṁ pāpāṁ sārthaghnīṁ naikaduḥkhadām |
 loṣṭabhiḥ pāṁsubhiścaiva tṛṇaiḥ kāṣṭhaiśca muṣṭibhiḥ ||
-hi: “निश्चय ही वह राक्षसी, यक्षी अथवा भयंकर पिशाची थी—इसमें विचार करनेकी कोई आवश्यकता नहीं कि यह सारा पापपूर्ण कृत्य उसीका किया हुआ है । उसने हमें अनेक प्रकारका दुःख दिया और प्रायः सारे दलका विनाश कर डाला । वह पापिनी समूचेसार्थके लिये अवश्य ही कृत्या बनकर आयी थी । यदि हमउसे देख लेंगे तो ढेलोंसे, धूल और तिनकोंसे, लकड़ियोंऔर मुक्कोंसे भी अवश्य मार डालेंगे॥२७-२८ ॥
+hi: “निश्चय ही वह राक्षसी, यक्षी अथवा भयंकर पिशाची थी—इसमें विचार करनेकी कोई आवश्यकता नहीं कि यह सारा पापपूर्ण कृत्य उसीका किया हुआ है । उसने हमें अनेक प्रकारका दुःख दिया और प्रायः सारे दलका विनाश कर डाला । वह पापिनी समूचेसार्थके लिये अवश्य ही कृत्या बनकर आयी थी । यदि हमउसे देख लेंगे तो ढेलोंसे, धूल और तिनकोंसे, लकड़ियोंऔर मुक्कोंसे भी अवश्य मार डालेंगे
 
 --- verse 29 ---
 deva:
@@ -359,7 +363,7 @@ deva:
 iast:
 na hyadaivakṛtaṁ kiṁcinnarāṇāmiha vidyate |
 na ca me bālabhāve'pi kiṁcit pāpakṛtaṁ kṛtam ||
-hi: “मनुष्योंको इस जगत्में कोई भी सुख या दुःख ऐसा नहीं मिलता, जो विधाताका दिया हुआ न हो । मैंने बचपनमें भी मन, वाणी अथवा क्रियाद्वारा ऐसा पाप नहीं किया है, जिससे मुझे यह दुःख प्राप्त होता॥४० ॥
+hi: “मनुष्योंको इस जगत्में कोई भी सुख या दुःख ऐसा नहीं मिलता, जो विधाताका दिया हुआ न हो । मैंने बचपनमें भी मन, वाणी अथवा क्रियाद्वारा ऐसा पाप नहीं किया है, जिससे मुझे यह दुःख प्राप्त होता
 
 --- verse 41 ---
 deva:
@@ -507,7 +511,7 @@ deva:
 iast:
 bhaktāhamapi taṁ vīraṁ chāyevānugatā pathi |
 tasya daivāt prasaṅgo'bhūdatimātraṁ sudevane ||
-hi: “जैसे छाया राह चलनेवाले पथिकके पीछे-पीछे चलती है, उसी प्रकार मैं भी अपने वीर पतिदेवम ें भक्तिभाव रखकर सदा उन्हींका अनुसरण करती हूँ । दुर्भाग्यवश एक दिन मेरे पतिदेव जूआ खेलनेमें अत्यन्त आसक्त हो गये
+hi: “जैसे छाया राह चलनेवाले पथिकके पीछे-पीछे चलती है, उसी प्रकार मैं भी अपने वीर पतिदेवमें भक्तिभाव रखकर सदा उन्हींका अनुसरण करती हूँ । दुर्भाग्यवश एक दिन मेरे पतिदेव जूआ खेलनेमें अत्यन्त आसक्त हो गये
 
 --- verse 58 ---
 deva:

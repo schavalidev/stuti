@@ -10,9 +10,9 @@ Sort: 12252
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 12 verses here. Verse numbers not found by the reader, to be checked against the page: 6. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 12 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 11, plus the closing colophon printed unnumbered.
+Verse count: 12, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -61,17 +61,22 @@ deva:
 iast:
 tāpaḥ pākaḥ prakāśaśca jyotiścakṣuśca pañcamam |
 tasya rūpaṁ guṇaṁ vidyāt tāmragaurāsitātmakam ||
-hi: ताप, पाक, प्रकाश और नेत्रेन्द्रिय—ये सब तेज या अग्नितत्त्वके कार्य हैं । श्याम, गौर और ताम्र आदि वर्णवाले रूपको उसका गुण समझना चाहिये क्लेदन (किसी वस्तुको सड़ा-गला देना), क्षुद्रता (सूक्ष्मता) तथा स्निग्धता—ये जलके धर्म बताये जाते हैं । रक्त, मज्जा तथा अन्य जो कुछ स्निग्ध पदार्थ हैं, उन सबको जलमय समझे
+hi: ताप, पाक, प्रकाश और नेत्रेन्द्रिय—ये सब तेज या अग्नितत्त्वके कार्य हैं । श्याम, गौर और ताम्र आदि वर्णवाले रूपको उसका गुण समझना चाहिये
+
+--- verse 6 ---
+deva:
+प्रक्लेदः क्षुद्रता स्नेह इत्यपामुपदिश्यते ।
+असृङ्मज्जा च यच्चान्यत् स्निग्धं विद्यात् तदात्मकम् ॥
+iast:
+prakledaḥ kṣudratā sneha ityapāmupadiśyate |
+asṛṅmajjā ca yaccānyat snigdhaṁ vidyāt tadātmakam ||
+hi: क्लेदन (किसी वस्तुको सड़ा-गला देना), क्षुद्रता (सूक्ष्मता) तथा स्निग्धता—ये जलके धर्म बताये जाते हैं । रक्त, मज्जा तथा अन्य जो कुछ स्निग्ध पदार्थ हैं, उन सबको जलमय समझे
 
 --- verse 7 ---
 deva:
-प्रक्लेदः क्षुद्रता स्नेह इत्यपामुपदिश्यते ।
-असृङ्मज्जा च यच्चान्यत् स्निग्धं विद्यात् तदात्मकम् ।
 रसनं चेन्द्रियं जिह्वा रसश्चापां गुणो मतः ।
 संघातः पार्थिवो धातुरस्थिदन्तनखानि च ॥
 iast:
-prakledaḥ kṣudratā sneha ityapāmupadiśyate |
-asṛṅmajjā ca yaccānyat snigdhaṁ vidyāt tadātmakam |
 rasanaṁ cendriyaṁ jihvā rasaścāpāṁ guṇo mataḥ |
 saṁghātaḥ pārthivo dhāturasthidantanakhāni ca ||
 hi: रसनेन्द्रिय, जिह्वा और रस—ये सब जलके गुण माने गये हैं । शरीरमें जो संघात या कड़ापन है, वह पृथ्वीका कार्य है, अतः हड्डी, दाँत और नख आदिको पृथ्वीका अंश समझना चाहिये
@@ -83,7 +88,7 @@ deva:
 iast:
 śmaśru roma ca keśāśca śirā snāyu ca carma ca |
 indriyaṁ ghrāṇasaṁjñātaṁ nāsiketyabhisaṁjñitā ||
-hi: इसी प्रकार दाढ़ी-मूँछ, शरीरके रोएँ, केश, नाड़ी, स्नायु और चर्म—इन सबकी उत्पत्ति भी पृथ्वीसे ही हुई है । नासिका नामसे प्रसिद्ध जो घ्राणेन्द्रिय है, वह भी पृथ्वीका ही अंश है । इस गन्धनामक विषयको भी पार्थिव गुण ही जानना चाहिये॥८ ॥
+hi: इसी प्रकार दाढ़ी-मूँछ, शरीरके रोएँ, केश, नाड़ी, स्नायु और चर्म—इन सबकी उत्पत्ति भी पृथ्वीसे ही हुई है । नासिका नामसे प्रसिद्ध जो घ्राणेन्द्रिय है, वह भी पृथ्वीका ही अंश है । इस गन्धनामक विषयको भी पार्थिव गुण ही जानना चाहिये
 
 --- verse 9 ---
 deva:

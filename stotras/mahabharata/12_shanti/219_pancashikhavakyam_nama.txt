@@ -10,9 +10,9 @@ Sort: 12219
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Its own count at the foot of the adhyāya is 67. Verse numbers not found by the reader, to be checked against the page: 26. 15 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 52 verses here. Its own count at the foot of the adhyāya is 67. 15 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 51, plus 15 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 52, plus 15 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -249,17 +249,22 @@ deva:
 iast:
 sāttviko rājasaścāpi tāmasaścāpi te trayaḥ |
 trividhā vedanā yeṣu prasūtāḥ sarvasādhanāḥ ||
-hi: इनमेंसे एक-एकके सात्त्विक, राजस और तामस तीन-तीन भेद होते हैं । उनसे प्राप्त होनेवाले अनुभव भी तीन प्रकारके ही हैं । जो हर्ष, प्रीति आदि सभी भावोंके साधक हैं हर्ष, प्रीति, आनन्द, सुख और चित्तकी शान्तिये सब भाव बिना किसी कारणके स्वतः हों या कारणवश (भक्ति, ज्ञान, वैराग्य, सत्संग आदिके कारण) हों, सात्त्विक गुण माने गये हैं
+hi: इनमेंसे एक-एकके सात्त्विक, राजस और तामस तीन-तीन भेद होते हैं । उनसे प्राप्त होनेवाले अनुभव भी तीन प्रकारके ही हैं । जो हर्ष, प्रीति आदि सभी भावोंके साधक हैं
+
+--- verse 26 ---
+deva:
+प्रहर्षः प्रीतिरानन्दः सुखं संशान्तचित्तता ।
+अकुतश्चित् कुतश्चिद् वा चिन्तितः सात्त्विको गुणः ॥
+iast:
+praharṣaḥ prītirānandaḥ sukhaṁ saṁśāntacittatā |
+akutaścit kutaścid vā cintitaḥ sāttviko guṇaḥ ||
+hi: हर्ष, प्रीति, आनन्द, सुख और चित्तकी शान्तिये सब भाव बिना किसी कारणके स्वतः हों या कारणवश (भक्ति, ज्ञान, वैराग्य, सत्संग आदिके कारण) हों, सात्त्विक गुण माने गये हैं
 
 --- verse 27 ---
 deva:
-प्रहर्षः प्रीतिरानन्दः सुखं संशान्तचित्तता ।
-अकुतश्चित् कुतश्चिद् वा चिन्तितः सात्त्विको गुणः ।
 अतुष्टिः परितापश्च शोको लोभस्तथाऽक्षमा ।
 लिङ्गानि रजसस्तानि दृश्यन्ते हेत्वहेतुतः ॥
 iast:
-praharṣaḥ prītirānandaḥ sukhaṁ saṁśāntacittatā |
-akutaścit kutaścid vā cintitaḥ sāttviko guṇaḥ |
 atuṣṭiḥ paritāpaśca śoko lobhastathā'kṣamā |
 liṅgāni rajasastāni dṛśyante hetvahetutaḥ ||
 hi: असंतोष, संताप, शोक, लोभ और असहनशीलता— ये किसी कारणसे हों या अकारण—रजोगुणके चिह्नहैं॥

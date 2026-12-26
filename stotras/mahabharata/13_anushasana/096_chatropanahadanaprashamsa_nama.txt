@@ -10,9 +10,9 @@ Sort: 13096
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 22 verses here. 175 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 22 verses here. 176 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 22, plus 175 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
+Verse count: 22, plus 176 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -1294,7 +1294,6 @@ deva:
 iast:
 (labdhvā''sanaṁ yathādṛṣṭaṁ vidhipūrvaṁ samācaret |
 jñānayuktastathā devaṁ hṛdisthamupalakṣayet||) ||
-hi: युधिष्ठिरने पूछा— पितामह! इस लोकमें महाभाग देवता किन महात्माओंको मस्तक झुकाते हैं? मैं उन समस्त ऋषियोंका यथार्थ परिचय सुनना चाहता हूँ॥
 
 --- verse none ---
 deva:
@@ -1405,19 +1404,26 @@ hi: भीष्मजी कहते हैं— युधिष्ठिर!
 
 --- verse none ---
 deva:
-(भीष्म उवाच
+(युधिष्ठिर उवाच
 दाक्षिणात्य प्रतिमें अध्याय समाप्त) ।
 केषां देवा महाभागाः संनमन्ते महात्मनाम् ।
-लोकेऽस्मिंस्तानृषीन् सर्वान् श्रोतुमिच्छामि तत्त्वतः ।
-इतिहासमिमं विप्राः कीर्तयन्ति पुराविदः ।
-अस्मिन्नर्थे महाप्राज्ञास्तं निबोध युधिष्ठिर) ॥
+लोकेऽस्मिंस्तानृषीन् सर्वान् श्रोतुमिच्छामि तत्त्वतः) ॥
 iast:
-(bhīṣma uvāca
+(yudhiṣṭhira uvāca
 dākṣiṇātya pratimeṁ adhyāya samāpta) |
 keṣāṁ devā mahābhāgāḥ saṁnamante mahātmanām |
-loke'smiṁstānṛṣīn sarvān śrotumicchāmi tattvataḥ |
+loke'smiṁstānṛṣīn sarvān śrotumicchāmi tattvataḥ) ||
+hi: युधिष्ठिरने पूछा— पितामह! इस लोकमें महाभाग देवता किन महात्माओंको मस्तक झुकाते हैं? मैं उन समस्त ऋषियोंका यथार्थ परिचय सुनना चाहता हूँ॥
+
+--- verse none ---
+deva:
+(भीष्म उवाच
+इतिहासमिमं विप्राः कीर्तयन्ति पुराविदः ।
+अस्मिन्नर्थे महाप्राज्ञास्तं निबोध युधिष्ठिर॥) ॥
+iast:
+(bhīṣma uvāca
 itihāsamimaṁ viprāḥ kīrtayanti purāvidaḥ |
-asminnarthe mahāprājñāstaṁ nibodha yudhiṣṭhira) ||
+asminnarthe mahāprājñāstaṁ nibodha yudhiṣṭhira||) ||
 hi: भीष्मजीने कहा— युधिष्ठिर! इस विषयमें प्राचीन बातोंको जाननेवाले महाज्ञानी ब्राह्मण इस इतिहासका वर्णन करते हैं । तुम उस इतिहासको सुनो॥
 
 --- verse none ---

@@ -10,9 +10,9 @@ Sort: 4060
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Verse numbers not found by the reader, to be checked against the page: 12. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 27 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 26, plus the closing colophon printed unnumbered.
+Verse count: 27, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -117,17 +117,22 @@ deva:
 iast:
 dharmapāśanibaddhena yat tvayā marṣitaṁ purā |
 tathaiva baddhamātmānamabaddhamiva manyase ||
-hi: यदि तूने पहले धर्मके बन्धनमें बँधकर कष्ट सहन किया है, तो आज भी तू उसी प्रकार बँधा हुआ है; तो भी तू अपने-आपको उस बन्धनसे मुक्त-सा मान रहा है यदि तूने वनवासके पूर्वोक्त नियमका भलीभाँति पालन कर लिया है, तो तू धर्म और अर्थका ज्ञाताठहरा । इसलिये तूने कष्ट सहा है और उसीको याद करके इस समय मेरे साथ लड़ना चाहता है
+hi: यदि तूने पहले धर्मके बन्धनमें बँधकर कष्ट सहन किया है, तो आज भी तू उसी प्रकार बँधा हुआ है; तो भी तू अपने-आपको उस बन्धनसे मुक्त-सा मान रहा है
+
+--- verse 12 ---
+deva:
+यदि तावद् वने वासो यथोक्तश्चरितस्त्वया ।
+तत् त्वं धर्मार्थवित् क्लिष्टः स मया योद्धुमिच्छसि ॥
+iast:
+yadi tāvad vane vāso yathoktaścaritastvayā |
+tat tvaṁ dharmārthavit kliṣṭaḥ sa mayā yoddhumicchasi ||
+hi: यदि तूने वनवासके पूर्वोक्त नियमका भलीभाँति पालन कर लिया है, तो तू धर्म और अर्थका ज्ञाताठहरा । इसलिये तूने कष्ट सहा है और उसीको याद करके इस समय मेरे साथ लड़ना चाहता है
 
 --- verse 13 ---
 deva:
-यदि तावद् वने वासो यथोक्तश्चरितस्त्वया ।
-तत् त्वं धर्मार्थवित् क्लिष्टः स मया योद्धुमिच्छसि ।
 यदि शक्रः स्वयं पार्थ युध्यते तव कारणात् ।
 तथापि न व्यथा काचिन्मम स्याद् विक्रमिष्यतः ॥
 iast:
-yadi tāvad vane vāso yathoktaścaritastvayā |
-tat tvaṁ dharmārthavit kliṣṭaḥ sa mayā yoddhumicchasi |
 yadi śakraḥ svayaṁ pārtha yudhyate tava kāraṇāt |
 tathāpi na vyathā kācinmama syād vikramiṣyataḥ ||
 hi: पार्थ! यदि इस समय साक्षात् इन्द्र भी तेरे लिये युद्ध करने आयें, तो भी युद्धमें पराक्रम दिखाते हुए मुझको किसी प्रकारकी व्यथा न होगी

@@ -10,9 +10,9 @@ Sort: 5160
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 125 verses here. Verse numbers not found by the reader, to be checked against the page: 93. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 125 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 124, plus the closing colophon printed unnumbered.
+Verse count: 125, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -60,7 +60,7 @@ deva:
 iast:
 sambhāṣitvā ca karṇena bhrātrā duḥśāsanena ca |
 saubalena ca rājendra mantrayitvā nararṣabha ||
-hi: राजेन्द्र! भरतनन्दन! नरश्रेष्ठ! दुर्योधनने कर्ण, भाई दुःशासन तथा सुबलपुत्र शकुनिसे सम्भाषण एवं सलाह करके उलूकको एकान्तमें बुलाकर उसे इस प्रकार कहा—॥४-५ ॥
+hi: राजेन्द्र! भरतनन्दन! नरश्रेष्ठ! दुर्योधनने कर्ण, भाई दुःशासन तथा सुबलपुत्र शकुनिसे सम्भाषण एवं सलाह करके उलूकको एकान्तमें बुलाकर उसे इस प्रकार कहा—
 
 --- verse 6 ---
 deva:
@@ -77,7 +77,7 @@ deva:
 iast:
 gatvā mama vaco brūhi vāsudevasya śṛṇvataḥ |
 idaṁ tat samanuprāptaṁ varṣapūgābhicintitam ||
-hi: द्यूतकुशल शकुनिके पुत्र उलूक! तुम सोमकों और पाण्डवोंके पास जाओ तथा वहाँ पहुँचकर वासुदेव श्रीकृष्णके सामने ही उनसे मेरा यह संदेश कहो— “कितने ही वर्षोंसे जिसका विचार चल रहा था, वह सम्पूर्ण जगत्के लिये अत्यन्त भयंकर कौरव-पाण्डवोंका युद्ध अब सिरपर आ पहुँचा है॥६-७ ॥
+hi: द्यूतकुशल शकुनिके पुत्र उलूक! तुम सोमकों और पाण्डवोंके पास जाओ तथा वहाँ पहुँचकर वासुदेव श्रीकृष्णके सामने ही उनसे मेरा यह संदेश कहो— “कितने ही वर्षोंसे जिसका विचार चल रहा था, वह सम्पूर्ण जगत्के लिये अत्यन्त भयंकर कौरव-पाण्डवोंका युद्ध अब सिरपर आ पहुँचा है
 
 --- verse 8 ---
 deva:
@@ -94,7 +94,7 @@ deva:
 iast:
 vāsudevasahāyasya garjataḥ sānujasya te |
 madhye kurūṇāṁ kaunteya tasya kālo'yamāgataḥ ||
-hi: “कुन्तीकुमार युधिष्ठिर! श्रीकृष्णकी सहायता पाकर भाइयोंसहित गर्जना करते हुए तुमने संजयसे जो आत्मश्लाघापूर्ण बातें कही थीं और जिन्हें संजयने कौरवोंकी सभामें बहुत बढ़ा-चढ़ाकर सुनाया था, उन सबको सत्य करके दिखानेका यह अवसर आ गया है । तुमलोगोंने जो-जो प्रतिज्ञाएँ की हैं, उन सबको पूर्ण करो”॥८-९ ॥
+hi: “कुन्तीकुमार युधिष्ठिर! श्रीकृष्णकी सहायता पाकर भाइयोंसहित गर्जना करते हुए तुमने संजयसे जो आत्मश्लाघापूर्ण बातें कही थीं और जिन्हें संजयने कौरवोंकी सभामें बहुत बढ़ा-चढ़ाकर सुनाया था, उन सबको सत्य करके दिखानेका यह अवसर आ गया है । तुमलोगोंने जो-जो प्रतिज्ञाएँ की हैं, उन सबको पूर्ण करो”
 
 --- verse 10 ---
 deva:
@@ -542,12 +542,10 @@ hi: “एकमात्र विधाता ही अपने मानस
 
 --- verse 60 ---
 deva:
-मद्द्वितीयेन ।
-पार्थेन वैरं वः सव्यसाचिना ।
+मद्द्वितीयेन पार्थेन वैरं वः सव्यसाचिना ।
 स सत्यसंगरो भूत्वा पाण्डवार्थे पराक्रमी ॥
 iast:
-maddvitīyena |
-pārthena vairaṁ vaḥ savyasācinā |
+maddvitīyena pārthena vairaṁ vaḥ savyasācinā |
 sa satyasaṁgaro bhūtvā pāṇḍavārthe parākramī ||
 hi: “तुमने यह भी कहा था कि “कौरवो! मैं जिनका सहायक हूँ, उन्हीं सव्यसाची अर्जुनके साथ तुम्हारा वैर बढ़ रहा है, इत्यादि । अतः अब सत्यप्रतिज्ञ होकर पाण्डवोंके लिये पराक्रमी बनो
 
@@ -558,7 +556,7 @@ deva:
 iast:
 yudhyasvādya raṇe yattaḥ paśyāmaḥ puruṣo bhava |
 yastu śatrumabhijñāya śuddhaṁ pauruṣamāsthitaḥ ||
-hi: “युद्धमें अब प्रयत्नपूर्वक डट जाओ । हम तुम्हारी राह देखते हैं । अपने पुरुषत्वका परिचय दो । जो पुरुष शत्रुको अच्छी तरह समझ-बूझकर विशुद्ध पुरुषार्थका आश्रय ले शत्रुओंको शोकमग्न कर देता है, वही श्रेष्ठ जीवन व्यतीत करता है॥६१ ॥
+hi: “युद्धमें अब प्रयत्नपूर्वक डट जाओ । हम तुम्हारी राह देखते हैं । अपने पुरुषत्वका परिचय दो । जो पुरुष शत्रुको अच्छी तरह समझ-बूझकर विशुद्ध पुरुषार्थका आश्रय ले शत्रुओंको शोकमग्न कर देता है, वही श्रेष्ठ जीवन व्यतीत करता है
 
 --- verse 62 ---
 deva:
@@ -567,7 +565,7 @@ deva:
 iast:
 karoti dviṣatāṁ śokaṁ sa jīvati sujīvitam |
 akasmāccaivate kṛṣṇa khyātaṁ loke mahad yaśaḥ ||
-hi: “श्रीकृष्ण! मैं देखता हूँ संसारमें अकस्मात् ही तुम्हारा महान् यश फैल गया है; परंतु अब इस समय हमें मालूम हुआ है कि जो लोग तुम्हारे पूजक हैं, वे वास्तवमें पुरुषत्वका चिह्न धारण करनेवाले हिजड़े ही हैं॥६२ ॥
+hi: “श्रीकृष्ण! मैं देखता हूँ संसारमें अकस्मात् ही तुम्हारा महान् यश फैल गया है; परंतु अब इस समय हमें मालूम हुआ है कि जो लोग तुम्हारे पूजक हैं, वे वास्तवमें पुरुषत्वका चिह्न धारण करनेवाले हिजड़े ही हैं
 
 --- verse 63 ---
 deva:
@@ -576,7 +574,7 @@ deva:
 iast:
 adyedānīṁ vijānīmaḥ santi ṣaṇḍhāḥ saśṛṅgakāḥ |
 madvidho nāpi nṛpatistvayi yuktaḥ kathañcana ||
-hi: “मेरे-जैसे राजाको तुम्हारे साथ, विशेषतः कंसके एक सेवकके साथ लड़नेके लिये कवच धारण करके युद्धभूमिमें उतरना किसी तरह उचित नहीं है”॥६३ ॥
+hi: “मेरे-जैसे राजाको तुम्हारे साथ, विशेषतः कंसके एक सेवकके साथ लड़नेके लिये कवच धारण करके युद्धभूमिमें उतरना किसी तरह उचित नहीं है”
 
 --- verse 64 ---
 deva:
@@ -593,7 +591,7 @@ deva:
 iast:
 ulūka madvaco brūhi asakṛdbhīmasenakam |
 virāṭanagare pārtha yastvaṁ sūdo hyabhūḥ purā ||
-hi: “उलूक! उस बिना मूँछोंके मर्द (अथवा बोझ ढोनेवाले बैल), अधिक खानेवाले, अज्ञानी और मूर्ख भीमसेनसे भी बारंबार मेरा यह संदेश कहना “कुन्तीकुमार! पहले विराटनगरमें जो तू रसोइया बनकर रहा और बल्लवके नामसे विख्यात हुआ, वह सब मेरा ही पुरुषार्थ था॥६४-६५ ॥
+hi: “उलूक! उस बिना मूँछोंके मर्द (अथवा बोझ ढोनेवाले बैल), अधिक खानेवाले, अज्ञानी और मूर्ख भीमसेनसे भी बारंबार मेरा यह संदेश कहना “कुन्तीकुमार! पहले विराटनगरमें जो तू रसोइया बनकर रहा और बल्लवके नामसे विख्यात हुआ, वह सब मेरा ही पुरुषार्थ था
 
 --- verse 66 ---
 deva:
@@ -611,7 +609,7 @@ deva:
 iast:
 duḥśāsanasya rudhiraṁ pīyatāṁ yadi śakyate |
 yad bravīmi ca kaunteya dhārtarāṣṭrānahaṁ raṇe ||
-hi: “कुन्तीकुमार! तुम जो कहा करते हो कि मैं युद्धमें धृतराष्ट्रके पुत्रोंको वेगपूर्वक मार डालूँगा, उसका यह समय आ गया है॥६७ ॥
+hi: “कुन्तीकुमार! तुम जो कहा करते हो कि मैं युद्धमें धृतराष्ट्रके पुत्रोंको वेगपूर्वक मार डालूँगा, उसका यह समय आ गया है
 
 --- verse 68 ---
 deva:
@@ -620,7 +618,7 @@ deva:
 iast:
 nihaniṣyāmi tarasā tasya kālo'yamāgataḥ |
 tvaṁ hi bhājye puraskāryo bhakṣye peye ca bhārata ||
-hi: “भारत! तुम निरे भोजनभट्ट हो । अतः अधिक खाने-पीनेमें पुरस्कार पानेके योग्य हो । किंतु कहाँ युद्ध और कहाँ भोजन? शक्ति हो तो युद्ध करो और मर्द बनो॥६८ ॥
+hi: “भारत! तुम निरे भोजनभट्ट हो । अतः अधिक खाने-पीनेमें पुरस्कार पानेके योग्य हो । किंतु कहाँ युद्ध और कहाँ भोजन? शक्ति हो तो युद्ध करो और मर्द बनो
 
 --- verse 69 ---
 deva:
@@ -629,7 +627,7 @@ deva:
 iast:
 kva yuddhaṁ kva ca bhoktavyaṁ yudhyasva puruṣo bhava |
 śayiṣyase hato bhūmau gadāmāliṅgya bhārata ||
-hi: “भारत! युद्धभूमिमें मेरे हाथसे मारे जाकर तुम गदाको छातीसे लगाये सदाके लिये सो जाओगे । वृकोदर! तुमने सभामें जाकर जो उछल-कूद मचायी थी, वह व्यर्थ ही है”॥६९ ॥
+hi: “भारत! युद्धभूमिमें मेरे हाथसे मारे जाकर तुम गदाको छातीसे लगाये सदाके लिये सो जाओगे । वृकोदर! तुमने सभामें जाकर जो उछल-कूद मचायी थी, वह व्यर्थ ही है”
 
 --- verse 70 ---
 deva:
@@ -718,16 +716,14 @@ deva:
 iast:
 gāṅgeyo dhanvināṁ śreṣṭho yuddhyedānīṁ sunirbhayaḥ |
 kuru karma raṇe yattaḥ paśyāmaḥ pauruṣaṁ tava ||
-hi: “उलूक! इसके बाद तुम शिखण्डीसे भी मेरी यह बात कहना—“धनुर्धारियोंमें श्रेष्ठ गंगापुत्र कुरुवंशी महाबाहु भीष्म तुम्हें स्त्री समझकर नहीं मारेंगे; इसलिये तुम अब निर्भय होकर युद्ध करना और समरभूमिमें यत्नपूर्वक पराक्रम प्रक ट करना । हम तुम्हारा पुरुषार्थ देखेंगे”
+hi: “उलूक! इसके बाद तुम शिखण्डीसे भी मेरी यह बात कहना—“धनुर्धारियोंमें श्रेष्ठ गंगापुत्र कुरुवंशी महाबाहु भीष्म तुम्हें स्त्री समझकर नहीं मारेंगे; इसलिये तुम अब निर्भय होकर युद्ध करना और समरभूमिमें यत्नपूर्वक पराक्रम प्रकट करना । हम तुम्हारा पुरुषार्थ देखेंगे”
 
 --- verse 80 ---
 deva:
-एवमुक्त्वा तता ।
-े राजा प्रहस्योलूकमब्रवीत् ।
+एवमुक्त्वा ततो राजा प्रहस्योलूकमब्रवीत् ।
 धनंजयं पुनर्ब्रूहि वासुदेवस्य शृण्वतः ॥
 iast:
-evamuktvā tatā |
- rājā prahasyolūkamabravīt |
+evamuktvā tato rājā prahasyolūkamabravīt |
 dhanaṁjayaṁ punarbrūhi vāsudevasya śṛṇvataḥ ||
 hi: ऐसा कहते-कहते राजा दुर्योधन खिलखिलाकर हँस पड़ा । तत्पश्चात् उलूकसे पुनः इस प्रकार बोला— “उलूक! तुम वसुदेवनन्दन श्रीकृष्णके सामने ही अर्जुनसे पुनः इस प्रकार कहना—
 
@@ -756,7 +752,7 @@ deva:
 iast:
 yadarthaṁ kṣatriyā sūte sarvaṁ tadidamāgatam |
 balaṁ vīryaṁ ca śauryaṁ ca paraṁ cāpyastralāghavam ||
-hi: “क्षत्राणी जिसके लिये पुत्र पैदा करती है, वह सब प्रयोजन सिद्ध करनेका यह समय आ गया है । तुम युद्धमें बल, पराक्रम, उत्तम शौर्य, अस्त्र-संचालनकी फुर्ती और पुरुषार्थ दिखाते हुए अपने बढ़े हुए क्रोधको (हमारे ऊपर प्रयोग करके) शान्त कर लो॥८३ ॥
+hi: “क्षत्राणी जिसके लिये पुत्र पैदा करती है, वह सब प्रयोजन सिद्ध करनेका यह समय आ गया है । तुम युद्धमें बल, पराक्रम, उत्तम शौर्य, अस्त्र-संचालनकी फुर्ती और पुरुषार्थ दिखाते हुए अपने बढ़े हुए क्रोधको (हमारे ऊपर प्रयोग करके) शान्त कर लो
 
 --- verse 84 ---
 deva:
@@ -839,20 +835,25 @@ deva:
 iast:
 krodho balaṁ tathā vīryaṁ jñānayogo'stralāghavam |
 iha te dṛśyatāṁ pārtha yuddhyasva puruṣo bhava ||
-hi: “पार्थ! यहाँ लोग तुम्हारे क्रोध, बल, वीर्य, ज्ञानयोग और अस्त्र चलानेकी फुर्ती आदि गुणोंको देखें । युद्ध करो और अपने पुरुषत्वका परिचय दो “अब लो हमय अस्त्र-शस्त्रोंको बाहर निकालकर तैयार करनेका कार्य पूरा हो चुका है । कुरुक्षेत्रकी कीच भी सूख गयी है । तुम्हारे घोड़े खूब हृष्ट-पुष्ट हैं और सैनिकोंका भी तुमने अच्छी तरह भरण-पोषण किया है; अतः कल सबेरेसे ही श्रीकृष्णके साथ आकर युद्ध करो
+hi: “पार्थ! यहाँ लोग तुम्हारे क्रोध, बल, वीर्य, ज्ञानयोग और अस्त्र चलानेकी फुर्ती आदि गुणोंको देखें । युद्ध करो और अपने पुरुषत्वका परिचय दो
+
+--- verse 93 ---
+deva:
+लोहाभिसारो निर्वृत्तः कुरुक्षेत्रमकर्दमम् ।
+पुष्टास्तेऽश्वा भृता योधाः श्वो युद्ध्यस्व सकेशवः ॥
+iast:
+lohābhisāro nirvṛttaḥ kurukṣetramakardamam |
+puṣṭāste'śvā bhṛtā yodhāḥ śvo yuddhyasva sakeśavaḥ ||
+hi: “अब लोहमय अस्त्र-शस्त्रोंको बाहर निकालकर तैयार करनेका कार्य पूरा हो चुका है । कुरुक्षेत्रकी कीच भी सूख गयी है । तुम्हारे घोड़े खूब हृष्ट-पुष्ट हैं और सैनिकोंका भी तुमने अच्छी तरह भरण-पोषण किया है; अतः कल सबेरेसे ही श्रीकृष्णके साथ आकर युद्ध करो
 
 --- verse 94 ---
 deva:
-लोहाभिसारो निर्वृत्तः कुरुक्षेत्रमकर्दमम् ।
-पुष्टास्तेऽश्वा भृता योधाः श्वो युद्ध्यस्व सकेशवः ।
 असमागम्य भीष्मेण संयुगे किं विकत्थसे ।
 आरुरुक्षुर्यथा मन्दः पर्वतं गन्धमादनम् ॥
 iast:
-lohābhisāro nirvṛttaḥ kurukṣetramakardamam |
-puṣṭāste'śvā bhṛtā yodhāḥ śvo yuddhyasva sakeśavaḥ |
 asamāgamya bhīṣmeṇa saṁyuge kiṁ vikatthase |
 ārurukṣuryathā mandaḥ parvataṁ gandhamādanam ||
-hi: “अभी युद्धमें भीष्मजीके साथ मुठभेड़ किये बिना तुम क्यों अपनी झूठी प्रशंसा करते हो? कुन्तीनन्दन! जैसे कोई शक्तिहीन एवं मन्दबुद्धि पुरुष गन्धमादन पर्वतपर चढ़ना चाहता हो, उसी प्रकार तुम भी अपनी झूठी बड़ाई करते हो । मिथ्या आत्मप्रशंसा न करके पुरुष बनो”॥९४ ॥
+hi: “अभी युद्धमें भीष्मजीके साथ मुठभेड़ किये बिना तुम क्यों अपनी झूठी प्रशंसा करते हो? कुन्तीनन्दन! जैसे कोई शक्तिहीन एवं मन्दबुद्धि पुरुष गन्धमादन पर्वतपर चढ़ना चाहता हो, उसी प्रकार तुम भी अपनी झूठी बड़ाई करते हो । मिथ्या आत्मप्रशंसा न करके पुरुष बनो”
 
 --- verse 95 ---
 deva:
@@ -1011,12 +1012,10 @@ hi: “तुम रोते-बिलखते रह गये और मै�
 --- verse 111 ---
 deva:
 क्व तदा गाण्डिवं तेऽभूद् यत् त्वं दासपणैर्जितः ।
-क्व तदा भीमस ।
-ेनस्य बलमासीच्च फाल्गुन ॥
+क्व तदा भीमसेनस्य बलमासीच्च फाल्गुन ॥
 iast:
 kva tadā gāṇḍivaṁ te'bhūd yat tvaṁ dāsapaṇairjitaḥ |
-kva tadā bhīmasa |
-nasya balamāsīcca phālguna ||
+kva tadā bhīmasenasya balamāsīcca phālguna ||
 hi: “दास अर्जुन! जब तुम जूएके दाँवपर जीत लिये गये, उस समय तुम्हारा गाण्डीव धनुष कहाँ था? भीमसेनका बल भी उस समय कहाँ चला गया था?
 
 --- verse 112 ---
@@ -1035,16 +1034,14 @@ deva:
 iast:
 sā vo dāsye samāpannān mocayāmāsa pārṣatī |
 amānuṣyaṁ samāpannān dāsakarmaṇyavasthitān ||
-hi: “तुम सब लोग अमनुष्योचित दीन दशाको प्राप्त हो दासभावमें स्थित थे । उस समय द्रुपदकुमारी कृष्णाने ही दासताके संक टमें पड़े हुए तुम सब लोगोंको छुड़ाया था॥
+hi: “तुम सब लोग अमनुष्योचित दीन दशाको प्राप्त हो दासभावमें स्थित थे । उस समय द्रुपदकुमारी कृष्णाने ही दासताके संकटमें पड़े हुए तुम सब लोगोंको छुड़ाया था॥
 
 --- verse 114 ---
 deva:
-अवोचं ।
-यत् षण्ढतिलानहं वस्तथ्यमेव तत् ।
+अवोचं यत् षण्ढतिलानहं वस्तथ्यमेव तत् ।
 धृता हि वेणी पार्थेन विराटनगरे तदा ॥
 iast:
-avocaṁ |
-yat ṣaṇḍhatilānahaṁ vastathyameva tat |
+avocaṁ yat ṣaṇḍhatilānahaṁ vastathyameva tat |
 dhṛtā hi veṇī pārthena virāṭanagare tadā ||
 hi: “मैंने जो उन दिनों तुमलोगोंको हिजड़ा या नपुंसक कहा था, वह ठीक ही निकला; क्योंकि अज्ञातवासके समय विराटनगरमें अर्जुनको अपने सिरपर स्त्रियोंकी भाँति वेणी धारण करनी पड़ी
 

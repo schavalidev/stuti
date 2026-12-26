@@ -10,9 +10,9 @@ Sort: 14019
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 66 verses here. Verse numbers not found by the reader, to be checked against the page: 47. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 66 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 65, plus the closing colophon printed unnumbered.
+Verse count: 66, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -312,7 +312,7 @@ deva:
 iast:
 yogamekāntaśīlastu yathā vindati tacchṛṇu |
 dṛṣṭapūrvāṁ diśaṁ cintya yasmin saṁnivaset pure ||
-hi: एकान्तमें ध्यान करनेवाले पुरुषको जिस प्रकार योगकी प्राप्ति होती है, वह सुनो—जो उपदेश पहले श्रुतिमें देखा गया है, उसका चिन्तन करके जिस भागमें जीवका निवास माना गया है, उसीमें मनको भी स्थापित करे । उसके बाहर कदापि न जाने दे॥३३ ॥
+hi: एकान्तमें ध्यान करनेवाले पुरुषको जिस प्रकार योगकी प्राप्ति होती है, वह सुनो—जो उपदेश पहले श्रुतिमें देखा गया है, उसका चिन्तन करके जिस भागमें जीवका निवास माना गया है, उसीमें मनको भी स्थापित करे । उसके बाहर कदापि न जाने दे
 
 --- verse 34 ---
 deva:
@@ -403,7 +403,7 @@ deva:
 iast:
 jīvaḥ kathaṁ vahati ca ceṣṭamānaḥ kalevaram |
 kiṁ varṇaṁ kīdṛśaṁ caiva niveśayati vai punaḥ ||
-hi: “चेष्टाशील जीवात्मा इस शरीरका भार कैसे वहन करता है? फिर कैसे और किस रंगके शरीरको धारणकरता है । निष्पाप भगवन्! यह सब मुझे यथार्थरूपसे बताइये”॥४३ ॥
+hi: “चेष्टाशील जीवात्मा इस शरीरका भार कैसे वहन करता है? फिर कैसे और किस रंगके शरीरको धारणकरताहै । निष्पाप भगवन्! यह सब मुझे यथार्थरूपसे बताइये”
 
 --- verse 44 ---
 deva:
@@ -412,7 +412,7 @@ deva:
 iast:
 yāthātathyena bhagavan vaktumarhasi me'nagha |
 iti samparipṛṣṭo'haṁ tena vipreṇa mādhava ||
-hi: शत्रुदमन महाबाहु माधव! उस ब्राह्मणके इसप्रकार पूछनेपर मैंने जैसा सुना था वैसा ही उसे बताया ॥४४ ॥
+hi: शत्रुदमन महाबाहु माधव! उस ब्राह्मणके इसप्रकार पूछनेपर मैंने जैसा सुना था वैसा ही उसे बताया
 
 --- verse 45 ---
 deva:
@@ -429,17 +429,22 @@ deva:
 iast:
 tathā svakāye prakṣipya mano dvārairaniścalaiḥ |
 ātmānaṁ tatra mārgeta pramādaṁ parivarjayet ||
-hi: जैसे घरका सामान अपने कोटेमें डालकर भी मनुष्य उन्हींके चिन्तनमें मन लगाये रहता है, उसी प्रकार इन्द्रियरूपी चंचल द्वारोंसे विचरनेवाले मनको अपनी कायामें ही स्थापित करके वहीं आत्माका अनुसंधान करे और प्रमादको त्याग दे इस प्रकार सदा ध्यानके लिये प्रयत्न करनेवाले पुरुषका चित्त शीघ्र ही प्रसन्न हो जाता है और वह उस परब्रह्म परमात्माको प्राप्त कर लेता है, जिसका साक्षात्कार करके मनुष्य प्रकृति एवं उसके विकारोंको स्वतः जान लेताहै
+hi: जैसे घरका सामान अपने कोटेमें डालकर भी मनुष्य उन्हींके चिन्तनमें मन लगाये रहता है, उसी प्रकार इन्द्रियरूपी चंचल द्वारोंसे विचरनेवाले मनको अपनी कायामें ही स्थापित करके वहीं आत्माका अनुसंधान करे और प्रमादको त्याग दे
+
+--- verse 47 ---
+deva:
+एवं सततमुद्युक्तः प्रीतात्मा नचिरादिव ।
+आसादयतितद्ब्रह्मयद्दृष्ट्वास्यात्प्रधानवित् ॥
+iast:
+evaṁ satatamudyuktaḥ prītātmā nacirādiva |
+āsādayatitadbrahmayaddṛṣṭvāsyātpradhānavit ||
+hi: इस प्रकार सदा ध्यानके लिये प्रयत्न करनेवाले पुरुषका चित्त शीघ्र ही प्रसन्न हो जाता है और वह उस परब्रह्म परमात्माको प्राप्त कर लेता है, जिसका साक्षात्कार करके मनुष्य प्रकृति एवं उसके विकारोंको स्वतः जान लेताहै
 
 --- verse 48 ---
 deva:
-एवं सततमुद्युक्तः प्रीतात्मा नचिरादिव ।
-आसादयतितद्ब्रह्मयद्दृष्ट्वास्यात्प्रधानवित् ।
 न त्वसौ चक्षुषा ग्राह्यो न च सर्वैरपीन्द्रियैः ।
 मनसैव प्रदीपेन महानात्मा प्रदृश्यते ॥
 iast:
-evaṁ satatamudyuktaḥ prītātmā nacirādiva |
-āsādayatitadbrahmayaddṛṣṭvāsyātpradhānavit |
 na tvasau cakṣuṣā grāhyo na ca sarvairapīndriyaiḥ |
 manasaiva pradīpena mahānātmā pradṛśyate ||
 hi: उस परमात्माका इन चर्म-चक्षुओंसे दर्शन नहीं हो सकता, सम्पूर्ण इन्द्रियोंसे भी उसको ग्रहण नहीं किया जा सकता; केवल बुद्धिरूपी दीपककी सहायतासे ही उस महान् आत्माका दर्शन होता है

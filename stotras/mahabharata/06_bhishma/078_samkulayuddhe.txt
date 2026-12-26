@@ -10,9 +10,9 @@ Sort: 6078
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 36 verses here. Verse numbers not found by the reader, to be checked against the page: 35. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 36 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 35, plus the closing colophon printed unnumbered.
+Verse count: 36, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -317,17 +317,22 @@ deva:
 iast:
 nihatairmattamātaṅgaiḥ śoṇitaughapariplutaiḥ |
 bhūrbhāti bharataśreṣṭha parvatairācitā yathā ||
-hi: भरतश्रेष्ठ! मरकर गिरे हुए मतवाले हाथी खूनसे लथपथ हो रहे थे । उनसे ढकी हुई वहाँकी भूमि पर्वतोंसे व्याप्त-सी जान पड़ती थी भारत! हमने वहाँ आपके और पाण्डवोंके सैनिकोंका अद्भुत उत्साह देखा । वहाँ ऐसा कोई पुरुष नहीं था, जो युद्ध न चाहता हो
+hi: भरतश्रेष्ठ! मरकर गिरे हुए मतवाले हाथी खूनसे लथपथ हो रहे थे । उनसे ढकी हुई वहाँकी भूमि पर्वतोंसे व्याप्त-सी जान पड़ती थी
+
+--- verse 35 ---
+deva:
+तत्राद्भुतमपश्याम तव तेषां च भारत ।
+न तत्रासीत् पुमान् कश्चिद् यो युद्धं नाभिकाङ्क्षति ॥
+iast:
+tatrādbhutamapaśyāma tava teṣāṁ ca bhārata |
+na tatrāsīt pumān kaścid yo yuddhaṁ nābhikāṅkṣati ||
+hi: भारत! हमने वहाँ आपके और पाण्डवोंके सैनिकोंका अद्भुत उत्साह देखा । वहाँ ऐसा कोई पुरुष नहीं था, जो युद्ध न चाहता हो
 
 --- verse 36 ---
 deva:
-तत्राद्भुतमपश्याम तव तेषां च भारत ।
-न तत्रासीत् पुमान् कश्चिद् यो युद्धं नाभिकाङ्क्षति ।
 एवं युयुधिरे वीराः प्रार्थयाना महद् यशः ।
 तावकाः पाण्डवैः सार्धमाकाङ्क्षन्तो जयं युधि ॥
 iast:
-tatrādbhutamapaśyāma tava teṣāṁ ca bhārata |
-na tatrāsīt pumān kaścid yo yuddhaṁ nābhikāṅkṣati |
 evaṁ yuyudhire vīrāḥ prārthayānā mahad yaśaḥ |
 tāvakāḥ pāṇḍavaiḥ sārdhamākāṅkṣanto jayaṁ yudhi ||
 hi: इस प्रकार महान् यशकी अभिलाषा रखते और युद्धमें विजय चाहते हुए आपके वीर सैनिक पाण्डवोंके साथ युद्ध करते थे

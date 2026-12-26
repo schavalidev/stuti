@@ -10,9 +10,9 @@ Sort: 3003
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 86 verses here. Verse numbers not found by the reader, to be checked against the page: 78. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 86 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 85, plus the closing colophon printed unnumbered.
+Verse count: 86, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -679,7 +679,7 @@ deva:
 iast:
 phalamūlāmiṣaṁ śākaṁ saṁskṛtaṁ yanmahānase |
 caturvidhaṁ tadannādyamakṣayyaṁ te bhaviṣyati ||
-hi: राजन्! यह मेरी दी हुई ताँबेकी बटलोई लो । सुव्रत! तुम्हारे रसोईघरमें इस पात्रद्वारा फल, मूल, भोजन करनेके योग्य अन्य पदार्थ तथा साग आदि जो चार प्रकारकी भोजन-सामग्री तैयार होगी, वह तबतक अक्षय बनी रहेगी, जबतक द्रौपदी स्वयं भोजन न करके परोसती रहेगी आजसे चौदहवें वर्षमें तुम अपना राज्य पुनः प्राप्त कर लोग े॥७३ ॥
+hi: राजन्! यह मेरी दी हुई ताँबेकी बटलोई लो । सुव्रत! तुम्हारे रसोईघरमें इस पात्रद्वारा फल, मूल, भोजन करनेके योग्य अन्य पदार्थ तथा साग आदि जो चार प्रकारकी भोजन-सामग्री तैयार होगी, वह तबतक अक्षय बनी रहेगी, जबतक द्रौपदी स्वयं भोजन न करके परोसती रहेगी आजसे चौदहवें वर्षमें तुम अपना राज्य पुनः प्राप्त कर लोगे
 
 --- verse 74 ---
 deva:
@@ -723,19 +723,24 @@ deva:
 iast:
 ubhe saṁdhye paṭhennityaṁ nārī vā puruṣo yadi |
 āpadaṁ prāpya mucyeta baddho mucyeta bandhanāt ||
-hi: स्त्री हो या पुरुष यदि दोनों संध्याओंके समय इस स्तोत्रका पाठ करता है तो आपत्तिमें पड़कर भी उससे मुक्त हो जाता है । बन्धनमें पड़ा हुआ मनुष्य बन्धनसे मुक्त हो जाता है॥७ ७॥ यह स्तुति सबसे पहले ब्रह्माजीने महात्मा इन्द्रको दी, इन्द्रसे नारदजीने और नारदजीसे धौम्यने इसे प्राप्त किया । धौम्यसे इसका उपदेश पाकर राजा युधिष्ठिरने अपनी सब कामनाएँ प्राप्त कर लीं
+hi: स्त्री हो या पुरुष यदि दोनों संध्याओंके समय इस स्तोत्रका पाठ करता है तो आपत्तिमें पड़कर भी उससे मुक्त हो जाता है । बन्धनमें पड़ा हुआ मनुष्य बन्धनसे मुक्त हो जाता है॥७ ७॥
 
---- verse 79 ---
+--- verse 78 ---
 deva:
 एतद् ब्रह्मा ददौ पूर्वं शक्राय सुमहात्मने ।
 शक्राच्च नारदः प्राप्तो धौम्यस्तु तदनन्तरम् ।
-धौम्याद् युधिष्ठिरः प्राप्य सर्वान् कामानवाप्तवान् ।
-संग्रामे च जयेन्नित्यं विपुलं चाप्नुयाद् वसु ।
-मुच्यते सर्वपापेभ्यः सूर्यलोकं स गच्छति ॥
+धौम्याद् युधिष्ठिरः प्राप्य सर्वान् कामानवाप्तवान् ॥
 iast:
 etad brahmā dadau pūrvaṁ śakrāya sumahātmane |
 śakrācca nāradaḥ prāpto dhaumyastu tadanantaram |
-dhaumyād yudhiṣṭhiraḥ prāpya sarvān kāmānavāptavān |
+dhaumyād yudhiṣṭhiraḥ prāpya sarvān kāmānavāptavān ||
+hi: यह स्तुति सबसे पहले ब्रह्माजीने महात्मा इन्द्रको दी, इन्द्रसे नारदजीने और नारदजीसे धौम्यने इसे प्राप्त किया । धौम्यसे इसका उपदेश पाकर राजा युधिष्ठिरने अपनी सब कामनाएँ प्राप्त कर लीं
+
+--- verse 79 ---
+deva:
+संग्रामे च जयेन्नित्यं विपुलं चाप्नुयाद् वसु ।
+मुच्यते सर्वपापेभ्यः सूर्यलोकं स गच्छति ॥
+iast:
 saṁgrāme ca jayennityaṁ vipulaṁ cāpnuyād vasu |
 mucyate sarvapāpebhyaḥ sūryalokaṁ sa gacchati ||
 hi: जो इसका अनुष्ठान करता है वह सदा संग्राममें विजयी होता है, बहुत धन पाता है, सब पापोंसे मुक्त होता और अन्तमें सूर्यलोकको जाता है

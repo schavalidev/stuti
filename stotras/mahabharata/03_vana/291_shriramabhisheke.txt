@@ -10,9 +10,9 @@ Sort: 3291
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 2, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 70 verses here. Verse numbers not found by the reader, to be checked against the page: 32. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 70 verses here. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
-Verse count: 69, plus the closing colophon printed unnumbered.
+Verse count: 70, plus the closing colophon printed unnumbered.
 
 Published: 2026-12-26
 
@@ -297,17 +297,22 @@ deva:
 iast:
 śatrureṣa tvayā vīra devagandharvabhoginām |
 yakṣāṇāṁ dānavānāṁ ca maharṣīṇāṁ ca pātitaḥ ||
-hi: वीरवर! यह रावण देवता, गन्धर्व, नाग, यक्ष, दानव तथा महर्षियोंका भी शत्रु था । इसे तुमने मार गिराया है पूर्वकालमें मेरे ही प्रसादसे यह समस्त प्राणियोंके लिये अवध्य हो गया था । किसी कारणवश ही कुछ कालतक इस पापीकी उपेक्षा की गयी थी
+hi: वीरवर! यह रावण देवता, गन्धर्व, नाग, यक्ष, दानव तथा महर्षियोंका भी शत्रु था । इसे तुमने मार गिराया है
+
+--- verse 32 ---
+deva:
+अवध्यः सर्वभूतानां मत्प्रसादात् पुराभवत् ।
+कस्माच्चित् कारणात् पापः कञ्चित् कालमुपेक्षितः ॥
+iast:
+avadhyaḥ sarvabhūtānāṁ matprasādāt purābhavat |
+kasmāccit kāraṇāt pāpaḥ kañcit kālamupekṣitaḥ ||
+hi: पूर्वकालमें मेरे ही प्रसादसे यह समस्त प्राणियोंके लिये अवध्य हो गया था । किसी कारणवश ही कुछ कालतक इस पापीकी उपेक्षा की गयी थी
 
 --- verse 33 ---
 deva:
-अवध्यः सर्वभूतानां मत्प्रसादात् पुराभवत् ।
-कस्माच्चित् कारणात् पापः कञ्चित् कालमुपेक्षितः ।
 वधार्थमात्मनस्तेन हृता सीता दुरात्मना ।
 नलकूबरशापेन रक्षा चास्याः कृता मया ॥
 iast:
-avadhyaḥ sarvabhūtānāṁ matprasādāt purābhavat |
-kasmāccit kāraṇāt pāpaḥ kañcit kālamupekṣitaḥ |
 vadhārthamātmanastena hṛtā sītā durātmanā |
 nalakūbaraśāpena rakṣā cāsyāḥ kṛtā mayā ||
 hi: दुरात्मा रावणने अपने वधके लिये ही सीताका अपहरण किया था । नलकूबरके शापद्वारा मैंने सीताकी रक्षाका प्रबन्ध कर दिया था
@@ -361,7 +366,7 @@ iast:
 mārkaṇḍeya uvāca
 tamuvāca pitā bhūyaḥ prahṛṣṭo bharatarṣabha |
 gacchāyodhyāṁ praśādhīti rāmaṁ raktāntalocanam ||
-hi: मार्कण्डेयजी कहते हैं— भरतश्रेष्ठ युधिष्ठिर! तदनन्तर पिता दशरथने अत्यन्त प्रसन्न होकर कुछ-कुछ लाल नेत्रोंवाले श्रीरामचन्द्रजीसे पुनः कहा—“महाद्युते! तुम्हारे वनवासके चौदह वर्ष पूरे हो गये हैं । अब तुम अयोध्या जाओ और वहाँका शासन अपने हाथमें लो”॥३८ ॥
+hi: मार्कण्डेयजी कहते हैं— भरतश्रेष्ठ युधिष्ठिर! तदनन्तर पिता दशरथने अत्यन्त प्रसन्न होकर कुछ-कुछ लाल नेत्रोंवाले श्रीरामचन्द्रजीसे पुनः कहा—“महाद्युते! तुम्हारे वनवासके चौदह वर्ष पूरे हो गये हैं । अब तुम अयोध्या जाओ और वहाँका शासन अपने हाथमें लो”
 
 --- verse 39 ---
 deva:
@@ -370,7 +375,7 @@ deva:
 iast:
 sampūrṇānīha varṣāṇi caturdaśa mahādyute |
 tato devān namaskṛtya suhṛdbhirabhinanditaḥ ||
-hi: तत्पश्चात् श्रीरामचन्द्रजीने देवताओंको नमस्कार किया और सुहृदोंसे अभिनन्दित हो अपनी पत्नी सीतासे मिले, मानो इन्द्रका शचीसे मिलन हुआ हो॥३९ ॥
+hi: तत्पश्चात् श्रीरामचन्द्रजीने देवताओंको नमस्कार किया और सुहृदोंसे अभिनन्दित हो अपनी पत्नी सीतासे मिले, मानो इन्द्रका शचीसे मिलन हुआ हो
 
 --- verse 40 ---
 deva:
@@ -379,7 +384,7 @@ deva:
 iast:
 mahendra iva paulomyā bhāryayā sa sameyivān |
 tato varaṁ dadau tasmai hyavindhyāya paraṁtapaḥ ||
-hi: इसके बाद परंतप श्रीरामने अविन्ध्यको अभीष्ट वरदान दिया तथा त्रिजटा राक्षसीको धन और सम्मानसे संतुष्ट किया॥४० ॥
+hi: इसके बाद परंतप श्रीरामने अविन्ध्यको अभीष्ट वरदान दिया तथा त्रिजटा राक्षसीको धन और सम्मानसे संतुष्ट किया
 
 --- verse 41 ---
 deva:
@@ -397,7 +402,7 @@ deva:
 iast:
 kausalyāmātariṣṭāṁste varānadya dadāni kān |
 vavre rāmaḥ sthitiṁ dharme śatrubhiścāparājayam ||
-hi: तब श्रीरामचन्द्रजीने उनसे ये वर माँगे—“मेरी धर्ममें सदा स्थिति रहे, शत्रुओंसे कभी पराजय न हो तथा राक्षसोंके द्वारा मारे गये वानर पुनः जीवित हो जायँ”॥४२ ॥
+hi: तब श्रीरामचन्द्रजीने उनसे ये वर माँगे—“मेरी धर्ममें सदा स्थिति रहे, शत्रुओंसे कभी पराजय न हो तथा राक्षसोंके द्वारा मारे गये वानर पुनः जीवित हो जायँ”
 
 --- verse 43 ---
 deva:
@@ -406,7 +411,7 @@ deva:
 iast:
 rākṣasairnihatānāṁ ca vānarāṇāṁ samudbhavam |
 tataste brahmaṇā prokte tatheti vacane tadā ||
-hi: यह सुनकर ब्रह्माजीने कहा—“ऐसा ही हो ।” महाराज! उनके इतना कहते ही सभी वानर चेतना प्राप्त करके जी उठे॥४३ ॥
+hi: यह सुनकर ब्रह्माजीने कहा—“ऐसा ही हो ।” महाराज! उनके इतना कहते ही सभी वानर चेतना प्राप्त करके जी उठे
 
 --- verse 44 ---
 deva:
@@ -415,7 +420,7 @@ deva:
 iast:
 samuttasthurmahārāja vānarā labdhacetasaḥ |
 sītā cāpi mahābhāgā varaṁ hanumate dadau ||
-hi: महासौभाग्यवती सीताने भी हनुमान्जीको यह वर दिया—“पुत्र! जबतक इस धरातलपर भगवान् श्रीरामकी कीर्ति बनी रहेगी, तबतक तुम्हारा जीवन स्थिर रहेगा॥४४ ॥
+hi: महासौभाग्यवती सीताने भी हनुमान्जीको यह वर दिया—“पुत्र! जबतक इस धरातलपर भगवान् श्रीरामकी कीर्ति बनी रहेगी, तबतक तुम्हारा जीवन स्थिर रहेगा
 
 --- verse 45 ---
 deva:
@@ -424,7 +429,7 @@ deva:
 iast:
 rāmakīrtyā samaṁ putra jīvitaṁ te bhaviṣyati |
 divyāstvāmupabhogāśca matprasādakṛtāḥ sadā ||
-hi: “पिंगलनयन हनुमान्! मेरी कृपासे तुम्हें सदा ही दिव्य भोग प्राप्त होते रहेंगे”॥४५ ॥
+hi: “पिंगलनयन हनुमान्! मेरी कृपासे तुम्हें सदा ही दिव्य भोग प्राप्त होते रहेंगे”
 
 --- verse 46 ---
 deva:
@@ -433,7 +438,7 @@ deva:
 iast:
 upasthāsyanti hanumanniti sma harilocana |
 tataste prekṣamāṇānāṁ teṣāmakliṣṭakarmaṇām ||
-hi: तदनन्तर अनायास ही महान् पराक्रम करनेवाले वानरोंके देखते-देखते वहाँ इन्द्र आदि सब देवता अन्तर्धान हो गये॥४६ ॥
+hi: तदनन्तर अनायास ही महान् पराक्रम करनेवाले वानरोंके देखते-देखते वहाँ इन्द्र आदि सब देवता अन्तर्धान हो गये
 
 --- verse 47 ---
 deva:
@@ -450,7 +455,7 @@ deva:
 iast:
 uvāca paramaprītaḥ suhṛnmadhya idaṁ vacaḥ |
 devagandharvayakṣāṇāṁ mānuṣāsurabhoginām ||
-hi: श्रीरामचन्द्रजीको जनकनन्दिनी सीताके साथ विराजमान देख इन्द्रसारथि मातलिको बड़ी प्रसन्नताहुई । उसने सब सुहृदोंके बीचमें इस प्रकार कहा—“सत्यपराक्रमी श्रीराम! आपने देवता, गन्धर्व, यक्ष, मनुष्य, असुर और नाग—इन सबका दुःख दूर कर दिया है॥४७-४८ ॥
+hi: श्रीरामचन्द्रजीको जनकनन्दिनी सीताके साथ विराजमान देख इन्द्रसारथि मातलिको बड़ी प्रसन्नताहुई । उसने सब सुहृदोंके बीचमें इस प्रकार कहा—“सत्यपराक्रमी श्रीराम! आपने देवता, गन्धर्व, यक्ष, मनुष्य, असुर और नाग—इन सबका दुःख दूर कर दिया है
 
 --- verse 49 ---
 deva:
@@ -459,7 +464,7 @@ deva:
 iast:
 apanītaṁ tvayā duḥkhamidaṁ satyaparākrama |
 sadevāsuragandharvā yakṣarākṣasapannagāḥ ||
-hi: “जबतक यह पृथ्वी रहेगी, तबतक देवता, असुर, गन्धर्व, यक्ष, राक्षस तथा नागोंसहित सम्पूर्ण जगत्के लोग आपकी कीर्तिकथाका गान करेंगे”॥४९ ॥
+hi: “जबतक यह पृथ्वी रहेगी, तबतक देवता, असुर, गन्धर्व, यक्ष, राक्षस तथा नागोंसहित सम्पूर्ण जगत्के लोग आपकी कीर्तिकथाका गान करेंगे”
 
 --- verse 50 ---
 deva:
@@ -468,7 +473,7 @@ deva:
 iast:
 kathayiṣyanti lokāstvāṁ yāvad bhūmirdhariṣyati |
 ityevamuktvānujñāpya rāmaṁ śastrabhṛtāṁ varam ||
-hi: ऐसा कहकर शस्त्रधारियोंमें श्रेष्ठ श्रीरामचन्द्रजीकी आज्ञा ले उनकी पूजा करके सूर्यके समान तेजस्वी उसी रथके द्वारा मातलि स्वर्गलोकको चला गया॥५० ॥
+hi: ऐसा कहकर शस्त्रधारियोंमें श्रेष्ठ श्रीरामचन्द्रजीकी आज्ञा ले उनकी पूजा करके सूर्यके समान तेजस्वी उसी रथके द्वारा मातलि स्वर्गलोकको चला गया
 
 --- verse 51 ---
 deva:
@@ -493,7 +498,7 @@ deva:
 iast:
 saṁtatāra punastena setunā makarālayam |
 puṣpakeṇa vimānena khecareṇa virājatā ||
-hi: तदनन्तर जितेन्द्रिय भगवान् श्रीरामने लंकापुरीकी सुरक्षाका प्रबन्ध करके लक्ष्मण, सुग्रीव आदि सभी श्रेष्ठ वानरों, विभीषण तथा प्रधान-प्रधान सचिवोंके साथ सीताको आगे करके इच्छानुसार चलनेवाले, आकाशचारी, शोभाशाली पुष्पकविमानपर आरूढ़ हो उसीके द्वारा पूर्वोक्त सेतुमार्गसे ऊपर-ही-ऊपर पुनः मकरालय समुद्रको पार किया॥५१—५३ ॥
+hi: तदनन्तर जितेन्द्रिय भगवान् श्रीरामने लंकापुरीकी सुरक्षाका प्रबन्ध करके लक्ष्मण, सुग्रीव आदि सभी श्रेष्ठ वानरों, विभीषण तथा प्रधान-प्रधान सचिवोंके साथ सीताको आगे करके इच्छानुसार चलनेवाले, आकाशचारी, शोभाशाली पुष्पकविमानपर आरूढ़ हो उसीके द्वारा पूर्वोक्त सेतुमार्गसे ऊपर-ही-ऊपर पुनः मकरालय समुद्रको पार किया॥५१—५३॥
 
 --- verse 54 ---
 deva:
@@ -502,7 +507,7 @@ deva:
 iast:
 kāmagena yathāmukhyairamātyaiḥ saṁvṛto vaśī |
 tatastīre samudrasya yatra śiśye sa pārthivaḥ ||
-hi: समुद्रके इस पार आकर धर्मात्मा श्रीरामने पहले जहाँ शयन किया था, उसी स्थानपर सम्पूर्ण वानरोंके साथ विश्राम किया॥५४ ॥
+hi: समुद्रके इस पार आकर धर्मात्मा श्रीरामने पहले जहाँ शयन किया था, उसी स्थानपर सम्पूर्ण वानरोंके साथ विश्राम किया
 
 --- verse 55 ---
 deva:
@@ -511,7 +516,7 @@ deva:
 iast:
 tatraivovāsa dharmātmā sahitaḥ sarvavānaraiḥ |
 athainān rāghavaḥ kāle samānīyābhipūjya ca ||
-hi: फिर श्रीरघुनाथजीने यथासमय सबको अपने पास बुलाकर सबका यथायोग्य आदर-सत्कार किया तथा रत्नोंकी भेंटसे संतुष्ट करके सभी वानरों और रीछोंको बिदा किया॥५५ ॥
+hi: फिर श्रीरघुनाथजीने यथासमय सबको अपने पास बुलाकर सबका यथायोग्य आदर-सत्कार किया तथा रत्नोंकी भेंटसे संतुष्ट करके सभी वानरों और रीछोंको बिदा किया
 
 --- verse 56 ---
 deva:
@@ -520,7 +525,7 @@ deva:
 iast:
 visarjayāmāsa tadā ratnaiḥ saṁtoṣya sarvaśaḥ |
 gateṣu vānarendreṣu gopuccharkṣeṣu teṣu ca ||
-hi: जब वे रीछ, श्रेष्ठ वानर और लंगूर चले गये, तब सुग्रीवसहित श्रीरामने पुनः किष्किन्धापुरीको प्रस्थान किया॥५६ ॥
+hi: जब वे रीछ, श्रेष्ठ वानर और लंगूर चले गये, तब सुग्रीवसहित श्रीरामने पुनः किष्किन्धापुरीको प्रस्थान किया
 
 --- verse 57 ---
 deva:
@@ -537,7 +542,7 @@ deva:
 iast:
 puṣpakeṇa vimānena vaidehyā darśayan vanam |
 kiṣkindhāṁ tu samāsādya rāmaḥ praharatāṁ varaḥ ||
-hi: विभीषण और सुग्रीवके साथ पुष्पक-विमानद्वारा विदेहकुमारी सीताको वनकी शोभा दिखाते हुए योद्धाओंमें श्रेष्ठ श्रीरामचन्द्रजीने किष्किन्धामें पहुँचकर अंगदको, जिन्होंने लंकाके युद्धमें महान् पराक्रम दिखाया था, युवराजके पदपर अभिषिक्त किया॥५७-५८ ॥
+hi: विभीषण और सुग्रीवके साथ पुष्पक-विमानद्वारा विदेहकुमारी सीताको वनकी शोभा दिखाते हुए योद्धाओंमें श्रेष्ठ श्रीरामचन्द्रजीने किष्किन्धामें पहुँचकर अंगदको, जिन्होंने लंकाके युद्धमें महान् पराक्रम दिखाया था, युवराजके पदपर अभिषिक्त किया
 
 --- verse 59 ---
 deva:
@@ -546,7 +551,7 @@ deva:
 iast:
 aṅgadaṁ kṛtakarmāṇaṁ yauvarājye'bhyaṣecayat |
 tatastaireva sahito rāmaḥ saumitriṇā saha ||
-hi: इसके बाद लक्ष्मण तथा सुग्रीव आदिके साथ श्रीरामचन्द्रजी जिस मार्गसे आये थे, उसीके द्वारा अपनी राजधानी अयोध्याकी ओर प्रस्थित हुए॥५९ ॥
+hi: इसके बाद लक्ष्मण तथा सुग्रीव आदिके साथ श्रीरामचन्द्रजी जिस मार्गसे आये थे, उसीके द्वारा अपनी राजधानी अयोध्याकी ओर प्रस्थित हुए
 
 --- verse 60 ---
 deva:
@@ -564,7 +569,7 @@ deva:
 iast:
 bharatāya hanūmantaṁ dūtaṁ prāsthāpayat tadā |
 lakṣayitveṅgitaṁ sarvaṁ priyaṁ tasmai nivedya vai ||
-hi: जब वायुपुत्र हनुमान्जी भरतजीकी सारी चेष्टाओंको लक्ष्य करके उन्हें श्रीरामचन्द्रजीके पुनरागमनका प्रिय समाचार सुनाकर लौट आये, तब श्रीरामचन्द्रजी नन्दिग्राममें आये॥६१ ॥
+hi: जब वायुपुत्र हनुमान्जी भरतजीकी सारी चेष्टाओंको लक्ष्य करके उन्हें श्रीरामचन्द्रजीके पुनरागमनका प्रिय समाचार सुनाकर लौट आये, तब श्रीरामचन्द्रजी नन्दिग्राममें आये
 
 --- verse 62 ---
 deva:
@@ -573,7 +578,7 @@ deva:
 iast:
 vāyuputre punaḥ prāpte nandigrāmamupāgamat |
 sa tatra maladigdhāṅgaṁ bharataṁ cīravāsasam ||
-hi: वहाँ आकर श्रीरामने देखा, भरत चीरवस्त्र पहने हुए हैं, उनका शरीर मैलसे भरा हुआ है और वे मेरी चरणपादुकाएँ आगे रखकर कुशासनपर बैठे हैं॥६२ ॥
+hi: वहाँ आकर श्रीरामने देखा, भरत चीरवस्त्र पहने हुए हैं, उनका शरीर मैलसे भरा हुआ है और वे मेरी चरणपादुकाएँ आगे रखकर कुशासनपर बैठे हैं
 
 --- verse 63 ---
 deva:
@@ -582,7 +587,7 @@ deva:
 iast:
 agrataḥ pāduke kṛtvā dadarśāsīnamāsane |
 saṁgato bharatenātha śatrughnena ca vīryavān ||
-hi: युधिष्ठिर! लक्ष्मणसहित पराक्रमी श्रीरामचन्द्रजी भरत और शत्रुघ्नसे मिलकर बहुत प्रसन्न हुए॥६३ ॥
+hi: युधिष्ठिर! लक्ष्मणसहित पराक्रमी श्रीरामचन्द्रजी भरत और शत्रुघ्नसे मिलकर बहुत प्रसन्न हुए
 
 --- verse 64 ---
 deva:
@@ -591,7 +596,7 @@ deva:
 iast:
 rāghavaḥ sahasaumitrirmumude bharatarṣabha |
 tato bharataśatrughnau sametau guruṇā tadā ||
-hi: भरत और शत्रुघ्नको भी उस समय बड़े भाईसे मिलकर तथा विदेहकुमारी सीताका दर्शन करके महान् हर्ष प्राप्त हुआ॥६४ ॥
+hi: भरत और शत्रुघ्नको भी उस समय बड़े भाईसे मिलकर तथा विदेहकुमारी सीताका दर्शन करके महान् हर्ष प्राप्त हुआ
 
 --- verse 65 ---
 deva:
