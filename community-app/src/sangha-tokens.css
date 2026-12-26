@@ -1,0 +1,225 @@
+/* ============================================================
+   SANGHA — design tokens
+   Copied verbatim from Anushtaanam's stuti.css (the named blocks only):
+   the @font-face rules the tokens name, the font tokens, the Telugu and
+   Hindi interface bumps, the radii / motion / frame tokens, the day and
+   night themes, and the per-deity accent derivation. Edit stuti.css,
+   then re-copy; do not edit here. The only change is the font path:
+   the files sit in public/fonts, so 'fonts/…' became '/fonts/…'.
+   The font files for Stuti Sans, Suravaram, Surasans03 and the four
+   Surasans02 weights were not copied, because no token names them, so
+   their @font-face rules were left out with them.
+   ============================================================ */
+@font-face { font-family: 'Krishna Sanskrit Vedic'; src: url('/fonts/Krishna-Vedic.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+/* SAMPLE ONLY — the tone marks carry their own palette slot; the colours stay here. */
+@font-palette-values --svara { font-family: 'Krishna Sanskrit Vedic'; override-colors: 0 #C0392B, 1 #283A66, 2 #6B3FA0; }
+@font-palette-values --svara-night { font-family: 'Krishna Sanskrit Vedic'; override-colors: 0 #EF7668, 1 #97A6CC, 2 #BA94E0; }
+@font-face { font-family: 'Tiro Telugu Vedic'; src: url('/fonts/TiroTelugu-Vedic.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-palette-values --svara { font-family: 'Tiro Telugu Vedic'; override-colors: 0 #C0392B, 1 #283A66, 2 #6B3FA0; }
+@font-palette-values --svara-night { font-family: 'Tiro Telugu Vedic'; override-colors: 0 #EF7668, 1 #97A6CC, 2 #BA94E0; }
+@font-face { font-family: 'Surasans02 Regular'; src: url('/fonts/Surasans02-Regular.ttf') format('truetype'); font-weight: 300 700; font-style: normal; font-display: swap; }
+
+:root {
+  /* type */
+  --font-display: 'Noto Serif', 'Marcellus', Georgia, serif;
+  --font-ui: 'Noto Sans', 'Mukta', 'Noto Sans Telugu', system-ui, sans-serif;
+  --font-deva: 'Noto Sans Devanagari', 'Noto Sans', 'Mukta', sans-serif;
+  /* the reader's Devanagari verse face */
+  --font-deva-read: 'Noto Sans Devanagari', 'Noto Sans', 'Mukta', sans-serif;
+  /* the accented-Vedic reading faces. Krishna Sanskrit is built for Vedic text:
+     its anudatta hangs clear below ु ू ृ and the virama instead of crowding them,
+     which is what made the mark hard to find in Tiro. Devanagari only — the Telugu
+     Vedic face stays Tiro, which has no equivalent. */
+  --font-deva-vedic: 'Krishna Sanskrit Vedic', 'Tiro Devanagari Sanskrit', 'Noto Sans Devanagari', serif;
+  --font-telugu-vedic: 'Tiro Telugu Vedic', 'Tiro Telugu', 'Noto Sans Telugu', serif;
+  --font-telugu: 'Surasans02 Regular', 'Mallanna', 'Noto Sans Telugu', 'Mukta', sans-serif;
+  /* manuscript serifs — the printed index (deity page) sets its titles in these */
+  --font-deva-serif: 'Noto Sans Devanagari', 'Tiro Devanagari Sanskrit', serif;
+  --font-telugu-serif: 'Tiro Telugu', 'Noto Sans Telugu', serif;
+}
+/* Telugu interface: Mallanna leads every face */
+/* Telugu interface: Mallanna leads every face, one step larger — every
+   rem-based size scales from here (+2px at the 18px base). These are the
+   INTERFACE faces, so they key off data-ui-lang: a reciter reading Telugu
+   verses under an English interface gets English chrome in the Latin faces,
+   and the verse faces below still follow data-lang. */
+[data-ui-lang="telugu"] {
+  font-size: 111%;
+  --font-ui: 'Surasans02 Regular', 'Mallanna', 'Noto Sans Telugu', 'Mukta', sans-serif;
+  --font-display: 'Surasans02 Regular', 'Mallanna', 'Noto Sans Telugu', sans-serif;
+}
+[data-ui-lang="telugu"] .eyebrow { font-family: var(--font-telugu); }
+/* Mallanna ships one light-ish weight; one uniform heavier weight across the
+   whole Telugu interface — every element, so no rule-by-rule drift */
+[data-ui-lang="telugu"] :not(svg):not(path):not(circle):not(rect):not(line) { font-weight: 600; }
+/* Hindi (Devanāgarī) interface: every face is Noto Sans Devanagari, at the same
+   one step up the Telugu interface takes. 125% blew the whole page up a size
+   larger than either of its neighbours; 111% still read a step large beside the
+   roman and Telugu pages, so the bump is now a nudge for the mātrās, not a size. */
+[data-ui-lang="deva"] {
+  font-size: 105%;
+  --font-ui: 'Noto Sans Devanagari', 'Mukta', sans-serif;
+  --font-display: 'Noto Sans Devanagari', sans-serif;
+}
+:root {
+
+  /* radii / shape */
+  --r-lg: 26px;
+  --r-md: 18px;
+  --r-sm: 12px;
+  --tap: 60px;              /* minimum comfortable touch target */
+
+  /* motion */
+  --ease: cubic-bezier(.22,.61,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --slow: 620ms;
+  --med: 420ms;
+  --fast: 240ms;
+
+  /* the app frame */
+  --app-max: 480px;
+  /* the phone edge gutter — every bar and rail that touches the frame */
+  --gut: 18px;
+}
+
+/* Root fallbacks from stuti-app.css: --accent-soft and --accent-ink are
+   otherwise defined only inside tinted containers, so a control outside
+   every one of them would draw in an invalid colour. Any tinted ancestor
+   still wins by inheritance. */
+:root {
+  --accent-soft: color-mix(in oklab, var(--gold) 22%, var(--surface));
+  --accent-ink: var(--gold-deep);
+}
+
+/* ---------- Ink ----------
+   Three steps, and every one of them readable. --ink-faint used to be
+   #9A8A78 — 2.7:1 on the warm parchment, which is a decoration, not a
+   colour you can set text in. It carries ~60 labels across the app, so
+   the ramp was rebalanced rather than each one patched: ink · ink-soft
+   (6.8:1) · ink-faint (4.7:1), measured against the lightest surface. */
+
+/* ---------- Light (day) theme ---------- */
+:root, [data-theme="day"] {
+  --bg:        #FAF5EB;
+  --bg-warm:   #F8F1E3;
+  --surface:   #FFFDF8;
+  --surface-2: #FCF7EF;
+  --ink:       #2B2017;
+  --ink-soft:  #584B3E;
+  --ink-faint: #6F6356;
+  --line:      rgba(43,32,23,0.10);
+  --line-2:    rgba(43,32,23,0.06);
+  --gold:      #B07A2B;
+  --gold-deep: #8A5A18;
+  --shadow:    0 20px 50px -22px rgba(58,40,20,0.40), 0 4px 14px -8px rgba(58,40,20,0.30);
+  --shadow-sm: 0 8px 22px -14px rgba(58,40,20,0.40);
+  --glow:      radial-gradient(120% 80% at 50% 0%, rgba(255,228,168,0.55), transparent 60%);
+  --scrim:     rgba(40,28,16,0.46);
+  /* the moon is moon-coloured — a pale silver with only a breath of warmth,
+     not a gold coin; the gold stays with the sun */
+  --moon-lit:  #E3DCC9;
+  --moon-lit-hi: #F4EFE2;
+  --moon-lit-lo: #C2B89F;
+  --moon-dark: #99917E;
+  --moon-dark-hi: color-mix(in oklab, #99917E 80%, #F4EAD7);
+  --moon-mare: rgba(75, 68, 52, 0.22);
+  --moon-ring: rgba(43,32,23,0.18);
+  --caution:   #C0392B;     /* rāhu kāla, durmuhūrta, destructive actions */
+  /* the six ṛtu — weather is representational, so it keeps its hue, but the
+     hues are dyestuffs now rather than screen colour: indigo, madder, ochre,
+     ash. Śiśira is the pale one and Varṣā the deep one so late winter and
+     monsoon stop reading as the same blue. */
+  --rtu-sisira:  #9FB2C4;
+  --rtu-vasanta: #D08A9C;
+  --rtu-grisma:  #D8932F;
+  --rtu-varsa:   #46648C;
+  --rtu-sarad:   #C08A38;
+  --rtu-hemanta: #A79C8C;
+  /* Śarad's fall is a turning canopy, not one pigment: leaves come down still
+     green, half-turned, and spent — two shades apiece */
+  --leaf-green-1: #7C8A4E;
+  --leaf-green-2: #94A05C;
+  --leaf-gold-1:  #C89A3C;
+  --leaf-gold-2:  #DCB255;
+  --leaf-brown-1: #9A6A32;
+  --leaf-brown-2: #7C5228;
+  /* Vasanta's fall is a mixed orchard — pink, yellow and orange blossoms */
+  --bloom-pink-1:   #D08A9C;
+  --bloom-pink-2:   #C0708A;
+  --bloom-yellow-1: #E0BE55;
+  --bloom-yellow-2: #EBD07C;
+  --bloom-orange-1: #DE9552;
+  --bloom-orange-2: #C77739;
+  --bloom-violet-1: #9C7CC2;
+  --bloom-violet-2: #7E5EA6;
+  color-scheme: light;
+}
+
+/* ---------- Night (evening) theme ---------- */
+[data-theme="night"] {
+  --bg:        #14110C;
+  --bg-warm:   #1A150E;
+  --surface:   #211B13;
+  --surface-2: #271F16;
+  /* night type is white, not tinted: the warm parchment ink that reads as
+     paper by day turned every caption a different shade of tea at night */
+  --ink:       #FFFFFF;
+  --ink-soft:  rgba(255,255,255,0.76);
+  --ink-faint: rgba(255,255,255,0.54);
+  --line:      rgba(244,234,215,0.13);
+  --line-2:    rgba(244,234,215,0.07);
+  --gold:      #E2B266;
+  /* gold-deep is the app's label colour, and at night a label is white: the
+     tinted caps were the last thing on the dark page still reading as tea */
+  --gold-deep: #FFFFFF;
+  --shadow:    0 26px 60px -24px rgba(0,0,0,0.72), 0 6px 18px -10px rgba(0,0,0,0.6);
+  --shadow-sm: 0 10px 26px -16px rgba(0,0,0,0.7);
+  --glow:      radial-gradient(120% 80% at 50% 0%, rgba(226,178,102,0.20), transparent 62%);
+  --scrim:     rgba(0,0,0,0.6);
+  --moon-lit:  #D9D4C4;
+  --moon-lit-hi: #EFEBDE;
+  --moon-lit-lo: #A29A85;
+  --moon-dark: #35312A;
+  --moon-dark-hi: color-mix(in oklab, #35312A 74%, #A79E88);
+  --moon-mare: rgba(12, 10, 6, 0.28);
+  --moon-ring: rgba(244,234,215,0.20);
+  --caution:   #E8776A;     /* lifted for the dark ground — same warning, still legible */
+  /* same six, lifted — a 26% wash of a day pigment disappears into night ground */
+  --rtu-sisira:  #A9BACA;
+  --rtu-vasanta: #D2909F;
+  --rtu-grisma:  #E0A047;
+  --rtu-varsa:   #6E8CB4;
+  --rtu-sarad:   #CE9A47;
+  --rtu-hemanta: #B2A797;
+  --leaf-green-1: #8D9B5D;
+  --leaf-green-2: #A3B06B;
+  --leaf-gold-1:  #D6A84A;
+  --leaf-gold-2:  #E6C06A;
+  --leaf-brown-1: #AE7B3E;
+  --leaf-brown-2: #916234;
+  --bloom-pink-1:   #D2909F;
+  --bloom-pink-2:   #C67C94;
+  --bloom-yellow-1: #E8CA69;
+  --bloom-yellow-2: #F0D98D;
+  --bloom-orange-1: #E7A263;
+  --bloom-orange-2: #D3894B;
+  --bloom-violet-1: #AC8ED2;
+  --bloom-violet-2: #9375BC;
+  color-scheme: dark;
+}
+
+/* per-deity accent — hue set inline as --deity-hue; falls back to gold-ish.
+   Per-deity pages still override inline. */
+:root { --deity-hue: 36; }
+[data-theme="day"] {
+  --accent:      oklch(0.58 0.13 var(--deity-hue));
+  --accent-soft: oklch(0.92 0.045 var(--deity-hue));
+  --accent-ink:  oklch(0.42 0.12 var(--deity-hue));
+}
+[data-theme="night"] {
+  --accent:      oklch(0.74 0.13 var(--deity-hue));
+  --accent-soft: oklch(0.30 0.06 var(--deity-hue));
+  /* accent-ink is a TEXT colour, so at night it is simply white — the colour
+     stays in the fills, glyphs and beads where it does no harm to reading */
+  --accent-ink:  var(--ink);
+}

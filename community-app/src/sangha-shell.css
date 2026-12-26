@@ -1,0 +1,295 @@
+/* ============================================================
+   SANGHA — app shell
+   Part one is copied verbatim from Anushtaanam (stuti.css,
+   stuti-components.css, stuti-app.css): the reset, the frame, the
+   shared utilities, the top bar, the tab bar, cards, chips, sheets and
+   the settings rows. Part two is the handful of rules only Sangha needs.
+   Sizes in rem, colours through tokens, no italics anywhere.
+   ============================================================ */
+
+/* ---------- Reset (stuti.css) ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+/* Viewport lock only where an .app shell scrolls its own panes; docs, audits and sheets scroll normally */
+html:has(.app), body:has(.app) { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body {
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button { font-family: inherit; color: inherit; cursor: pointer; border: none; background: none; }
+::selection { background: var(--accent-soft); color: var(--accent-ink); }
+i, em, cite, var, dfn, address { font-style: normal; }
+
+/* ---------- App frame (stuti.css) ---------- */
+#root { min-height: 100dvh; }
+.stage {
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  background: var(--bg);
+  transition: background var(--med) var(--ease);
+}
+.app {
+  width: 100%;
+  max-width: var(--app-max);
+  height: 100dvh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px var(--line-2), 0 30px 90px -40px rgba(40,25,8,0.45);
+  overflow: hidden;
+}
+@media (min-width: 520px) {
+  .stage { padding: 0; align-items: stretch; }
+}
+
+
+/* ---------- Shared utilities (stuti.css) ---------- */
+.eyebrow {
+  font-size: 0.8438rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-faint);
+}
+[data-ui-lang="telugu"] .eyebrow, [data-ui-lang="deva"] .eyebrow { letter-spacing: 0; font-size: calc(0.8438rem + 3pt); }
+.display { font-family: var(--font-display); font-weight: 400; letter-spacing: 0.01em; }
+
+/* the per-card accent re-derivation: a card that sets its own --deity-hue resolves its own accent (stuti.css) */
+[data-theme="day"] .seal, [data-theme="day"] .gtile, [data-theme="day"] .deity-view, [data-theme="day"] .hymn-card {
+  --accent:      oklch(0.58 calc(0.13 * var(--deity-chroma, 1)) var(--deity-hue));
+  --accent-soft: oklch(0.92 calc(0.045 * var(--deity-chroma, 1)) var(--deity-hue));
+  --accent-ink:  oklch(0.42 calc(0.12 * var(--deity-chroma, 1)) var(--deity-hue));
+}
+[data-theme="night"] .seal, [data-theme="night"] .gtile, [data-theme="night"] .deity-view, [data-theme="night"] .hymn-card {
+  --accent:      oklch(0.74 calc(0.13 * var(--deity-chroma, 1)) var(--deity-hue));
+  --accent-soft: color-mix(in oklab, oklch(0.60 calc(0.14 * var(--deity-chroma, 1)) var(--deity-hue)) 14%, var(--surface-2));
+  --accent-ink:  oklch(0.82 calc(0.11 * var(--deity-chroma, 1)) var(--deity-hue));
+}
+
+/* primary action — big, warm, unmistakable (stuti.css) */
+.cta {
+  min-height: var(--tap);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.125rem;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 28px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--fast) var(--ease), filter var(--fast) var(--ease);
+}
+[data-theme="night"] .cta { color: #1b150d; }
+.cta:active { transform: scale(0.97); filter: brightness(1.04); }
+
+.ghost {
+  min-height: 52px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 22px;
+  transition: transform var(--fast) var(--ease), border-color var(--fast);
+}
+.ghost:active { transform: scale(0.97); }
+
+/* icon button (top bar) — generous 48px target */
+.icon-btn {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  color: var(--ink-soft);
+  transition: background var(--fast), color var(--fast), transform var(--fast);
+}
+.icon-btn:active { transform: scale(0.92); }
+.icon-btn:hover { background: var(--surface-2); color: var(--ink); }
+
+/* ---------- View transition (stuti.css) ---------- */
+.view { animation: viewIn var(--med) var(--ease-out) both; }
+@keyframes viewIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.view-back { animation: viewBack var(--med) var(--ease-out) both; }
+@keyframes viewBack {
+  from { opacity: 0; transform: translateY(-6px) scale(0.995); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+/* thin, unobtrusive scrollbars */
+.scroll { overflow-y: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; overscroll-behavior: contain; }
+.scroll::-webkit-scrollbar { width: 0; }
+
+/* ---------- Viewport, bars and tabs (stuti-components.css) ---------- */
+.viewport { flex: 1; display: flex; flex-direction: column; min-height: 0; position: relative; }
+.viewport > .view { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.d-fwd  > .view { animation: slideFwd var(--med) var(--ease-out) both; }
+.d-back > .view { animation: slideBack var(--med) var(--ease-out) both; }
+@keyframes slideFwd  { from { opacity: 0; transform: translateX(26px); } to { opacity: 1; transform: none; } }
+@keyframes slideBack { from { opacity: 0; transform: translateX(-22px); } to { opacity: 1; transform: none; } }
+.brandbar {
+  display: flex; align-items: center; justify-content: flex-start; gap: 6px;
+  padding: 14px 16px 8px; flex: none; position: relative;
+}
+.brand { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0; flex: 1; min-width: 0; padding-right: 32px; }
+.brand-name { font-size: calc(1.75rem + 4pt); letter-spacing: 0.02em; line-height: 1.15; color: var(--accent-ink); }
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; padding: calc(8px + env(safe-area-inset-top)) 12px 6px; flex: none;
+  position: sticky; top: 0; z-index: 5;
+  background: var(--bg-warm);
+  backdrop-filter: blur(6px);
+}
+.topbar-title { font-size: calc(1.3125rem + 2pt); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topbar .icon-btn, .topbar .plan-day-tag { flex: none; }
+.tabbar {
+  flex: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+  padding: 8px 14px calc(10px + env(safe-area-inset-bottom));
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -14px 34px -26px rgba(40,25,8,0.5);
+}
+.tab {
+  min-height: 56px; border-radius: var(--r-md);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  color: var(--ink-faint); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em;
+  transition: color var(--fast), background var(--fast);
+}
+.tab span { line-height: 1; }
+.tab-on { color: var(--accent-ink); background: var(--accent-soft); }
+[data-ui-lang="telugu"] :is(.lens-pill, .chip, .rd-part, .rd-seg-opt, .rd-view-btn, .nm-gchip, .tab) { font-family: var(--font-telugu); }
+.app-overlay { position: absolute; inset: 0; z-index: 60; pointer-events: none; }
+.app-overlay>*{pointer-events:auto}
+.topbar { padding-inline: var(--gut); }
+.topbar > .icon-btn:first-child { margin-left: -13px; }
+.app:not(:has(> .app-gearrow)) .topbar > .icon-btn:last-child { margin-right: -13px; }
+.brandbar { padding: calc(14px + env(safe-area-inset-top)) var(--gut) 8px; }
+/* stuti-app.css: the frame carries the top inset once, so the bars take it off again */
+.app { padding-top: env(safe-area-inset-top, 0px); }
+.topbar { padding-top: 8px; }
+.brandbar { padding-top: 14px; }
+
+/* ---------- Cards and chips (stuti-components.css) ---------- */
+.hymn-card {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md);
+  padding: 6px 8px 6px 16px; box-shadow: var(--shadow-sm);
+  transition: transform var(--fast) var(--ease), border-color var(--fast);
+  animation: cardIn var(--med) var(--ease-out) both;
+}
+@keyframes cardIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.hymn-card:active { transform: scale(0.985); }
+.hymn-card-main { flex: 1; min-width: 0; text-align: left; padding: 12px 4px 12px 0; }
+.hymn-card-deva { font-size: 1.4375rem; color: var(--accent-ink); line-height: 1.2; }
+.hymn-card-title { font-size: 1.25rem; margin-top: 3px; }
+.hymn-card-meta { display: flex; align-items: center; gap: 9px; color: var(--ink-faint); font-size: 0.875rem; margin-top: 5px; }
+.hymn-card-meta .dot { width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+.hymn-card-soon { border-style: dashed; }
+.hymn-card-soon .hymn-card-lead { opacity: 0.82; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px;
+  border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface);
+  color: var(--ink-soft); font-weight: 600; font-size: max(0.8125rem, calc(0.875rem * var(--rd-scale, 1) * var(--rd-fit, 1))); transition: all var(--fast);
+}
+.chip-ico { width: 44px; min-width: 44px; padding: 0; justify-content: center; }
+.chip-sep { flex: none; align-self: center; width: 1px; height: 24px; background: var(--line); margin: 0 3px; }
+.chip-on, .chip.on { background: var(--accent-soft); border-color: color-mix(in oklab, var(--accent) 40%, transparent); color: var(--accent-ink); }
+
+/* ---------- Sheets (stuti-components.css) ---------- */
+.pd-wrap { position: absolute; inset: 0; z-index: 70; display: flex; flex-direction: column; justify-content: flex-end; }
+.pd-scrim { position: absolute; inset: 0; background: var(--scrim); animation: pdFade var(--fast) var(--ease); }
+@keyframes pdFade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes pdUp { from { transform: translateY(18px); opacity: .4 } to { transform: none; opacity: 1 } }
+.pd-sheet { position: relative; display: flex; flex-direction: column; max-height: 86%; background: var(--surface); border-top: 1px solid var(--line); border-radius: var(--r-lg) var(--r-lg) 0 0; box-shadow: var(--shadow); padding-bottom: max(10px, env(safe-area-inset-bottom)); animation: pdUp var(--med) var(--ease); }
+.pd-grip { width: 44px; height: 4px; border-radius: 999px; background: var(--line); margin: 9px auto 2px; flex: none; }
+.pd-x { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; color: var(--ink-soft); background: var(--surface-2); border: 1px solid var(--line-2); z-index: 2; }
+.pd-x:hover { color: var(--accent-ink); border-color: var(--line); }
+.pd-body { flex: 1; min-height: 0; padding: 16px 18px 20px; }
+
+/* ---------- Settings rows, panels, fields (stuti-components.css) ---------- */
+.set-input{width:100%;min-height:42px;padding:0 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--bg);color:var(--ink);font-family:var(--font-ui);font-size:.9375rem;outline:none}
+.set-input:focus{border-color:color-mix(in oklab,var(--gold) 45%,transparent)}
+.set-sect{margin-top:26px}
+.set-sect:first-child{margin-top:12px}
+.set-cap{margin-bottom:9px}
+.set-note{font-size: 0.8438rem;line-height:1.55;color:var(--ink-soft);margin-bottom:11px;text-wrap:pretty}
+.set-body{display:flex;flex-direction:column;gap:10px}
+.set-row{display:flex;align-items:center;gap:14px;width:100%;text-align:left;min-height:var(--tap);padding:12px 16px;border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+button.set-row:active{transform:scale(.99)}
+.set-row-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.set-row-label{font-size: 1.0313rem;color:var(--ink)}
+.set-row-sub{font-size: 0.8125rem;color:var(--ink-soft);text-wrap:pretty}
+.set-row-ctl{flex:none;display:inline-flex;align-items:center;color:var(--ink-soft)}
+.set-opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:var(--tap);padding:12px 16px;border-radius:var(--r-md);background:var(--surface);border:1.5px solid var(--line);box-shadow:var(--shadow-sm);transition:border-color var(--fast),background var(--fast)}
+.set-opt:active{transform:scale(.99)}
+.set-opt.on{border-color:color-mix(in oklab,var(--accent) 50%,transparent);background:color-mix(in oklab,var(--accent-soft) 42%,var(--surface))}
+.set-opt-name{flex:none;font-size: 1.0625rem;color:var(--ink)}
+.set-opt.on .set-opt-name{color:var(--accent-ink)}
+.set-opt-sub{flex:1;min-width:0;font-size: 0.7813rem;line-height:1.4;color:var(--ink-soft);text-wrap:pretty}
+.set-opt svg{flex:none;color:var(--accent-ink)}
+.set-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm)}
+.set-panel+.set-panel{margin-top:12px}
+.set-panel>*+*{border-top:1px solid var(--line-2)}
+/* rows and blocks give up their own frame — the sheet is the frame now */
+.set-panel .set-row{background:transparent;border:0;box-shadow:none;border-radius:0;padding:13px 18px;transition:background var(--fast) var(--ease)}
+.set-panel>.set-row:first-child{border-radius:var(--r-lg) var(--r-lg) 0 0}
+.set-panel>.set-row:last-child{border-radius:0 0 var(--r-lg) var(--r-lg)}
+.set-panel button.set-row:hover{background:var(--surface-2)}
+.set-panel button.set-row:active{transform:none;background:var(--accent-soft)}
+.set-block-note,.set-field-note{font-size: 0.8125rem;line-height:1.55;color:var(--ink-soft);text-wrap:pretty;max-width:48ch}
+.set-field{padding:14px 18px 15px}
+.set-field-top{display:flex;align-items:center;gap:14px;min-height:36px}
+.set-field-label{flex:1;min-width:0;font-size: 1.0313rem;color:var(--ink)}
+.set-field-ctl{flex:none;min-width:0;max-width:60%;position:relative}
+.set-field-note{margin-top:7px}
+.set-field-val{font-size: 0.9375rem;color:var(--ink-soft)}
+
+/* ============================================================
+   Part two — Sangha only. Feature screens use these classes and may
+   not add rules of their own, so every class the plan names is here.
+   ============================================================ */
+.tabbar-5 { grid-template-columns: repeat(5, 1fr); }
+/* a .hymn-card that stacks its lines instead of sitting beside a seal */
+.sangha-card { padding: 14px 16px; flex-direction: column; align-items: stretch; gap: 4px; }
+/* the three answers to a sitting, side by side, the chosen one lit */
+.sangha-answer { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.sangha-answer .ghost.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
+/* the same hour in the sitting's own zone, under the device's */
+.sangha-zone { font-size: 0.8125rem; color: var(--ink-faint); }
+.sangha-meta { font-size: 0.875rem; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+/* member names as small pills */
+.sangha-who { display: flex; flex-wrap: wrap; gap: 6px; }
+.sangha-who span { border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 0.875rem; }
+.sangha-badge { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 0.8125rem; background: var(--accent-soft); color: var(--accent-ink); }
+.sangha-badge-caution { background: color-mix(in oklab, var(--caution) 18%, var(--surface)); color: var(--caution); }
+/* a post or a reply in a thread; a review on a place */
+.sangha-post { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.sangha-post-head { display: flex; justify-content: space-between; gap: 8px; font-size: 0.875rem; color: var(--ink-soft); }
+.sangha-post-body { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 4px; }
+/* five stars; each a full touch target even when the row is read-only */
+.sangha-stars { display: inline-flex; gap: 2px; }
+.sangha-stars button { background: none; border: 0; color: var(--line-2); padding: 4px; min-width: 44px; min-height: 44px; }
+.sangha-stars button.on { color: var(--gold); }
+.sangha-pill-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.sangha-link { color: var(--accent-ink); text-decoration: underline; overflow-wrap: anywhere; }
+/* the Switch primitive is a .ghost carrying aria-checked */
+.sangha-switch[aria-checked="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }

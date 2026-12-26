@@ -1,0 +1,15 @@
+/* Copied from Anushtaanam's legal.css. These pages stand outside the app shell,
+   so system fonts and these few colours are all they carry. No italics anywhere. */
+:root{--ink:#2a2118;--soft:#5a4d40;--line:#e4d9c8;--bg:#fbf7f0;--accent:#9a3b1e}
+@media (prefers-color-scheme:dark){:root{--ink:#efe6d8;--soft:#c2b5a3;--line:#3a3128;--bg:#1a1511;--accent:#e08a5f}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;font-style:normal}
+main{max-width:44rem;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 6px;font-weight:400}
+h2{font-size:1.25rem;margin:34px 0 6px;padding-top:18px;border-top:1px solid var(--line);font-weight:400}
+p,li{color:var(--soft)} b{color:var(--ink)}
+li{margin:6px 0}
+.date{color:var(--soft);font-size:.9rem;margin:0 0 24px}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin-top:10px}
+td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top} th{color:var(--ink);font-weight:400}
+.wrap{overflow-x:auto}
+a{color:var(--accent)}
