@@ -80,7 +80,7 @@ def clean(line):
     return line
 
 
-def verse_block(label, lines, hi):
+def verse_block(label, lines, hi, mean=None):
     lines = [clean(x) for x in lines if clean(x)]
     if not lines:
         return None
@@ -94,6 +94,8 @@ def verse_block(label, lines, hi):
     deva = '\n'.join(out_lines)
     iast = dev2iast(deva)
     s = f'--- verse {label} ---\ndeva:\n{deva}\niast:\n{iast}\n'
+    if mean:
+        s += f"en: {mean['en']}\ntel: {mean['tel']}\n"
     if hi:
         s += f'hi: {clean(hi)}\n'
     return s
@@ -122,6 +124,21 @@ def write_adhyaya(a, vol, dry=False):
     units = []
     numbered = 0
     extras = 0
+    mfile = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meanings',
+                         f'{PIDX[col["parvan"]] + 1:02d}_{p[1]}', f'{n:03d}.json')
+    M = json.load(open(mfile)) if os.path.exists(mfile) else None
+    seen = {}
+    unkeyed = []
+
+    def mean_for(label):
+        if M is None:
+            return None
+        seen[label] = seen.get(label, 0) + 1
+        k = (f'none.{seen[label]}' if label == 'none'
+             else label if seen[label] == 1 else f'{label}.{seen[label]}')
+        if k not in M:
+            unkeyed.append(k)
+        return M.get(k)
     for v in verses:
         lines = list(v['lines'])
         if v.get('speaker'):
@@ -134,12 +151,16 @@ def write_adhyaya(a, vol, dry=False):
             label = 'none'
             lines = ['(' + lines[0]] + lines[1:]
             lines[-1] = lines[-1] + ')'
-        b = verse_block(label, lines, v.get('hi'))
+        b = verse_block(label, lines, v.get('hi'), mean_for(label))
         if b:
             units.append(b)
     if a.get('colophon'):
         c = clean(re.sub(r'॥[०-९]+॥.*$', '', a['colophon']))
-        units.append(f'--- verse none ---\ndeva:\n{c} ॥\niast:\n{dev2iast(c + " ॥")}\n')
+        cm = M.get('colophon') if M else None
+        if M is not None and not cm:
+            unkeyed.append('colophon')
+        units.append(f'--- verse none ---\ndeva:\n{c} ॥\niast:\n{dev2iast(c + " ॥")}\n'
+                     + (f"en: {cm['en']}\ntel: {cm['tel']}\n" if cm else ''))
     nums = [v['n'] for v in verses if v.get('n')]
     last = max(nums) if nums else 0
     missing = sorted(set(range(1, last + 1)) - set(nums))
@@ -149,8 +170,20 @@ def write_adhyaya(a, vol, dry=False):
     up = col.get('upaparvan', '')
     up_en = (' (' + dev2iast(up.replace('पर्वणि', 'पर्व')).capitalize() + ')') if up else ''
     title = f'Mahābhārata — {p[2]}, Adhyāya {n}{up_en}'
-    notes = [f"Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's "
-             f"own Hindi translation; English and Telugu meanings have not yet been written."]
+    if M is not None and not unkeyed:
+        notes = [f"Text written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own "
+                 f"Hindi translation. The English and Telugu meanings were written from the Sanskrit, "
+                 f"with that Hindi beside it, by one reader and checked by a second."]
+    else:
+        notes = [f"Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā "
+                 f"Press's own Hindi translation; English and Telugu meanings have not yet been written."]
+        if unkeyed and M is not None:
+            notes = [f"Text written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own "
+                     f"Hindi translation. The English and Telugu meanings were written from the Sanskrit, "
+                     f"with that Hindi beside it, by one reader and checked by a second, except for "
+                     f"these units, which were found after the meanings were written: "
+                     + ', '.join(unkeyed) + '.']
+            print(f'NOTE {mfile}: no meaning yet for {unkeyed[:6]}')
     notes.append(f'The print numbers {last} verses here.' + (
         f' Its own count at the foot of the adhyāya is {gp_total}.' if gp_total else ''))
     if missing:
