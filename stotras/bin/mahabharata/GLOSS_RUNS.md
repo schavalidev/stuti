@@ -30,3 +30,11 @@ Script `mbh-gloss-folder.js` takes {folder, names}. Script `mbh-gloss-model.js` 
 Glossed before the stop (JSON files in meanings/): Ādi 135, Sabhā 23, Vana 79, Virāṭa 21,
 Udyoga 4, Bhīṣma 1. Some of these were glossed but not yet checked. A resume re-runs only the
 calls that did not finish.
+| wf_ad02bf80-1e6 | model | 09_shalya 1–65 |
+| wf_f2e13f6a-03e | model | 12_shanti 1–122 |
+| wf_a885c749-9c6 | model | 12_shanti 123–244 |
+| wf_51ebdbed-368 | model | 12_shanti 245–365 |
+
+Correction: the runs were not stopped. "You've hit your usage limit" refused a few agents in a
+burst, and those agents failed one by one while the rest went on; a resume re-runs only them.
+Śalya and Śānti were started at about 20:30 IST.
