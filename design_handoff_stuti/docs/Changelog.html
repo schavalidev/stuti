@@ -102,6 +102,10 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
   <div class="release-body">
     <h2 class="release-title">The text is data, so the engine may read it as data</h2>
     <div class="entry">
+      <div class="entry-head"><span class="tag tag-new">New</span><h3>The Mahābhārata is begun from the Gītā Press digital edition</h3></div>
+      <p>Gītā Press's six-volume Mahābhārata with Hindi translation is on archive.org as digital files, not only as scans. The first volume is set in a Unicode font, but its text layer loses every conjunct. The glyphs themselves are exact, and they match an older release of the same font outline for outline. So the text is recovered by shaping every possible syllable with that font, matching the printed glyph sequences, and accepting a word only when it shapes back to exactly the glyphs on the page. Of 62,695 lines in the Ādi and Sabhā parvans, 43 do not yet pass. Volumes 2, 3, 5 and 6 are set in Gītā Press's older Chanakya font and need a second reader. Volume 4 is a scan only. Nothing has been written to the corpus yet. The tools and the plan are in stotras/bin/mahabharata/.</p>
+    </div>
+    <div class="entry">
       <div class="entry-head"><span class="tag tag-chg">Changed</span><h3>Notes about the print were found inside the meanings</h3></div>
       <p>A check of the Hindi meanings found them sound in register, but some meanings carry notes about the printed text, such as "the printed reading is X, probably for Y". These reach the reader, against the rule that the reader never sees sources. The audit in reader_view.py did not catch them, because it reads only the header fields. A word search lists the lines in stotras/MEANING_SOURCE_NOTES.md: 408 Hindi lines in 201 texts, 302 Telugu lines in 156 texts and 675 English lines in 351 texts. Some are false hits. Nothing has been changed yet.</p>
     </div>
