@@ -38,3 +38,11 @@ calls that did not finish.
 Correction: the runs were not stopped. "You've hit your usage limit" refused a few agents in a
 burst, and those agents failed one by one while the rest went on; a resume re-runs only them.
 Śalya and Śānti were started at about 20:30 IST.
+
+## Paused 26 Dec 2026 (S117), on the user's word
+
+All runs stopped. To carry on from this session, resume by run ID with the same args (finished adhyāyas come from cache). From a new session, relaunch with the same script and drop the numbers already in `meanings/<folder>/`.
+Stopped mid-run: Karṇa 1–96 (wf_8443b40e-531), Bhīṣma 1–123 (wf_4e83ce7e-46e), Vana 106–210 (wf_3b96c49c-729), Vana 211–315 (wf_46e362bb-7b9), Droṇa 1–101 (wf_1595628a-a38), Ādi 118–233 (wf_b137fe5f-904).
+Not yet resumed: Udyoga 99–196 (wf_605b30ea-d36), Droṇa 102–202 (wf_24c71069-c88), Śānti ×3 (wf_f2e13f6a-03e, wf_a885c749-9c6, wf_51ebdbed-368), Ādi 002 (wf_ed1f6337-707), missing verses (wf_e2814876-0d4, 5 batches failed).
+Not started: Sauptika, Strī, Anuśāsana, Āśvamedhika, Āśramavāsika, Mausala, Mahāprasthānika, Svargārohaṇa. Ādi 001 held back.
+After meanings: structure.py fix for split verses and prose (Ādi 3), apply_missing.py, then write_files.py, lint, reader_view --audit.
