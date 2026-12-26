@@ -110,6 +110,25 @@ function orderFor(id: string, lang: string): Item[] {
     const c = m.get("hanuman/32") || bundled("hanuman", /c[aā]l[iī]s[aā]/i, /awadhi/i) || m.get("hanuman/02");
     if (c) out.push({ h: c, no: "" });
     ["hanuman/29", "hanuman/30", "rama/24", "rama/27"].forEach((k) => add(k, ""));
+  } else if (id === "valmiki-ramayana-parayana") {
+    /* no division into days is printed (S114): kāṇḍa by kāṇḍa */
+    KANDAS.forEach((k) => {
+      const ids = corpusIds(m, "rama/valmiki_" + k.key + "/").filter((c) => /\/\d+$/.test(c));
+      if (!ids.length) return;
+      head(pick(k.name, lang));
+      ids.forEach((c) => add(c, num(+c.split("/").pop()!, lang)));
+    });
+  } else if (id === "narayaniyam-parayana") {
+    range(1, 100).forEach((n) => add("vishnu/narayaniyam/" + (n < 10 ? "00" : n < 100 ? "0" : "") + n, num(n, lang)));
+  } else if (id === "gurucaritam-saptaha") {
+    /* the edition's own saptāha: each day opens with the Śrīgurustuti */
+    const g = "dattatreya/dvisahasri_gurucaritra/";
+    [[1, 4], [5, 9], [10, 14], [15, 17], [18, 19], [20, 21], [22, 23]].forEach(([a, b], i) => {
+      head(lbl("day", lang, i + 1));
+      add(g + "00a_srigurustuti", "");
+      range(a, b).forEach((n) => add(g + pad(n), num(n, lang)));
+    });
+    add(g + "24", ""); add(g + "25", "");
   } else if (id === "devi-mahatmyam") {
     head(lbl("purvanga", lang));
     ["devi/durga/05", "devi/durga/03", "devi/durga/04", "devi/durga/41"].forEach((c) => add(c, ""));
@@ -189,6 +208,7 @@ function ParayanaTexts({ p, go, lang }: { p: any; go: any; lang: string }) {
 const VIDHI: Record<string, { corpus?: string; id?: string }> = {
   "manasa-sundarkand": { corpus: "rama/sundarkand/00_parayana_vidhi" },
   "devi-mahatmyam": { corpus: "devi/durga/38" },
+  "gurucaritam-saptaha": { corpus: "dattatreya/dvisahasri_gurucaritra/00" },
   "vishnu-sahasranama-parayana": { id: "vishnu-visnu-sahasranama-stotram" },
 };
 function ParayanaVidhi({ p, go, lang }: { p: any; go: any; lang: string }) {

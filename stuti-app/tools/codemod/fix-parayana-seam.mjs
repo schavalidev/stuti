@@ -67,6 +67,45 @@ patchFile("stuti-parayana-data.ts", [
   [`{ roman: "The reading opens with the Śrī Rāma Stuti and the maṅgalācaraṇa dohās, and closes with the Hanumān Cālīsā and an āratī. That closing is not optional in practice — it is how the pāṭh is known to be finished.", deva: "पाठ श्रीराम स्तुति और मङ्गलाचरण के दोहों से आरम्भ होता है, हनुमान् चालीसा तथा आरती से समाप्त। यह समापन व्यवहार में अनिवार्य है।", tel: "పాఠం శ్రీరామ స్తుతి, మంగళాచరణ దోహాలతో మొదలవుతుంది; హనుమాన్ చాలీసా, ఆరతితో ముగుస్తుంది. ఆచారంలో ఈ ముగింపు తప్పనిసరి — పాఠం పూర్తయిందని తెలిసేది ఇలానే." }`,
    `{ roman: "The reading follows the order of the Gītā Press book. It opens with the Jānakīnātha āratī and the pārāyaṇa-vidhi, then the kāṇḍa. It closes with the Hanumān Cālīsā, the Saṅkaṭamocana Aṣṭak, the Hanumān and Rāmāyaṇa āratīs, and the Śrī Rāma Stuti. That closing is how the pāṭh is known to be finished.", deva: "पाठ गीताप्रेस की पुस्तक के क्रम से होता है। आरम्भ श्रीजानकीनाथजी की आरती और पारायण-विधि से, फिर काण्ड। समापन हनुमान् चालीसा, संकटमोचन हनुमानाष्टक, श्रीहनुमान्जी तथा श्रीरामायणजी की आरती, और श्रीराम स्तुति से। इसी समापन से पाठ पूर्ण माना जाता है।", tel: "పాఠం గీతాప్రెస్ పుస్తకంలోని క్రమంలోనే జరుగుతుంది. జానకీనాథ ఆరతి, పారాయణ విధితో మొదలై, తర్వాత కాండ. హనుమాన్ చాలీసా, సంకటమోచన హనుమానష్టకం, హనుమాన్ ఆరతి, రామాయణ ఆరతి, శ్రీరామ స్తుతితో ముగుస్తుంది. ఈ ముగింపుతోనే పాఠం పూర్తయినట్టు." }`,
    "the Mānasa gist order"],
+  /* three more entries, ruled S114. Only the Gurucaritam's edition prints a
+     division into days; the other two list the text and give no days. */
+  [`  ];\n  /* The niyama is the same for every pārāyaṇa here`,
+   `    {
+      id: "valmiki-ramayana-parayana", deity: "vishnu",
+      name: { roman: "Vālmīki Rāmāyaṇa Pārāyaṇa", deva: "वाल्मीकि रामायण पारायण", tel: "వాల్మీకి రామాయణ పారాయణం" },
+      source: { roman: "Vālmīki · the whole Rāmāyaṇa", deva: "वाल्मीकि · सम्पूर्ण रामायण", tel: "వాల్మీకి · సంపూర్ణ రామాయణం" },
+      span: { roman: "The kāṇḍas, sarga by sarga", deva: "काण्ड, सर्ग क्रम से", tel: "కాండలు, సర్గల వారీగా" },
+      tagline: { roman: "The whole of Vālmīki's poem, read from the first sarga to the last.", deva: "वाल्मीकि का सम्पूर्ण काव्य, पहले सर्ग से अन्तिम सर्ग तक।", tel: "వాల్మీకి కావ్యం మొత్తం, మొదటి సర్గ నుంచి చివరి సర్గ వరకు." },
+      gist: [
+        { roman: "The text is given below, kāṇḍa by kāṇḍa, in the order it is read. The book prints no division into days. Read at the pace your family or your guru has set.", deva: "पाठ नीचे काण्ड क्रम से दिया गया है। ग्रन्थ में दिनों का विभाजन नहीं छपा है। अपने कुल या गुरु की रीति से पढ़ें।", tel: "పాఠం కింద కాండల వారీగా, చదివే క్రమంలోనే ఉంది. పుస్తకంలో రోజుల విభజన లేదు. మీ ఇంటి పద్ధతి ప్రకారం గానీ, గురువు చెప్పినట్టు గానీ చదవండి." },
+      ],
+    },
+    {
+      id: "narayaniyam-parayana", deity: "vishnu",
+      name: { roman: "Nārāyaṇīyam Pārāyaṇa", deva: "नारायणीयम् पारायण", tel: "నారాయణీయం పారాయణం" },
+      source: { roman: "Nārāyaṇa Bhaṭṭatiri · the Bhāgavata in a hundred daśakas", deva: "नारायण भट्टतिरि · सौ दशकों में भागवत", tel: "నారాయణ భట్టతిరి · వంద దశకాల్లో భాగవతం" },
+      span: { roman: "100 daśakas · 1036 ślokas", deva: "१०० दशक · १०३६ श्लोक", tel: "100 దశకాలు · 1036 శ్లోకాలు" },
+      tagline: { roman: "The story of the Bhāgavata in a hundred daśakas, addressed to the Lord of Guruvāyūr.", deva: "सौ दशकों में भागवत की कथा, गुरुवायूर के भगवान् को सम्बोधित।", tel: "వంద దశకాల్లో భాగవత కథ, గురువాయూరు స్వామిని ఉద్దేశించి చెప్పినది." },
+      gist: [
+        { roman: "The text is given below, daśaka by daśaka, in the order it is read. The book prints no division into days. Read at the pace your family or your guru has set.", deva: "पाठ नीचे दशक क्रम से दिया गया है। ग्रन्थ में दिनों का विभाजन नहीं छपा है। अपने कुल या गुरु की रीति से पढ़ें।", tel: "పాఠం కింద దశకాల వారీగా, చదివే క్రమంలోనే ఉంది. పుస్తకంలో రోజుల విభజన లేదు. మీ ఇంటి పద్ధతి ప్రకారం గానీ, గురువు చెప్పినట్టు గానీ చదవండి." },
+      ],
+    },
+    {
+      id: "gurucaritam-saptaha", deity: "guru",
+      name: { roman: "Śrī Gurucaritam Saptāha", deva: "श्रीगुरुचरितम् सप्ताह", tel: "శ్రీ గురుచరితం సప్తాహం" },
+      source: { roman: "Vāsudevānanda Sarasvatī · Dvisāhasrī, in Sanskrit", deva: "वासुदेवानन्द सरस्वती · द्विसाहस्री, संस्कृत", tel: "వాసుదేవానంద సరస్వతి · ద్విసాహస్రి, సంస్కృతం" },
+      span: { roman: "23 adhyāyas · seven days", deva: "२३ अध्याय · सात दिन", tel: "23 అధ్యాయాలు · ఏడు రోజులు" },
+      tagline: { roman: "Seven days, divided where the book itself divides them.", deva: "सात दिन, जैसा ग्रन्थ स्वयं विभाजित करता है।", tel: "ఏడు రోజులు, పుస్తకమే చెప్పిన విభజన ప్రకారం." },
+      gist: [
+        { roman: "This is the Sanskrit Gurucaritam, and its seven days are the ones its own edition prints. The days used for the Marathi Guru Caritra do not apply to it. That is a longer book.", deva: "यह संस्कृत गुरुचरितम् है, और इसके सात दिन वही हैं जो इसका अपना संस्करण छापता है। मराठी गुरुचरित्र के दिन इस पर लागू नहीं होते। वह बड़ा ग्रन्थ है।", tel: "ఇది సంస్కృత గురుచరితం. దీని ఏడు రోజుల విభజన దీని సొంత ప్రతిలోనే ఉంది. మరాఠీ గురుచరిత్ర రోజులు దీనికి వర్తించవు. అది పెద్ద గ్రంథం." },
+        { roman: "Each day begins with the worship of the book and the Śrīgurustuti. Each day ends with the closing worship and the stotra of apology, which is part of the same Gurustuti.", deva: "प्रतिदिन आरम्भ में ग्रन्थ-पूजन और श्रीगुरुस्तुति। प्रतिदिन अन्त में उत्तर-पूजन और अपराध-क्षमापन स्तोत्र, जो इसी गुरुस्तुति का भाग है।", tel: "ప్రతిరోజూ మొదట పుస్తక పూజ, శ్రీగురుస్తుతి. ప్రతిరోజూ చివర ఉత్తర పూజ, అపరాధ క్షమాపణ స్తోత్రం. ఆ స్తోత్రం ఇదే గురుస్తుతిలో ఒక భాగం." },
+      ],
+      schedules: [
+        { span: { roman: "Seven days", deva: "सात दिन", tel: "ఏడు రోజులు" }, how: { roman: "Day 1 to the end of adhyāya 4. Day 2 to 9. Day 3 to 14. Day 4 to 17. Day 5 to 19. Day 6 to 21. Day 7 to 23, and then the two rahasyas.", deva: "पहला दिन अध्याय ४ के अन्त तक। दूसरा ९ तक। तीसरा १४ तक। चौथा १७ तक। पाँचवाँ १९ तक। छठा २१ तक। सातवाँ २३ तक, फिर दोनों रहस्य।", tel: "మొదటి రోజు 4వ అధ్యాయం చివరి వరకు. రెండో రోజు 9 వరకు. మూడో రోజు 14 వరకు. నాలుగో రోజు 17 వరకు. అయిదో రోజు 19 వరకు. ఆరో రోజు 21 వరకు. ఏడో రోజు 23 వరకు, తర్వాత రెండు రహస్యాలు." } },
+      ],
+    },
+  ];\n  /* The niyama is the same for every pārāyaṇa here`,
+   "three new entries"],
 ]);
 
 console.log("parayana seam applied");

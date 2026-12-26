@@ -636,7 +636,8 @@ page also shows a "Vidhānam — soon" pill because no entry sets `vidhiText`.
 - [x] **Data fixes**: Bhāgavata month schedule (one adhyāya a day cannot finish 335);
       VSN "twice a fortnight" for Ekādaśī
 - [x] **Ruled 26 Dec 2026 (S114)**: Rāmāyaṇa, Nārāyaṇīyam and Guru Caritra DO get pārāyaṇa
-      entries (not yet built)
+      entries. BUILT 26 Dec (S114): the Gurucaritam on its edition's own seven days; Rāmāyaṇa
+      and Nārāyaṇīyam list the text with no days, since no print gives a division (user's ruling)
 - [x] **Ruled 26 Dec 2026 (S114)**: where a niyama names a phalaśruti the text does not have,
       the page says plainly that this text has none (not yet built)
 - [x] **Ruled and built 26 Dec 2026 (S114): follow the book.** GP 1349's own order is Jānakīnātha āratī (p. 4),
