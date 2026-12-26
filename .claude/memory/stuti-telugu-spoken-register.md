@@ -22,3 +22,12 @@ Rules the user approved on samples (S112):
 
 **Why:** the readers are Telugu elders at home; book Telugu reads as foreign to them.
 **How to apply:** brief every gloss-rewrite agent with these rules; change only `tel:` lines. See [[stuti-prose-register]], [[stuti-gloss-pass]].
+
+**RULING CHANGED later the same day (26 Dec 2026, S112): book Telugu is fine; only the Bible
+style is not.** The user saw ప్రణామము చేసి … నమస్కరించిరి and said "this style is fine … just not
+the bible style". So the full colloquial rewrite was STOPPED and its unchecked output reverted.
+What counts as Bible style: the -ుడు/-ుడి polite imperative (చూడుడు, కాపాడుడు, వినుడు) and
+ఏలయన/ఏలయనగా. `stotras/bin/tel_bible_sweep.py` changes exactly those (→ -ండి, → ఎందుకంటే) and
+nothing else; it ran on all files, 892 lines in 447. -ుము, -ెను, -గాక, యొక్క stay. The five files
+of the first batch (8d137ca8) stay in spoken Telugu, which the user had approved. Do not restart
+the colloquial rewrite unless the user asks again.

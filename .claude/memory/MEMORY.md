@@ -65,4 +65,4 @@
 - [stotranidhi accent check](stotranidhi-accent-check.md) — S107, 5 Dec 2026: 52 of 79 accented files agree fully; 16 vignanam-lineage files await the user’s ruling; tools and report in stotras/.
 - [Audit S106](stuti-audit-s106.md) — the 5 Dec 2026 corpus audit: report, evidence, and the refutation pass that never ran.
 - [Never assume, use data](never-assume-use-data.md) — measure lengths and rules with the engine across years before writing or ruling anything out; a wrong day is wrong even if it fixes itself tomorrow.
-- [Telugu spoken register](stuti-telugu-spoken-register.md) — tel: lines go to spoken Telugu (S112 rules); keep real words like పులకలు, change only old grammar.
+- [Telugu spoken register](stuti-telugu-spoken-register.md) — book Telugu is fine, only Bible style (చూడుడు, ఏలయన) is changed; bin/tel_bible_sweep.py, S112.

@@ -1,3 +1,5 @@
+> SUPERSEDED 26 Dec 2026 (S112): the user ruled that book Telugu is fine and only Bible style is to go. Use bin/tel_bible_sweep.py. This brief is kept for the five files rewritten under it.
+
 # Brief: rewrite the Telugu meanings in spoken Telugu (S112, 26 Dec 2026)
 
 The user is a Telugu speaker. They read the `tel:` meanings and said they sound like old
