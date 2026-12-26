@@ -271,6 +271,7 @@ def parse_colophon(c, vol, prev):
     if n is None:
         n = (prev[1] + 1) if prev and prev[0] == parvan else 1
         flag.append('number inferred')
+    body = re.split(r'इस प्रकार|॥', body)[0]       # the Hindi colophon is not part of the topic
     words = body.split()
     up = [w for w in words if w.endswith('पर्वणि') and not w.startswith(parvan)]
     topic = ' '.join(w for w in words if not w.endswith('पर्वणि') and 'ऽध्याय' not in w
