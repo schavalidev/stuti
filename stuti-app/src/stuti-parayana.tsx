@@ -137,7 +137,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
               <li key={i}>
                 <span className="vr-vidhi-n">{i + 1}</span>
                 <span className="vr-vidhi-body">
-                  <span className="vr-vidhi-detail">{parP(n, lang)}</span>
+                  <span className="vr-vidhi-detail">{parP(n.phala && p.noPhala ? P.niyamaNoPhala : n, lang)}</span>
                 </span>
               </li>
             ))}

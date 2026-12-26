@@ -639,7 +639,8 @@ page also shows a "Vidhānam — soon" pill because no entry sets `vidhiText`.
       entries. BUILT 26 Dec (S114): the Gurucaritam on its edition's own seven days; Rāmāyaṇa
       and Nārāyaṇīyam list the text with no days, since no print gives a division (user's ruling)
 - [x] **Ruled 26 Dec 2026 (S114)**: where a niyama names a phalaśruti the text does not have,
-      the page says plainly that this text has none (not yet built)
+      the page says plainly that this text has none. BUILT 26 Dec (S114): Vālmīki Sundarakāṇḍa and
+      Rudram (no hits in their corpus files); the three new entries' texts were checked and close with one
 - [x] **Ruled and built 26 Dec 2026 (S114): follow the book.** GP 1349's own order is Jānakīnātha āratī (p. 4),
       vidhi (pp. 5–8), the kāṇḍa, Cālīsā (119–123), Saṅkaṭamocana aṣṭak (123–126), Hanumān and
       Rāmāyaṇa āratīs (127), Rāma Stuti rama/27 (128). The entry's gist instead says it opens

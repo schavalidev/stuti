@@ -31,6 +31,11 @@ patchFile("stuti-parayana.tsx", [
   [`        <div className="vr-sect">\n          <div className="eyebrow">{L.t("toRecite", lang)}</div>`,
    `        <ParayanaTexts p={p} go={go} lang={lang} />\n\n        <div className="vr-sect">\n          <div className="eyebrow">{L.t("toRecite", lang)}</div>`,
    "the To-recite section"],
+  /* Where the text has no phalaśruti, the fifth rule says so instead of asking
+     for one (ruled 26 Dec 2026, S114). */
+  [`<span className="vr-vidhi-detail">{parP(n, lang)}</span>`,
+   `<span className="vr-vidhi-detail">{parP(n.phala && p.noPhala ? P.niyamaNoPhala : n, lang)}</span>`,
+   "the no-phalaśruti niyama"],
 ]);
 
 /* a corpus row has no verses until it is opened; the reader fetches it then,
@@ -106,6 +111,19 @@ patchFile("stuti-parayana-data.ts", [
     },
   ];\n  /* The niyama is the same for every pārāyaṇa here`,
    "three new entries"],
+  /* No phalaśruti: the Vālmīki Sundarakāṇḍa (sarga 68 closes without one) and
+     the Rudram (Namakam and Camakam carry none). Checked against the corpus
+     files, 26 Dec 2026, S114. */
+  [`id: "sundarakanda", deity: "hanuman",`, `id: "sundarakanda", deity: "hanuman", noPhala: true,`, "Sundarakāṇḍa has no phalaśruti"],
+  [`id: "rudram-ekadasini", deity: "shiva",`, `id: "rudram-ekadasini", deity: "shiva", noPhala: true,`, "Rudram has no phalaśruti"],
+  [`    { roman: "Close with the phalaśruti,`, `    { phala: true, roman: "Close with the phalaśruti,`, "mark the phalaśruti niyama"],
+  [`  const byId = {};\n  list.forEach((p) => { byId[p.id] = p; });\n  return { list, byId, niyama, get:`,
+   `  const niyamaNoPhala = {
+    roman: "This text has no phalaśruti, so close where the text ends. On the last day, give something away: food, a book, or the reading itself, aloud, to someone who cannot read it.",
+    deva: "इस ग्रन्थ में फलश्रुति नहीं है, इसलिए ग्रन्थ जहाँ समाप्त हो वहीं समापन करें। अन्तिम दिन कुछ दान करें: अन्न, ग्रन्थ, या किसी अपाठक को सस्वर पाठ।",
+    tel: "ఈ గ్రంథంలో ఫలశ్రుతి లేదు, కాబట్టి గ్రంథం ముగిసిన చోటనే ముగించండి. చివరి రోజు ఏదైనా దానం చేయండి: అన్నం, పుస్తకం, లేదా చదవలేని వారికి పైకి చదివి వినిపించడం." };
+  const byId = {};\n  list.forEach((p) => { byId[p.id] = p; });\n  return { list, byId, niyama, niyamaNoPhala, get:`,
+   "the no-phalaśruti niyama text"],
 ]);
 
 console.log("parayana seam applied");

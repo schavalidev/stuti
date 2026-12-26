@@ -16,7 +16,7 @@
 export const STUTI_PARAYANA = (function () {
   const list = [
     {
-      id: "sundarakanda", deity: "hanuman",
+      id: "sundarakanda", deity: "hanuman", noPhala: true,
       name: { roman: "Vālmīki Sundarakāṇḍa Pārāyaṇa", deva: "वाल्मीकि सुन्दरकाण्ड पारायण", tel: "వాల్మీకి సుందరకాండ పారాయణం" },
       source: { roman: "Vālmīki Rāmāyaṇa · Book V", deva: "वाल्मीकि रामायण · पञ्चम काण्ड", tel: "వాల్మీకి రామాయణం · పంచమ కాండ" },
       span: { roman: "68 sargas", deva: "६८ सर्ग", tel: "68 సర్గలు" },
@@ -128,7 +128,7 @@ export const STUTI_PARAYANA = (function () {
       when: { roman: "Begun on a Tuesday; Hanumān Jayantī and the Śrāvaṇa Saturdays are favoured.", deva: "मङ्गलवार से आरम्भ; हनुमान् जयन्ती और श्रावण के शनिवार श्रेष्ठ।", tel: "మంగళవారం ప్రారంభం; హనుమజ్జయంతి, శ్రావణ శనివారాలు శ్రేష్ఠం." },
     },
     {
-      id: "rudram-ekadasini", deity: "shiva",
+      id: "rudram-ekadasini", deity: "shiva", noPhala: true,
       name: { roman: "Rudra Ekādaśinī", deva: "रुद्र एकादशिनी", tel: "రుద్ర ఏకాదశిని" },
       source: { roman: "Kṛṣṇa Yajurveda · Śrī Rudram", deva: "कृष्ण यजुर्वेद · श्री रुद्रम्", tel: "కృష్ణ యజుర్వేదం · శ్రీ రుద్రం" },
       span: { roman: "11 × Namakam · 1 Camakam", deva: "११ नमकम् · १ चमकम्", tel: "11 నమకం · 1 చమకం" },
@@ -208,11 +208,15 @@ export const STUTI_PARAYANA = (function () {
     { roman: "If a day is missed, say so plainly and begin the count again — the tradition would rather have a short reading finished than a long one abandoned.",
       deva: "नागा हो जाये तो स्पष्ट कहकर गणना पुनः आरम्भ करें — अपूर्ण दीर्घ पाठ से पूर्ण लघु पाठ श्रेष्ठ है।",
       tel: "ఒక రోజు తప్పితే స్పష్టంగా చెప్పి లెక్క మళ్లీ మొదలుపెట్టాలి — సగంలో వదిలిన పెద్ద పారాయణం కంటే పూర్తయిన చిన్నదే మేలు." },
-    { roman: "Close with the phalaśruti, and give something away on the last day — food, a book, or the reading itself, aloud, to someone who cannot read it.",
+    { phala: true, roman: "Close with the phalaśruti, and give something away on the last day — food, a book, or the reading itself, aloud, to someone who cannot read it.",
       deva: "फलश्रुति से समापन; अन्तिम दिन कुछ दान करें — अन्न, ग्रन्थ, या किसी अपाठक को सस्वर पाठ।",
       tel: "ఫలశ్రుతితో ముగించాలి; చివరి రోజు ఏదైనా దానం — అన్నం, పుస్తకం, లేదా చదవలేని వారికి పైకి చదివి వినిపించడం." },
   ];
+  const niyamaNoPhala = {
+    roman: "This text has no phalaśruti, so close where the text ends. On the last day, give something away: food, a book, or the reading itself, aloud, to someone who cannot read it.",
+    deva: "इस ग्रन्थ में फलश्रुति नहीं है, इसलिए ग्रन्थ जहाँ समाप्त हो वहीं समापन करें। अन्तिम दिन कुछ दान करें: अन्न, ग्रन्थ, या किसी अपाठक को सस्वर पाठ।",
+    tel: "ఈ గ్రంథంలో ఫలశ్రుతి లేదు, కాబట్టి గ్రంథం ముగిసిన చోటనే ముగించండి. చివరి రోజు ఏదైనా దానం చేయండి: అన్నం, పుస్తకం, లేదా చదవలేని వారికి పైకి చదివి వినిపించడం." };
   const byId = {};
   list.forEach((p) => { byId[p.id] = p; });
-  return { list, byId, niyama, get: (id) => byId[id] || null };
+  return { list, byId, niyama, niyamaNoPhala, get: (id) => byId[id] || null };
 })();
