@@ -165,11 +165,15 @@ def build(path):
             state = 'after_colophon' if END.search(t) else 'colophon_sa'
             continue
         if t.startswith('इस प्रकार श्रीमहाभारत'):
-            state = 'colophon_hi'; continue
+            state = 'colophon_hi'; chi = 0; continue
         if state == 'colophon_hi':
-            if '॥' in t:
-                state = 'after_colophon'
-            continue
+            chi += 1
+            if re.search(r'ऽध्यायः\s*$', t) and len(t) < 40 or chi > 3:
+                state = 'after_colophon'   # the Hindi colophon ran out without its ॥
+            else:
+                if '॥' in t:
+                    state = 'after_colophon'
+                continue
         m = re.search(r'कुल\s+([०-९]+)\s+श्लोक', t)
         if m and t.startswith('('):
             cur['gp_total'] = dnum(m.group(1)); continue
