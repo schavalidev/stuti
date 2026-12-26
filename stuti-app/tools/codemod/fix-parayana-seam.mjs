@@ -63,6 +63,10 @@ patchFile("stuti-parayana-data.ts", [
   [`how: { roman: "The lighter keeping — twice a fortnight and once a week.", deva: "सरल रीति — पक्ष में दो बार, सप्ताह में एक बार।", tel: "తేలికైన పద్ధతి — పక్షానికి రెండుసార్లు, వారానికి ఒకసారి." }`,
    `how: { roman: "The lighter keeping — once each fortnight, on Ekādaśī, and once each week, on Saturday.", deva: "सरल रीति — प्रत्येक पक्ष में एक बार, एकादशी को; और प्रत्येक सप्ताह में एक बार, शनिवार को।", tel: "తేలికైన పద్ధతి — ప్రతి పక్షంలో ఒకసారి, ఏకాదశి నాడు; ప్రతి వారం ఒకసారి, శనివారం నాడు." }`,
    "the VSN Ekādaśī keeping"],
+  /* the Mānasa reading in the Gītā Press book's own order (ruled S114) */
+  [`{ roman: "The reading opens with the Śrī Rāma Stuti and the maṅgalācaraṇa dohās, and closes with the Hanumān Cālīsā and an āratī. That closing is not optional in practice — it is how the pāṭh is known to be finished.", deva: "पाठ श्रीराम स्तुति और मङ्गलाचरण के दोहों से आरम्भ होता है, हनुमान् चालीसा तथा आरती से समाप्त। यह समापन व्यवहार में अनिवार्य है।", tel: "పాఠం శ్రీరామ స్తుతి, మంగళాచరణ దోహాలతో మొదలవుతుంది; హనుమాన్ చాలీసా, ఆరతితో ముగుస్తుంది. ఆచారంలో ఈ ముగింపు తప్పనిసరి — పాఠం పూర్తయిందని తెలిసేది ఇలానే." }`,
+   `{ roman: "The reading follows the order of the Gītā Press book. It opens with the Jānakīnātha āratī and the pārāyaṇa-vidhi, then the kāṇḍa. It closes with the Hanumān Cālīsā, the Saṅkaṭamocana Aṣṭak, the Hanumān and Rāmāyaṇa āratīs, and the Śrī Rāma Stuti. That closing is how the pāṭh is known to be finished.", deva: "पाठ गीताप्रेस की पुस्तक के क्रम से होता है। आरम्भ श्रीजानकीनाथजी की आरती और पारायण-विधि से, फिर काण्ड। समापन हनुमान् चालीसा, संकटमोचन हनुमानाष्टक, श्रीहनुमान्जी तथा श्रीरामायणजी की आरती, और श्रीराम स्तुति से। इसी समापन से पाठ पूर्ण माना जाता है।", tel: "పాఠం గీతాప్రెస్ పుస్తకంలోని క్రమంలోనే జరుగుతుంది. జానకీనాథ ఆరతి, పారాయణ విధితో మొదలై, తర్వాత కాండ. హనుమాన్ చాలీసా, సంకటమోచన హనుమానష్టకం, హనుమాన్ ఆరతి, రామాయణ ఆరతి, శ్రీరామ స్తుతితో ముగుస్తుంది. ఈ ముగింపుతోనే పాఠం పూర్తయినట్టు." }`,
+   "the Mānasa gist order"],
 ]);
 
 console.log("parayana seam applied");

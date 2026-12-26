@@ -100,11 +100,16 @@ function orderFor(id: string, lang: string): Item[] {
     const cuts = [[1, 5], [6, 12], [13, 21], [22, 28], [29, 36], [37, 43], [44, 51], [52, 60], [61, 68]];
     cuts.forEach(([a, b], i) => { head(lbl("day", lang, i + 1)); range(a, b).forEach((n) => add("rama/valmiki_sundarakanda/" + pad(n), num(n, lang))); });
   } else if (id === "manasa-sundarkand") {
+    /* the order of the Gītā Press Sundarkāṇḍ (code 1349), ruled S114: Jānakīnātha
+       āratī (p. 4), vidhi (5–8), the kāṇḍa, Cālīsā (119–123), Saṅkaṭamocana
+       aṣṭak (123–126), Hanumān and Rāmāyaṇa āratīs (127), Rāma Stuti (128) */
+    add("rama/25", "");
     add("rama/sundarkand/00_parayana_vidhi", "");
     add("rama/sundarkand/00", num(0, lang));
     range(1, 12).forEach((n) => add("rama/sundarkand/" + pad(n), num(n, lang)));
-    const c = bundled("hanuman", /c[aā]l[iī]s[aā]/i, /awadhi/i) || m.get("hanuman/02");
+    const c = m.get("hanuman/32") || bundled("hanuman", /c[aā]l[iī]s[aā]/i, /awadhi/i) || m.get("hanuman/02");
     if (c) out.push({ h: c, no: "" });
+    ["hanuman/29", "hanuman/30", "rama/24", "rama/27"].forEach((k) => add(k, ""));
   } else if (id === "devi-mahatmyam") {
     head(lbl("purvanga", lang));
     ["devi/durga/05", "devi/durga/03", "devi/durga/04", "devi/durga/41"].forEach((c) => add(c, ""));

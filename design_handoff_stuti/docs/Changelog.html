@@ -102,6 +102,10 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
   <div class="release-body">
     <h2 class="release-title">The text is data, so the engine may read it as data</h2>
     <div class="entry">
+      <div class="entry-head"><span class="tag tag-chg">Changed</span><h3>The Mānasa Sundarkāṇḍ is read in the order its book prints</h3></div>
+      <p>The page said the reading opened with the Śrī Rāma Stuti and closed with the Cālīsā and "an āratī", without saying which. The Gītā Press Sundarkāṇḍ, which every one of these texts comes from, says otherwise. It opens with the Jānakīnātha āratī and the pārāyaṇa-vidhi. After the kāṇḍa it prints the Hanumān Cālīsā, the Saṅkaṭamocana Aṣṭak, the Hanumān and Rāmāyaṇa āratīs together on one page, and the Rāma Stuti last. The user ruled to follow the book, so the page's text list and its description now run in that order. The Cālīsā and the Rāma Stuti shown are the book's own printings. The order lives in the hand-authored pārāyaṇa module and the description in fix-parayana-seam.mjs, so a re-port keeps both. The designer should carry the new description too.</p>
+    </div>
+    <div class="entry">
       <div class="entry-head"><span class="tag tag-new">New</span><h3>The app wears the Anuṣṭhānam mark</h3></div>
       <p>The kalaśa that stood on the home screen and the launcher was drawn for the old name. The app has been Anuṣṭhānam since late November, and the icon still said otherwise. The new mark is a lotus holding a lamp, under an arc, on a pale rose ground, with the name set below it.</p>
       <p>Every icon is cut from the same two pieces. The square icons — the browser tab, the Apple touch icon, the Android launcher — use the whole tile, name and all. Where the platform crops to a circle, the maskable web icon and the Android adaptive foreground, the name would be cut through, so those use the lotus alone on the same ground. The splash screen follows. The generator, stuti-app/tools/make-icons.py, now reads both pieces from design_handoff_stuti/app/assets, so the next change of mark is one file and one command.</p>
