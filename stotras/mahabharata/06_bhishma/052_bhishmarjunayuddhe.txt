@@ -10,7 +10,7 @@ Sort: 6052
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 72 verses here. Verse numbers not found by the reader, to be checked against the page: 1, 2. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 72 verses here. Verse numbers not found by the reader, to be checked against the page: 1, 2. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 70, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
@@ -32,10 +32,10 @@ hi: इस प्रकार युद्ध आरम्भ हो जान�
 --- verse 3 ---
 deva:
 तेषां मध्ये स्थितो राजन् पुत्रो दुर्योधनस्तव ।
-अब्रवीत् तावकान् सर्वान् युद्ध ्यध्वमिति दंशिताः ॥
+अब्रवीत् तावकान् सर्वान् युद्ध्यध्वमिति दंशिताः ॥
 iast:
 teṣāṁ madhye sthito rājan putro duryodhanastava |
-abravīt tāvakān sarvān yuddha yadhvamiti daṁśitāḥ ||
+abravīt tāvakān sarvān yuddhyadhvamiti daṁśitāḥ ||
 hi: संजयने कहा— राजन्! आपके पुत्रोंने पाण्डवोंके साथ जिस प्रकार युद्ध किया, वह बताता हूँ, सुनिये । जब सब सेनाओंकी व्यूह-रचना हो गयी, तब समस्त सेना एक होकर एक अपार महासागरके समान प्रतीत होने लगी । उसमें सब ओर रथ आदिमें आबद्ध सुन्दर ध्वजा फहराती दिखायी देती थी । उसे देखकर सैनिकोंके बीचमें खड़ा हुआ आपका पुत्र दुर्योधन आपके सभी योद्धाओंसे इस प्रकार बोला—“कवचधारी वीरो! युद्ध आरम्भ करो”
 
 --- verse 4 ---

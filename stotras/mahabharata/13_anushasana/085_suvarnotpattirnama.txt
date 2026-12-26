@@ -10,7 +10,7 @@ Sort: 13085
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 168 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 168 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 167, plus the closing colophon printed unnumbered.
 
@@ -631,10 +631,10 @@ hi: यद्यपि गंगाजी उस गर्भको धारण
 --- verse 70 ---
 deva:
 सा समुत्सृज्य तं दुःखाद् दीप्तवैश्वानरप्रभम् ।
-दर्शयामास चाग्निस्तं तदा गंगां भॄगूद्वह ॥
+दर्शयामास चाग्निस्तं तदा गंगां भृगूद्वह ॥
 iast:
 sā samutsṛjya taṁ duḥkhād dīptavaiśvānaraprabham |
-darśayāmāsa cāgnistaṁ tadā gaṁgāṁ bhṝgūdvaha ||
+darśayāmāsa cāgnistaṁ tadā gaṁgāṁ bhṛgūdvaha ||
 
 --- verse 71 ---
 deva:
@@ -718,7 +718,7 @@ deva:
 iast:
 hiraṇyaretā iti vai ṛṣibhirvibudhaistathā |
 pṛthivī ca tadā devī khyātā vasumatīti vai ||
-hi: इन्हीं समस्त कर्मों और गुणोंके कारण देवता तथा ऋषि संसारमें अग्निको हिरण्यरेताके नामसे पुकारते हैं । उस समय अग्निजनित हिरण्य (वसु) धारण करनेके कारण पृथ्वीदेवी वसुमती नामसे विख्यात हुर्इं॥
+hi: इन्हीं समस्त कर्मों और गुणोंके कारण देवता तथा ऋषि संसारमें अग्निको हिरण्यरेताके नामसे पुकारते हैं । उस समय अग्निजनित हिरण्य (वसु) धारण करनेके कारण पृथ्वीदेवी वसुमती नामसे विख्यात हुइर्ं॥
 
 --- verse 80 ---
 deva:
@@ -892,7 +892,7 @@ hi: महात्मा वरुण पशुपतिके यज्ञम�
 
 --- verse 99 ---
 deva:
-तस्य शुक्रस्य विस्पन्दान् पांसू्न् संगृह्य भूमितः ।
+तस्य शुक्रस्य विस्पन्दान् पांसून् संगृह्य भूमितः ।
 त्रास्यत् पूषा कराभ्यां वै तस्मिन्नेव हुताशने ॥
 iast:
 tasya śukrasya vispandān pāṁsūn saṁgṛhya bhūmitaḥ |
@@ -1293,7 +1293,7 @@ deva:
 iast:
 te tvanenaiva rūpeṇa prajaniṣyanti vai prajāḥ |
 sthāpayiṣyanti cātmānaṁ yugādinidhane tathā ||
-hi: “वे प्रजापतिगण इसी रूपसे प्रजाओंको उत्पन्न करेंगे और सॄष्टिके प्रारम्भसे लेकर प्रलयपर्यन्त अपनेआपको मर्यादामें स्थापित किये रहेंगे”
+hi: “वे प्रजापतिगण इसी रूपसे प्रजाओंको उत्पन्न करेंगे और सृष्टिके प्रारम्भसे लेकर प्रलयपर्यन्त अपनेआपको मर्यादामें स्थापित किये रहेंगे”
 
 --- verse 145 ---
 deva:

@@ -10,7 +10,7 @@ Sort: 13031
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 36 verses here. Verse numbers not found by the reader, to be checked against the page: 25. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 36 verses here. Verse numbers not found by the reader, to be checked against the page: 25. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 35, plus the closing colophon printed unnumbered.
 
@@ -50,10 +50,10 @@ hi: एक समयकी बात है, देवर्षि नारद�
 --- verse 4 ---
 deva:
 बहुमानपरस्तेषु भगवन् यान् नमस्यसि ।
-शक्यं चेच्छ्रोतुमस्माभिब्रू्रह्येतद् धर्मवित्तम ॥
+शक्यं चेच्छ्रोतुमस्माभिर्ब्रूह्येतद् धर्मवित्तम ॥
 iast:
 bahumānaparasteṣu bhagavan yān namasyasi |
-śakyaṁ cecchrotumasmābhibrūrahyetad dharmavittama ||
+śakyaṁ cecchrotumasmābhirbrūhyetad dharmavittama ||
 hi: “प्रभो! धर्मात्माओंमें श्रेष्ठ नारदजी! आपके हृदयमें जिनके प्रति बहुत बड़ा आदर है तथा आप भी जिनके सामने मस्तक झुकाते हैं, वे कौन हैं? यदि हमें सुनाना उचित समझें तो आप उन पूज्य पुरुषोंका परिचय दीजिये”
 
 --- verse 5 ---
@@ -122,10 +122,10 @@ hi: यादव! जो लोग वनमें फल-मूल खाकर
 
 --- verse 12 ---
 deva:
-ये भॄत्यभरणे शक्ताः सततं चातिथिव्रताः ।
+ये भृत्यभरणे शक्ताः सततं चातिथिव्रताः ।
 भुञ्जते देवशेषाणि तान् नमस्यामि यादव ॥
 iast:
-ye bhṝtyabharaṇe śaktāḥ satataṁ cātithivratāḥ |
+ye bhṛtyabharaṇe śaktāḥ satataṁ cātithivratāḥ |
 bhuñjate devaśeṣāṇi tān namasyāmi yādava ||
 hi: जो माता-पिता, कुटुम्बीजन एवं सेवक आदि भरण-पोषणके योग्य व्यक्तियोंका पालन करनेमें समर्थ हैं, जिन्होंने सदा अतिथिसेवाका व्रत ले रखा है तथा जो देवयज्ञसे बचे हुए अन्नको ही भोजन करते हैं, मैं उन्हींके सामने नतमस्तक होता हूँ
 

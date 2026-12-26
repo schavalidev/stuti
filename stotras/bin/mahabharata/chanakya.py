@@ -76,6 +76,11 @@ def tokens(s):
             out += [IMAT, ANU]; i += 1; continue
         if c == 'Ì':   # i-matra carrying a reph for the next syllable (वÌजत = वर्जित)
             out.append(FREPH); out.append(IMAT); i += 1; continue
+        if c == '˝' and i + 1 < len(s) and s[i + 1] == '˝':
+            i += 1; continue           # the typesetter's doubled ्र
+        if c == ' ' and out and out[-1].endswith(H) and out[-1] != H and i + 1 < len(s) \
+                and M.get(s[i + 1], '')[:1] >= 'क' and M.get(s[i + 1], '')[:1] <= 'ह':
+            i += 1; continue           # a space left inside a conjunct after a half form
         if c == 'Ê' and out and out[-1].endswith(H) and out[-1] not in (H,):
             out[-1] = out[-1][:-1]; i += 1; continue
         out.append(M.get(c, c))
@@ -136,6 +141,8 @@ def reorder(t):
     s = s.replace(H + H, H).replace('ृृ', 'ॄ')
     s = re.sub('([ंँ])([ािीुूृॄेैोौ]+)', r'\2\1', s)
     s = re.sub('([ािीुूृॄेैोौ]+)(्र)', r'\2\1', s)       # ˝ typed after the matra
+    s = re.sub('ॄ(?=[क-ढत-धप-ह])', 'ृ', s)          # ॄ is long ṝ only before न/ण (पितॄन्)
+    s = re.sub('र्([अआइईउऊएऐओऔ])', r'\1र्', s)        # reph typed before an initial vowel
     for x, y in (('ोे', 'ो'), ('ेो', 'ो'), ('ुु', 'ु'), ('ूू', 'ू'), ('ॄृ', 'ॄ'), ('ॄॄ', 'ॄ'),
                  ('ैै', 'ै'), ('़़', '़'), ('ंं', 'ं'), ('ाा', 'ा')):
         s = s.replace(x, y)

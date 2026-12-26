@@ -10,7 +10,7 @@ Sort: 12282
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 65 verses here. Its own count at the foot of the adhyāya is 66. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 65 verses here. Its own count at the foot of the adhyāya is 66. 1 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 65, plus 1 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
@@ -433,10 +433,10 @@ hi: अप्सराएँ बोलीं— देवेश पिताम�
 --- verse 46 ---
 deva:
 रजस्वलासु नारीषु यो वै मैथुनमाचरेत् ।
-तमेषा यास्यति क्षिपं्र व्येतु वो मानसो ज्वरः ॥
+तमेषा यास्यति क्षिप्रं व्येतु वो मानसो ज्वरः ॥
 iast:
 rajasvalāsu nārīṣu yo vai maithunamācaret |
-tameṣā yāsyati kṣipaṁra vyetu vo mānaso jvaraḥ ||
+tameṣā yāsyati kṣipraṁ vyetu vo mānaso jvaraḥ ||
 hi: ब्रह्माजीने कहा— जो पुरुष रजस्वला स्त्रियोंके साथ मैथुन करेगा, उसपर यह ब्रह्महत्या शीघ्र चली जायगी; अतः तुम्हारी यह मानसिक चिन्ता दूर हो जानी चाहिये
 
 --- verse 47 ---

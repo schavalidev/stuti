@@ -10,7 +10,7 @@ Sort: 13111
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 133 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 133 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 132, plus the closing colophon printed unnumbered.
 
@@ -215,10 +215,10 @@ hi: दिन और रात भी इस जगत्के सम्पू�
 --- verse 23 ---
 deva:
 एतैश्च सह धर्मोऽपि तं जीवमनुगच्छति ।
-त्वगस्थिमांसं शुकं्र च शोणितं च महामते ॥
+त्वगस्थिमांसं शुक्रं च शोणितं च महामते ॥
 iast:
 etaiśca saha dharmo'pi taṁ jīvamanugacchati |
-tvagasthimāṁsaṁ śukaṁra ca śoṇitaṁ ca mahāmate ||
+tvagasthimāṁsaṁ śukraṁ ca śoṇitaṁ ca mahāmate ||
 hi: महामते! त्वचा, अस्थि, मांस, शुक्र और शोणित— ये सब धातु निष्प्राण शरीरका परित्याग कर देते हैं अर्थात् ये उस शरीरधारी जीवात्माका साथ छोड़ देते हैं, एक धर्म ही उसके साथ जाता है॥२३ ॥
 
 --- verse 24 ---

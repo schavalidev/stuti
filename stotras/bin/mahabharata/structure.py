@@ -295,7 +295,7 @@ if __name__ == '__main__':
             if k < len(cut) - 2:
                 b['colophon'] = ''; b['gp_total'] = None; b['missing_colophon'] = True
             adhy.append(b)
-    vol = int(re.search(r'v(\d)\.jsonl', sys.argv[1]).group(1))
+    vol = int(re.search(r'[vw](\d)\.jsonl', sys.argv[1]).group(1))
     prev = None
     for a in adhy:
         a['col'] = parse_colophon(a['colophon'], vol, prev) if a['colophon'] else None

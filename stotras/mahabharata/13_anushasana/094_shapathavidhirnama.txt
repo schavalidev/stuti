@@ -10,7 +10,7 @@ Sort: 13094
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 54 verses here. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 54, plus the closing colophon printed unnumbered.
 
@@ -286,11 +286,11 @@ hi: दिलीप बोले— जो आपका कमल चुरा�
 --- verse 24 ---
 deva:
 शुक्र उवाच
-वॄथामांसं समश्नातु दिवा गच्छतु मैथुनम् ।
+वृथामांसं समश्नातु दिवा गच्छतु मैथुनम् ।
 प्रेष्यो भवतु राज्ञश्च यस्ते हरति पुष्करम् ॥
 iast:
 śukra uvāca
-vṝthāmāṁsaṁ samaśnātu divā gacchatu maithunam |
+vṛthāmāṁsaṁ samaśnātu divā gacchatu maithunam |
 preṣyo bhavatu rājñaśca yaste harati puṣkaram ||
 hi: शुक्रने कहा— जो आपका कमल चुराकर ले गया हो, उसे मांस खानेका, दिनमें मैथुन करनेका और राजाकी नौकरी करनेका पाप लगे जमदग्निरुवाच
 
@@ -552,10 +552,10 @@ hi: आज मैंने आपलोगोंके मुखसे उस �
 
 --- verse 49 ---
 deva:
-तदिदं गृहृातां विद्वन् पुष्करं द्विजसत्तम ।
+तदिदं गृह्यतां विद्वन् पुष्करं द्विजसत्तम ।
 अतिक्रमं मे भगवन् क्षन्तुमर्हस्यनिन्दित ॥
 iast:
-tadidaṁ gṛhṛtāṁ vidvan puṣkaraṁ dvijasattama |
+tadidaṁ gṛhyatāṁ vidvan puṣkaraṁ dvijasattama |
 atikramaṁ me bhagavan kṣantumarhasyanindita ||
 hi: द्विजश्रेष्ठ! विद्वन्! अब आप अपने ये कमल लीजिये । भगवन्! अनिन्दनीय महर्षे! मेरा अपराध क्षमा कीजिये
 

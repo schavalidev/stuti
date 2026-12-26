@@ -10,7 +10,7 @@ Sort: 12284
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 203 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 203 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 2 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 202, plus the closing colophon printed unnumbered.
 
@@ -698,10 +698,10 @@ hi: समुद्र और आकाशके समान अपार, अ�
 
 --- verse 75 ---
 deva:
-भवच्छरीरे पश्यामि सोममगिं्न जलेश्वरम् ।
+भवच्छरीरे पश्यामि सोममग्निं जलेश्वरम् ।
 आदित्यमथ वै विष्णुं ब्रह्माणं च बृहस्पतिम् ॥
 iast:
-bhavaccharīre paśyāmi somamagiṁna jaleśvaram |
+bhavaccharīre paśyāmi somamagniṁ jaleśvaram |
 ādityamatha vai viṣṇuṁ brahmāṇaṁ ca bṛhaspatim ||
 hi: मैं आपके शरीरमें सोम, अग्नि, वरुण, सूर्य, विष्णु, ब्रह्मा तथा बृहस्पतिको भी देख रहा हूँ
 
@@ -1353,10 +1353,10 @@ hi: दीक्षित (यज्ञकी दीक्षा लेनेव
 
 --- verse 148 ---
 deva:
-क ामो बिन्दुरणुः स्थूलः कर्णिकारस्रजप्रियः ।
+कामो बिन्दुरणुः स्थूलः कर्णिकारस्रजप्रियः ।
 नन्दीमुखो भीममुखः सुमुखो दुर्मुखोऽमुखः ॥
 iast:
-ka mo binduraṇuḥ sthūlaḥ karṇikārasrajapriyaḥ |
+kāmo binduraṇuḥ sthūlaḥ karṇikārasrajapriyaḥ |
 nandīmukho bhīmamukhaḥ sumukho durmukho'mukhaḥ ||
 
 --- verse 149 ---

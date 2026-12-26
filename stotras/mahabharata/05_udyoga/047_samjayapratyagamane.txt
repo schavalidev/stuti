@@ -10,7 +10,7 @@ Sort: 5047
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 3, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 17 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 17 verses here. Verse numbers not found by the reader, to be checked against the page: 1. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 16, plus the closing colophon printed unnumbered.
 
@@ -96,10 +96,10 @@ hi: जनमेजय! उस समय परिघके समान सु�
 
 --- verse 11 ---
 deva:
-शुशुभे सा सभा राजन् ंसिहैरिव गिरेर्गुहा ।
+शुशुभे सा सभा राजन् सिंहैरिव गिरेर्गुहा ।
 ते प्रविश्य महेष्वासाः सभां सर्वे महौजसः ॥
 iast:
-śuśubhe sā sabhā rājan ṁsihairiva girerguhā |
+śuśubhe sā sabhā rājan siṁhairiva girerguhā |
 te praviśya maheṣvāsāḥ sabhāṁ sarve mahaujasaḥ ||
 hi: महान् धनुष धारण करनेवाले तथा सूर्यके समान कान्तिमान् उन समस्त महातेजस्वी नरेशोंने सभामें प्रवेश करके वहाँ बिछे हुए विचित्र आसनोंको सुशोभित किया॥११ ॥
 

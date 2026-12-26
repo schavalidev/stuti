@@ -10,7 +10,7 @@ Sort: 12229
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 5, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 25 verses here. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 25 verses here. In 1 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 25, plus the closing colophon printed unnumbered.
 
@@ -236,10 +236,10 @@ hi: जो मनीषी पुरुष उत्तम गति प्र�
 --- verse 24 ---
 deva:
 सर्वतश्च समाहृत्य क्रतून् सर्वान् जितेन्द्रियः ।
-प्राप्नोति ब्रह्मणः स्थानं यत्परं प्रकृतेध्रु्रवम् ॥
+प्राप्नोति ब्रह्मणः स्थानं यत्परं प्रकृतेर्ध्रुवम् ॥
 iast:
 sarvataśca samāhṛtya kratūn sarvān jitendriyaḥ |
-prāpnoti brahmaṇaḥ sthānaṁ yatparaṁ prakṛtedhruravam ||
+prāpnoti brahmaṇaḥ sthānaṁ yatparaṁ prakṛterdhruvam ||
 hi: मनुष्यको चाहिये कि सारे काम्य-कर्मोंका परित्याग करके सम्पूर्ण इन्द्रियोंको वशमें कर ले । फिर वहप्रकृतिसे परे अविनाशी ब्रह्मपदको प्राप्त हो जाता है
 
 --- verse 25 ---

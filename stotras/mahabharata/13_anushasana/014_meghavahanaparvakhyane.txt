@@ -10,7 +10,7 @@ Sort: 13014
 
 Source / recension: Base text and authority: the Gītā Press, Gorakhpur Mahābhārata with Hindi translation (six volumes), volume 6, from the Press's own digital PDF on archive.org (`20221031_20221031_0328`), whose text layer is the typesetter's own in the Chanakya font. It was converted to Unicode with `bin/mahabharata/chanakya.py`, whose glyph table was read off the embedded font's outlines and checked line by line against the independent Chanakya decoder of `bin/bhagavata/`. The verse numbering, the adhyāya division and the colophon are the print's own. The Hindi in the `hi` field is the Gītā Press's own translation printed beneath each verse. The IAST was generated mechanically from the Devanāgarī with `bin/dev2iast.py`. Tools: `bin/mahabharata/`.
 
-Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 429 verses here. 4 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
+Recension note: Text-only file, written 26 Dec 2026 (session S117). The `hi` field is the Gītā Press's own Hindi translation; English and Telugu meanings have not yet been written. The print numbers 429 verses here. 4 unit(s) printed in round brackets without a number are the Southern (dākṣiṇātya) additional readings that the Gītā Press includes; they are kept in brackets, as printed. Where the print translates several verses together, the Hindi stands under the last verse of the group. In 2 place(s) the reading of the Chanakya text layer was malformed Devanāgarī and the word was taken from the Unicode retypesetting of the same Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur). Not yet collated against the Poona critical edition (GRETIL) or against a page scan of the print.
 
 Verse count: 429, plus 4 bracketed Southern reading(s), plus the closing colophon printed unnumbered.
 
@@ -1582,10 +1582,10 @@ hi: उन्होंने सम्पूर्ण देवताओंस�
 --- verse 173 ---
 deva:
 सुधावदातं रक्ताक्षं स्तब्धकर्णं मदोत्कटम् ।
-आवेष्टितकरं घोरं चतुर्दंष्टं्र महागजम् ॥
+आवेष्टितकरं घोरं चतुर्दंष्ट्रं महागजम् ॥
 iast:
 sudhāvadātaṁ raktākṣaṁ stabdhakarṇaṁ madotkaṭam |
-āveṣṭitakaraṁ ghoraṁ caturdaṁṣṭaṁra mahāgajam ||
+āveṣṭitakaraṁ ghoraṁ caturdaṁṣṭraṁ mahāgajam ||
 
 --- verse 174 ---
 deva:
@@ -2533,10 +2533,10 @@ hi: गोविन्द! धूमरहित आगकी ज्वाला
 
 --- verse 271 ---
 deva:
-दॄष्टवानस्मि गोविन्द तदस्त्रं रुद्रसंनिधौ ।
+दृष्टवानस्मि गोविन्द तदस्त्रं रुद्रसंनिधौ ।
 परशुस्तीक्ष्णधारश्च दत्तो रामस्य यः पुरा ॥
 iast:
-dṝṣṭavānasmi govinda tadastraṁ rudrasaṁnidhau |
+dṛṣṭavānasmi govinda tadastraṁ rudrasaṁnidhau |
 paraśustīkṣṇadhāraśca datto rāmasya yaḥ purā ||
 
 --- verse 272 ---
@@ -3573,7 +3573,7 @@ hi: कुन्तीनन्दन! जो सम्पूर्ण देव
 
 --- verse 387 ---
 deva:
-किरीटिनं गदिनं शूलपाणि्ां ।
+किरीटिनं गदिनं शूलपाणिं ।
 व्याघ्राजिनं जटिलं दण्डपाणिम् ।
 पिनाकिनं वज्रिणं तीक्ष्णदंष्ट्रं ।
 शुभाङ्गदं व्यालयज्ञोपवीतम् ॥

@@ -163,6 +163,11 @@ def write_adhyaya(a, vol, dry=False):
     if any(v.get('hi_range') for v in verses):
         notes.append('Where the print translates several verses together, the Hindi stands under '
                      'the last verse of the group.')
+    nfix = sum(v.get('wit_fixes', 0) for v in verses)
+    if nfix:
+        notes.append(f'In {nfix} place(s) the reading of the Chanakya text layer was malformed '
+                     f'Devanāgarī and the word was taken from the Unicode retypesetting of the same '
+                     f'Gītā Press volume (archive.org mahabharata-gita-press-gorakhpur).')
     if col.get('flag'):
         notes.append('Structure note: ' + '; '.join(col['flag']) + '.')
     if p[0] == 'भीष्म' and 25 <= n <= 42:
