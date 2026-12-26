@@ -27,6 +27,18 @@ import tel_rewrite as TR
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TW = re.compile(r'[\u0c00-\u0c7f]+')
 NEVER = {'ఇనుడు', 'విందుడు'}
+# Commands that the -ుము test misses, because the corpus has no -ుము form of the same verb.
+# Found by their verb endings (-ించుడు, -ింపుడు, -ొనుడు, -పోవుడు, -ండుడు …) and read one by one;
+# nouns with the same endings (విరించుడు, వక్రతుండుడు, అల్లుడు, మార్తాండుడు) are not in it.
+EXTRA = set('''పోషించుడు ఆచరించుడు కీర్తించుడు అనుసరించుడు ఊరకుండుడు పఠించుడు అర్పించుడు
+ఆరంభింపుడు తెప్పించుడు తీసుకొనిపోవుడు వెళ్ళగొట్టుడు సృజించుడు అలంకరించుడు నిర్వర్తింపుడు
+తెప్పింపుడు నిర్మింపుడు అంటించుడు అలంకరింపుడు తెచ్చిపెట్టుడు పట్టుడు పోవుడు విశ్వసింపుడు
+భక్షించుకొనుడు కాల్చివేయుడు ఖండించుడు శిక్షింపుడు మండింపుడు నశించుడు ప్రార్థించుడు ముగించుడు
+పరిశీలింపుడు సత్కరింపుడు నియోగింపుడు ఏర్పరచుకొనుడు జీవించియుండుడు పుట్టించుడు పొందింపుడు
+నిర్వర్తించుడు జన్మించుడు మూసుకొనుడు నిలబెట్టుడు విరమింపుడు లేకుండుడు మథింపుడు సంచరింపుడు
+తీసుకొనుడు కట్టించుడు గురిచేయుడు కట్టివేయుడు నిర్ణయించుడు వెలిగింపుడు కాకుండుడు సమర్పింపుడు
+జపించుడు అభ్యసించుడు మూసికొనుడు సంతోషింపుడు మథించుడు దర్శింపుడు స్పృశించుడు కొనిపోవుడు
+స్పృశింపుడు నడిపించుడు జన్మింపజేయుడు'''.split())
 FINAL_ONLY = {'ఎక్కుడు', 'తిరుగుడు', 'చెప్పుడు', 'చూపుడు', 'కట్టుడు', 'పాడుడు'}
 PUNCT_AFTER = re.compile(r'^[\s]*([.!?,;:—\-"\'”’)]|$)')
 
@@ -45,7 +57,7 @@ def imperatives(paths):
         lines = open(p, encoding='utf-8').read().split('\n')
         for n, inline in TR.fields(lines):
             W.update(TW.findall(TR.text_of(lines, n, inline)))
-    return {w for w in W if w.endswith(('ుడు', 'ుడి')) and W.get(w[:-2] + 'ము', 0) >= 2} - NEVER
+    return ({w for w in W if w.endswith(('ుడు', 'ుడి')) and W.get(w[:-2] + 'ము', 0) >= 2} | EXTRA) - NEVER
 
 
 def convert(w):
@@ -54,6 +66,8 @@ def convert(w):
         return b[:-4] + 'ించకండి'
     if w.endswith(('ింపుడు', 'ింపుడి')):
         return w[:-6] + 'ించండి'
+    if w.endswith(('పోవుడు', 'పోవుడి')):        # తీసుకొనిపోవుడు → తీసుకొనిపోండి
+        return w[:-5] + 'ోండి'
     if w.endswith(('ొనుడు', 'ొనుడి')):
         return w[:-5] + 'ోండి'
     return b + 'ండి'
