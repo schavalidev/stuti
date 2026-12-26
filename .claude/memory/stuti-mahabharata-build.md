@@ -1,20 +1,20 @@
 ---
 name: stuti-mahabharata-build
-description: "Mahābhārata begun 26 Dec 2026 (S117) from GP's digital six volumes on archive.org; vol 1 decoded by glyph re-shaping, vols 2/3/5/6 Chanakya, vol 4 scan only; read stotras/bin/mahabharata/README.md first"
+description: "Mahābhārata TEXT WRITTEN 26 Dec 2026 (S117): 2,113 adhyāya files in stotras/mahabharata/, GP Sanskrit + GP Hindi, no en/tel; open fixes listed in stotras/bin/mahabharata/README.md"
 metadata:
   node_type: memory
   type: project
   originSessionId: a93ba669-d1a4-40f7-90ad-b27dfbaa8d94
-  modified: 2026-12-26T11:01:09.499Z
+  modified: 2026-12-26T14:25:26.129Z
 ---
 
-Started 26 Dec 2026 (S117). The user asked to "start mahabharata, use as many agents as you can" and ruled "gita press is authentic", so GP is the base and GRETIL's Poona edition is a witness only.
+Written in full on 26 Dec 2026 (S117), on the user's ask to "finish mahabharatha by 10:30pm" with as many agents as possible. GP is the base ("gita press is authentic"); GRETIL's Poona text is a witness only and has not been collated yet.
 
-The source is archive.org `20221031_20221031_0328`, GP's six volumes as digital PDFs, with copies in `stotras/bin/cache/gitapress_mahabharata/`.
-- Vol 1 is Unicode Noto Sans Devanāgarī 1.06. Its glyph ids equal the 1.05 release, so `decode.py` recovers exact text by shaping syllables and verifying the round trip. 43 of 62,695 lines still fail. The uploader calls vol 1 a draft, so collate it against a GP scan before writing.
-- Vols 2, 3, 5 and 6 are in Chanakya, a legacy encoding, and need their own reader.
-- Vol 4 is a scan only.
+- The 2,113 files sit in 18 parvan folders under `stotras/mahabharata/`. They hold about 83k numbered verses and 6.6k bracketed Southern readings. `hi` is GP's own Hindi translation; English and Telugu meanings are not written.
+- Vols 1 and 4 are Noto re-typesets, read by `decode.py`. Vol 4's digital copy is in archive.org `mahabharata-gita-press-gorakhpur`.
+- Vols 2, 3, 5 and 6 are GP's own Chanakya layer, read by `chanakya.py`, which was cross-checked against `bin/bhagavata/chanakya.py`.
+- Pipeline: `structure.py` → `write_files.py`. Regenerating means deleting `stotras/mahabharata/` first, which is safe while these files are only ours.
 
-**Why:** no agents were used yet. The decoding is script work, and agents only pay off later for scan reads such as vol 4 and the adjudication of disagreements.
+**Why:** six blind page-read agents found the Sanskrit glyphs exact. The faults they found were structural, and the main ones are fixed.
 
-**How to apply:** the README holds the ordered next steps. Keep agent batches to 16–18 ([[workflow-resume-is-session-bound]]) and follow [[stuti-agents-read-with-the-crib-open]]. Related: [[stuti-valmiki-ramayana-build]], [[stuti-ramayana-critical-edition]].
+**How to apply:** the README's "still open" list is the work queue. Do not hand-edit the files while the pipeline can regenerate them; fix the scripts instead. Once anyone else edits these files, [[stuti-never-merge-files]] applies. Related: [[stuti-valmiki-ramayana-build]], [[stuti-ramayana-critical-edition]], [[stuti-gloss-pass]].

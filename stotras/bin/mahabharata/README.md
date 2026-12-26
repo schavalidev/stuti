@@ -59,3 +59,40 @@ Run with `stotras/bin/.venv/bin/python` (PyMuPDF, fontTools, uharfbuzz).
    write the files. Collate against GRETIL by opening line, never by number.
 
 Size: the vulgate runs to about 100,000 verses, about four times the Vālmīki Rāmāyaṇa.
+
+## 26 Dec 2026 evening (S117): the whole text written
+
+All six volumes are now decoded and written to `stotras/mahabharata/` as 2,113 adhyāya
+files in 18 parvan folders: about 83,000 numbered verses plus 6,600 bracketed Southern
+(dākṣiṇātya) readings, each verse with the Gītā Press's own Hindi translation in `hi`.
+English and Telugu meanings are not written.
+
+- **Vol 1 and vol 4** come from the Unicode re-typesetting in Noto Sans Devanāgarī 1.05,
+  read by `decode.py` (glyph round-trip). Vol 4's born-digital copy is archive.org item
+  `mahabharata-gita-press-gorakhpur`, "Mahabharata Volume 4.pdf" (cache: `v4digital.pdf`);
+  the scan `v4.pdf` remains as a witness. Vol 1 is down to 10 failing lines, all page-edge
+  fragments or one misprint (युाधिष्ठिरकी on p.1626).
+- **Vols 2, 3, 5, 6** come from the Press's own Chanakya text layer, read by `chanakya.py`.
+  Its table was read off the embedded font outlines and cross-checked line by line against
+  `bin/bhagavata/chanakya.py`; the two now differ mainly where this one is right (e.g. ्र
+  order, `#` = प्त, `ì` = च्च्). The same archive.org item also has Noto re-typesettings of
+  vols 2, 3, 5, 6 (`w2..w6.pdf`, decoded to `w*.jsonl`, w6 still to decode): a second
+  digital witness, not yet collated.
+- `structure.py` turns lines into adhyāyas (closed only by the print's colophon; numbering
+  checked continuous in every parvan), verses (ended by ॥N॥) and Hindi (attached by number).
+  `write_files.py` writes the files and refuses to overwrite.
+
+Checked: six agents read 18 rendered page pairs blind and compared them with the files. The
+Sanskrit akṣaras matched almost everywhere; the faults found were structural (fixed: Hindi
+lines taken for verse, speaker lines lost at the head of an adhyāya, plate captions, ्र
+order). Still open, all listed per file in its Recension note or findable by lint:
+
+1. 866 verse numbers not found by the reader (0.9%); 63 files with a duplicated verse unit.
+2. `O` is read as ह्र (महाह्रदे is right) but one agent saw ह्ल printed for `OÔ` in vol 5
+   (प्रह्लाद); settle against the page.
+3. A space the typesetter left after a halant inside a word (कर्मण्यथाद् भुतम्, प्राप् तुम्) is
+   removed only for half-forms that never end a word; द्/प्/त् cases remain.
+4. Hindi line-end hyphens inside compounds (शील-स्वभाव) are dropped.
+5. `python3 bin/corpus_lint.py mahabharata/` lists ~300 remaining akṣara flags.
+6. Not yet collated against GRETIL (Poona) by opening line, nor against `w*.jsonl`.
+7. No `PROJECT_TRACKING.md` row for the new `mahabharata/` folder; no meanings; not uploaded.

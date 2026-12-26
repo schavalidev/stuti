@@ -66,4 +66,4 @@
 - [Audit S106](stuti-audit-s106.md) — the 5 Dec 2026 corpus audit: report, evidence, and the refutation pass that never ran.
 - [Never assume, use data](never-assume-use-data.md) — measure lengths and rules with the engine across years before writing or ruling anything out; a wrong day is wrong even if it fixes itself tomorrow.
 - [Telugu spoken register](stuti-telugu-spoken-register.md) — book Telugu is fine, only Bible style (చూడుడు, ఏలయన) is changed; bin/tel_bible_sweep.py, S112.
-- [Mahābhārata build](stuti-mahabharata-build.md) — begun S117 from GP digital PDFs on archive.org; vol 1 decoded exactly by glyph re-shaping; Chanakya vols 2/3/5/6 and scan-only vol 4 next.
+- [Mahābhārata build](stuti-mahabharata-build.md) — TEXT WRITTEN 26 Dec 2026 (S117): 2,113 files in stotras/mahabharata/, GP Sanskrit + GP Hindi, no en/tel; open fixes in the README.
