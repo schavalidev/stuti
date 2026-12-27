@@ -15,9 +15,9 @@ import { setUiLang, useSub } from "./sangha-ui";
 
 export type View = "signin" | "join" | "home" | "circles" | "circle" | "thread" | "sitting"
   | "events" | "event" | "places" | "place" | "me" | "myposts" | "admin";
-export type Route = { view: View; from?: View; id?: string; title?: string };
-export type Go = (view: View, payload?: { id?: string; title?: string }) => void;
-export type ScreenProps = { go: Go; back: () => void; lang: Lang; backView: View; id?: string; title?: string; overlayEl: HTMLElement | null };
+export type Route = { view: View; from?: View; id?: string; title?: string; circle?: string };
+export type Go = (view: View, payload?: { id?: string; title?: string; circle?: string }) => void;
+export type ScreenProps = { go: Go; back: () => void; lang: Lang; backView: View; id?: string; title?: string; circle?: string; overlayEl: HTMLElement | null };
 
 const DEPTH: Record<View, number> = {
   signin: 0, join: 0, home: 0, circles: 0, events: 0, places: 0, me: 0,
@@ -54,6 +54,8 @@ export class SanghaBoundary extends React.Component<{ children: React.ReactNode 
 
 export function App() {
   const [route, setRoute] = useState<Route>(() => fromLink(SANGHA_ROUTE.fromHash()) || { view: "home" });
+  /* the hash has been read into the route; left in place, a reload would reopen the linked item */
+  useEffect(() => { if (location.hash) history.replaceState(history.state, "", location.pathname + location.search); }, []);
   const [dir, setDir] = useState<"fwd" | "back">("fwd");
   const [prefs, setPrefs] = useState(() => SANGHA_PREFS.get());
   const [user, setUser] = useState(() => SANGHA_AUTH.get());
@@ -66,9 +68,18 @@ export function App() {
   /* the member row is asked for once per signed-in session; SANGHA_ME clears
      itself on sign-out, so joined() returns to null for the next account */
   const joined = SANGHA_ME.joined();
+  /* a failed load would otherwise leave joined() null for good, with Home
+     shown to a person who has no member row and no way to Join; the error
+     is kept so a Try again can ask once more */
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [loadTick, setLoadTick] = useState(0);
   useEffect(() => {
-    if (user && joined === null) void SANGHA_ME.load();
-  }, [user, joined]);
+    if (!user || joined !== null) return;
+    let live = true;
+    SANGHA_ME.load().then((r) => { if (live) setLoadError(r.ok ? null : r.error); });
+    return () => { live = false; };
+  }, [user, joined, loadTick]);
+  useEffect(() => { if (!user) setLoadError(null); }, [user]);
 
   const move = useCallback((next: Route, push: boolean) => {
     setRoute((cur) => {
@@ -80,7 +91,7 @@ export function App() {
 
   const go = useCallback<Go>((view, payload) => {
     setRoute((cur) => {
-      const next: Route = { view, id: payload?.id, title: payload?.title, from: DEPTH[view] > 0 ? cur.view : undefined };
+      const next: Route = { view, id: payload?.id, title: payload?.title, circle: payload?.circle, from: DEPTH[view] > 0 ? cur.view : undefined };
       setDir(DEPTH[view] >= DEPTH[cur.view] ? "fwd" : "back");
       history.pushState({ __sangha: next }, "");
       return next;
@@ -98,7 +109,7 @@ export function App() {
       move(r || { view: "home" }, false);
     };
     window.addEventListener("popstate", onPop);
-    const unlink = SANGHA_ROUTE.subscribe((d) => { const r = fromLink(d); if (r) move(r, true); });
+    const unlink = SANGHA_ROUTE.subscribe((d) => { const r = fromLink(d); if (r) { move(r, true); history.replaceState(history.state, "", location.pathname + location.search); } });
     return () => { window.removeEventListener("popstate", onPop); unlink(); };
   }, [move]);
 
@@ -111,6 +122,7 @@ export function App() {
 
   const view = gate(!!user, joined, route);
   const Body = SCREENS[view];
+  const waiting = !!user && joined === null && !!loadError;
   const showTabs = view !== "signin" && view !== "join";
   const lit = TAB_OF[view];
 
@@ -119,7 +131,12 @@ export function App() {
       <div className="app" data-screen-label={view}>
         <div className={"viewport " + (dir === "fwd" ? "d-fwd" : "d-back")} key={view + (route.id || "")}>
           <SanghaBoundary>
-            <Body go={go} back={back} lang={prefs.lang} backView={route.from || TAB_OF[view]} id={route.id} title={route.title} overlayEl={overlayEl} />
+            {waiting ? (
+              <div className="view scroll" style={{ padding: "48px var(--gut)", textAlign: "center" }}>
+                <p className="set-note" style={{ marginInline: "auto", color: "var(--caution)" }}>{SANGHA_L.t(loadError!, prefs.lang)}</p>
+                <button type="button" className="cta" onClick={() => { setLoadError(null); setLoadTick((x) => x + 1); }}>{SANGHA_L.t("sangha.err.retry", prefs.lang)}</button>
+              </div>
+            ) : <Body go={go} back={back} lang={prefs.lang} backView={route.from || TAB_OF[view]} id={route.id} title={route.title} circle={route.circle} overlayEl={overlayEl} />}
           </SanghaBoundary>
         </div>
         {showTabs && (

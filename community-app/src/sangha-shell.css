@@ -41,7 +41,7 @@ i, em, cite, var, dfn, address { font-style: normal; }
   display: flex;
   flex-direction: column;
   background: var(--bg);
-  box-shadow: 0 0 0 1px var(--line-2), 0 30px 90px -40px rgba(40,25,8,0.45);
+  box-shadow: 0 0 0 1px var(--line-2), var(--shadow);
   overflow: hidden;
 }
 @media (min-width: 520px) {
@@ -77,7 +77,7 @@ i, em, cite, var, dfn, address { font-style: normal; }
   min-height: var(--tap);
   border-radius: 999px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-weight: 600;
   font-size: 1.125rem;
   letter-spacing: 0.01em;
@@ -89,7 +89,6 @@ i, em, cite, var, dfn, address { font-style: normal; }
   box-shadow: var(--shadow-sm);
   transition: transform var(--fast) var(--ease), filter var(--fast) var(--ease);
 }
-[data-theme="night"] .cta { color: #1b150d; }
 /* A destructive confirm (delete account, cancel a sitting) wears the caution colour. */
 .cta-caution { background: var(--caution); }
 /* The reply box sits under the last reply; the gap keeps it from reading as one. */
@@ -170,7 +169,7 @@ i, em, cite, var, dfn, address { font-style: normal; }
   padding: 8px 14px calc(10px + env(safe-area-inset-bottom));
   background: var(--surface);
   border-top: 1px solid var(--line);
-  box-shadow: 0 -14px 34px -26px rgba(40,25,8,0.5);
+  box-shadow: var(--shadow-up);
 }
 .tab {
   min-height: 56px; border-radius: var(--r-md);

@@ -139,7 +139,7 @@ export function ThreadScreen({ go, back, lang, id, title, overlayEl }: ScreenPro
 
             <ConfirmSheet open={askDelete} onClose={() => setAskDelete(false)} overlayEl={overlayEl} lang={lang} caution
               title={t("sangha.board.deleteThread")} body={t("sangha.board.deleteBody")} action={t("sangha.board.delete")}
-              onConfirm={() => act(() => apiDeletePost(pid), () => { setAskDelete(false); go("circle", { id: post.circle_id, title: post.circle_name }); })} />
+              onConfirm={() => act(() => apiDeletePost(pid), () => { setAskDelete(false); back(); })} />
           </>
         )}
       </div>

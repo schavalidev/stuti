@@ -29,6 +29,7 @@ SANGHA_L.add({
   "sangha.events.cancelevent": { roman: "Cancel this event", deva: "यह कार्यक्रम रद्द करें", telugu: "ఈ కార్యక్రమాన్ని రద్దు చేయండి" },
   "sangha.events.restore": { roman: "Restore", deva: "फिर से चालू करें", telugu: "తిరిగి ఉంచండి" },
   "sangha.events.filed": { roman: "Filed under", deva: "किसके अंतर्गत", telugu: "దేని కింద" },
+  "sangha.events.forplace": { roman: "For this place", deva: "इस स्थान के लिए", telugu: "ఈ స్థలం కోసం" },
   "sangha.events.mylocality": { roman: "My locality", deva: "मेरा इलाक़ा", telugu: "నా ప్రాంతం" },
   "sangha.events.kind": { roman: "Kind", deva: "प्रकार", telugu: "రకం" },
   "sangha.events.when": { roman: "When", deva: "कब", telugu: "ఎప్పుడు" },

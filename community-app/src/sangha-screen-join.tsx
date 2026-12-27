@@ -11,7 +11,7 @@ import { townLabel, type Town } from "./sangha-gaz";
 import { SANGHA_L } from "./sangha-i18n";
 import { nameOk, SANGHA_ME } from "./sangha-me";
 import { TownSheet } from "./sangha-town-sheet";
-import { Field, Input, Note, Panel, Row, Screen, Topbar } from "./sangha-ui";
+import { Field, Input, Note, Panel, Row, Screen, Switch, Topbar } from "./sangha-ui";
 
 SANGHA_L.add({
   "sangha.join.title": { roman: "Join Sangha", deva: "सङ्घ से जुड़ें", telugu: "సంఘలో చేరండి" },
@@ -22,7 +22,7 @@ SANGHA_L.add({
   "sangha.join.seen": { roman: "Other members will see this name and your town. The town is kept to about a kilometre. Nothing else about you is stored.", deva: "अन्य सदस्य यह नाम और आपका नगर देखेंगे। नगर लगभग एक किलोमीटर तक ही रखा जाता है। आपके बारे में और कुछ नहीं रखा जाता।", telugu: "ఇతర సభ్యులు ఈ పేరును, మీ ఊరును చూస్తారు. ఊరు సుమారు ఒక కిలోమీటరు వరకే ఉంచబడుతుంది. మీ గురించి ఇంకేమీ నిల్వ చేయబడదు." },
   "sangha.join.privacy": { roman: "How your data is kept", deva: "आपका डेटा कैसे रखा जाता है", telugu: "మీ సమాచారం ఎలా ఉంచబడుతుంది" },
   "sangha.join.terms": { roman: "Terms of use", deva: "उपयोग की शर्तें", telugu: "వినియోగ నియమాలు" },
-  "sangha.join.agree": { roman: "By joining you agree to these.", deva: "जुड़ने पर आप इनसे सहमत होते हैं।", telugu: "చేరడం ద్వారా మీరు వీటికి అంగీకరిస్తున్నారు." },
+  "sangha.join.agree": { roman: "I have read the terms and the privacy note, and I agree to them.", deva: "मैंने शर्तें और गोपनीयता की सूचना पढ़ ली है, और मैं इनसे सहमत हूँ।", telugu: "నేను నియమాలను, గోప్యతా సూచనను చదివాను, వాటికి అంగీకరిస్తున్నాను." },
   "sangha.join.cta": { roman: "Join", deva: "जुड़ें", telugu: "చేరండి" },
   "sangha.join.signout": { roman: "Sign out", deva: "साइन आउट", telugu: "సైన్ అవుట్" },
   "sangha.join.signout.sub": { roman: "If this is not the address you meant", deva: "यदि यह वह पता नहीं है जो आप चाहते थे", telugu: "ఇది మీరు అనుకున్న చిరునామా కాకపోతే" },
@@ -33,12 +33,13 @@ export function JoinScreen({ go, lang, overlayEl }: ScreenProps) {
   const [town, setTown] = useState<Town | null>(null);
   const [sheet, setSheet] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [agreed, setAgreed] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const t = (k: string) => SANGHA_L.t(k, lang);
   const signed = SANGHA_AUTH.get();
 
   const join = async () => {
-    if (!town || !nameOk(name)) return;
+    if (!town || !nameOk(name) || !agreed) return;
     setBusy(true); setError(null);
     const r = await SANGHA_ME.join(name, town);
     setBusy(false);
@@ -62,9 +63,9 @@ export function JoinScreen({ go, lang, overlayEl }: ScreenProps) {
           <Row label={t("sangha.join.privacy")} href="/legal/privacy.html" />
           <Row label={t("sangha.join.terms")} href="/legal/terms.html" />
         </Panel>
-        <Note>{t("sangha.join.agree")}</Note>
+        <Switch on={agreed} onChange={setAgreed} label={t("sangha.join.agree")} />
         {error && <Note caution>{error}</Note>}
-        <button type="button" className="cta" disabled={!town || !nameOk(name) || busy} onClick={() => void join()}>
+        <button type="button" className="cta" disabled={!town || !nameOk(name) || !agreed || busy} onClick={() => void join()}>
           {busy ? t("sangha.onemoment") : t("sangha.join.cta")}
         </button>
         <Panel>

@@ -122,12 +122,12 @@ export function CircleScreen({ go, back, lang, id, title, overlayEl }: ScreenPro
                 {!c.mine && (
                   <button type="button" className="cta" disabled={acting} onClick={() => void act(() => SANGHA_CIRCLES.join(cid))}>{t("sangha.circles.join")}</button>
                 )}
-                {c.mine && loneHost && <button type="button" className="ghost" disabled>{t("sangha.circles.handOver")}</button>}
-                {c.mine && !loneHost && (
+                {c.mine && (
                   <ConfirmButton label={t("sangha.circles.leave")} confirmLabel={t("sangha.confirm")} caution
                     onConfirm={() => act(() => SANGHA_CIRCLES.leave(cid))} />
                 )}
               </div>
+              {/* the server's trigger makes the earliest member host when the last host leaves; the note only says so */}
               {c.mine && loneHost && <Note>{t("sangha.circles.handOverNote")}</Note>}
               {actErr && <Note caution>{actErr}</Note>}
             </div>
@@ -146,7 +146,7 @@ export function CircleScreen({ go, back, lang, id, title, overlayEl }: ScreenPro
               <Eyebrow count={data!.sittings.length || undefined}>{t("sangha.circles.sittings")}</Eyebrow>
               {data!.sittings.length === 0 && <Empty text={t("sangha.circles.sittingsEmpty")} />}
               <div className="set-body">
-                {[...planned, ...past].map((s) => <SittingCardView key={s.id} s={s} lang={lang} showCircle={false} onOpen={() => go("sitting", { id: s.id, title: s.title })} />)}
+                {[...planned, ...past].map((s) => <SittingCardView key={s.id} s={s} lang={lang} showCircle={false} onOpen={() => go("sitting", { id: s.id, title: s.title, circle: cid })} />)}
               </div>
               {c.mine && <button type="button" className="ghost" style={{ marginTop: 12 }} onClick={() => setSheet("sitting")}>{t("sangha.circles.callSitting")}</button>}
             </div>

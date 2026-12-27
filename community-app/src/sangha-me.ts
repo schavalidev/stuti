@@ -51,7 +51,7 @@ export const SANGHA_ME = {
 
   async join(name: string, town: Town): Promise<Result<Member>> {
     try {
-      if (!nameOk(name)) return fail("This name cannot be used. Please choose another.");
+      if (!nameOk(name)) return fail("sangha.err.name");
       const row: MemberIn = {
         name: name.trim(), town: town.name, admin: town.admin || "", cc: town.cc,
         lat: round2(town.lat), lon: round2(town.lon), tz: town.tz, terms_v: SANGHA_TERMS_VERSION,
@@ -68,7 +68,7 @@ export const SANGHA_ME = {
 
   async rename(name: string): Promise<Result> {
     try {
-      if (!nameOk(name)) return fail("This name cannot be used. Please choose another.");
+      if (!nameOk(name)) return fail("sangha.err.name");
       const r = await apiUpdateMe({ name: name.trim() });
       if (!r.ok) return r;
       settle(r.data);

@@ -56,7 +56,7 @@ function EventForm({ onClose, onPosted, overlayEl, lang, circle, place, edit }: 
   const filingOptions = [
     ...(circles.data || []).map((c) => ({ value: c.id, label: c.name })),
     ...(circle && !(circles.data || []).some((c) => c.id === circle.id) ? [{ value: circle.id, label: circle.name }] : []),
-    { value: LOCALITY, label: t("sangha.events.mylocality") },
+    { value: LOCALITY, label: place ? t("sangha.events.forplace") : t("sangha.events.mylocality") },
   ];
   const needsPlace = mode !== "online";
   const needsLink = mode !== "in_person";

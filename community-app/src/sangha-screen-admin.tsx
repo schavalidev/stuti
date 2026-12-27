@@ -40,6 +40,7 @@ SANGHA_L.add({
   "sangha.admin.searchph": { roman: "Search by name", deva: "नाम से खोजें", telugu: "పేరుతో వెతకండి" },
   "sangha.admin.members.none": { roman: "No member by that name.", deva: "इस नाम का कोई सदस्य नहीं।", telugu: "ఆ పేరుతో సభ్యులు లేరు." },
   "sangha.admin.suspend": { roman: "Suspend", deva: "निलंबित करें", telugu: "నిలిపివేయి" },
+  "sangha.admin.suspended": { roman: "Suspended", deva: "निलंबित", telugu: "నిలిపివేయబడ్డారు" },
   "sangha.admin.reinstate": { roman: "Reinstate", deva: "बहाल करें", telugu: "పునరుద్ధరించు" },
   "sangha.admin.trust.member": { roman: "Member", deva: "सदस्य", telugu: "సభ్యులు" },
   "sangha.admin.trust.suspended": { roman: "Suspended", deva: "निलंबित", telugu: "నిలిపివేయబడ్డారు" },
@@ -92,7 +93,7 @@ function ReportView({ r, lang, go, onChanged }: { r: ReportCard; lang: Lang; go:
     else if (k === "place") open = () => go("place", { id: tg.id, title: tg.title });
     else if (k === "reply" && tg.circle_id) open = () => go("thread", { id: tg.circle_id as string });
     else if (k === "review" && tg.circle_id) open = () => go("place", { id: tg.circle_id as string });
-    // a reply's thread id and a review's place id are not carried by ReportTarget, so there is nothing to open
+    // for a reply circle_id carries the post id, for a review the place id
   }
   const canHide = tg && tg.kind !== "member";
 
@@ -111,6 +112,7 @@ function ReportView({ r, lang, go, onChanged }: { r: ReportCard; lang: Lang; go:
             <div className="sangha-meta">
               <span>{tg.title}</span>
               {tg.hidden && <Badge text={t("sangha.hidden")} caution />}
+              {tg.trust === "suspended" && <Badge text={t("sangha.admin.suspended")} caution />}
             </div>
             {tg.body && <p className="set-note">{tg.body}</p>}
           </div>
@@ -119,6 +121,10 @@ function ReportView({ r, lang, go, onChanged }: { r: ReportCard; lang: Lang; go:
       </div>
       <div className="sangha-pill-row">
         {open && <button type="button" className="ghost" onClick={open}>{t("sangha.admin.open")}</button>}
+        {tg && tg.kind === "member" && tg.trust && (
+          <ConfirmButton label={tg.trust === "suspended" ? t("sangha.admin.reinstate") : t("sangha.admin.suspend")} confirmLabel={t("sangha.confirm")}
+            caution={tg.trust !== "suspended"} onConfirm={() => void act(SANGHA_ADMIN.setTrust(tg.id, tg.trust === "suspended" ? "member" : "suspended"))} />
+        )}
         {canHide && tg && (
           <button type="button" className="ghost" onClick={() => void act(SANGHA_ADMIN.hide(tg.kind as HideKind, tg.id, !tg.hidden))}>
             {tg.hidden ? t("sangha.admin.show") : t("sangha.admin.hide")}

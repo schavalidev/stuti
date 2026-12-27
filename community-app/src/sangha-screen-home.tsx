@@ -148,9 +148,8 @@ export function HomeScreen(p: ScreenProps) {
             <Eyebrow count={sittings.length || undefined}>{t("sangha.home.coming")}</Eyebrow>
             {err.sittings && <Note caution>{err.sittings}</Note>}
             {sittings.map((s) => (
-              <SittingCardView key={s.id} s={s} lang={lang} showCircle onOpen={() => go("sitting", { id: s.id, title: s.title })} />
+              <SittingCardView key={s.id} s={s} lang={lang} showCircle onOpen={() => go("sitting", { id: s.id, title: s.title, circle: s.circle_id })} />
             ))}
-            <div className="set-panel"><SeeAll label={t("sangha.home.seeall")} onClick={() => go("circles")} /></div>
           </section>
 
           <section className="set-sect">

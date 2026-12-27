@@ -126,7 +126,7 @@ SANGHA_L.add({
   "sangha.circles.join": { roman: "Join", deva: "जुड़ें", telugu: "చేరండి" },
   "sangha.circles.leave": { roman: "Leave", deva: "छोड़ें", telugu: "వదిలివెళ్ళండి" },
   "sangha.circles.handOver": { roman: "Hand over first", deva: "पहले किसी को सौंपें", telugu: "ముందు మరొకరికి అప్పగించండి" },
-  "sangha.circles.handOverNote": { roman: "You are the only host. Make another member host before you leave.", deva: "आप अकेले संचालक हैं। जाने से पहले किसी और सदस्य को संचालक बनाएँ।", telugu: "మీరు ఒక్కరే నిర్వాహకులు. వెళ్ళే ముందు మరొక సభ్యుని నిర్వాహకుడిగా చేయండి." },
+  "sangha.circles.handOverNote": { roman: "You are the only host. If you leave, the longest-standing member becomes host.", deva: "आप अकेले संचालक हैं। यदि आप छोड़ते हैं, तो सबसे पुराने सदस्य संचालक बन जाएँगे।", telugu: "మీరు ఒక్కరే నిర్వాహకులు. మీరు వదిలివెళ్తే, అత్యంత పాత సభ్యులు నిర్వాహకులవుతారు." },
   "sangha.circles.membersCap": { roman: "Members", deva: "सदस्य", telugu: "సభ్యులు" },
   "sangha.circles.host": { roman: "(host)", deva: "(संचालक)", telugu: "(నిర్వాహకులు)" },
   "sangha.circles.makeHost": { roman: "Make host", deva: "संचालक बनाएँ", telugu: "నిర్వాహకుడిగా చేయండి" },

@@ -38,19 +38,26 @@ export function sb(): SupabaseClient | null {
   return client;
 }
 
-/* A guard's raise text ("enough circles for one day") is already plain
-   words and passes through; the codes a person cannot act on are put
-   into words here. */
+/* The errors a person reads are i18n keys, translated where they are shown
+   (Note does it), so Hindi and Telugu members never read English. A guard's
+   raise text in schema.sql ("enough circles for one day") is plain lowercase
+   words and passes through as it is; Postgres and PostgREST's own messages
+   are technical English, so they fall back to the generic key. */
+const GUARD_SHAPE = /^[a-z][a-z0-9 ,'-]*$/;
+const POSTGRES_WORDS = /violates|constraint|column|relation|permission|policy|syntax|invalid|out of range|function|schema|row-level|duplicate|null value|jwt|token|does not exist/i;
+export function plainGuard(msg: string): boolean {
+  return GUARD_SHAPE.test(msg) && !POSTGRES_WORDS.test(msg);
+}
 export function fail(e: unknown): { ok: false; error: string } {
   if (typeof e === "string") return { ok: false, error: e };
   const o = (e || {}) as { code?: string; message?: string; name?: string };
-  if (o.code === "PGRST116") return { ok: false, error: "Not found" };
+  if (o.code === "PGRST116") return { ok: false, error: "sangha.err.notfound" };
   const msg = String(o.message || "");
   if (/failed to fetch|networkerror|load failed|network request failed/i.test(msg) || o.name === "AuthRetryableFetchError") {
-    return { ok: false, error: "The server could not be reached." };
+    return { ok: false, error: "sangha.err.offline" };
   }
-  if (msg) return { ok: false, error: msg };
-  return { ok: false, error: "Something went wrong." };
+  if (msg && plainGuard(msg)) return { ok: false, error: msg };
+  return { ok: false, error: "sangha.err.generic" };
 }
 
 export function okv<T>(data: T): { ok: true; data: T } {

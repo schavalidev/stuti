@@ -52,6 +52,9 @@
 /* Mallanna ships one light-ish weight; one uniform heavier weight across the
    whole Telugu interface — every element, so no rule-by-rule drift */
 [data-ui-lang="telugu"] :not(svg):not(path):not(circle):not(rect):not(line) { font-weight: 600; }
+/* Sangha: the uniform bump above would carry headings past the 400 heading
+   weight the spec sets, so they are set back; the Telugu face still reads at 400 */
+[data-ui-lang="telugu"] :is(.display, h1, h2, h3) { font-weight: 400; }
 /* Hindi (Devanāgarī) interface: every face is Noto Sans Devanagari, at the same
    one step up the Telugu interface takes. 125% blew the whole page up a size
    larger than either of its neighbours; 111% still read a step large beside the
@@ -113,6 +116,10 @@
   --gold-deep: #8A5A18;
   --shadow:    0 20px 50px -22px rgba(58,40,20,0.40), 0 4px 14px -8px rgba(58,40,20,0.30);
   --shadow-sm: 0 8px 22px -14px rgba(58,40,20,0.40);
+  /* the tab bar's shadow is cast upward, so it has its own geometry */
+  --shadow-up: 0 -14px 34px -26px rgba(40,25,8,0.5);
+  /* text set on the accent fill: white on the deep day accent */
+  --on-accent: #fff;
   --glow:      radial-gradient(120% 80% at 50% 0%, rgba(255,228,168,0.55), transparent 60%);
   --scrim:     rgba(40,28,16,0.46);
   /* the moon is moon-coloured — a pale silver with only a breath of warmth,
@@ -174,6 +181,9 @@
   --gold-deep: #FFFFFF;
   --shadow:    0 26px 60px -24px rgba(0,0,0,0.72), 0 6px 18px -10px rgba(0,0,0,0.6);
   --shadow-sm: 0 10px 26px -16px rgba(0,0,0,0.7);
+  --shadow-up: 0 -14px 34px -26px rgba(0,0,0,0.7);
+  /* the night accent is lifted and pale, so its text is ink-dark */
+  --on-accent: #1b150d;
   --glow:      radial-gradient(120% 80% at 50% 0%, rgba(226,178,102,0.20), transparent 62%);
   --scrim:     rgba(0,0,0,0.6);
   --moon-lit:  #D9D4C4;

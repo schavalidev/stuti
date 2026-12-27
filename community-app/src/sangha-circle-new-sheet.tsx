@@ -78,7 +78,7 @@ export function CircleNewSheet({ open, onClose, onCreated, overlayEl, lang, pres
     && (needsPlace ? true : !!town);
 
   /* an existing circle is opened the same way a new one is: the caller goes to it by id */
-  const openCircle = (id: string) => onCreated(id);
+  const openCircle = (id: string) => { setName(""); setAbout(""); setText(null); setPlace(null); setQ(""); onCreated(id); };
 
   const start = async () => {
     if (!ready) return;

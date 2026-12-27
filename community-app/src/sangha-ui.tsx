@@ -117,8 +117,10 @@ export function Switch({ on, onChange, label }: { on: boolean; onChange: (on: bo
   );
 }
 
+/* an error from fail() arrives as an i18n key; t() leaves any other text as it is */
 export function Note({ children, caution }: { children: React.ReactNode; caution?: boolean }) {
-  return <p className="set-note" style={caution ? { color: "var(--caution)" } : undefined}>{children}</p>;
+  const body = typeof children === "string" ? t(children) : children;
+  return <p className="set-note" style={caution ? { color: "var(--caution)" } : undefined}>{body}</p>;
 }
 
 export function Empty({ text, action, onAction }: { text: string; action?: string; onAction?: () => void }) {

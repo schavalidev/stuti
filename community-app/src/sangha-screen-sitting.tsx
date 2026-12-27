@@ -38,6 +38,7 @@ SANGHA_L.add({
   "sangha.sittings.reached": { roman: "Where the reading reached", deva: "पाठ कहाँ तक पहुँचा", telugu: "పారాయణ ఎక్కడి వరకు చేరింది" },
   "sangha.sittings.cancel": { roman: "Cancel the sitting", deva: "बैठक रद्द करें", telugu: "సమావేశాన్ని రద్దు చేయండి" },
   "sangha.sittings.reopen": { roman: "Reopen", deva: "फिर से खोलें", telugu: "మళ్ళీ తెరవండి" },
+  "sangha.sittings.joincircle": { roman: "Join the circle to see this sitting.", deva: "यह बैठक देखने के लिए मण्डल से जुड़ें।", telugu: "ఈ సమావేశాన్ని చూడటానికి మండలంలో చేరండి." },
   "sangha.sittings.cameneeded": { roman: "Please give how many came.", deva: "कृपया बताएँ कि कितने आए।", telugu: "దయచేసి ఎంతమంది వచ్చారో తెలపండి." },
 });
 
@@ -56,7 +57,7 @@ async function loadPage(id: string): Promise<Result<Page>> {
 }
 
 export function SittingScreen(p: ScreenProps) {
-  const { lang, id } = p;
+  const { lang, id, circle: circleId } = p;
   const t = (k: string) => SANGHA_L.t(k, lang);
   const { data, error, busy, reload } = useLoad(() => loadPage(id || ""), [id]);
   const [err, setErr] = useState<string | null>(null);
@@ -80,7 +81,14 @@ export function SittingScreen(p: ScreenProps) {
     return (
       <Screen name="sitting">
         <Topbar title={t("sangha.sittings.title")} onBack={p.back} />
-        <div style={{ padding: "0 var(--gut)" }}><Note caution>{error || t("sangha.notfound")}</Note></div>
+        <div style={{ padding: "0 var(--gut)" }}>
+          <Note caution>{error || t("sangha.notfound")}</Note>
+          {/* a sitting of a circle the viewer is not in is unreadable, so the way forward is the circle */}
+          {error === "sangha.err.notfound" && <Note>{t("sangha.sittings.joincircle")}</Note>}
+          {error === "sangha.err.notfound" && circleId && (
+            <Panel><Row label={t("sangha.sittings.circle")} onClick={() => p.go("circle", { id: circleId })} /></Panel>
+          )}
+        </div>
       </Screen>
     );
   }
