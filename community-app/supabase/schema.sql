@@ -63,6 +63,7 @@ drop view if exists public.sangha_reply_cards;
 drop view if exists public.sangha_post_cards;
 drop view if exists public.sangha_sitting_cards;
 drop view if exists public.sangha_circle_cards;
+drop view if exists public.sangha_member_cards;   -- after the cards, which join it
 
 -- ---------------------------------------------------------------------------
 -- 1. Helpers.
@@ -125,9 +126,10 @@ grant execute on function public.sangha_is_joined() to authenticated;
 -- ---------------------------------------------------------------------------
 -- 3. The admin's log. Every hide, show, suspension, reinstatement and removal
 --    from a circle leaves a line, written by the guard that made the change.
---    Only an admin can make those changes, so only an admin ever inserts here.
---    The kind check is added after the table so an older table takes the new
---    kinds on a re-run.
+--    Only an admin can make those changes, so only an admin ever inserts here,
+--    and only through sangha_log(): the table has no insert policy, so no line
+--    can be added over REST for an action that never happened. The kind check
+--    is added after the table so an older table takes the new kinds on a re-run.
 -- ---------------------------------------------------------------------------
 create table if not exists public.sangha_mod_log (
   id          bigint generated always as identity primary key,
@@ -146,21 +148,32 @@ create index if not exists sangha_mod_log_admin  on public.sangha_mod_log (admin
 alter table public.sangha_mod_log enable row level security;
 drop policy if exists "admins read" on public.sangha_mod_log;
 create policy "admins read" on public.sangha_mod_log for select to authenticated using (public.stuti_is_admin());
-drop policy if exists "admins write" on public.sangha_mod_log;
-create policy "admins write" on public.sangha_mod_log for insert to authenticated
-  with check (public.stuti_is_admin() and admin_id = auth.uid());
+drop policy if exists "admins write" on public.sangha_mod_log;   -- an older run had a REST insert path; the guards write through sangha_log() now
+
+-- The log's one writer. Runs as the table owner so the guards can insert
+-- without an insert policy, and checks the admin itself so the owner's right
+-- is never lent to anyone else.
+create or replace function public.sangha_log(action text, kind text, target uuid, note text default '')
+  returns void language plpgsql security definer set search_path = '' as $$
+begin
+  if auth.uid() is null or not public.stuti_is_admin() then
+    raise exception 'only an admin may act on a %', kind;
+  end if;
+  insert into public.sangha_mod_log (admin_id, action, target_kind, target_id, note)
+    values (auth.uid(), action, kind, target, coalesce(note, ''));
+end $$;
+revoke all on function public.sangha_log(text, text, uuid, text) from public, anon;
+grant execute on function public.sangha_log(text, text, uuid, text) to authenticated;
 
 -- Called by every content guard when `hidden` changes: refuses anyone but an
--- admin and writes the line. Runs as the caller, so the log's own insert
--- policy still applies.
+-- admin and writes the line through sangha_log().
 create or replace function public.sangha_hidden_changed(kind text, target uuid, now_hidden boolean)
   returns void language plpgsql set search_path = '' as $$
 begin
   if not public.stuti_is_admin() then
     raise exception 'only an admin may hide or show a %', kind;
   end if;
-  insert into public.sangha_mod_log (admin_id, action, target_kind, target_id)
-    values (auth.uid(), kind || case when now_hidden then ':hide' else ':show' end, kind, target);
+  perform public.sangha_log(kind || case when now_hidden then ':hide' else ':show' end, kind, target);
 end $$;
 revoke all on function public.sangha_hidden_changed(text, uuid, boolean) from public, anon;
 grant execute on function public.sangha_hidden_changed(text, uuid, boolean) to authenticated;
@@ -178,8 +191,7 @@ begin
     new.terms_v := greatest(old.terms_v, new.terms_v);
     if new.trust is distinct from old.trust then
       if not public.stuti_is_admin() then raise exception 'only an admin may suspend or reinstate'; end if;
-      insert into public.sangha_mod_log (admin_id, action, target_kind, target_id)
-        values (auth.uid(), 'member:' || new.trust, 'member', new.user_id);
+      perform public.sangha_log('member:' || new.trust, 'member', new.user_id);
     end if;
     if auth.uid() <> old.user_id then
       -- an admin on another's row: nothing but trust changes
@@ -201,7 +213,7 @@ create trigger sangha_members_guard before insert or update on public.sangha_mem
 alter table public.sangha_members enable row level security;
 drop policy if exists "members see members" on public.sangha_members;
 create policy "members see members" on public.sangha_members for select to authenticated
-  using (user_id = auth.uid() or public.sangha_is_joined() or public.stuti_is_admin());
+  using (user_id = auth.uid() or public.stuti_is_admin());   -- the whole row; other members read sangha_member_cards
 drop policy if exists "own row in" on public.sangha_members;
 create policy "own row in" on public.sangha_members for insert to authenticated
   with check (user_id = auth.uid());
@@ -214,6 +226,17 @@ create policy "admins steward" on public.sangha_members for update to authentica
 -- no delete policy: a member row goes only when the account goes
 -- (public.stuti_delete_my_account() cascades), so a suspension cannot be
 -- shed by leaving and joining again
+
+-- What one member may see of another: the name and the locality, nothing
+-- else. The view runs as its owner, not as the caller, because the table's
+-- own select policy stops at the caller's row; the where clause keeps it to
+-- joined members and admins. The card views below take authors' names from
+-- here, so a position, a time zone and a terms version never leave the table.
+create view public.sangha_member_cards as
+  select user_id, name, town, cc from public.sangha_members
+  where public.sangha_is_joined() or public.stuti_is_admin();
+revoke all on public.sangha_member_cards from public, anon;
+grant select on public.sangha_member_cards to authenticated;
 
 -- ---------------------------------------------------------------------------
 -- 4. Places: the directory. A temple, a gośālā or a purohit, each in a
@@ -270,6 +293,7 @@ begin
     if n >= 10 and not public.stuti_is_admin() then raise exception 'enough listings for one day'; end if;
   else
     new.id := old.id; new.created_by := old.created_by; new.created_at := old.created_at;
+    new.kind := old.kind;   -- a temple does not become a purohit with a phone; a wrong kind is hidden and listed again
     if new.hidden is distinct from old.hidden then
       perform public.sangha_hidden_changed('place', new.id, new.hidden);
     end if;
@@ -401,7 +425,7 @@ begin
     if n >= 5 and not public.stuti_is_admin() then raise exception 'enough circles for one day'; end if;
   else
     new.id := old.id; new.created_by := old.created_by; new.created_at := old.created_at;
-    new.kind := old.kind; new.place_id := old.place_id; new.text_id := old.text_id;   -- what a circle is around does not change
+    new.kind := old.kind; new.place_id := old.place_id; new.text_id := old.text_id; new.text_title := old.text_title;   -- what a circle is around does not change
     if new.hidden is distinct from old.hidden then
       perform public.sangha_hidden_changed('circle', new.id, new.hidden);
     end if;
@@ -498,8 +522,7 @@ create or replace function public.sangha_circle_members_gone() returns trigger
 begin
   if pg_trigger_depth() <= 1 and auth.uid() is not null and auth.uid() <> old.user_id
      and public.stuti_is_admin() then
-    insert into public.sangha_mod_log (admin_id, action, target_kind, target_id, note)
-      values (auth.uid(), 'circle_member:remove', 'circle_member', old.user_id, 'circle ' || old.circle_id::text);
+    perform public.sangha_log('circle_member:remove', 'circle_member', old.user_id, 'circle ' || old.circle_id::text);
   end if;
   if old.role = 'host' and not exists (
        select 1 from public.sangha_circle_members where circle_id = old.circle_id and role = 'host') then
@@ -593,7 +616,8 @@ create trigger sangha_posts_guard before insert or update on public.sangha_posts
 alter table public.sangha_posts enable row level security;
 drop policy if exists "see posts" on public.sangha_posts;
 create policy "see posts" on public.sangha_posts for select to authenticated
-  using ((public.sangha_is_joined() and (not hidden or created_by = auth.uid())
+  using ((public.sangha_is_joined() and public.sangha_is_member(circle_id)   -- a board is for the circle's own members
+          and (not hidden or created_by = auth.uid())
           and exists (select 1 from public.sangha_circles c where c.id = circle_id))   -- a hidden circle hides its board
          or public.stuti_is_admin());
 drop policy if exists "members open threads" on public.sangha_posts;
@@ -605,8 +629,14 @@ create policy "author hosts admins change post" on public.sangha_posts for updat
   using ((public.sangha_is_joined() and (created_by = auth.uid() or public.sangha_is_host(circle_id))) or public.stuti_is_admin())
   with check ((public.sangha_is_joined() and (created_by = auth.uid() or public.sangha_is_host(circle_id))) or public.stuti_is_admin());
 drop policy if exists "author hosts admins remove post" on public.sangha_posts;
-create policy "author hosts admins remove post" on public.sangha_posts for delete to authenticated
-  using ((public.sangha_is_joined() and (created_by = auth.uid() or public.sangha_is_host(circle_id))) or public.stuti_is_admin());
+drop policy if exists "author within a day and admins remove post" on public.sangha_posts;
+-- The board is the circle's history and a reply belongs to the one who wrote
+-- it, so a host does not delete threads: hiding is the lever. The author may
+-- take back a thread for a day, while nobody has answered.
+create policy "author within a day and admins remove post" on public.sangha_posts for delete to authenticated
+  using ((public.sangha_is_joined() and created_by = auth.uid() and created_at > now() - interval '1 day'
+          and not exists (select 1 from public.sangha_replies r where r.post_id = sangha_posts.id))   -- a bare `id` would be the reply's
+         or public.stuti_is_admin());
 
 -- ---------------------------------------------------------------------------
 -- 8. Replies: the answers in a thread. A member of the circle replies; whoever
@@ -678,7 +708,8 @@ create trigger sangha_replies_bump after insert on public.sangha_replies
 alter table public.sangha_replies enable row level security;
 drop policy if exists "see replies" on public.sangha_replies;
 create policy "see replies" on public.sangha_replies for select to authenticated
-  using ((public.sangha_is_joined() and (not hidden or created_by = auth.uid())
+  using ((public.sangha_is_joined() and public.sangha_is_member(public.sangha_post_circle(post_id))
+          and (not hidden or created_by = auth.uid())
           and exists (select 1 from public.sangha_posts p where p.id = post_id))   -- the thread's own policy decides
          or public.stuti_is_admin());
 drop policy if exists "members reply" on public.sangha_replies;
@@ -690,8 +721,10 @@ create policy "author hosts admins change reply" on public.sangha_replies for up
   using ((public.sangha_is_joined() and (created_by = auth.uid() or public.sangha_is_host(public.sangha_post_circle(post_id)))) or public.stuti_is_admin())
   with check ((public.sangha_is_joined() and (created_by = auth.uid() or public.sangha_is_host(public.sangha_post_circle(post_id)))) or public.stuti_is_admin());
 drop policy if exists "author hosts admins remove reply" on public.sangha_replies;
-create policy "author hosts admins remove reply" on public.sangha_replies for delete to authenticated
-  using ((public.sangha_is_joined() and (created_by = auth.uid() or public.sangha_is_host(public.sangha_post_circle(post_id)))) or public.stuti_is_admin());
+drop policy if exists "author within a day and admins remove reply" on public.sangha_replies;
+create policy "author within a day and admins remove reply" on public.sangha_replies for delete to authenticated
+  using ((public.sangha_is_joined() and created_by = auth.uid() and created_at > now() - interval '1 day')
+         or public.stuti_is_admin());
 
 -- ---------------------------------------------------------------------------
 -- 9. Sittings: one gathering of a circle. A pārāyaṇa sitting, a temple visit,
@@ -868,12 +901,12 @@ create policy "own answer in" on public.sangha_rsvps for insert to authenticated
     and exists (select 1 from public.sangha_sittings s where s.id = sitting_id and s.status = 'planned'));
 drop policy if exists "own answer change" on public.sangha_rsvps;
 create policy "own answer change" on public.sangha_rsvps for update to authenticated
-  using (user_id = auth.uid())
+  using (public.sangha_is_joined() and user_id = auth.uid())
   with check (user_id = auth.uid()
     and exists (select 1 from public.sangha_sittings s where s.id = sitting_id and s.status = 'planned'));
 drop policy if exists "own answer out" on public.sangha_rsvps;
 create policy "own answer out" on public.sangha_rsvps for delete to authenticated
-  using (user_id = auth.uid());
+  using (public.sangha_is_joined() and user_id = auth.uid());
 
 -- ---------------------------------------------------------------------------
 -- 11. Events: the area's board. A pravachana, a visit of a Jagadguru or an
@@ -938,6 +971,7 @@ begin
     if n >= 10 and not public.stuti_is_admin() then raise exception 'enough events for one day'; end if;
   else
     new.id := old.id; new.created_by := old.created_by; new.created_at := old.created_at;
+    new.circle_id := old.circle_id;   -- an event is not moved into a circle its author never joined
     if new.hidden is distinct from old.hidden then
       perform public.sangha_hidden_changed('event', new.id, new.hidden);
     end if;
@@ -1047,7 +1081,8 @@ create policy "see reviews" on public.sangha_reviews for select to authenticated
 drop policy if exists "members review" on public.sangha_reviews;
 create policy "members review" on public.sangha_reviews for insert to authenticated
   with check (public.sangha_is_joined() and user_id = auth.uid()
-    and exists (select 1 from public.sangha_places p where p.id = place_id and not p.hidden));
+    and exists (select 1 from public.sangha_places p where p.id = place_id and not p.hidden)
+    and not exists (select 1 from public.sangha_places p where p.id = place_id and p.created_by = auth.uid()));   -- nobody rates their own listing
 drop policy if exists "author and admins change review" on public.sangha_reviews;
 create policy "author and admins change review" on public.sangha_reviews for update to authenticated
   using ((public.sangha_is_joined() and user_id = auth.uid()) or public.stuti_is_admin())
@@ -1172,7 +1207,7 @@ create view public.sangha_post_cards with (security_invoker = true) as
     public.sangha_is_member(po.circle_id) as mine
   from public.sangha_posts po
   join public.sangha_circles c on c.id = po.circle_id
-  left join public.sangha_members m on m.user_id = po.created_by;
+  left join public.sangha_member_cards m on m.user_id = po.created_by;
 revoke all on public.sangha_post_cards from anon;
 grant select on public.sangha_post_cards to authenticated;
 
@@ -1180,7 +1215,7 @@ create view public.sangha_reply_cards with (security_invoker = true) as
   select r.*,
     m.name as author_name
   from public.sangha_replies r
-  left join public.sangha_members m on m.user_id = r.created_by;
+  left join public.sangha_member_cards m on m.user_id = r.created_by;
 revoke all on public.sangha_reply_cards from anon;
 grant select on public.sangha_reply_cards to authenticated;
 
@@ -1190,7 +1225,7 @@ create view public.sangha_event_cards with (security_invoker = true) as
     c.name as circle_name,
     p.name as place_name, p.kind as place_kind
   from public.sangha_events e
-  left join public.sangha_members m on m.user_id = e.created_by
+  left join public.sangha_member_cards m on m.user_id = e.created_by
   left join public.sangha_circles c on c.id = e.circle_id
   left join public.sangha_places  p on p.id = e.place_id;
 revoke all on public.sangha_event_cards from anon;
@@ -1201,7 +1236,7 @@ create view public.sangha_review_cards with (security_invoker = true) as
     m.name as author_name, m.town as author_town,
     p.name as place_name, p.kind as place_kind
   from public.sangha_reviews r
-  join public.sangha_members m on m.user_id = r.user_id
+  join public.sangha_member_cards m on m.user_id = r.user_id
   join public.sangha_places  p on p.id = r.place_id;
 revoke all on public.sangha_review_cards from anon;
 grant select on public.sangha_review_cards to authenticated;
@@ -1212,8 +1247,8 @@ create view public.sangha_report_cards with (security_invoker = true) as
     m.name as reporter_name,
     a.name as closed_by_name
   from public.sangha_reports r
-  left join public.sangha_members m on m.user_id = r.reporter_id
-  left join public.sangha_members a on a.user_id = r.closed_by;
+  left join public.sangha_member_cards m on m.user_id = r.reporter_id
+  left join public.sangha_member_cards a on a.user_id = r.closed_by;
 revoke all on public.sangha_report_cards from anon;
 grant select on public.sangha_report_cards to authenticated;
 

@@ -6,7 +6,8 @@
    the error, in the plain words the schema wrote it in.
 
    Row types mirror supabase/schema.sql; card types mirror its views.
-   Names of other members come from a second select on sangha_members:
+   Names of other members come from a second select on sangha_member_cards
+   (name and town only; the whole row is one's own or the admins'):
    there is no foreign key PostgREST could embed through auth.users.
    ============================================================ */
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -75,7 +76,7 @@ export type HideKind = Exclude<ReportKind, "member">;
 export type ReportRow = { id: string; reporter_id: string | null; target_kind: ReportKind; target_id: string; reason: string;
   status: "open" | "closed"; note: string; closed_by: string | null; closed_at: string | null; created_at: string; updated_at: string };
 export type ReportCard = ReportRow & { reporter_name: string | null; closed_by_name: string | null };
-export type ReportTarget = { kind: ReportKind; id: string; title: string; body: string; hidden: boolean; circle_id: string | null; user_id: string | null };
+export type ReportTarget = { kind: ReportKind; id: string; title: string; body: string; hidden: boolean; circle_id: string | null; user_id: string | null; trust: Trust | null };
 export type ModLine = { id: number; at: string; admin_id: string | null; action: string; target_kind: string; target_id: string; note: string };
 export type HiddenAll = { circles: CircleCard[]; posts: PostCard[]; replies: ReplyCard[]; sittings: SittingCard[]; events: EventCard[]; places: PlaceCard[]; reviews: ReviewCard[] };
 
@@ -135,7 +136,7 @@ export function apiUpdateMe(patch: Partial<Pick<Member, "name" | "town" | "admin
 export async function apiNames(ids: string[]): Promise<Result<Record<string, string>>> {
   const uniq = Array.from(new Set(ids.filter(Boolean)));
   if (!uniq.length) return okv({});
-  const r = await rows<{ user_id: string; name: string }>((c) => c.from("sangha_members").select("user_id,name").in("user_id", uniq));
+  const r = await rows<{ user_id: string; name: string }>((c) => c.from("sangha_member_cards").select("user_id,name").in("user_id", uniq));
   if (!r.ok) return r;
   const out: Record<string, string> = {};
   for (const m of r.data) out[m.user_id] = m.name;
@@ -318,7 +319,7 @@ export function apiEvent(id: string): Promise<Result<EventCard>> {
 export function apiCreateEvent(e: EventIn): Promise<Result<string>> {
   return newId((c) => c.from("sangha_events").insert(e).select("id").single<{ id: string }>());
 }
-export function apiUpdateEvent(id: string, patch: Partial<EventIn> & { status?: "planned" | "cancelled" }): Promise<Result> {
+export function apiUpdateEvent(id: string, patch: Partial<Omit<EventIn, "circle_id">> & { status?: "planned" | "cancelled" }): Promise<Result> {
   return done((c) => c.from("sangha_events").update(patch).eq("id", id));
 }
 export function apiMyEvents(): Promise<Result<EventCard[]>> {
@@ -399,7 +400,7 @@ export function apiUpdateReport(id: string, patch: { status?: "open" | "closed";
 export async function apiReportTarget(kind: ReportKind, id: string): Promise<Result<ReportTarget | null>> {
   type Any = Record<string, unknown>;
   const r = await run<Any | null>((c) => {
-    if (kind === "member") return c.from("sangha_members").select("*").eq("user_id", id).maybeSingle<Any>();
+    if (kind === "member") return c.from("sangha_members").select("*").eq("user_id", id).maybeSingle<Any>();   // the admin reads the whole row, trust included
     return c.from(TABLE_OF[kind]).select("*").eq("id", id).maybeSingle<Any>();
   });
   if (!r.ok) return r;
@@ -417,7 +418,8 @@ export async function apiReportTarget(kind: ReportKind, id: string): Promise<Res
     case "review": title = s("rating") + " stars"; body = s("body"); circle_id = s("place_id") || null; user_id = s("user_id") || null; break;
     case "member": title = s("name"); body = s("town"); user_id = s("user_id") || null; break;
   }
-  return okv({ kind, id, title, body, hidden: row.hidden === true, circle_id, user_id });
+  const trust = kind === "member" && (row.trust === "member" || row.trust === "suspended") ? (row.trust as Trust) : null;
+  return okv({ kind, id, title, body, hidden: row.hidden === true, circle_id, user_id, trust });
 }
 
 /* ---- admin ---- */
