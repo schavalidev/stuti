@@ -67,3 +67,4 @@
 - [Never assume, use data](never-assume-use-data.md) — measure lengths and rules with the engine across years before writing or ruling anything out; a wrong day is wrong even if it fixes itself tomorrow.
 - [Telugu spoken register](stuti-telugu-spoken-register.md) — book Telugu is fine, only Bible style (చూడుడు, ఏలయన) is changed; bin/tel_bible_sweep.py, S112.
 - [Mahābhārata build](stuti-mahabharata-build.md) — text 2,109 files (S117); en/tel meanings pass running via workflows, saved in bin/mahabharata/meanings/; read GLOSS_BRIEF.md first.
+- [Sangha community app](sangha-community-app.md) — community-app/ built S118 as a separate app that merges later; schema not yet on the server, nothing past sign-in walked.
