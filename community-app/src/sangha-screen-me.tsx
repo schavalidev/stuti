@@ -94,7 +94,7 @@ export function MeScreen({ go, lang, overlayEl }: ScreenProps) {
         {error && <Note caution>{error}</Note>}
         <Panel>
           {editing ? (
-            <div className="set-row" style={{ flexDirection: "column", alignItems: "stretch", gap: 8 }}>
+            <div className="set-row set-row-stack">
               <Input type="text" autoFocus maxLength={60} value={name} onChange={(e) => setName(e.target.value)} aria-label={t("sangha.me.name")} />
               {name.trim().length > 0 && !nameOk(name) && <Note caution>{t("sangha.me.name.bad")}</Note>}
               <div style={{ display: "flex", gap: 8 }}>

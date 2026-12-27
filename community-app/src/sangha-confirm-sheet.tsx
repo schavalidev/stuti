@@ -21,7 +21,7 @@ export function ConfirmSheet({ open, onClose, title, body, action, caution, onCo
       <h2 className="display" style={{ fontWeight: 400, margin: "0 0 8px" }}>{title}</h2>
       <p className="set-note">{body}</p>
       <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 16 }}>
-        <button type="button" className="cta" disabled={busy} style={caution ? { background: "var(--caution)" } : undefined} onClick={() => void run()}>
+        <button type="button" className={caution ? "cta cta-caution" : "cta"} disabled={busy} onClick={() => void run()}>
           {busy ? SANGHA_L.t("sangha.onemoment", lang) : action}
         </button>
         <button type="button" className="ghost" onClick={onClose}>{SANGHA_L.t("sangha.cancel", lang)}</button>

@@ -410,11 +410,11 @@ export async function apiReportTarget(kind: ReportKind, id: string): Promise<Res
   switch (kind) {
     case "circle": title = s("name"); body = s("about"); circle_id = s("id"); user_id = s("created_by") || null; break;
     case "post": title = s("title"); body = s("body"); circle_id = s("circle_id") || null; user_id = s("created_by") || null; break;
-    case "reply": title = s("body").slice(0, 80); body = s("body"); user_id = s("created_by") || null; break;
+    case "reply": title = s("body").slice(0, 80); body = s("body"); circle_id = s("post_id") || null; user_id = s("created_by") || null; break;
     case "sitting": title = s("title"); body = s("note"); circle_id = s("circle_id") || null; user_id = s("created_by") || null; break;
     case "event": title = s("title"); body = s("about"); circle_id = s("circle_id") || null; user_id = s("created_by") || null; break;
     case "place": title = s("name"); body = s("about"); user_id = s("created_by") || null; break;
-    case "review": title = s("rating") + " stars"; body = s("body"); user_id = s("user_id") || null; break;
+    case "review": title = s("rating") + " stars"; body = s("body"); circle_id = s("place_id") || null; user_id = s("user_id") || null; break;
     case "member": title = s("name"); body = s("town"); user_id = s("user_id") || null; break;
   }
   return okv({ kind, id, title, body, hidden: row.hidden === true, circle_id, user_id });

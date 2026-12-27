@@ -90,6 +90,7 @@ function ReportView({ r, lang, go, onChanged }: { r: ReportCard; lang: Lang; go:
     else if (k === "sitting") open = () => go("sitting", { id: tg.id, title: tg.title });
     else if (k === "event") open = () => go("event", { id: tg.id, title: tg.title });
     else if (k === "place") open = () => go("place", { id: tg.id, title: tg.title });
+    else if (k === "reply" && tg.circle_id) open = () => go("thread", { id: tg.circle_id as string });
     else if (k === "review" && tg.circle_id) open = () => go("place", { id: tg.circle_id as string });
     // a reply's thread id and a review's place id are not carried by ReportTarget, so there is nothing to open
   }
