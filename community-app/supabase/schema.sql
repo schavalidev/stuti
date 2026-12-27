@@ -399,8 +399,8 @@ create or replace function public.sangha_is_member(c uuid) returns boolean
   language sql stable security definer set search_path = '' as $$
   select exists (select 1 from public.sangha_circle_members where circle_id = c and user_id = auth.uid());
 $$;
-revoke all on function public.sangha_is_member(uuid) from public, anon;
-grant execute on function public.sangha_is_member(uuid) to authenticated;
+revoke all on function public.sangha_is_member(uuid) from public;
+grant execute on function public.sangha_is_member(uuid) to anon, authenticated;   -- false for a visitor; sangha_events_near asks it
 
 create or replace function public.sangha_is_host(c uuid) returns boolean
   language sql stable security definer set search_path = '' as $$
@@ -408,6 +408,30 @@ create or replace function public.sangha_is_host(c uuid) returns boolean
 $$;
 revoke all on function public.sangha_is_host(uuid) from public, anon;
 grant execute on function public.sangha_is_host(uuid) to authenticated;
+
+-- Who wrote it: the name and town shown beside a review or an event. Runs as
+-- the owner so the public card views (place, event, review) can name an
+-- author without a grant on sangha_member_cards, which stays members-only.
+-- Takes one id, so a visitor cannot list the membership through it.
+create or replace function public.sangha_author(u uuid)
+  returns table(name text, town text, cc text)
+  language sql stable security definer set search_path = '' as $$
+  select m.name, m.town, m.cc from public.sangha_members m where m.user_id = u;
+$$;
+grant execute on function public.sangha_author(uuid) to anon, authenticated;
+
+-- A circle or place still shown: for the visitor policies below, which may
+-- not read those tables as a member would.
+create or replace function public.sangha_circle_shown(c uuid) returns boolean
+  language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from public.sangha_circles x where x.id = c and not x.hidden);
+$$;
+grant execute on function public.sangha_circle_shown(uuid) to anon, authenticated;
+create or replace function public.sangha_place_shown(p uuid) returns boolean
+  language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from public.sangha_places x where x.id = p and not x.hidden);
+$$;
+grant execute on function public.sangha_place_shown(uuid) to anon, authenticated;
 
 -- 5a. circle guard: the caller is the starter; five circles a day; a temple or
 --     gośālā circle takes its town from its place and the place must be of
@@ -1162,14 +1186,17 @@ create policy "admins remove reports" on public.sangha_reports for delete to aut
 --     admin alone. Dropped in section 0 before they are made.
 -- ---------------------------------------------------------------------------
 create view public.sangha_place_cards with (security_invoker = true) as
-  select p.*,
+  select p.id, p.kind, p.name, p.about, p.deity, p.address, p.stuti_temple_id, p.link,
+    p.town, p.admin, p.cc, p.town_key, p.lat, p.lon, p.hidden, p.created_at, p.updated_at,
+    /* a visitor (18) reads the listing but never the purohit's phone nor who listed it */
+    case when auth.uid() is not null then p.phone      end as phone,
+    case when auth.uid() is not null then p.created_by end as created_by,
     (select count(*) from public.sangha_reviews r where r.place_id = p.id and not r.hidden)::int as reviews,
     (select round(avg(r.rating)::numeric, 1) from public.sangha_reviews r where r.place_id = p.id and not r.hidden) as rating,
     (select r.rating from public.sangha_reviews r where r.place_id = p.id and r.user_id = auth.uid()) as my_rating,
     (select c.id from public.sangha_circles c where c.place_id = p.id limit 1) as circle_id
   from public.sangha_places p;
-revoke all on public.sangha_place_cards from anon;
-grant select on public.sangha_place_cards to authenticated;
+grant select on public.sangha_place_cards to anon, authenticated;   -- a visitor reads it under the visitor policies (18)
 
 create view public.sangha_circle_cards with (security_invoker = true) as
   select c.*,
@@ -1225,21 +1252,19 @@ create view public.sangha_event_cards with (security_invoker = true) as
     c.name as circle_name,
     p.name as place_name, p.kind as place_kind
   from public.sangha_events e
-  left join public.sangha_member_cards m on m.user_id = e.created_by
+  left join lateral public.sangha_author(e.created_by) m on true
   left join public.sangha_circles c on c.id = e.circle_id
   left join public.sangha_places  p on p.id = e.place_id;
-revoke all on public.sangha_event_cards from anon;
-grant select on public.sangha_event_cards to authenticated;
+grant select on public.sangha_event_cards to anon, authenticated;   -- a visitor reads it under the visitor policies (18)
 
 create view public.sangha_review_cards with (security_invoker = true) as
   select r.*,
     m.name as author_name, m.town as author_town,
     p.name as place_name, p.kind as place_kind
   from public.sangha_reviews r
-  join public.sangha_member_cards m on m.user_id = r.user_id
+  left join lateral public.sangha_author(r.user_id) m on true
   join public.sangha_places  p on p.id = r.place_id;
-revoke all on public.sangha_review_cards from anon;
-grant select on public.sangha_review_cards to authenticated;
+grant select on public.sangha_review_cards to anon, authenticated;   -- a visitor reads it under the visitor policies (18)
 
 -- for the admin screen: the report with the reporter's name
 create view public.sangha_report_cards with (security_invoker = true) as
@@ -1291,8 +1316,8 @@ create or replace function public.sangha_places_near(p_lat double precision, p_l
   order by public.sangha_km(p_lat, p_lon, pc.lat::double precision, pc.lon::double precision), pc.name
   limit 100;
 $$;
-revoke all on function public.sangha_places_near(double precision, double precision, double precision, text) from public, anon;
-grant execute on function public.sangha_places_near(double precision, double precision, double precision, text) to authenticated;
+revoke all on function public.sangha_places_near(double precision, double precision, double precision, text) from public;
+grant execute on function public.sangha_places_near(double precision, double precision, double precision, text) to anon, authenticated;
 
 -- what Home shows: my circles' planned sittings, and open sittings of circles
 -- within p_km, from three hours ago (a sitting under way still shows) to sixty
@@ -1328,8 +1353,8 @@ create or replace function public.sangha_events_near(p_lat double precision, p_l
   order by ec.starts_at
   limit 100;
 $$;
-revoke all on function public.sangha_events_near(double precision, double precision, double precision) from public, anon;
-grant execute on function public.sangha_events_near(double precision, double precision, double precision) to authenticated;
+revoke all on function public.sangha_events_near(double precision, double precision, double precision) from public;
+grant execute on function public.sangha_events_near(double precision, double precision, double precision) to anon, authenticated;
 
 -- the talk in my circles: threads with the latest reply first, across every
 -- circle I am in, for the Home screen
@@ -1382,3 +1407,23 @@ grant execute on function public.sangha_export_my_data() to authenticated;
 --     sittings, events and places is set to null so what was said to others
 --     stays in its thread, and 6b hands a host role to the earliest member.
 -- ---------------------------------------------------------------------------
+
+-- ---------------------------------------------------------------------------
+-- 18. Visitors. The directory of temples, gośālās and purohits, the reviews
+--     and the events board are readable without an account (ruled 27 Dec
+--     2026): a neighbourhood listing is only useful if the neighbourhood can
+--     read it. A visitor sees shown rows alone, never a hidden one, and
+--     nothing of circles, boards, sittings or members. Writing still needs a
+--     joined member (the policies above are to authenticated only). The
+--     purohit's phone and the lister's id are nulled in sangha_place_cards
+--     when there is no caller.
+-- ---------------------------------------------------------------------------
+drop policy if exists "visitors see places" on public.sangha_places;
+create policy "visitors see places" on public.sangha_places for select to anon
+  using (not hidden);
+drop policy if exists "visitors see events" on public.sangha_events;
+create policy "visitors see events" on public.sangha_events for select to anon
+  using (not hidden and (circle_id is null or public.sangha_circle_shown(circle_id)));
+drop policy if exists "visitors see reviews" on public.sangha_reviews;
+create policy "visitors see reviews" on public.sangha_reviews for select to anon
+  using (not hidden and public.sangha_place_shown(place_id));

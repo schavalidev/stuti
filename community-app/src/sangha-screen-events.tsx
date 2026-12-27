@@ -12,6 +12,7 @@ import type { EventCard } from "./sangha-api";
 import { SANGHA_EVENTS } from "./sangha-events";
 import { EventCardView } from "./sangha-event-card";
 import { EventNewSheet } from "./sangha-event-new-sheet";
+import { useVisitor, VisitorCta, VisitorTownRow } from "./sangha-visitor";
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 
@@ -28,6 +29,7 @@ export function EventsScreen({ go, lang, overlayEl }: ScreenProps) {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(SANGHA_EVENTS.near().length === 0);
   const [open, setOpen] = useState(false);
+  const visitor = useVisitor();
 
   useEffect(() => {
     let live = true;
@@ -39,15 +41,18 @@ export function EventsScreen({ go, lang, overlayEl }: ScreenProps) {
   return (
     <Screen name="events">
       <Topbar title={t("sangha.events.title")} />
+      {visitor && <VisitorTownRow lang={lang} overlayEl={overlayEl} onChanged={() => { setBusy(true); void SANGHA_EVENTS.refresh().then((r) => { setError(r.ok ? null : r.error); setBusy(false); }); }} />}
       {error && <Note caution>{error}</Note>}
       {busy && list.length === 0 && !error && <Busy />}
       {!busy && list.length === 0 && !error && <Empty text={t("sangha.events.empty")} />}
       <div className="set-sect">
         {list.map((e) => <EventCardView key={e.id} e={e} lang={lang} onOpen={() => go("event", { id: e.id, title: e.title })} />)}
       </div>
-      <div className="set-sect">
-        <button type="button" className="cta" onClick={() => setOpen(true)}>{t("sangha.events.post")}</button>
-      </div>
+      {visitor ? <VisitorCta go={go} lang={lang} /> : (
+        <div className="set-sect">
+          <button type="button" className="cta" onClick={() => setOpen(true)}>{t("sangha.events.post")}</button>
+        </div>
+      )}
       <EventNewSheet open={open} onClose={() => setOpen(false)} overlayEl={overlayEl} lang={lang}
         onPosted={(id) => { setOpen(false); void SANGHA_EVENTS.refresh(); go("event", { id }); }} />
     </Screen>

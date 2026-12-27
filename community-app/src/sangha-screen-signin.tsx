@@ -6,6 +6,7 @@
 import { useState } from "react";
 import type { ScreenProps } from "./sangha-app";
 import { SANGHA_AUTH } from "./sangha-auth";
+import "./sangha-visitor";   /* registers sangha.visitor.browse */
 import { SANGHA_L } from "./sangha-i18n";
 import { Field, Input, Note, Screen } from "./sangha-ui";
 
@@ -23,7 +24,7 @@ SANGHA_L.add({
 
 const emailOk = (s: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.trim());
 
-export function SigninScreen({ lang }: ScreenProps) {
+export function SigninScreen({ lang, go }: ScreenProps) {
   const [email, setEmail] = useState("");
   const [code, setCode] = useState("");
   const [sent, setSent] = useState(false);
@@ -58,6 +59,7 @@ export function SigninScreen({ lang }: ScreenProps) {
             </Field>
             {error && <Note caution>{error}</Note>}
             <button type="submit" className="cta" disabled={!emailOk(email) || busy}>{busy ? t("sangha.onemoment") : t("sangha.auth.send")}</button>
+            <button type="button" className="ghost" onClick={() => go("places")}>{t("sangha.visitor.browse")}</button>
           </form>
         ) : (
           <form onSubmit={(e) => { e.preventDefault(); if (digits.length >= 6 && !busy) void verify(); }}>

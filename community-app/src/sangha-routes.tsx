@@ -50,7 +50,11 @@ export const SCREENS: Record<View, ComponentType<ScreenProps>> = {
 
 /* joined === null means the member row has not been asked for yet this
    session; the route stays, so a member never sees Join flash by */
+/* the directory, the reviews and the events board are readable without an
+   account (27 Dec 2026); the server shows a visitor shown rows alone */
+export const PUBLIC_VIEWS: ReadonlySet<View> = new Set<View>(["places", "place", "events", "event"]);
 export function gate(signedIn: boolean, joined: boolean | null, route: Route): View {
+  if (PUBLIC_VIEWS.has(route.view)) return route.view;
   if (!signedIn) return "signin";
   if (joined === false) return "join";
   return route.view;

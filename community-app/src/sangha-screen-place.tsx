@@ -22,6 +22,7 @@ import { CircleNewSheet } from "./sangha-circle-new-sheet";
 import { SittingCardView } from "./sangha-sitting-card";
 import { EventCardView } from "./sangha-event-card";
 import { EventNewSheet } from "./sangha-event-new-sheet";
+import { useVisitor, VisitorCta } from "./sangha-visitor";
 
 type Page = { place: PlaceCard; reviews: ReviewCard[]; sittings: SittingCard[]; events: EventCard[] };
 
@@ -41,6 +42,7 @@ export function PlaceScreen({ go, back, lang, id, title, overlayEl }: ScreenProp
   const [eventing, setEventing] = useState(false);
   const [delError, setDelError] = useState<string | null>(null);
   const me = SANGHA_AUTH.get()?.id || null;
+  const visitor = useVisitor();
 
   if (busy && !data) return <Screen name="place"><Topbar title={title || ""} onBack={back} /><Busy /></Screen>;
   if (!data) return <Screen name="place"><Topbar title={title || ""} onBack={back} /><Note caution>{error || t("sangha.places.notfound")}</Note></Screen>;
@@ -82,7 +84,7 @@ export function PlaceScreen({ go, back, lang, id, title, overlayEl }: ScreenProp
           : null}
       </Panel>
       {place.kind === "purohit" && <Note>{t("sangha.places.listedby")}</Note>}
-      {!place.circle_id && (
+      {!place.circle_id && !visitor && (
         <div className="set-sect">
           <button type="button" className="ghost" onClick={() => setCircling(true)}>{t("sangha.places.startcircle")}</button>
         </div>
@@ -109,13 +111,14 @@ export function PlaceScreen({ go, back, lang, id, title, overlayEl }: ScreenProp
                 <ConfirmButton label={t("sangha.reviews.delete")} confirmLabel={t("sangha.confirm")} caution onConfirm={() => removeReview(r.id)} />
               </div>
             )}
-            <ReportRow kind="review" id={r.id} lang={lang} overlayEl={overlayEl} />
+            {!visitor && <ReportRow kind="review" id={r.id} lang={lang} overlayEl={overlayEl} />}
             <HideRow kind="review" id={r.id} hidden={r.hidden} lang={lang} onChanged={reload} />
           </div>
         ))}
         {delError && <Note caution>{delError}</Note>}
-        <button type="button" className="cta" onClick={() => setReviewing({ mine })}>{t(mine || place.my_rating ? "sangha.reviews.change" : "sangha.reviews.write")}</button>
+        {!visitor && <button type="button" className="cta" onClick={() => setReviewing({ mine })}>{t(mine || place.my_rating ? "sangha.reviews.change" : "sangha.reviews.write")}</button>}
       </div>
+      {visitor && <VisitorCta go={go} lang={lang} />}
 
       <Eyebrow count={sittings.length}>{t("sangha.places.sittings")}</Eyebrow>
       {sittings.length === 0 && <Empty text={t("sangha.places.nosittings")} />}
@@ -124,13 +127,15 @@ export function PlaceScreen({ go, back, lang, id, title, overlayEl }: ScreenProp
       <Eyebrow count={events.length}>{t("sangha.places.events")}</Eyebrow>
       {events.length === 0 && <Empty text={t("sangha.places.noevents")} />}
       {events.map((e) => <EventCardView key={e.id} e={e} lang={lang} onOpen={() => go("event", { id: e.id, title: e.title })} />)}
-      <div className="set-sect">
-        <button type="button" className="ghost" onClick={() => setEventing(true)}>{t("sangha.places.postevent")}</button>
-      </div>
+      {!visitor && (
+        <div className="set-sect">
+          <button type="button" className="ghost" onClick={() => setEventing(true)}>{t("sangha.places.postevent")}</button>
+        </div>
+      )}
 
       <Panel>
         {isAdder && <Row label={t("sangha.places.edit")} onClick={() => setEditing(true)} />}
-        <ReportRow kind="place" id={place.id} lang={lang} overlayEl={overlayEl} />
+        {!visitor && <ReportRow kind="place" id={place.id} lang={lang} overlayEl={overlayEl} />}
         <HideRow kind="place" id={place.id} hidden={place.hidden} lang={lang} onChanged={reload} />
       </Panel>
 

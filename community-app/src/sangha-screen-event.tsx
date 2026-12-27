@@ -14,12 +14,14 @@ import type { ScreenProps } from "./sangha-app";
 import { SANGHA_EVENTS } from "./sangha-events";
 import { EventNewSheet } from "./sangha-event-new-sheet";
 import { ReportRow, HideRow } from "./sangha-report-sheet";
+import { useVisitor } from "./sangha-visitor";
 
 export function EventScreen({ go, back, lang, id, overlayEl }: ScreenProps) {
   const t = (k: string) => SANGHA_L.t(k, lang);
   const { data: e, error, busy, reload } = useLoad(() => SANGHA_EVENTS.fetchOne(id || ""), [id]);
   const [editing, setEditing] = useState(false);
   const [actError, setActError] = useState<string | null>(null);
+  const visitor = useVisitor();
 
   const setStatus = async (status: "planned" | "cancelled") => {
     if (!e) return;
@@ -94,7 +96,7 @@ export function EventScreen({ go, back, lang, id, overlayEl }: ScreenProps) {
       )}
 
       <Panel>
-        <ReportRow kind="event" id={e.id} lang={lang} overlayEl={overlayEl} />
+        {!visitor && <ReportRow kind="event" id={e.id} lang={lang} overlayEl={overlayEl} />}
         <HideRow kind="event" id={e.id} hidden={e.hidden} lang={lang} onChanged={reload} />
       </Panel>
 
