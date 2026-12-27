@@ -46,3 +46,9 @@ Stopped mid-run: Karṇa 1–96 (wf_8443b40e-531), Bhīṣma 1–123 (wf_4e83ce7
 Not yet resumed: Udyoga 99–196 (wf_605b30ea-d36), Droṇa 102–202 (wf_24c71069-c88), Śānti ×3 (wf_f2e13f6a-03e, wf_a885c749-9c6, wf_51ebdbed-368), Ādi 002 (wf_ed1f6337-707), missing verses (wf_e2814876-0d4, 5 batches failed).
 Not started: Sauptika, Strī, Anuśāsana, Āśvamedhika, Āśramavāsika, Mausala, Mahāprasthānika, Svargārohaṇa. Ādi 001 held back.
 After meanings: structure.py fix for split verses and prose (Ādi 3), apply_missing.py, then write_files.py, lint, reader_view --audit.
+
+## Paused 27 Dec 2026 (S117), second pause
+
+Done since the first pause: Karṇa (95/96), Vana, Udyoga, Droṇa, Śānti, Ādi 118–233, Sauptika, Strī, Mausala, Āśramavāsika, Mahāprasthānika, Svargārohaṇa.
+Stopped mid-run: Anuśāsana 1–84 (wf_01af8eba-763), Anuśāsana 85–168 (wf_3003f98c-61b), Āśvamedhika 1–92 (wf_dbcecbe7-f8c);      167 and       91 files saved so far. Resume by run ID with args {folder, from, to, model:"opus"}.
+Still open: one Karṇa adhyāya, Ādi 001, missing verses (wf_e2814876-0d4), then the structure fix, apply_missing.py, write_files.py, lint and audit.
