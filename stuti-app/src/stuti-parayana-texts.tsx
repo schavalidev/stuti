@@ -3,6 +3,8 @@ import { STUTI } from "./stuti-data";
 import { STUTI_L } from "./stuti-i18n";
 import { Icon } from "./stuti-icons";
 import { VidhiJump } from "./stuti-vidhi-jump";
+import BHAGAVATA_TITLES_JSON from "./stuti-bhagavata-titles.json";
+const BHAGAVATA_TITLES = BHAGAVATA_TITLES_JSON as unknown as Record<string, string[]>;
 
 /* ============================================================
    Hand-authored (tools/codemod/templates, restored by setup-entry.mjs;
@@ -86,6 +88,12 @@ type Item = { head: string } | { h: any; no: string };
 
 /* the text's own title, less the work's name it repeats on every row */
 function rowTitle(h: any, lang: string) {
+  /* a Bhāgavata chapter's Telugu and Devanāgarī titles are only the print's
+     chapter name; its row shows the description, as the Latin row does */
+  const bh = /^vishnu\/bhagavata\/(\d{4})$/.exec(h.corpus || "");
+  const d = bh && BHAGAVATA_TITLES[bh[1]];
+  if (d && lang === "telugu") return d[0];
+  if (d && lang === "deva") return d[1];
   const t = String(STUTI_L.hymnTitle(h, lang) || "");
   const i = t.lastIndexOf(" — ");
   /* a tail that is only a description ("the order of worship…") is no title */
