@@ -1,7 +1,7 @@
 import React from "react";
 import { STUTI } from "./stuti-data";
 import { STUTI_L } from "./stuti-i18n";
-import { DeityLink, DeityTile, Icon, Seal, deityStyle } from "./stuti-icons";
+import { DeityLink, Icon, Seal, deityStyle } from "./stuti-icons";
 import { STUTI_PARAYANA } from "./stuti-parayana-data";
 import { STUTI_TRANSLIT } from "./stuti-translit";
 import { ParayanaTexts, ParayanaVidhi } from "./stuti-parayana-texts";
@@ -66,9 +66,24 @@ function ParayanaLens({ go, lang, onOpen }) {
       <div className="gs-ix">
         <div className="gs-sec">{hits ? (hits.length ? L.t("vrataFound", lang).replace("{n}", hits.length) : L.t("parayanaNoMatch", lang)) : L.t("parayanaUndertake", lang)}</div>
       </div>
-      <div className="tile-grid lib-deity-grid lib-deity-grid-2 par-grid">
-        {(hits || P.list).map((p, i) => <DeityTile key={p.id} lang={lang} i={i} onClick={() => onOpen(p.id)}
-          d={{ ...STUTI.deityById[p.deity], name: p.name.roman, deva: p.name.deva, tel: p.name.tel }} />)}
+      <div className="par-books">
+        {Array.from(new Set((hits || P.list).map((p) => p.deity))).map((id) => {
+          const d = STUTI.deityById[id];
+          return (
+            <div key={id} className="par-book" style={deityStyle(d)}>
+              <div className="par-leaf par-leaf-pic">
+                <Seal d={d} size={104} />
+                <span className="par-deity" style={{ fontFamily: parFont(lang) }}>{STUTI_L.name(d, lang)}</span>
+              </div>
+              <div className="par-stitch" aria-hidden="true"><i /><i /><i /><i /></div>
+              <div className="par-leaf par-leaf-list">
+                {(hits || P.list).filter((p) => p.deity === id).map((p) => (
+                  <button key={p.id} className="par-item" style={{ fontFamily: parFont(lang) }} onClick={() => onOpen(p.id)}>{parP(p.name, lang)}</button>
+                ))}
+              </div>
+            </div>
+          );
+        })}
       </div>
       <div className="vr-caveat">{L.t("parayanaCaveat", lang)}</div>
       <div style={{ height: 32 }} />
