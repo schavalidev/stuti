@@ -36,7 +36,7 @@ function GateScreen({ lang: langProp = "roman", onOpen }) {
   return (
     <div className="gate-wrap" role="dialog" aria-label={L.tIn("gateTitle", lang)}>
       <div className="gate-card">
-        <div className="gate-brand"><Flame size={26} /><span className="display" style={{ fontFamily: font }}>{lang === "telugu" ? "అనుష్ఠానం" : lang === "deva" ? "नित्यानुष्ठानम्" : "Nitya Anushtaanam"}</span></div>
+        <div className="gate-brand"><Flame size={26} /><span className="display" style={{ fontFamily: font }}>{lang === "telugu" ? "నిత్యానుష్ఠానం" : lang === "deva" ? "नित्यानुष्ठानम्" : "Nitya Anushtaanam"}</span></div>
         <h1 className="gate-title display" style={{ fontFamily: font }}>{L.tIn("gateTitle", lang)}</h1>
         <p className="gate-lede">{L.tIn("gateLede", lang)}</p>
         <form className="gate-form" onSubmit={(e) => { e.preventDefault(); tryIt(); }}>

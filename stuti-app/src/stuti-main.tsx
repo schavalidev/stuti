@@ -764,7 +764,7 @@ function App() {
               <Icon name="cog" size={20} />
             </button>
             <div className="brand">
-              <span className="brand-name display">{uiLang === "telugu" ? "అనుష్ఠానం" : uiLang === "deva" ? "नित्यानुष्ठानम्" : "Nitya Anushtaanam"}</span>
+              <span className="brand-name display">{uiLang === "telugu" ? "నిత్యానుష్ఠానం" : uiLang === "deva" ? "नित्यानुष्ठानम्" : "Nitya Anushtaanam"}</span>
             </div>
           </div>
         )}

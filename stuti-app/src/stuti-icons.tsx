@@ -178,7 +178,7 @@ const DEITY_COLOUR = { devi: "emblems/devi-face-colour.png", ganesha: "emblems/g
    received from a guru, not displayed to whoever opens the app. */
 function Seal({ d, size = 56, fontScale = 0.42, style }) {
   const emblem = d && DEITY_EMBLEM[d.id];
-  const colour = d && DEITY_COLOUR[d.id];
+  const colour = d && (DEITY_PORTRAIT[d.id] || DEITY_COLOUR[d.id]);
   if (colour) return (
     <div className="seal seal--colour" style={{ width: size, height: size, ...deityStyle(d), ...style }}>
       <img className="seal-emblem seal-emblem--colour" src={colour} alt="" draggable="false" />
