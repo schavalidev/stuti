@@ -170,8 +170,18 @@ function usePanchangaVM(lang, sk, deity) {
   const karanaV = localName(pa.karana, SK_CONST.KARANA_DEVA[pa.karana]);
 
   const untilW = I18.t("untilTime", L);
-  const tmrwW = pa.tithiEndsTomorrow ? " (" + I18.t("tomorrowShort", L) + ")" : "";
-  const tEnd = PA.fmtTime(pa.tithiEndMin);
+  const tmrwW = paDay.tithiEndsTomorrow ? " (" + I18.t("tomorrowShort", L) + ")" : "";
+  const tEnd = PA.fmtTime(paDay.tithiEndMin);
+  /* one or two tithis on from sunrise's means a later one has begun; before
+     sunrise the running tithi is an earlier one and nothing is added */
+  const ahead = (pa.tithiIndex - paDay.tithiIndex + 30) % 30;
+  const later = ahead === 1 || ahead === 2;
+  const dayTithiP = pick({ iast: paDay.tithiName, deva: paDay.tithiDeva, tel: paDay.tithiTel, telIast: paDay.tithiTelIast });
+  const dayPakshaP = pick({ iast: paDay.paksha, deva: paDay.pakshaDeva, tel: paDay.pakshaTel });
+  const laterName = !later ? "" : pa.paksha !== paDay.paksha && !pa.soloTithi ? pakshaP.main + " " + tithiP.main : tithiP.main;
+  const laterAt = later ? PA.fmtTime(pa.tithiStartMin) : "";
+  const laterStr = !later ? "" : L === "telugu" ? `${laterAt} నుండి ${laterName}`
+    : L === "deva" ? `${laterAt} से ${laterName}` : `${laterName} from ${laterAt}`;
   const endsStr = L === "roman" ? `${untilW} ${tEnd}${tmrwW}` : `${tEnd} ${untilW}${tmrwW}`;
   const fmtWindow = w => w ? `${PA.fmtTime(w.start)} – ${PA.fmtTime(w.end)}` : "—";
   /* every limb gets its closing hour, phrased like the tithi line above.
@@ -331,7 +341,7 @@ function usePanchangaVM(lang, sk, deity) {
 
   return {
     L, pa, dateStr,
-    tithi: { main: tithiP.main, paksha: pa.soloTithi ? null : pakshaP.main, full: pa.soloTithi ? pa.tithiName : `${pa.paksha} ${pa.tithiName}`, ends: endsStr },
+    tithi: { main: dayTithiP.main, paksha: paDay.soloTithi ? null : dayPakshaP.main, full: paDay.soloTithi ? paDay.tithiName : `${paDay.paksha} ${paDay.tithiName}`, ends: endsStr, later: laterName, laterAt: laterStr },
     coord, sun, yk, caution, grahana, sankranti, kshList,
     muNow,
     skSegs, segText, skPlain, rahuStr: fmtWindow(pa.rahu),
@@ -713,9 +723,9 @@ function HomeA({ go, lang, overlayEl }) {
           <div>
             <div className={"rhb-tithi" + (L === "roman" ? " roman" : "")} style={{ fontFamily: sFont(L), fontWeight: 400, fontSize: "2.125rem" }}>
               {vm.tithi.paksha && <span style={{ marginRight: "0.35em" }}>{vm.tithi.paksha} ·</span>}
-              {vm.tithi.main}
+              {vm.tithi.main}{vm.tithi.later && ", " + vm.tithi.later}
             </div>
-            <div className="rhb-tithi-sub">{vm.tithi.ends}</div>
+            <div className="rhb-tithi-sub">{vm.tithi.laterAt || vm.tithi.ends}</div>
           </div>
         </div>
         <div className="rhb-rows">

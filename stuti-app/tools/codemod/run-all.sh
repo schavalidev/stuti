@@ -51,6 +51,7 @@ node fix-verse-ahead-seam.mjs
 node fix-app-name.mjs
 node fix-onboard-tithis.mjs
 node fix-deity-seal.mjs
+node fix-home-tithi.mjs
 node setup-entry.mjs
 # after setup-entry, which is what copies the design's CSS in: the fonts
 # step edits that copy, so running it first leaves it nothing to strip
