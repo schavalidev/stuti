@@ -45,7 +45,7 @@ const LBL: Record<string, T3> = {
   ramayanam: { roman: "Śrīmad Vālmīki Rāmāyaṇa", deva: "श्रीमद्वाल्मीकि रामायण", tel: "శ్రీమద్వాల్మీకి రామాయణం" },
   ramayanamSub: { roman: "Vālmīki — the kāṇḍas, sarga by sarga", deva: "वाल्मीकि — काण्ड, सर्ग क्रम से", tel: "వాల్మీకి — కాండలు, సర్గల క్రమంలో" },
   puranasSub: { roman: "Śrīmad Bhāgavata, skandha by skandha", deva: "श्रीमद्भागवत, स्कन्ध क्रम से", tel: "శ్రీమద్భాగవతం, స్కంధాల క్రమంలో" },
-  puranas: { roman: "Purāṇas", deva: "पुराण", tel: "పురాణాలు" },
+  puranas: { roman: "Pārāyaṇam", deva: "पारायण", tel: "పారాయణం" },
 };
 const lbl = (k: string, lang: string, n?: number | string) => pick(LBL[k], lang).replace("{n}", n == null ? "" : num(n, lang));
 
