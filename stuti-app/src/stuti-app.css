@@ -336,3 +336,8 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .par-stitch i::before, .par-stitch i::after { content: ""; position: absolute; top: 1px; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); z-index: -1; }
 .par-stitch i::before { left: 0; }
 .par-stitch i::after { right: 0; }
+/* the full view is one page, not a card inside a card: the text sits on the
+   ground, and only the verse in hand is tinted (S119) */
+.view.reader .flow { padding: 8px 0 34px; background: transparent; border-radius: 0; box-shadow: none; }
+.view.reader .flow .flow-v { padding-left: 8px; padding-right: 8px; }
+.view.reader .flow .flow-v.fl-v-on { margin: 0; padding: 15px 8px 16px; border-radius: 10px; box-shadow: none; background: color-mix(in oklab, var(--accent-soft) 55%, transparent); }
