@@ -239,9 +239,14 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
   const L = STUTI_L, LIB = STUTI_LIB;
   /* order by the declared `sort` (decoupled from the id number), then keep
      texts with their own verses before catalogue-only ones */
-  const known = ["Śrī Sūktam", "Nārāyaṇa Sūktam", "Manyu Sūktam", "Bhū Sūktam", "Sūrya Sūktam", "Nakṣatra Sūktam", "Agni Sūktam", "Pitṛ Sūktam (Ṛgveda)", "Pitṛ Sūktam (Vājasaneyi)", "Nadī Stuti Sūktam"];
-  const rank = (h) => { const i = typeKey === "Sūkta" ? known.indexOf(h.title) : -1; return i < 0 ? known.length : i; };
-  const hymns = LIB.hymnsOfType(typeKey).slice().sort((a, b) =>
+  const known = ["Puruṣa", "Śrī Sūkt", "Nārāyaṇa", "Durgā", "Bhū ", "Nīḷā", "Manyu", "Devī", "Rātri", "Sūrya", "Nakṣatra", "Agni", "Pitṛ", "Nadī"];
+  const rank = (h) => { const i = typeKey === "Sūkta" ? known.findIndex((k) => h.title.indexOf(k) !== -1) : -1; return i < 0 ? known.length : i; };
+  /* a placeholder gives way to a written text of the same sūkta, and one title is listed once */
+  const all = LIB.hymnsOfType(typeKey);
+  const shown = typeKey !== "Sūkta" ? all : all.filter((h, i) =>
+    !(h.catalog && rank(h) < known.length && all.some((o) => !o.catalog && rank(o) === rank(h))) &&
+    all.findIndex((o) => o.deity === h.deity && o.tel === h.tel) === i);
+  const hymns = shown.slice().sort((a, b) =>
     (rank(a) - rank(b)) || ((a.sort == null ? 1e9 : a.sort) - (b.sort == null ? 1e9 : b.sort)) || ((a.catalog ? 1 : 0) - (b.catalog ? 1 : 0)));
   const label = LIB.TYPE_LABELS[typeKey];
   return (
