@@ -7,6 +7,8 @@ import { FlyleafForm, KnownClauses, useFlyleaf } from "./stuti-flyleaf";
 import { STUTI_L } from "./stuti-i18n";
 import { useLoc } from "./stuti-panchanga";
 import { STUTI_PREFS } from "./stuti-prefs";
+import { TithiSheet, ttT, useTithis } from "./stuti-tithis";
+import { STUTI_TITHIS } from "./stuti-tithis-core";
 import { fmtNudgeTime } from "./stuti-remind";
 
 /* ============================================================
@@ -81,6 +83,44 @@ function ObPlace({ lang }) {
   );
 }
 
+/* the śrāddha tithis, asked at sign-up; Next passes it by */
+const OB_PITR = {
+  title: { roman: "Pitṛ tithis", deva: "पितृ तिथियाँ", telugu: "పితృ తిథులు" },
+  sub: {
+    roman: "Add the tithis of those you offer tarpaṇam to. The app will remind you every year. You can also add them later in the Calendar.",
+    deva: "जिन पितरों का आप तर्पण करते हैं, उनकी तिथियाँ जोड़ें। ऐप हर वर्ष याद दिलाएगा। बाद में कैलेंडर में भी जोड़ सकते हैं।",
+    telugu: "మీరు తర్పణం ఇచ్చే పెద్దల తిథులు చేర్చండి. యాప్ ప్రతి సంవత్సరం గుర్తు చేస్తుంది. తరువాత క్యాలెండర్‌లో కూడా చేర్చవచ్చు.",
+  },
+};
+/* a new one opens on today, so the date shown and the tithi shown agree */
+function shraddhaSeed() {
+  const d = new Date(), r = STUTI_TITHIS.fromDate(d, null);
+  const from = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  return { kind: "shraddha", name: "", masa: r.masa, ti: r.ti, adhika: r.adhika, lead: 1, from: from };
+}
+function ObPitr({ lang }) {
+  const T = useTithis();
+  const [open, setOpen] = useStateO(null);
+  const rows = T.list().filter((r) => r.kind === "shraddha");
+  const font = STUTI_L.font(lang);
+  return (
+    <div className="ob-pitr">
+      {rows.map((r) => (
+        <button key={r.id} className="ob-city" onClick={() => setOpen(r)}>
+          <span className="ob-city-text">
+            <span className="ob-city-name" style={{ fontFamily: font }}>{(r.names && (lang === "telugu" ? r.names.tel : lang === "deva" ? r.names.deva : r.names.roman)) || r.name}</span>
+          </span>
+          <Icon name="check" size={17} />
+        </button>
+      ))}
+      <button className="ob-detect" style={{ fontFamily: font }} onClick={() => setOpen(shraddhaSeed())}>
+        {ttT("add", lang)}
+      </button>
+      {open && <TithiSheet lang={lang} rec={open} onClose={() => setOpen(null)} />}
+    </div>
+  );
+}
+
 function Onboarding({ lang, setLang, onDone }) {
   const S = STUTI, L = STUTI_L, P = STUTI_PREFS;
   const [i, setI] = useStateO(0);
@@ -89,7 +129,7 @@ function Onboarding({ lang, setLang, onDone }) {
   /* written straight through to the flyleaf — identity is idempotent, so there
      is nothing to stage and nothing to lose by backing out */
   const sk = useFlyleaf();
-  const last = 4;
+  const last = 5;
 
   const toggleKeep = (id) => setKept((k) => (k.indexOf(id) !== -1 ? k.filter((x) => x !== id) : k.concat([id])));
   const finish = () => {
@@ -171,6 +211,11 @@ function Onboarding({ lang, setLang, onDone }) {
             </ObStep>
           )}
           {i === 4 && (
+            <ObStep lang={lang} title={OB_PITR.title[lang] || OB_PITR.title.roman} sub={OB_PITR.sub[lang] || OB_PITR.sub.roman}>
+              <ObPitr lang={lang} />
+            </ObStep>
+          )}
+          {i === 5 && (
             <ObStep lang={lang} title={L.tIn("obSankalpa", lang)} sub={L.tIn("obSankalpaSub", lang)}>
               {/* ask first: the two fields are what this step is for. The
                   twelve clauses the app has already set stand underneath as
@@ -185,7 +230,7 @@ function Onboarding({ lang, setLang, onDone }) {
         {i === 0 && <LegalNote lang={lang} />}
         <div className="ob-foot">
           <div className="ob-dots">
-            {[0, 1, 2, 3, 4].map((n) => <span key={n} className={"ob-dot" + (n === i ? " on" : "")} />)}
+            {[0, 1, 2, 3, 4, 5].map((n) => <span key={n} className={"ob-dot" + (n === i ? " on" : "")} />)}
           </div>
           <div className="ob-actions">
             {i > 0 && <button className="ob-back" onClick={() => setI(i - 1)}>{L.tIn("obBack", lang)}</button>}

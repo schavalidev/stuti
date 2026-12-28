@@ -980,7 +980,7 @@ export const STUTI_L = (function () {
     nityaAnushtanaSub: { roman: "Daily observance sequences", deva: "दैनिक अनुष्ठान क्रम", telugu: "నిత్య అనుష్ఠాన క్రమాలు" },
     suktams:     { roman: "Sūktams",    deva: "सूक्तानि",   telugu: "సూక్తాలు" },
     suktamsSub:  { roman: "Vedic hymns, read at abhiṣeka and homa", deva: "वैदिक सूक्त — अभिषेक व होम हेतु", telugu: "వైదిక సూక్తాలు — అభిషేకం, హోమం సమయంలో" },
-    puranas:     { roman: "Purāṇas",    deva: "पुराण",      telugu: "పురాణాలు" },
+    puranas:     { roman: "Pārāyaṇam", deva: "पारायण",     telugu: "పారాయణం" },
     puranasSub:  { roman: "The eighteen mahāpurāṇas", deva: "अठारह महापुराण", telugu: "పద్దెనిమిది మహాపురాణాలు" },
     ramayanam:   { roman: "Rāmāyaṇam",  deva: "रामायण",     telugu: "రామాయణం" },
     ramayanamSub:{ roman: "Vālmīki — seven kāṇḍas", deva: "वाल्मीकि — सात काण्ड", telugu: "వాల్మీకి — ఏడు కాండలు" },

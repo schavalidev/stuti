@@ -318,3 +318,7 @@
 /* a collection's chapter rows sit below the screen's title in size (S119) */
 .coll-texts .gs-d { font-size: 1.125rem; }
 .coll-texts .gs-no { width: auto; min-width: 2.4rem; }
+.ob-pitr { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.ob-pitr .ob-detect { width: 100%; justify-content: center; padding: 12px 18px; }
+/* the tithi sheet opens over the sign-up screen, which sits at 90 */
+body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-index: 95; }
