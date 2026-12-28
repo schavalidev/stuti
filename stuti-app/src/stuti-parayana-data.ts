@@ -17,7 +17,7 @@ export const STUTI_PARAYANA = (function () {
   const list = [
     {
       id: "sundarakanda", deity: "hanuman", noPhala: true,
-      name: { roman: "Vālmīki Sundarakāṇḍa Pārāyaṇa", deva: "वाल्मीकि सुन्दरकाण्ड पारायण", tel: "వాల్మీకి సుందరకాండ పారాయణం" },
+      name: { roman: "Vālmīki Sundarakāṇḍa", deva: "वाल्मीकि सुन्दरकाण्ड", tel: "వాల్మీకి సుందరకాండ" },
       source: { roman: "Vālmīki Rāmāyaṇa · Book V", deva: "वाल्मीकि रामायण · पञ्चम काण्ड", tel: "వాల్మీకి రామాయణం · పంచమ కాండ" },
       span: { roman: "68 sargas", deva: "६८ सर्ग", tel: "68 సర్గలు" },
       tagline: { roman: "The one kāṇḍa in which nothing goes wrong — read when something has.", deva: "एकमात्र काण्ड जिसमें कुछ अशुभ नहीं होता — विपत्ति में यही पढ़ा जाता है।", tel: "ఏదీ చెడుగా జరగని ఒకే ఒక కాండ — కష్టం వచ్చినప్పుడు చదివేది ఇదే." },
@@ -34,7 +34,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "manasa-sundarkand", deity: "hanuman",
-      name: { roman: "Mānasa Sundarkāṇḍ Pārāyaṇa", deva: "मानस सुन्दरकाण्ड पारायण", tel: "మానస సుందరకాండ పారాయణం" },
+      name: { roman: "Mānasa Sundarkāṇḍ", deva: "मानस सुन्दरकाण्ड", tel: "మానస సుందరకాండ" },
       source: { roman: "Tulasīdāsa · Rāmacaritamānasa · Book V", deva: "तुलसीदास · रामचरितमानस · पञ्चम सोपान", tel: "తులసీదాసు · రామచరితమానస · పంచమ సోపానం" },
       span: { roman: "60 dohās · 58 caupāī sets", deva: "६० दोहे · ५८ चौपाई", tel: "60 దోహాలు · 58 చౌపాయిలు" },
       tagline: { roman: "The same journey as Vālmīki's, sung in Awadhi — short enough to be read whole in a morning.", deva: "वही यात्रा, अवधी में गायी गयी — एक प्रभात में सम्पूर्ण पाठ सम्भव।", tel: "వాల్మీకి చెప్పిన అదే ప్రయాణం, అవధిలో పాటగా — ఒక ఉదయంలో మొత్తం చదవగలిగేంత చిన్నది." },
@@ -51,7 +51,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "devi-mahatmyam", deity: "devi",
-      name: { roman: "Devī Māhātmyam Pārāyaṇa", deva: "देवी माहात्म्य पारायण", tel: "దేవీ మాహాత్మ్య పారాయణం" },
+      name: { roman: "Devī Māhātmyam", deva: "देवी माहात्म्य", tel: "దేవీ మాహాత్మ్య" },
       source: { roman: "Mārkaṇḍeya Purāṇa · Durgā Saptaśatī", deva: "मार्कण्डेय पुराण · दुर्गा सप्तशती", tel: "మార్కండేయ పురాణం · దుర్గా సప్తశతి" },
       span: { roman: "13 adhyāyas · 700 ślokas", deva: "१३ अध्याय · ७०० श्लोक", tel: "13 అధ్యాయాలు · 700 శ్లోకాలు" },
       tagline: { roman: "Seven hundred ślokas in three carita — the Goddess in her three acts.", deva: "तीन चरितों में सात सौ श्लोक — देवी के तीन कर्म।", tel: "మూడు చరితాల్లో ఏడు వందల శ్లోకాలు — దేవి మూడు కార్యాలు." },
@@ -68,7 +68,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "bhagavad-gita", deity: "vishnu",
-      name: { roman: "Bhagavad Gītā Pārāyaṇa", deva: "भगवद्गीता पारायण", tel: "భగవద్గీతా పారాయణం" },
+      name: { roman: "Bhagavad Gītā", deva: "भगवद्गीता", tel: "భగవద్గీతా" },
       source: { roman: "Mahābhārata · Bhīṣma Parva", deva: "महाभारत · भीष्म पर्व", tel: "మహాభారతం · భీష్మ పర్వం" },
       span: { roman: "18 adhyāyas · 700 ślokas", deva: "१८ अध्याय · ७०० श्लोक", tel: "18 అధ్యాయాలు · 700 శ్లోకాలు" },
       tagline: { roman: "A chapter a day for eighteen days, and the whole again on Gītā Jayantī.", deva: "अठारह दिन, प्रतिदिन एक अध्याय; गीता जयन्ती पर सम्पूर्ण पाठ।", tel: "పద్దెనిమిది రోజులు, రోజుకు ఒక అధ్యాయం; గీతా జయంతి నాడు మొత్తం." },
@@ -99,7 +99,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "vishnu-sahasranama-parayana", deity: "vishnu",
-      name: { roman: "Viṣṇu Sahasranāma Pārāyaṇa", deva: "विष्णुसहस्रनाम पारायण", tel: "విష్ణు సహస్రనామ పారాయణం" },
+      name: { roman: "Viṣṇu Sahasranāma", deva: "विष्णुसहस्रनाम", tel: "విష్ణు సహస్రనామ" },
       source: { roman: "Mahābhārata · Anuśāsana Parva", deva: "महाभारत · अनुशासन पर्व", tel: "మహాభారతం · అనుశాసన పర్వం" },
       span: { roman: "108 ślokas · daily", deva: "१०८ श्लोक · नित्य", tel: "108 శ్లోకాలు · నిత్యం" },
       tagline: { roman: "The one pārāyaṇa meant to be daily rather than finished.", deva: "यही एकमात्र पारायण है जो समाप्त नहीं, नित्य होता है।", tel: "ముగించడానికి కాక, ప్రతిరోజూ చేయడానికి ఉద్దేశించిన ఒకే పారాయణం." },
@@ -145,7 +145,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "lalita-parayana", deity: "devi",
-      name: { roman: "Lalitā Sahasranāma Pārāyaṇa", deva: "ललितासहस्रनाम पारायण", tel: "లలితా సహస్రనామ పారాయణం" },
+      name: { roman: "Lalitā Sahasranāma", deva: "ललितासहस्रनाम", tel: "లలితా సహస్రనామ" },
       source: { roman: "Brahmāṇḍa Purāṇa", deva: "ब्रह्माण्ड पुराण", tel: "బ్రహ్మాండ పురాణం" },
       span: { roman: "1000 names · weekly", deva: "१००० नाम · साप्ताहिक", tel: "1000 నామాలు · వారానికి" },
       tagline: { roman: "Fridays, and the Full Moon — the thousand names read at one sitting.", deva: "शुक्रवार और पूर्णिमा — एक ही बैठक में सहस्रनाम।", tel: "శుక్రవారాలు, పౌర్ణమి — ఒకే కూర్చునేసారి వెయ్యి నామాలు." },
@@ -160,7 +160,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "valmiki-ramayana-parayana", deity: "vishnu",
-      name: { roman: "Vālmīki Rāmāyaṇa Pārāyaṇa", deva: "वाल्मीकि रामायण पारायण", tel: "వాల్మీకి రామాయణ పారాయణం" },
+      name: { roman: "Vālmīki Rāmāyaṇa", deva: "वाल्मीकि रामायण", tel: "వాల్మీకి రామాయణ" },
       source: { roman: "Vālmīki · the whole Rāmāyaṇa", deva: "वाल्मीकि · सम्पूर्ण रामायण", tel: "వాల్మీకి · సంపూర్ణ రామాయణం" },
       span: { roman: "The kāṇḍas, sarga by sarga", deva: "काण्ड, सर्ग क्रम से", tel: "కాండలు, సర్గల వారీగా" },
       tagline: { roman: "The whole of Vālmīki's poem, read from the first sarga to the last.", deva: "वाल्मीकि का सम्पूर्ण काव्य, पहले सर्ग से अन्तिम सर्ग तक।", tel: "వాల్మీకి కావ్యం మొత్తం, మొదటి సర్గ నుంచి చివరి సర్గ వరకు." },
@@ -170,7 +170,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "narayaniyam-parayana", deity: "vishnu",
-      name: { roman: "Nārāyaṇīyam Pārāyaṇa", deva: "नारायणीयम् पारायण", tel: "నారాయణీయం పారాయణం" },
+      name: { roman: "Nārāyaṇīyam", deva: "नारायणीयम्", tel: "నారాయణీయం" },
       source: { roman: "Nārāyaṇa Bhaṭṭatiri · the Bhāgavata in a hundred daśakas", deva: "नारायण भट्टतिरि · सौ दशकों में भागवत", tel: "నారాయణ భట్టతిరి · వంద దశకాల్లో భాగవతం" },
       span: { roman: "100 daśakas · 1036 ślokas", deva: "१०० दशक · १०३६ श्लोक", tel: "100 దశకాలు · 1036 శ్లోకాలు" },
       tagline: { roman: "The story of the Bhāgavata in a hundred daśakas, addressed to the Lord of Guruvāyūr.", deva: "सौ दशकों में भागवत की कथा, गुरुवायूर के भगवान् को सम्बोधित।", tel: "వంద దశకాల్లో భాగవత కథ, గురువాయూరు స్వామిని ఉద్దేశించి చెప్పినది." },

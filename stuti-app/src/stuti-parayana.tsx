@@ -1,7 +1,7 @@
 import React from "react";
 import { STUTI } from "./stuti-data";
 import { STUTI_L } from "./stuti-i18n";
-import { DeityLink, Icon, Seal, deityStyle } from "./stuti-icons";
+import { DeityLink, DeityTile, Icon, Seal, deityStyle } from "./stuti-icons";
 import { STUTI_PARAYANA } from "./stuti-parayana-data";
 import { STUTI_TRANSLIT } from "./stuti-translit";
 import { ParayanaTexts, ParayanaVidhi } from "./stuti-parayana-texts";
@@ -65,7 +65,10 @@ function ParayanaLens({ go, lang, onOpen }) {
       {whatOpen && <div className="vr-brief vr-brief-tight">{L.t("parayanaWhat", lang)}</div>}
       <div className="gs-ix">
         <div className="gs-sec">{hits ? (hits.length ? L.t("vrataFound", lang).replace("{n}", hits.length) : L.t("parayanaNoMatch", lang)) : L.t("parayanaUndertake", lang)}</div>
-        {(hits || P.list).map((p, i) => <ParayanaRow key={p.id} p={p} lang={lang} onOpen={onOpen} no={i + 1} />)}
+      </div>
+      <div className="tile-grid lib-deity-grid lib-deity-grid-2 par-grid">
+        {(hits || P.list).map((p, i) => <DeityTile key={p.id} lang={lang} i={i} onClick={() => onOpen(p.id)}
+          d={{ ...STUTI.deityById[p.deity], name: p.name.roman, deva: p.name.deva, tel: p.name.tel }} />)}
       </div>
       <div className="vr-caveat">{L.t("parayanaCaveat", lang)}</div>
       <div style={{ height: 32 }} />
