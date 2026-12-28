@@ -135,3 +135,28 @@ console.log("hand patches applied; ReactDOM imports added to", dom, "files");
     console.log("reader: chapter top-bar title cut at its number");
   }
 }
+
+// --- stuti-reader.tsx: the Learn chip leaves the reader's chip row --------
+// Learn already lives under Sādhana, so the row keeps Verse/Full, Meaning
+// and the record dot only (ruled 28 Dec 2026, S119). The learn bar's code
+// stays; only its way in from this row goes.
+{
+  let t = rd("stuti-reader.tsx");
+  const chip = /\s*<button className=\{"chip chip-learn"[\s\S]*?<\/button>\n(\s*<RecordChip)/;
+  if (chip.test(t)) {
+    t = t.replace(chip, "\n$1");
+    wr("stuti-reader.tsx", t);
+    console.log("reader: Learn chip removed from the chip row");
+  }
+}
+
+// --- stuti-library.tsx: the Nitya Anuṣṭhāna row leaves the Library --------
+// (ruled 28 Dec 2026, S119). The practices screen itself stays.
+{
+  let t = rd("stuti-library.tsx");
+  const row = /\n\s*<button className="coll-card" onClick=\{\(\) => go\("practices"\)\}>[\s\S]*?<\/button>/;
+  if (row.test(t)) {
+    wr("stuti-library.tsx", t.replace(row, ""));
+    console.log("library: Nitya Anuṣṭhāna row removed");
+  }
+}

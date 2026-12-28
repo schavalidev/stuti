@@ -553,7 +553,7 @@ export function RecordChip({ follow, lang }: { follow: ReturnType<typeof useFoll
   return (
     <button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={on ? () => follow.stop() : follow.record}
       aria-pressed={on} aria-label={t("recordTitle", lang)}>
-      {on ? "■ " + t("stopRec", lang) : "● " + t("record", lang)}
+      {on ? "■ " + t("stopRec", lang) : "●"}
     </button>
   );
 }

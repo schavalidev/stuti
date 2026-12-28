@@ -640,7 +640,7 @@ function RecordChip({ follow, lang }) {
         return null;
     const on = follow.recOn;
     return (<button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={on ? () => follow.stop() : follow.record} aria-pressed={on} aria-label={t("recordTitle", lang)}>
-      {on ? "■ " + t("stopRec", lang) : "● " + t("record", lang)}
+      {on ? "■ " + t("stopRec", lang) : "●"}
     </button>);
 }
 /* ● beside the title: how many recitations of this text are kept, and the

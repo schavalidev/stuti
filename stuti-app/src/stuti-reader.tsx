@@ -1543,9 +1543,6 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
         <button className={"chip" + (showMeaning ? " chip-on" : "")} onClick={() => setShowMeaning(v => !v)}>
           {STUTI_L.t("meaning", lang)}
         </button>
-        <button className={"chip chip-learn" + (learnOpen ? " chip-on" : "")} onClick={() => setLearnOpen(o => { const n = !o; if (!n) { setLearnMode(hasAudio ? "listen" : "repeat"); setPlaying(false); } return n; })}>
-          {STUTI_L.t("learn", lang)}
-        </button>
         <RecordChip follow={follow} lang={lang} />
         {/* how the page moves — two named stops, only where there is a page to move */}
         {flow && !learnOpen && !namaluOpen && (

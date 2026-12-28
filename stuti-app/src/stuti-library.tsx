@@ -109,14 +109,6 @@ function DeityLens({ go, lang, tileMode = "seal", onOpenType }) {
 
       <div className="coll-list">
         <div className="eyebrow coll-eyebrow">{L.t("moreLabel", lang)}</div>
-        <button className="coll-card" onClick={() => go("practices")}>
-          <span className="coll-ico"><Icon name="diya" size={24} filled={true} /></span>
-          <div className="coll-body">
-            <div className="coll-title display" style={{ fontFamily: L.font(lang) }}>{L.t("nityaAnushtana", lang)}</div>
-            <div className="coll-sub">{L.t("nityaAnushtanaSub", lang)}</div>
-          </div>
-          <span className="lens-row-chev"><Icon name="chev" size={18} /></span>
-        </button>
         <button className="coll-card" onClick={() => onOpenType && onOpenType("Sūkta")}>
           <span className="coll-ico"><Icon name="list" size={24} filled={true} /></span>
           <div className="coll-body">
