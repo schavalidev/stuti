@@ -553,7 +553,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
   else if (lens === "masa") body = <MasaLens go={go} lang={lang} onOpen={(k) => setSub({ kind: "masa", key: k })} />;
   /* deity is the default and the fallback — an unrecognised lens must still
      render a library rather than an empty screen */
-  else body = <DeityLens go={go} lang={lang} tileMode={tileMode} onOpenType={(k) => setSub(String(k).indexOf("coll:") === 0 ? { kind: "coll", key: String(k).slice(5) } : { kind: "type", key: k })} />;
+  else body = <DeityLens go={go} lang={lang} tileMode={tileMode} onOpenType={(k) => k === "coll:puranas" ? setLens("parayana") : setSub(String(k).indexOf("coll:") === 0 ? { kind: "coll", key: String(k).slice(5) } : { kind: "type", key: k })} />;
 
   return (
     <div className="view libhub scroll" ref={viewRef}>

@@ -38,3 +38,15 @@ const t = readFileSync(D, "utf8").replace(/^(\s*name: \{ roman: .*)$/gm,
   (line) => line.replace(/ (Pārāyaṇa|पारायण|పారాయణం)(?=")/g, ""));
 writeFileSync(D, t);
 console.log("parayana books:", p.stats.applied, "applied");
+
+// the Library's Pārāyaṇam card opens the Pārāyaṇa tab, not the Bhāgavata alone
+{
+  const L = join(SRC, "stuti-library.tsx");
+  const q = patcher("fix-parayana-tiles library", readFileSync(L, "utf8"));
+  q.patch(`onOpenType={(k) => setSub(String(k).indexOf("coll:") === 0`,
+    `onOpenType={(k) => k === "coll:puranas" ? setLens("parayana") : setSub(String(k).indexOf("coll:") === 0`, "card opens the tab");
+  writeFileSync(L, q.text);
+  const T = join(SRC, "stuti-parayana-texts.tsx");
+  writeFileSync(T, readFileSync(T, "utf8").replace(/^  puranasSub: .*$/m,
+    `  puranasSub: { roman: "Sundarakāṇḍa, Bhāgavata, Devī Māhātmyam and more", deva: "सुन्दरकाण्ड, भागवत, देवी माहात्म्य आदि", tel: "సుందరకాండ, భాగవతం, దేవీ మాహాత్మ్యం మొదలైనవి" },`));
+}
