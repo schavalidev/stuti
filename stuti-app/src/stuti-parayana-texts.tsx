@@ -292,7 +292,7 @@ function CollectionDetail({ collKey, go, lang, onBack, onOpen }: { collKey: stri
             ))}
           </div>
         )}
-        {c.items && <TextRows items={c.items.filter((it: any) => "head" in it || it.h)} go={go} lang={lang} />}
+        {c.items && <div className="coll-texts"><TextRows items={c.items.filter((it: any) => "head" in it || it.h)} go={go} lang={lang} /></div>}
         <div style={{ height: 32 }} />
       </div>
     </div>

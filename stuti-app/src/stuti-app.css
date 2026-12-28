@@ -314,3 +314,6 @@
 .verse-ahead .line { text-align: left; }
 .verse-ahead :is(.line-deva, .line-telugu, .line-iast-lead) { color: var(--ink-soft); overflow-wrap: anywhere; word-break: break-word; text-wrap: pretty; min-width: 0; max-width: 100%; }
 .verse-ahead.is-quiet { opacity: 0.45; }
+
+/* a collection's chapter rows sit below the screen's title in size (S119) */
+.coll-texts .gs-d { font-size: 1.125rem; }
