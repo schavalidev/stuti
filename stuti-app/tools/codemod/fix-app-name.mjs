@@ -1,5 +1,5 @@
-// The app is named Anushtaanam (अनुष्ठानम्, అనుష్ఠానం) from 27 Nov 2026 (S103).
-// It was Stuti.
+// The app is named Nitya Anushtaanam (नित्यानुष्ठानम्, నిత్యానుష్ఠానం) from
+// 28 Dec 2026 (S119); Anushtaanam alone was taken. It was Stuti before S103.
 //
 // This has to be a codemod and not an edit: every screen below comes from
 // the design, and the design still says Stuti, so each port would put the
@@ -30,7 +30,7 @@ import { patcher } from "./seam-lib.mjs";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SRC = join(HERE, "../../src");
 
-const R = "Anushtaanam", D = "अनुष्ठानम्", T = "అనుష్ఠానం";
+const R = "Nitya Anushtaanam", D = "नित्यानुष्ठानम्", T = "నిత్యానుష్ఠానం";
 const BRAND_OLD = `const BRAND_SCRIPT = { deva: "स्तुति", telugu: "స్తుతి" };`;
 const BRAND_NEW = `const BRAND_SCRIPT = { deva: "${D}", telugu: "${T}" };`;
 const STOPPED = [`>Open Stuti again to come back`, `>Open ${R} again to come back`, "the screen-stopped fallback"];
@@ -96,13 +96,13 @@ const PATCHES = {
     ["సెట్టింగ్స్ → యాప్స్ → Stuti → అనుమతులు", `సెట్టింగ్స్ → యాప్స్ → ${R} → అనుమతులు`, "micDenied telugu"],
     [`roman: "Stuti is being tried by a few invited households`, `roman: "${R} is being tried by a few invited households`, "gateLede roman"],
     ["स्तुति सबके लिए खुलने से पहले कुछ आमंत्रित परिवारों में परखी जा रही है।", `${D} सबके लिए खुलने से पहले कुछ आमंत्रित परिवारों में परखा जा रहा है।`, "gateLede deva"],
-    ["స్తుతి అందరికీ తెరవడానికి ముందు", "అనుష్ఠానాన్ని అందరికీ తెరవడానికి ముందు", "gateLede telugu"],
+    ["స్తుతి అందరికీ తెరవడానికి ముందు", "నిత్యానుష్ఠానాన్ని అందరికీ తెరవడానికి ముందు", "gateLede telugu"],
     ["Still not it. Stuti opens to everyone", `Still not it. ${R} opens to everyone`, "gateNoAgain roman"],
     ["कुछ सप्ताह में स्तुति सबके लिए खुलेगी;", `कुछ सप्ताह में ${D} सबके लिए खुलेगा;`, "gateNoAgain deva"],
     ["కొన్ని వారాల్లో స్తుతి అందరికీ తెరుస్తుంది;", `కొన్ని వారాల్లో ${T} అందరికీ తెరుస్తుంది;`, "gateNoAgain telugu"],
     ["Install Stuti to your home screen", `Install ${R} to your home screen`, "accComingSub roman"],
     ["इसे रखने के लिए स्तुति को होम स्क्रीन पर जोड़ें", `इसे रखने के लिए ${D} को होम स्क्रीन पर जोड़ें`, "accComingSub deva"],
-    ["స్తుతిని హోమ్ స్క్రీన్‌కు జోడించండి", "అనుష్ఠానాన్ని హోమ్ స్క్రీన్‌కు జోడించండి", "accComingSub telugu"],
+    ["స్తుతిని హోమ్ స్క్రీన్‌కు జోడించండి", "నిత్యానుష్ఠానాన్ని హోమ్ స్క్రీన్‌కు జోడించండి", "accComingSub telugu"],
     [`roman: "rings while Stuti is open"`, `roman: "rings while ${R} is open"`, "remindOpenOnly roman"],
     [`deva: "स्तुति खुली हो तभी बजेगा"`, `deva: "${D} खुला हो तभी बजेगा"`, "remindOpenOnly deva"],
     [`telugu: "స్తుతి తెరిచి ఉంటేనే మోగుతుంది"`, `telugu: "${T} తెరిచి ఉంటేనే మోగుతుంది"`, "remindOpenOnly telugu"],
