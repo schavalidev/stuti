@@ -116,3 +116,22 @@ console.log("hand patches applied; ReactDOM imports added to", dom, "files");
     console.log("library: Vidhi type labelled");
   }
 }
+
+// --- stuti-reader.tsx: a chapter's top-bar title stops at its number ------
+// A corpus chapter's Latin title carries a subtitle after an em-dash
+// ("Śrīmad Bhāgavata 1.2 — The greatness of ..."), which wraps the reader's
+// top bar onto two clamped lines. In the top bar the skandha and adhyāya are
+// enough (ruled 28 Dec 2026, S119); the full title stays everywhere else.
+{
+  let t = rd("stuti-reader.tsx");
+  if (!/rdShortTitle/.test(t)) {
+    const anchor = /(<div className="reader-topbar-name display">)\{hymnTitle\(hymn, lang\)\}/;
+    must("stuti-reader.tsx", t, anchor, "reader top-bar title");
+    t = t.replace(anchor, `$1{rdShortTitle(hymnTitle(hymn, lang))}`);
+    const imp = /(\nconst |\nfunction |\nexport )/;
+    must("stuti-reader.tsx", t, imp, "first top-level declaration");
+    t = t.replace(imp, `\n// A title like "… 1.2 — subtitle" is cut at the chapter number in the\n// reader's top bar; any other title passes through whole.\nconst rdShortTitle = (s) => { const m = /^(.*?[0-9০-৯०-९౦-౯]+\\.[0-9০-৯०-९౦-౯]+)\\s*—\\s/.exec(s || ""); return m ? m[1] : s; };$1`);
+    wr("stuti-reader.tsx", t);
+    console.log("reader: chapter top-bar title cut at its number");
+  }
+}

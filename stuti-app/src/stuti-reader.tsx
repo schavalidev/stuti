@@ -42,6 +42,9 @@ import { VoiceButton } from "./stuti-voice";
    up as it is "recited", with transliteration & meaning as
    layers the user can lift on or off.
    ============================================================ */
+// A title like "… 1.2 — subtitle" is cut at the chapter number in the
+// reader's top bar; any other title passes through whole.
+const rdShortTitle = (s) => { const m = /^(.*?[0-9০-৯०-९౦-౯]+\.[0-9০-৯०-९౦-౯]+)\s*—\s/.exec(s || ""); return m ? m[1] : s; };
 const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = React;
 
 /* the title + font for the reader's chosen script */
@@ -1502,7 +1505,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
           <Icon name="back" />
         </button>
         <div className="reader-topbar-title">
-          <div className="reader-topbar-name display">{hymnTitle(hymn, lang)}<FavButton id={hymn.id} size={21} /><FollowButton follow={follow} lang={lang} /><RecitationsButton follow={follow} lang={lang} /></div>
+          <div className="reader-topbar-name display">{rdShortTitle(hymnTitle(hymn, lang))}<FavButton id={hymn.id} size={21} /><FollowButton follow={follow} lang={lang} /><RecitationsButton follow={follow} lang={lang} /></div>
         </div>
         {parts && <button className={"icon-btn rd-top-find" + (findOpen ? " is-on" : "")} onClick={() => setFindOpen(o => !o)} aria-expanded={findOpen}
           aria-label={STUTI_L.t("findPlace", lang)}>
