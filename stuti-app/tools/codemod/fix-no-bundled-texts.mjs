@@ -58,7 +58,8 @@ export function useBundledTick() { return 0; }
 `);
 
 edit("stuti-texts.ts", [[`h.sections = t.sections; h.catalog = false;`,
-  `h.sections = t.sections; h.catalog = !(h.verses && h.verses.length) && !h.corpus;`, "a row with no text says so"]]);
+  `h.sections = t.sections; h.catalog = !(h.verses && h.verses.length) && !h.corpus;`, "a row with no text says so"],
+  [`if (t.namesKey) h.namesKey = t.namesKey;`, `/* the name registry is gone with the built-in texts, so no names index */`, "no names button"]]);
 
 edit("stuti-corpus.ts", [[`    if (did) placed.add(r.id);
   }

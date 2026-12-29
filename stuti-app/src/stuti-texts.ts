@@ -152,7 +152,7 @@ export const STUTI_ATTACH = function (t: any) { if (ATTACH) ATTACH(t); };
       if (t.blurb) h.blurb = t.blurb;
       if (t.about) h.about = t.about;
       if (t.colophon) h.colophon = t.colophon;
-      if (t.namesKey) h.namesKey = t.namesKey;
+      /* the name registry is gone with the built-in texts, so no names index */
       if (t.occasions) h.occasions = t.occasions;
     });
   };
