@@ -84,3 +84,5 @@ node check-assets.mjs
 node check-data.mjs
 node check-links.mjs
 node check-stamp.mjs
+# very last: the ported verses were only needed by the checks above
+node fix-no-bundled-texts.mjs

@@ -147,7 +147,7 @@ export const STUTI_ATTACH = function (t: any) { if (ATTACH) ATTACH(t); };
       var h = S.hymns.find(function (x) { return x.deity === d && norm(x.title) === norm(t.title); });
       if (!h) return;
       if (verses) h.verses = verses;
-      h.sections = t.sections; h.catalog = false;
+      h.sections = t.sections; h.catalog = !(h.verses && h.verses.length) && !h.corpus;
       delete h._ritual;   // STUTI_RITUAL caches on the hymn, and the verses are new
       if (t.blurb) h.blurb = t.blurb;
       if (t.about) h.about = t.about;

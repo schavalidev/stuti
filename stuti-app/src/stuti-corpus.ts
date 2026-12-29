@@ -136,6 +136,12 @@ function place(rows: Row[]) {
     }
     if (did) placed.add(r.id);
   }
+  const alias: Record<string, string> = {"Rucistava":"pitr/01","Śrī Varasiddhi Vināyaka Vratam":"puja/smarta/14","Gaṇeśa Sahasranāma Stotram":"ganesha/29","Gaṇeśa Bhujaṅga Stotram":"ganesha/03","Gaṇapati Atharvaśīrṣa":"ganesha/08","Gaṇeśa Maṅgalāṣṭakam":"ganesha/28","Mahālakṣmī Aṣṭakam":"devi/lakshmi/15","Bhavānī Aṣṭakam":"devi/main/22","Achyutāṣṭakam":"krishna/08","Bhagavad Gītā (Dhyānam)":"bhagavadgita/19","Skanda Ṣaṣṭhī Kavacam":"Subrahmanya/06","Subrahmaṇya Karāvalamba Stotram":"Subrahmanya/29","Ṣaṇmukha Pañcaratna Stutiḥ":"Subrahmanya/21","Subrahmaṇya Kavacam":"Subrahmanya/07","Saṅkaṭamocana Hanumān Aṣṭakam":"hanuman/29","Viṣṇu Sahasranāma Stotram":"vishnu/25","Lalitā Sahasranāma Stotram":"devi/lalita/36","Āditya Hṛdayam":"navagraha/03","Dakṣiṇāmūrti Stotram":"shiva/11","Ṣaṣṭhī Devī Stotram":"devi/main/31","Kumāra Stutiḥ (Deva-kṛtam)":"Subrahmanya/14","Pitṛ Stotram (Ruci-kṛtam)":"pitr/02","Pitṛ Sūktam (Vājasaneyi)":"pitr/03","Madhurāṣṭakam":"krishna/03","Guru Stotram":"guru/19"};
+  for (const h of hymns) {
+    const r = !h.corpus && alias[h.title] && rows.find((x) => x.id === alias[h.title]);
+    if (!r || (h.verses && h.verses.length)) continue;
+    h.corpus = r.id; h.corpusHash = r.hash; h.catalog = false; (byCorpusId[r.id] ||= []).push(h);
+  }
   return added;
 }
 
