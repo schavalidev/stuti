@@ -40,8 +40,10 @@ function JanmaCals({ items, lang, lead }) {
             </span>
             <span className="jc-what" style={{ fontFamily: font }}>
               {x.tithi && <span className="jc-tithi">{/* the month on top, the fortnight and tithi below */}<span className="jc-tm">{x.tithi.split(" ")[0]}</span><span className="jc-tt">{x.tithi.split(" ").slice(1).join(" ")}</span></span>}
-              <span className="jc-name">{x.name}</span>
+              <span className="jc-name">{x.name.split(" · ")[0]}</span>
             </span>
+            {/* a second tradition's day ("· Śrāvaṇa tradition") runs as one line across the foot */}
+            {x.name.indexOf(" · ") > 0 && <span className="jc-foot" style={{ fontFamily: font }}>{x.name.split(" · ").slice(1).join(" · ")}</span>}
           </button>
         ))}
       </div>}
