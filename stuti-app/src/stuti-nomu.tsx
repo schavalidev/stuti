@@ -102,15 +102,23 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
   if (!n) return null;
   const d = S.deityById[n.deity];
   const font = nomFont(lang);
+  const nLbl = (r, dv, t) => (lang === "telugu" ? t : lang === "deva" ? dv : r);
+  /* every section is a tab, with short names (user, 31 Dec 2026) */
+  const nTabs = [
+    n.katha && ["katha", nLbl("Katha", "कथा", "కథ")],
+    n.how && ["vidhi", nLbl("Vidhi", "विधि", "విధానం")],
+    n.vayanam && ["vayanam", nLbl("Vāyanam", "वायन", "వాయనం")],
+    n.udyapana && ["udyapana", nLbl("Udyāpana", "उद्यापन", "ఉద్యాపన")],
+  ].filter(Boolean);
+  const [nTab, setNTab] = React.useState(null);
+  const nt = nTabs.some((x) => x[0] === nTab) ? nTab : (nTabs[0] ? nTabs[0][0] : null);
 
   return (
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
-      <div className="topbar">
-        <button className="icon-btn" onClick={onBack} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
-        <div style={{ width: 50 }} />
-      </div>
       <div className="lens-pad">
         <header className="vr-hero">
+          {/* back as a word, top-left, as on vrata pages (user, 31 Dec 2026) */}
+          <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
             <Seal d={d} size={56} />
             <div className="deity-hero-text">
@@ -118,25 +126,17 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
               <div className="deity-hero-epithet">{nomP(n.when, lang)}</div>
             </div>
           </div>
-          <p className="deity-hero-line">{nomP(n.forwhat, lang)}</p>
         </header>
         {VidhiJump && <VidhiJump hymnId={n.vidhiText} deity={n.deity} go={go} lang={lang} />}
-
-        {n.how && (
-          <div className="vr-sect" id={"vidhi-" + n.id}>
-            <div className="eyebrow">{L.t("vidhi", lang)}</div>
-            <p className="vr-para">{nomP(n.how, lang)}</p>
+        {nTabs.length > 1 && (
+          <div className="ek-tabbar vr-tabbar" role="tablist">
+            {nTabs.map(([id, t]) => (
+              <button key={id} type="button" role="tab" aria-selected={nt === id} className={"ek-tab display" + (nt === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setNTab(id)}>{t}</button>
+            ))}
           </div>
         )}
 
-        {n.vayanam && (
-          <div className="vr-sect">
-            <div className="eyebrow">{L.t("vayanam", lang)}</div>
-            <p className="vr-para">{nomP(n.vayanam, lang)}</p>
-          </div>
-        )}
-
-        {n.katha && (
+        {n.katha && nt === "katha" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("katha", lang)}</div>
             <div className="nomu-katha-card">
@@ -145,7 +145,21 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
           </div>
         )}
 
-        {n.udyapana && (
+        {n.how && nt === "vidhi" && (
+          <div className="vr-sect" id={"vidhi-" + n.id}>
+            <div className="eyebrow">{L.t("vidhi", lang)}</div>
+            <p className="vr-para">{nomP(n.how, lang)}</p>
+          </div>
+        )}
+
+        {n.vayanam && nt === "vayanam" && (
+          <div className="vr-sect">
+            <div className="eyebrow">{L.t("vayanam", lang)}</div>
+            <p className="vr-para">{nomP(n.vayanam, lang)}</p>
+          </div>
+        )}
+
+        {n.udyapana && nt === "udyapana" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("udyapana", lang)}</div>
             <p className="vr-para">{nomP(n.udyapana, lang)}</p>
@@ -156,10 +170,7 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
         {n.prov && STUTI_PROV && <div className="vr-source vr-prov">{STUTI_PROV.line(n, lang)}</div>}
         <div className="vr-caveat">{L.t("nomuNote", lang)}</div>
 
-        <div className="vr-sect">
-          <div className="eyebrow">{L.t("toRecite", lang)}</div>
-          <DeityLink d={d} go={go} lang={lang} />
-        </div>
+        {/* no Chadavalsinavi section, as on vrata pages (user, 31 Dec 2026) */}
 
         <div style={{ height: 40 }} />
       </div>
