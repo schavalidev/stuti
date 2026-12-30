@@ -39,6 +39,10 @@ export const STUTI = (function () {
       epithet: "The teacher, the light",
       line: "Brahmā, Viṣṇu and Śiva as one — the preceptor who reveals the supreme.",
       hue: 295 },  // violet
+    { id: "rama",        name: "Rāma",        deva: "राम",       tel: "రామ",
+      epithet: "Dāśarathi, Raghunātha",
+      line: "The king of Ayodhyā, ideal of dharma — with Sītā, Lakṣmaṇa and Hanumān.",
+      hue: 224 },
     { id: "hanuman",     name: "Hanumān",     deva: "हनुमान्",   tel: "హనుమాన్",
       epithet: "Añjaneya, the devoted",
       line: "The mighty son of the wind — Rāma's perfect servant, remover of sorrows.",
@@ -217,6 +221,9 @@ export const STUTI = (function () {
       { id: "dattatreya", iast: "Dattātreya", deva: "दत्तात्रेय", tel: "దత్తాత్రేయ" },
       { id: "anagha",     iast: "Anaghā Devī", deva: "अनघा देवी", tel: "అనఘా దేవి" },
     ],
+    rama: [
+      { id: "rama",        iast: "Rāma",       deva: "राम",       tel: "రామ" },
+    ],
     hanuman: [
       { id: "hanuman",     iast: "Hanumān",    deva: "हनुमान्",   tel: "హనుమాన్" },
       { id: "panchamukha", iast: "Pañcamukha", deva: "पञ्चमुख",   tel: "పంచముఖ" },
@@ -281,6 +288,7 @@ export const STUTI = (function () {
       ["anagha",     /anagha/],
       ["dattatreya", /dattatreya/],
     ] },
+    rama: { fallback: "rama", named: [] },
     hanuman: { fallback: "hanuman", named: [
       ["panchamukha", /pancamukha/],
     ] },
@@ -340,6 +348,12 @@ export const STUTI = (function () {
       });
     });
   }
+
+  /* Rāma has a shelf of his own (S129); his texts stay under Viṣṇu too,
+     where readers already find them, and are mirrored here. */
+  const RAMA_RE = /(^|[^a-z])(rama(?!pat)|raghava|raghunatha)/;
+  hymns.filter(h => h.deity === "vishnu" && RAMA_RE.test(stripDia(h.title).toLowerCase()))
+    .forEach(h => hymns.push({ ...h, id: "rama-" + h.id.replace(/^vishnu-/, ""), deity: "rama" }));
 
   /* tag every hymn (curated + catalog) with its form (aspect) */
   hymns.forEach(h => { h.form = assignForm(h.deity, h.title); });

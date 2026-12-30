@@ -105,7 +105,11 @@ function place(rows: Row[]) {
   for (const r of rows) {
     if (placed.has(r.id)) { (byCorpusId[r.id] || []).forEach((h) => (h.corpusHash = r.hash)); continue; }
     let did = false;
-    const shelves = r.deity && r.deity.length ? r.deity : [""];
+    const shelves = r.deity && r.deity.length ? [...r.deity] : [""];
+    /* Rāma's own shelf (S129) mirrors the Rāma texts on Viṣṇu's */
+    if (shelves.includes("vishnu") && !shelves.includes("rama") &&
+        /(^|[^a-z])(rama(?!pat)|raghava|raghunatha)/.test(X.slug(r.title).replace(/-/g, " ")))
+      shelves.push("rama");
     for (const d of shelves) {
       if (d && !S.deityById[d]) continue;
       const key = d + "|" + norm(r.title);
