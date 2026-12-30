@@ -1,3 +1,5 @@
+import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
+import { STUTI_EKADASHI } from "./stuti-ekadashi-data";
 import { STUTI_VRATA } from "./stuti-vrata-data";
 import React from "react";
 import { useLensArrange } from "./stuti-library";
@@ -189,7 +191,48 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const font = maFont(lang);
   const rng = MA.rangeOf ? MA.rangeOf(m.idx) : null;
   const vratas = maDated(MA.vratasOf(m.idx), rng);
-  const parvas = maDated(MA.parvasOf(m.idx), rng);
+  /* every parva day that falls inside this month's dates is listed here, not
+     only those mapped to it by name, and each ekādaśī of the month is listed
+     by its own name — a day that moves between months shows in whichever it
+     lands (user, 30 Dec 2026) */
+  const parvas = (() => {
+    const base = maDated(MA.parvasOf(m.idx), rng);
+    if (!rng) return base;
+    const have = new Set(base.map((x) => x.v.id));
+    const out = base.slice();
+    try {
+      (STUTI_VRATA.vratas || []).forEach((v) => {
+        if (have.has(v.id) || v.everyMonth || v.floating || v.optional || v.weekly !== undefined) return;
+        const d = maDateIn(v, rng); if (!d) return;
+        have.add(v.id); out.push({ v, d });
+      });
+    } catch (e) {}
+    try {
+      const Pa = AKSHARA_PANCHANGA, E = STUTI_EKADASHI;
+      const loc = (Pa.locations || []).find((l) => l.id === "ujjain") || Pa.locations[0];
+      const t = new Date(rng.start); t.setHours(12, 0, 0, 0);
+      const end = new Date(rng.end); end.setHours(23, 0, 0, 0);
+      let lastIdx = -1;
+      for (; t <= end; t.setDate(t.getDate() + 1)) {
+        const pa = Pa.forDay(new Date(t), loc); if (!pa) continue;
+        const ti = pa.tithiIndex;
+        if ((ti === 10 || ti === 25) && ti !== lastIdx) {
+          const e = E.pick(new Date(t));
+          const day = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+          const dup = out.some((x) => (x.v.asEkadashi || /ekadashi/.test(x.v.id) || /ek[aā]da[sś][iī]/i.test((x.v.name && x.v.name.roman) || "")) && x.d && Math.abs(x.d.getTime() - day.getTime()) <= 86400000 * 1.5);
+          if (e && !dup) {
+            const sk = ti === 10 ? { roman: "Śukla Ekādaśī", deva: "शुक्ल एकादशी", tel: "శుక్ల ఏకాదశి" } : { roman: "Kṛṣṇa Ekādaśī", deva: "कृष्ण एकादशी", tel: "కృష్ణ ఏకాదశి" };
+            out.push({ v: { id: "ekadashi", eka: e.id, deity: "vishnu", name: e.name, rule: sk }, d: day });
+          }
+        }
+        lastIdx = ti;
+      }
+    } catch (e) {}
+    /* one row per name and day: two records for the same day (Bhīṣmāṣṭamī, kept twice) show once */
+    const seen = new Set();
+    return out.filter((x) => { const k = ((x.v.name && (x.v.name.tel || x.v.name.roman)) || x.v.id); if (seen.has(k)) return false; seen.add(k); return true; })
+      .sort((a, b) => (a.d && b.d) ? a.d - b.d : a.d ? -1 : b.d ? 1 : 0);
+  })();
   const parayanas = MA.parayanaOf(m.idx);
   const nomus = MA.nomuOf(m.idx);
   const has = { gist: !!m.gist, nishta: !!(m.nishtas && m.nishtas.length), parva: parvas.length > 0, nomu: nomus.length > 0, vrata: vratas.length > 0, parayana: parayanas.length > 0, dana: !!m.dana };
@@ -295,7 +338,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
             <div className="eyebrow">{L.t("masaParvaHead", lang)}</div>
             <div className="gs-ix">
               {parvas.map(({ v, d }, i) => (
-                <MasaRefRow key={v.id} d={S.deityById[v.deity]} name={maP(v.name, lang)} sub={maP(v.rule, lang)} lang={lang} i={i} when={maDateStr(d, lang)}
+                <MasaRefRow key={v.eka || v.id} d={S.deityById[v.deity]} name={maP(v.name, lang)} sub={maP(v.rule, lang)} lang={lang} i={i} when={maDateStr(d, lang)}
                   onClick={() => onOpen("vrata", v.id)} />
               ))}
             </div>
@@ -319,7 +362,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
             <div className="eyebrow">{L.t("masaVrathaluHead", lang)}</div>
             <div className="gs-ix">
               {vratas.map(({ v, d }, i) => (
-                <MasaRefRow key={v.id} d={S.deityById[v.deity]} name={maP(v.name, lang)} sub={maP(v.rule, lang)} lang={lang} i={i} when={maDateStr(d, lang)}
+                <MasaRefRow key={v.eka || v.id} d={S.deityById[v.deity]} name={maP(v.name, lang)} sub={maP(v.rule, lang)} lang={lang} i={i} when={maDateStr(d, lang)}
                   onClick={() => onOpen("vrata", v.id)} />
               ))}
             </div>
