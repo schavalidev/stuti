@@ -323,7 +323,7 @@ function CalendarView({ go, lang = "deva" }) {
 
   const arr = window.useLensArrange({ lenses: [["panchanga", L.t("calendar", lang)], ["tithis", window.ttT("cap", lang)], ["pitru", window.piT ? window.piT("cap", lang) : "Pitṛ"], ["tarpana", window.piT ? window.piT("title", lang) : "Tarpaṇa"]].map(([id, label]) => ({ id, label })), storageKey: "stuti-calendar-lens-order", lang });
   return (
-    <div className={"view cal-view scroll" + (lens === "pitru" || lens === "tarpana" ? " cal-nomonth" : "")}>{/* the pitṛ tabs are lists, so no month above them (user, 30 Dec 2026) */}
+    <div className={"view cal-view scroll" + (lens === "pitru" || lens === "tarpana" ? " cal-nomonth" : lens === "tithis" ? " cal-mine" : "")}>{/* the pitṛ tabs are lists, so no month above them (user, 30 Dec 2026) */}
       <div className="topbar">
         <div className="topbar-title display">{L.t("calendar", lang)}</div>
         <div style={{ display: "flex", alignItems: "center", gap: 4, marginLeft: "auto", marginRight: 26 }}>
@@ -407,6 +407,7 @@ function CalendarView({ go, lang = "deva" }) {
         </div>
       ) : (
       <React.Fragment>
+      <div className="cal-month">{/* the month, small and to one side under మా తిథులు */}
       <div className="cal-nav">
         <button className="icon-btn" onClick={() => step(-1)} aria-label={window.STUTI_L.a("aPrevMonth")}><Icon name="prev" size={20} /></button>
         <button className="cal-nav-title display" onClick={() => { setPickYear(cursor.y); setPickerOpen(o => !o); }} aria-expanded={pickerOpen}>
@@ -476,8 +477,20 @@ function CalendarView({ go, lang = "deva" }) {
           </button>
         ))}
       </div>
+      </div>
 
 
+      {/* మా తిథులు: the family's days of this month, beside the small grid (user, 30 Dec 2026) */}
+      {lens === "tithis" && (
+        <div className="cal-mine-side">
+          {(() => { const out = []; for (let d = 1; d <= new Date(cursor.y, cursor.m + 1, 0).getDate(); d++) { const dt = new Date(cursor.y, cursor.m, d); ((V && monthFestMap[V.dayKey(dt)]) || []).filter((f) => f.personal).forEach((f) => out.push({ d, dt, f })); } return out.length ? out.map(({ d, dt, f }) => (
+            <button key={f.id + d} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); if (f.rec) setTithiSheet({ rec: f.rec }); }}>
+              <span className="cal-mine-d">{d}</span>
+              <span className="cal-mine-n" style={{ fontFamily: calFont(lang) }}>{nameOf(f.name)}</span>
+            </button>
+          )) : <span className="cal-mine-none" style={{ fontFamily: calFont(lang) }}>{ttT("empty", lang)}</span>; })()}
+        </div>
+      )}
       {lens === "panchanga" && selFests.length > 0 && (
         <div className="cal-fest-card">
           {selFests.map(v => (

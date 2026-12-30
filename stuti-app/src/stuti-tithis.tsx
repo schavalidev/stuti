@@ -411,6 +411,7 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
 function MyTithisCard({ lang = "deva", onJump }) {
   const T = useTithis(), V = STUTI_VRATA;
   const [sheet, setSheet] = useStateTT(null);   // null | { rec } | { seedDate }
+  const [arm, setArm] = useStateTT(null);   /* a row's remove asks once more before it removes */
   const font = ttFont(lang);
   const rows = T.list().map((r) => { const v = T.asVrata(r); let d = null; try { d = V.nextDate(v); } catch (e) {} return { r, v, d, away: d ? V.daysAway(d) : null }; }).sort((a, b) => (a.d || 0) - (b.d || 0));
   return (
@@ -428,6 +429,10 @@ function MyTithisCard({ lang = "deva", onJump }) {
                 <span className="tt-row-rule" style={{ fontFamily: font }}>{ttPick(T.KINDS[r.kind].label, lang)} · {ttPick(v.rule, lang)}</span>
               </span>
               {d && <span className="tt-row-date" onClick={(e) => { if (onJump) { e.stopPropagation(); onJump(d); } }}>{d.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "short" })}<small>{away === 0 ? STUTI_L.t("vrataToday", lang) : away === 1 ? STUTI_L.t("vrataTomorrow", lang) : STUTI_L.t("vrataInDays", lang).replace("{n}", away)}</small></span>}
+              <span role="button" tabIndex={0} className={"tt-row-del" + (arm === r.id ? " armed" : "")} aria-label={ttT("del", lang)}
+                onClick={(e) => { e.stopPropagation(); if (arm === r.id) { T.remove(r.id); setArm(null); } else { setArm(r.id); setTimeout(() => setArm((x) => (x === r.id ? null : x)), 4000); } }}>
+                {arm === r.id ? <span style={{ fontFamily: font }}>{ttT("del", lang)}</span> : <Icon name="close" size={15} />}
+              </span>
             </button>
           ))}
         </div>
