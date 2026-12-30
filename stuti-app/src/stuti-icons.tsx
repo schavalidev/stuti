@@ -285,10 +285,10 @@ const NAK_STARS = [3, 3, 6, 5, 3, 1, 4, 3, 6, 5, 2, 2, 5, 1, 1, 4, 4, 3, 7, 2, 2
 function NakGlyph({ idx = 0, size = 18 }) {
   const n = NAK_STARS[idx] || 1;
   const pts = n === 1 ? [[12, 12]] : Array.from({ length: n }, (_, i) => {
-    const a = -Math.PI / 2 + (2 * Math.PI * i) / n, r = n <= 3 ? 6 : 7.5;
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / n, r = n <= 3 ? 6.5 : 8.5;
     return [12 + r * Math.cos(a), 12 + r * Math.sin(a)];
   });
-  const sr = n === 1 ? 4.2 : n <= 3 ? 2.8 : 2.1;
+  const sr = n === 1 ? 6 : n <= 3 ? 4.2 : 3.4;
   const star = (x, y, r) => `M${x} ${y - r}L${x + r * 0.3} ${y - r * 0.3}L${x + r} ${y}L${x + r * 0.3} ${y + r * 0.3}L${x} ${y + r}L${x - r * 0.3} ${y + r * 0.3}L${x - r} ${y}L${x - r * 0.3} ${y - r * 0.3}Z`;
   return (
     <svg className="nak-glyph" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
