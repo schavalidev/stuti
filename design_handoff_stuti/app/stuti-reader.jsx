@@ -495,8 +495,8 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <header className="gs-head gs-head-nb">
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
         {deity.id !== "navagraha" && window.DeityJanmaTable && window.STUTI_DEITY_JANMA && window.STUTI_DEITY_JANMA.forDeity(deity.id, form).length > 0
-          ? <window.DeityJanmaTable deity={deity.id} lang={lang} form={form} lead={<span className="gs-count">{L.hymnsCount(allHymns.length)}</span>} />
-          : <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>}
+          ? <window.DeityJanmaTable deity={deity.id} lang={lang} form={form} lead={<span className="gs-count">{L.hymnsCount(worksOf(allHymns))}</span>} />
+          : <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(worksOf(allHymns))}</span></div>}
         <div className="gs-rule" />
       </header>
       {deity.id === "navagraha" && window.GrahaJanmaTable && <window.GrahaJanmaTable lang={lang} form={form} />}
@@ -1899,3 +1899,13 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
 }
 
 Object.assign(window, { DeityView, ReaderView, WordRun, RecMasked, hymnParts });
+
+/* A work read in chapters — the Rāmāyaṇa's sargas, the Bhāgavata's adhyāyas,
+   the Gītā's chapters — counts once on a shelf, not once per chapter (S129).
+   The corpus index names no work, so the title before " — " or a chapter
+   number is the work. */
+function worksOf(list) {
+  const seen = new Set();
+  for (const h of list || []) seen.add(h.set || String(h.title || "").split(/ — | \d/)[0].trim());
+  return seen.size;
+}

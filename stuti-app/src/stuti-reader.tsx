@@ -547,7 +547,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       </button>
       <header className="gs-head gs-head-nb gs-head-medal">
         <div className="gs-wm gs-wm-nomu gs-wm-vrata gs-wm-tile"><Portrait d={deity} lang={lang} /></div>
-        <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}<span className="gs-name-count"> – {L.hymnsCount(allHymns.length)}</span></h1>
+        <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}<span className="gs-name-count"> – {L.hymnsCount(worksOf(allHymns))}</span></h1>
         {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0
           ? null
           : <div className="gs-rom">{L.epithet(deity, lang)}</div>}
@@ -1965,3 +1965,13 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
 }
 
 export { DeityView, ReaderView, WordRun, RecMasked, hymnParts };
+
+/* A work read in chapters — the Rāmāyaṇa's sargas, the Bhāgavata's adhyāyas,
+   the Gītā's chapters — counts once on a shelf, not once per chapter (S129).
+   The corpus index names no work, so the title before " — " or a chapter
+   number is the work. */
+function worksOf(list) {
+  const seen = new Set();
+  for (const h of list || []) seen.add(h.set || String(h.title || "").split(/ — | \d/)[0].trim());
+  return seen.size;
+}
