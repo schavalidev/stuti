@@ -493,12 +493,9 @@
 .cal-mine-month .cal-mine-item .cal-mine-n { flex: 1; }
 .cal-mine-month .cal-mine-item .tt-row-del { margin-left: auto; flex-shrink: 0; }
 .lib-sk-tabs { margin: 4px 0 12px; }
-/* one ground for every deity tile (user, 30 Dec 2026): each painting was made
-   on its own white or cream, so it is multiplied onto the shared frame cream —
-   the whites take the cream and the figures are unchanged */
-.niche-pic .niche-img { mix-blend-mode: multiply; }
-.niche-pic { isolation: isolate; background: #fff; }
-/* pure white ground (user, 30 Dec 2026): each portrait file was white-balanced so its own ground is #fff */
+/* deity tiles (user, 30 Dec 2026): the square stays cream; inside the ringed circle is
+   pure white — each portrait file was white-balanced so its own ground is #fff */
+.niche-pic .niche-img { mix-blend-mode: normal; }
 [data-theme="night"] .niche-pic .niche-img { mix-blend-mode: multiply; }
 /* a shelf with no painting (Itara Devatalu) stands in the same ringed circle as
    the portraits, its name inside (user, 30 Dec 2026) */
