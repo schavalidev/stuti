@@ -546,15 +546,20 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
               <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
             </div>
+            {/* the day as a calendar leaf at the band's right end, the countdown under it (user, 30 Dec 2026) */}
+            {date && (
+              <div className="vr-leafbox">
+                <span className="cal-leaf" aria-hidden="true">
+                  <span className="cal-leaf-m">{vDateStr(date, lang, { month: "long" })}</span>
+                  <span className="cal-leaf-d">{date.getDate()}</span>
+                </span>
+                <span className="vr-leaf-wd">{vDateStr(date, lang, { weekday: "short" })}</span>
+                <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
+              </div>
+            )}
             {VidhiJump && !isEk && !isPur && vidhiReady && vidhiReady(v.vidhiText) && <VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
           </div>
           <p className="deity-hero-line">{vp3(v.tagline, lang)}</p>
-          {date && (
-            <div className="vr-when">
-              <span className="vr-when-date">{vDateStr(date, lang, { weekday: "long", day: "numeric", month: "long" })}</span>
-              <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
-            </div>
-          )}
           {KeepSpan && STUTI_KEEP.spanOf(v.id) && <KeepSpan vrataId={v.id} lang={lang} />}
           <div className="vr-meta">
             <span>{vp3(v.duration, lang)}</span>

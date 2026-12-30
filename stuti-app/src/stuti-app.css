@@ -1000,6 +1000,12 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .deity-hero-row > * { position: relative; z-index: 1; }
 .view .deity-hero-row > :first-child { width: 96px !important; height: 96px !important; flex: 0 0 96px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0,0,0,0.12); }
 .view .deity-hero-row .deity-hero-text { padding-left: 10px; padding-right: 22px; min-width: 0; }
+.view .deity-hero-row:has(.vr-leafbox)::before { right: 52px; }
+.view .deity-hero-row:has(.vr-leafbox) .deity-hero-text { flex: 1; padding-right: 30px; }
+.vr-leafbox { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 0 0 auto; margin-left: -34px; }
+.vr-leafbox .cal-leaf { box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0,0,0,0.12); background: var(--surface); }
+.vr-leafbox .vr-leaf-wd { font-size: 0.72rem; color: var(--ink-2, #6b6258); line-height: 1.1; margin-top: 2px; }
+.vr-leafbox .vr-when-away { font-size: 0.7rem; line-height: 1.1; white-space: nowrap; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
