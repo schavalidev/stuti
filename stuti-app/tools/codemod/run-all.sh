@@ -33,6 +33,7 @@ node fix-feedback-seam.mjs
 node fix-dana-seam.mjs
 node fix-deeplink-seam.mjs
 node fix-corpus-seam.mjs
+node fix-await-loading.mjs
 # each pārāyaṇa page lists its text in order; the Vidhānam pill points at a
 # real vidhi or is hidden; Rāmāyaṇam and Purāṇas open a list (S108 audit).
 node fix-parayana-seam.mjs

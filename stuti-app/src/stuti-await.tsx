@@ -19,10 +19,18 @@ function useWatch(id) {
   return [on, () => STUTI_WATCH.toggle(id)];
 }
 
+import { corpusText } from "./stuti-corpus";
 function AwaitingText({ hymn, deity, go, lang = "deva", theme, toggleTheme, backView = "deity", retView }) {
   const S = STUTI, L = STUTI_L;
   const [watched, toggle] = useWatch(hymn.id);
   const font = L.font(lang);
+  const [loading, setLoading] = useStateW(!!hymn.corpus);
+  useEffectW(() => {
+    let live = true;
+    setLoading(!!hymn.corpus);
+    if (hymn.corpus) corpusText(hymn).then((d) => { if (live && !d) setLoading(false); });
+    return () => { live = false; };
+  }, [hymn.id]);
   const ready = S.hymnsForDeity(deity.id).filter((h) => !h.catalog && h.verses && h.verses.length).slice(0, 3);
   return (
     <div className="view reader" style={deityStyle(deity, { flex: 1 })}>
@@ -46,6 +54,7 @@ function AwaitingText({ hymn, deity, go, lang = "deva", theme, toggleTheme, back
           <div className="aw-meta">
             <span>{L.name(deity, lang)}</span><span className="dot" /><span>{STUTI_LIB.typeLabel(hymn.type, lang)}</span>
           </div>
+          {loading ? <p className="aw-body" role="status">{({ roman: "Loading…", deva: "लोड हो रहा है…", telugu: "లోడ్ అవుతోంది…" })[lang] || "Loading…"}</p> : <React.Fragment>
           <div className="aw-badge"><Icon name="clock" size={15} /> {L.t("awaitingTitle", lang)}</div>
           <p className="aw-body">{L.t("awaitingBody", lang)}</p>
 
@@ -72,6 +81,7 @@ function AwaitingText({ hymn, deity, go, lang = "deva", theme, toggleTheme, back
               </div>
             </div>
           )}
+          </React.Fragment>}
           <div style={{ height: 30 }} />
         </div>
       </div>
