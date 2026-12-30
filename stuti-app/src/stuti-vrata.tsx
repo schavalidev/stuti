@@ -545,16 +545,18 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
               <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
-              {/* the day under the title: year ◆ day ◆ month, the countdown after it (user, 30 Dec 2026) */}
-              {date && (
-                <div className="vr-dateline">
-                  <span className="vr-dl-y">{date.getFullYear()}</span><span className="vr-dl-dia" aria-hidden="true" />
-                  <span className="vr-dl-d">{date.getDate()}</span><span className="vr-dl-dia" aria-hidden="true" />
-                  <span className="vr-dl-m">{vDateStr(date, lang, { month: "long" })}</span>
-                  <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
-                </div>
-              )}
             </div>
+            {/* the day as a plain round medallion at the band's right end: month, day, year; the countdown under it (user, 30 Dec 2026) */}
+            {date && (
+              <div className="vr-medal">
+                <div className="vr-medal-disc">
+                  <span className="vr-medal-m">{vDateStr(date, lang, { month: "long" })}</span>
+                  <span className="vr-medal-d">{date.getDate()}</span>
+                  <span className="vr-medal-y">{date.getFullYear()}</span>
+                </div>
+                <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
+              </div>
+            )}
             {VidhiJump && !isEk && !isPur && vidhiReady && vidhiReady(v.vidhiText) && <VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
           </div>
           <p className="deity-hero-line">{vp3(v.tagline, lang)}</p>

@@ -1039,6 +1039,16 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-dl-d { font-size: 1.6rem; line-height: 1; }
 .vr-dl-dia { width: 8px; height: 8px; background: #b8862e; transform: rotate(45deg); flex: 0 0 8px; }
 .vr-dateline .vr-when-away { flex-basis: 100%; font-size: 0.8rem; color: var(--ink-2, #6b6258); margin-top: -2px; }
+/* the date medallion: a plain disc, as a watch face draws it (user, 30 Dec 2026) */
+.view .deity-hero-row:has(.vr-medal)::before { right: 104px !important; height: 72px !important; }
+.view .deity-hero-row:has(.vr-medal) { min-height: 140px !important; }
+.view .deity-hero-row:has(.vr-medal) .deity-hero-text { flex: 1; margin-right: 96px !important; padding-right: 8px; }
+.vr-medal { position: absolute !important; right: 14px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.vr-medal-disc { width: 84px; height: 84px; border-radius: 50%; background: var(--surface, #fffdf8); border: 2px solid #6b4f3a; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #1c1712; box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0,0,0,0.12); }
+.vr-medal-m { font-size: 0.78rem; line-height: 1.1; font-weight: 500; }
+.vr-medal-d { font-size: 1.9rem; line-height: 1; font-weight: 700; }
+.vr-medal-y { font-size: 0.74rem; line-height: 1.1; }
+.vr-medal .vr-when-away { font-size: 0.74rem; white-space: nowrap; color: var(--ink-2, #6b6258); }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
