@@ -158,7 +158,7 @@ const NITYA_LENSES = [
   { id: "japa",     key: "lensJapa",    icon: "mala" },
   { id: "learn",   key: "lensLearn",   icon: "spark" },
   { id: "nomu",    key: "lensNomu",    icon: "marigold" },
-  { id: "mokku",  key: "lensMokku",  icon: "vayanam" },
+  { id: "mokku",  key: "lensMokku",  icon: "anjali" },
   { id: "ledger",  key: "lensLedger",  icon: "book" },
 ];
 
