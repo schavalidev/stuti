@@ -9,6 +9,7 @@ import { STUTI_BACKSTOP } from "./stuti-backstop";
 import { STUTI_COUNT } from "./stuti-count";
 import { STUTI } from "./stuti-data";
 import { DeityJanmaTable } from "./stuti-deity-janma";
+import { STUTI_DEITY_JANMA } from "./stuti-deity-janma-core";
 import { FeedbackSheet } from "./stuti-feedback";
 import { FindStrip } from "./stuti-find";
 import { FlowText } from "./stuti-flow";
@@ -547,11 +548,12 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <header className="gs-head gs-head-nb gs-head-medal">
         <div className="gs-wm gs-wm-nomu gs-wm-vrata"><Emblem d={deity} variant="ink" /></div>
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
-        <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>
+        {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0
+          ? <DeityJanmaTable deity={deity.id} lang={lang} form="all" />
+          : <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>}
         <div className="gs-rule" />
       </header>
       {deity.id === "navagraha" && GrahaJanmaTable && <GrahaJanmaTable lang={lang} form="all" />}
-      {deity.id !== "navagraha" && DeityJanmaTable && <DeityJanmaTable deity={deity.id} lang={lang} form="all" />}
 
       {/* the vrata tab's head: search beside the medallion (user, 30 Dec 2026) */}
       <div className="gs-deity-head">

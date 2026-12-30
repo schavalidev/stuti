@@ -494,11 +494,12 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <div className={"gs-wm gs-wm-d-" + deity.id}><Emblem d={deity} variant="ink" /></div>
       <header className="gs-head gs-head-nb">
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
-        <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>
+        {deity.id !== "navagraha" && window.DeityJanmaTable && window.STUTI_DEITY_JANMA && window.STUTI_DEITY_JANMA.forDeity(deity.id, form).length > 0
+          ? <window.DeityJanmaTable deity={deity.id} lang={lang} form={form} />
+          : <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>}
         <div className="gs-rule" />
       </header>
       {deity.id === "navagraha" && window.GrahaJanmaTable && <window.GrahaJanmaTable lang={lang} form={form} />}
-      {deity.id !== "navagraha" && window.DeityJanmaTable && <window.DeityJanmaTable deity={deity.id} lang={lang} form={form} />}
 
       {hasForms && (
         <FormSelector forms={forms} value={form} onChange={setForm} lang={lang} showCounts={false} variant="printed" />
