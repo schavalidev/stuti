@@ -298,7 +298,11 @@ function CalendarView({ go, lang = "deva" }) {
        about a māsa that change what a household does with it */
     { k: "limbMasa", v: pick(window.masaShown(pa)).main
         + (pa.masaAdhika ? " (" + L.t("adhikaMark", lang) + ")" : "")
-        + (pa.masaKshaya && pa.masaKshayaName ? " · " + pick(pa.masaKshayaName).main + " (" + L.t("kshayaMark", lang) + ")" : ""), script: true },
+        + (pa.masaKshaya && pa.masaKshayaName ? " · " + pick(pa.masaKshayaName).main + " (" + L.t("kshayaMark", lang) + ")" : ""), script: true,
+      /* a month-long span on this day (Dhanurmāsa) is named under the māsa, as on home (user, 30 Dec 2026) */
+      sub: (() => { try { const day = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()); const t = day(sel); const sp = [];
+        (V.all() || []).filter((v) => v.wholeSolarMonth || (v.days || 0) >= 25).forEach((v) => { for (const y of [t.getFullYear(), t.getFullYear() + 1]) { const d = v.find(y); if (!d) continue; const s0 = day(V.startOf(v, day(d))); const e0 = new Date(s0.getFullYear(), s0.getMonth(), s0.getDate() + V.spanDays(v, s0) - 1); if (t >= s0 && t <= e0) { sp.push(lang === "telugu" ? v.name.tel : lang === "deva" ? v.name.deva : v.name.roman); break; } } });
+        return sp.length ? Array.from(new Set(sp)).join(" · ") : null; } catch (e) { return null; } })() },
     { k: "limbVara", v: pick({ iast: vara.iast, deva: vara.deva, tel: vara.tel }).main, sub: (() => { try { return (GRAHA_N[lang] || GRAHA_N.roman)[(sel).getDay()] + " · " + (sel).toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
     { k: "limbNakshatra", v: pick(pa.nak).main, sub: span(pa.nakStartMin, pa.nakEndMin).trim(), script: true },
     { k: "limbYoga", v: localName(pa.yoga, YD[pa.yoga]), sub: span(pa.yogaStartMin, pa.yogaEndMin).trim(), script: true },
