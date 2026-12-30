@@ -1275,6 +1275,10 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .rhb-rows .rhb-row-k { font-size: 0.875rem !important; line-height: 1.25; }
 .rhb-rows .rhb-row-v { font-size: 1.375rem !important; line-height: 1.2; }
 .rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-v { font-size: 1.375rem !important; }
+/* the pañcāṅga page grid, as the home grid: more room between glyph and text, lower rows (user, 31 Dec 2026) */
+.cal-detail-grid .pdrow { column-gap: 14px !important; row-gap: 1px !important; padding-top: 9px !important; padding-bottom: 9px !important; align-items: center; }
+.cal-detail-grid .pdrow-k { font-size: 0.875rem !important; line-height: 1.25; }
+.cal-detail-grid .pdrow-v { font-size: 1.375rem !important; line-height: 1.2; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
