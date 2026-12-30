@@ -552,4 +552,8 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .tt-add-tile { flex-shrink: 0; width: 44px; height: 44px; margin: 0 16px 8px auto; }
 .cal-mine .cal-mytabs { margin-bottom: 4px; }
 .cal-mine .tt-add-tile + .tt-card { margin-top: 0; }
+/* the + sits on the tabs' line, at the right; the card holds only its rows */
+.cal-mine .tt-add-tile { position: relative; z-index: 2; width: 36px; height: 36px; border-radius: 50%; margin: -46px 16px 10px auto; box-shadow: none; }
+.cal-mine .tt-card { margin-top: 0; padding: 6px 14px; }
+.cal-mine .tt-card .tt-list { margin-top: 0; flex: 1; }
 /* @design:end */
