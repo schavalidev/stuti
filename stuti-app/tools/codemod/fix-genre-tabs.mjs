@@ -17,6 +17,9 @@ function patchFile(name, edits) {
   writeFileSync(p, t);
 }
 patchFile("stuti-reader.tsx", [
+  [`  const allHymns = S.hymnsForDeity(deity.id);\n  const forms = S.formsForDeity(deity.id);`,
+   `  // kṛtis and dhyāna-ślokas are not listed on a deity's page (user, 30 Dec 2026)\n  const allHymns = S.hymnsForDeity(deity.id).filter(h => h.type !== "Kṛti" && h.type !== "Dhyāna-śloka");\n  const forms = S.formsForDeity(deity.id);`,
+   "the shelf list"],
   [`  const byForm = form === "all" ? allHymns : allHymns.filter(h => (h.form || "others") === form);`,
    `  const GENRE_TABS = [
     { id: "Sahasranāma", iast: "Sahasranāma", deva: "सहस्रनाम", tel: "సహస్రనామ" },

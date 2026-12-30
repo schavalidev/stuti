@@ -377,7 +377,8 @@ function FormSelector({ forms, value, onChange, lang, showCounts = true, variant
    those it was, and carries that screen's own origin onward as `retView`. */
 function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultForm = "all", backView = "browse", retView }) {
   const S = STUTI, L = STUTI_L;
-  const allHymns = S.hymnsForDeity(deity.id);
+  // kṛtis and dhyāna-ślokas are not listed on a deity's page (user, 30 Dec 2026)
+  const allHymns = S.hymnsForDeity(deity.id).filter(h => h.type !== "Kṛti" && h.type !== "Dhyāna-śloka");
   const forms = S.formsForDeity(deity.id);
   const hasForms = forms.length > 1;
   const principal = forms.length ? forms[0].id : "all";
