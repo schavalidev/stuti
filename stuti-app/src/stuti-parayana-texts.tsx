@@ -207,7 +207,8 @@ function TextRows({ items, go, lang }: { items: Item[]; go: any; lang: string })
             <div key={it.h.id} className="gs-en">
               <button className="gs-main" onClick={() => open(it.h)}>
                 <span className="gs-no" style={{ fontFamily: font }}>{it.no}</span>
-                <span className="gs-ti"><span className="gs-d" style={{ fontFamily: font, fontStyle: "normal" }}>{rowTitle(it.h, lang)}</span></span>
+                <span className="gs-ti">{(() => { const t = String(rowTitle(it.h, lang) || ""); const k = t.indexOf(", "); /* "Name, the gloss": the name large, the gloss small below it (user, 31 Dec 2026) */
+                  return k > 0 && !/\s/.test(t.slice(0, k)) ? <><span className="gs-d" style={{ fontFamily: font, fontStyle: "normal" }}>{t.slice(0, k)}</span><span className="gs-gl">{t.slice(k + 2)}</span></> : <span className="gs-d" style={{ fontFamily: font, fontStyle: "normal" }}>{t}</span>; })()}</span>
                 <span className="gs-dl" />
                 <span className="gs-vc"><Icon name="chev" size={15} /></span>
               </button>

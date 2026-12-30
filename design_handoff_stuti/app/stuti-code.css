@@ -1269,3 +1269,5 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .lens-pad > .vows.keep .vow-card, .lens-pad > .vows.keep article { box-shadow: none !important; background: transparent !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
 /* vrata and pārāyaṇa title bands rounded at both ends, like the deity band (user, 31 Dec 2026) */
 .view .vr-hero .deity-hero-row::before, .view .vr-hero.hero-flip .deity-hero-row::before, .view .vr-hero.par-head .deity-hero-row::before, .view .deity-hero-row:has(.vr-medal)::before { border-radius: 999px !important; border-left: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line)) !important; border-right: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line)) !important; }
+.par-flat .gs-ti { display: flex; flex-direction: column; gap: 1px; }
+.par-flat .gs-gl { display: block; font-family: var(--font-ui); font-size: 0.8rem; line-height: 1.3; color: var(--ink-soft); }
