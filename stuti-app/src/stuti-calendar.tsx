@@ -445,7 +445,12 @@ function CalendarView({ go, lang = "deva" }) {
           <button className="icon-btn cal-picker-close" onClick={() => setPickerOpen(false)} aria-label={STUTI_L.a("aClose")}><Icon name="close" size={16} /></button>
           {/* month and year each scroll on their own (user, 30 Dec 2026) */}
           <div className="cal-wheels" ref={yearListRef}>
-            <div className="cal-wheel" data-wheel="m">
+            <div className="cal-wheel" data-wheel="m" onScroll={(e) => { const w = e.currentTarget; clearTimeout(w._settle); w._settle = setTimeout(() => {
+                /* the row that settles in the band is the choice */
+                const mid = w.scrollTop + w.clientHeight / 2; let best = null, bd = 1e9;
+                w.querySelectorAll(".cal-wheel-opt").forEach((o, k) => { const c = o.offsetTop + o.offsetHeight / 2, dd = Math.abs(c - mid); if (dd < bd) { bd = dd; best = k; } });
+                if (best == null) return;
+                setCursor((cu) => (cu.m === best ? cu : { y: cu.y, m: best })); }, 140); }}>
               {Array.from({ length: 12 }).map((_, i) => (
                 <button key={i} className={"cal-wheel-opt" + (i === cursor.m ? " on" : "")}
                   onClick={(e) => { const w = e.currentTarget.parentElement, el = e.currentTarget; w.scrollTo({ top: el.offsetTop - w.clientHeight / 2 + el.offsetHeight / 2, behavior: "smooth" }); setCursor({ y: cursor.y, m: i }); }}>
@@ -453,7 +458,12 @@ function CalendarView({ go, lang = "deva" }) {
                 </button>
               ))}
             </div>
-            <div className="cal-wheel" data-wheel="y">
+            <div className="cal-wheel" data-wheel="y" onScroll={(e) => { const w = e.currentTarget; clearTimeout(w._settle); w._settle = setTimeout(() => {
+                /* the row that settles in the band is the choice */
+                const mid = w.scrollTop + w.clientHeight / 2; let best = null, bd = 1e9;
+                w.querySelectorAll(".cal-wheel-opt").forEach((o, k) => { const c = o.offsetTop + o.offsetHeight / 2, dd = Math.abs(c - mid); if (dd < bd) { bd = dd; best = k; } });
+                if (best == null) return;
+                setCursor((cu) => (cu.y === today.getFullYear() - 75 + best ? cu : { y: today.getFullYear() - 75 + best, m: cu.m })); }, 140); }}>
               {Array.from({ length: 111 }).map((_, i) => {
                 const y = today.getFullYear() - 75 + i;
                 return (

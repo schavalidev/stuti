@@ -454,3 +454,9 @@
 .cal-wheels { max-width: 340px; margin: 0 auto; padding: 0 8px; }
 .cal-wheels::before { left: 8px; right: 8px; }
 .cal-wheel { height: 132px; padding: 44px 0; -webkit-mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); }
+/* compact: a small popover under the title, rows 36px, the band a slim pill */
+.cal-picker:has(.cal-wheels) { width: 250px; margin: -4px auto 10px; padding: 4px; border-radius: 18px; box-shadow: var(--shadow-md, var(--shadow-sm)); }
+.cal-wheels { max-width: none; padding: 0 4px; grid-template-columns: 1.4fr 1fr; }
+.cal-wheels::before { left: 4px; right: 4px; height: 36px; border-radius: 999px; border: none; }
+.cal-wheel { height: 108px; padding: 36px 0; }
+.cal-wheel-opt { height: 36px; font-size: 0.95rem; padding: 0 8px; }
