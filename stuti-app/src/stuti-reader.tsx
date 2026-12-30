@@ -389,7 +389,15 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
      so a reader who arrives with a title in mind need not scroll the genres */
   const [q, setQ] = useState("");
   useEffect(() => { setQ(""); }, [deity.id]);
-  const byForm = form === "all" ? allHymns : allHymns.filter(h => (h.form || "others") === form);
+  const GENRE_TABS = [
+    { id: "Sahasranāma", iast: "Sahasranāma", deva: "सहस्रनाम", tel: "సహస్రనామ" },
+    { id: "Nāmāvali", iast: "Aṣṭottara", deva: "अष्टोत्तर", tel: "అష్టోత్తర" },
+    { id: "Aṣṭakam", iast: "Aṣṭakam", deva: "अष्टक", tel: "అష్టకం" },
+    { id: "Pañcaratna", iast: "Pañcaratna", deva: "पञ्चरत्न", tel: "పంచరత్నం" },
+  ].map(g => ({ ...g, count: allHymns.filter(h => (h.type || "Stotra") === g.id).length })).filter(g => g.count > 0);
+  const [genre, setGenre] = useState("all");
+  useEffect(() => { setGenre("all"); }, [deity.id]);
+  const byForm = genre === "all" ? allHymns : allHymns.filter(h => (h.type || "Stotra") === genre);
   const nq = q.trim().toLowerCase();
   const fold = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const shown = !nq ? byForm : byForm.filter(h =>
@@ -539,11 +547,11 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         <div className="gs-rule" />
       </header>
 
-      {hasForms && (
-        <FormSelector forms={forms} value={form} onChange={setForm} lang={lang} showCounts={false} variant="printed" />
+      {GENRE_TABS.length > 0 && (
+        <FormSelector forms={GENRE_TABS} value={genre} onChange={setGenre} lang={lang} showCounts={false} variant="printed" />
       )}
-      {deity.id === "navagraha" && GrahaJanmaTable && <div className="gs-ix"><GrahaJanmaTable lang={lang} form={form} /></div>}
-      {deity.id !== "navagraha" && DeityJanmaTable && <div className="gs-ix"><DeityJanmaTable deity={deity.id} lang={lang} form={form} /></div>}
+      {deity.id === "navagraha" && GrahaJanmaTable && <div className="gs-ix"><GrahaJanmaTable lang={lang} form="all" /></div>}
+      {deity.id !== "navagraha" && DeityJanmaTable && <div className="gs-ix"><DeityJanmaTable deity={deity.id} lang={lang} form="all" /></div>}
 
       <div className="vr-find vr-find-compact gs-find">
         <div className="search-field search-field-sm">
