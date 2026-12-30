@@ -141,7 +141,9 @@ function maDateIn(v, rng) {
   /* the window's ends carry a clock time; a found date is midnight — compare days, not instants */
   const day = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate());
   const r0 = day(rng.start), r1 = day(rng.end);
-  const years = [r0.getFullYear(), r1.getFullYear()].filter((y, i, a) => a.indexOf(y) === i);
+  /* a lunar find(y) answers for the year that opens at Caitra y, so a January
+     date belongs to find(y - 1): ask the year before as well */
+  const years = [r0.getFullYear() - 1, r0.getFullYear(), r1.getFullYear()].filter((y, i, a) => a.indexOf(y) === i);
   let inRange = null;
   for (const y of years) {
     let d; try { d = v.everyMonth ? null : v.find(y); } catch (e) { d = null; }
