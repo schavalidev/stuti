@@ -345,7 +345,16 @@ function YearGlyph({ year, month, date, lang }) {
     const loc = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB";
     let m = "";
     try { m = d.toLocaleDateString(loc, { month: "short" }); } catch (e) { m = String(d.getMonth() + 1); }
-    return <span className="year-glyph month-glyph" aria-hidden="true"><span className="year-num">{m}</span></span>;
+    /* a calendar leaf: this month's page flips up to show the next (user, 30 Dec 2026) */
+    let n = "";
+    try { n = new Date(d.getFullYear(), d.getMonth() + 1, 1).toLocaleDateString(loc, { month: "short" }); } catch (e) { n = String(((d.getMonth() + 1) % 12) + 1); }
+    return (
+      <span className="mflip" aria-hidden="true">
+        <span className="mflip-ring" />
+        <span className="mflip-pg mflip-next">{n}</span>
+        <span className="mflip-pg mflip-cur">{m}</span>
+      </span>
+    );
   }
   return (
     <span className="year-glyph" aria-hidden="true">
