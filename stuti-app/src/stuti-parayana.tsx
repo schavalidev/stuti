@@ -146,26 +146,28 @@ function ParCounter({ id, lang }: { id: string; lang: string }) {
 }
 
 /* Sādhana: the pārāyaṇas taken up, each with its day and chapters read (user, 31 Dec 2026) */
-const PR_HEAD: Record<string, string> = { roman: "Pārāyaṇas taken up", deva: "आरम्भ किए पारायण", tel: "మొదలుపెట్టిన పారాయణలు" };
+const PR_HEAD: Record<string, string> = { roman: "Daily pārāyaṇa", deva: "नित्य पारायण", tel: "నిత్య పారాయణం" };
+const PR_EMPTY: Record<string, string> = { roman: "Light the diya beside a pārāyaṇa in the library to begin it.", deva: "संकलन में किसी पारायण के पास दीप जलाकर उसे आरम्भ करें।", tel: "సంకలనంలో పారాయణ పక్కన దీపం వెలిగించి మొదలుపెట్టండి." };
 function ParayanaRuns({ go, lang }: { go: any; lang: string }) {
   const P = STUTI_PARAYANA;
   const [, bump] = React.useState(0);
   React.useEffect(() => PAR_RUN.subscribe(() => bump((x) => x + 1)), []);
   const runs = P.list.map((p) => ({ p, r: PAR_RUN.get(p.id) })).filter((x) => x.r);
-  if (!runs.length) return null;
-  const t = pdl(lang), k = lang === "telugu" ? "tel" : lang === "roman" ? "roman" : "deva";
+  const k = lang === "telugu" ? "tel" : lang === "roman" ? "roman" : "deva";
   return (
-    <div className="vows keep par-runs">
-      <div className="vows-head"><div className="vows-title display" style={{ fontFamily: parFont(lang) }}>{PR_HEAD[k]}</div></div>
-      <div className="vows-list">
-        {runs.map(({ p }) => (
-          <button key={p.id} type="button" className="par-run" onClick={() => go("browse", { libSub: { kind: "parayana", key: p.id, returnTo: "daily" } })}>
-            <span className="par-run-name" style={{ fontFamily: parFont(lang) }}>{parP(p.name, lang)}</span>
-            <ParCounter id={p.id} lang={lang} />
-          </button>
-        ))}
-      </div>
-    </div>
+    <section className="daily par-runs">
+      <div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: parFont(lang) }}>{PR_HEAD[k]}</div></div></div>
+      {runs.length === 0 ? <p className="vows-empty">{PR_EMPTY[k]}</p> : (
+        <div className="vows-list">
+          {runs.map(({ p }) => (
+            <button key={p.id} type="button" className="par-run" onClick={() => go("browse", { libSub: { kind: "parayana", key: p.id, returnTo: "daily" } })}>
+              <span className="par-run-name" style={{ fontFamily: parFont(lang) }}>{parP(p.name, lang)}</span>
+              <ParCounter id={p.id} lang={lang} />
+            </button>
+          ))}
+        </div>
+      )}
+    </section>
   );
 }
 

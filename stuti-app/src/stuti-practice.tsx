@@ -216,8 +216,8 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         {lens === "patha" ? (
           <React.Fragment>
             <ReciteTracker lang={lang} />
-            <ParayanaRuns go={go} lang={lang} />
             <DailyCard go={go} lang={lang} />
+            <ParayanaRuns go={go} lang={lang} />
           </React.Fragment>
         ) : lens === "learn" ? (
           <React.Fragment>
