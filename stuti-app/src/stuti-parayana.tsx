@@ -113,10 +113,10 @@ function ParDiya({ id, lang }: { id: string; lang: string }) {
   const pk = PD_PICK[lang === "telugu" ? "tel" : lang === "roman" ? "roman" : "deva"];
   return (
     <>
-      <button type="button" className={"par-diya" + (r ? " lit" : "")} aria-pressed={!!r} aria-label={t[0]}
+      <button type="button" className={"fav-btn par-diya" + (r ? " on" : "")} aria-pressed={!!r} aria-label={t[0]}
         onClick={(e) => { e.stopPropagation(); if (r) { if (window.confirm(t[1])) PAR_RUN.stop(id); } else if (needs) setAsk((v) => !v); else PAR_RUN.start(id); }}>
-        {r && <span className="par-flame" aria-hidden="true" />}
-        <Icon name="diya" size={22} />
+        {/* the same diya as every add in the app: outline, filled once taken up (user, 31 Dec 2026) */}
+        <Icon name="diya" size={22} filled={!!r} />
       </button>
       {ask && !r && (
         <div className="par-pick">
