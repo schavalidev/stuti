@@ -107,8 +107,12 @@ export const STUTI_PLANS = (function () {
   const subs = new Set();
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {} subs.forEach(fn => fn()); };
   function meta(hymn) { // how long the plan runs: short texts a verse a day, long ones capped at 40 days
-    const n = (hymn.verses || []).length;
-    /* a corpus text not yet fetched has no verses: no plan length to give yet (S122) */
+    /* a corpus text not yet fetched has no verses: use the count remembered on its plan
+       the first time it was fetched, so the day total shows before the text arrives (S122) */
+    let n = (hymn.verses || []).length;
+    const rec = db[hymn.id];
+    if (n && rec && rec.n !== n) { rec.n = n; try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {} }
+    if (!n && rec && rec.n) n = rec.n;
     if (!n) return { verses: 0, days: 0, chunk: 0 };
     const days = n <= 14 ? n : n <= 60 ? Math.ceil(n / 2) : 40;
     const chunk = Math.ceil(n / days);

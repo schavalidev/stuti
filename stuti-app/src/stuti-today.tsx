@@ -2,6 +2,7 @@ import { Icon } from "./stuti-icons";
 import { STUTI_LOC } from "./stuti-store";
 import { STUTI_PREFS } from "./stuti-prefs";
 import React from "react";
+import { corpusText } from "./stuti-corpus";
 import { STUTI_CUES } from "./stuti-cues";
 import { STUTI } from "./stuti-data";
 import { STUTI_L } from "./stuti-i18n";
@@ -55,6 +56,8 @@ function TodayBand({ go, lang = "deva" }) {
     const id = setInterval(f, 60000);
     return () => { offs.forEach((o) => o && o()); clearInterval(id); };
   }, []);
+  /* a plan's corpus text is fetched once so its length is known for the day total (S122) */
+  React.useEffect(() => { try { STUTI_PLANS.active().forEach((id) => { const h = STUTI.hymnById(id); if (h && h.corpus && !(h.verses && h.verses.length)) corpusText(h).then((d) => { if (d) { STUTI_PLANS.meta(h); bump((n) => n + 1); } }); }); } catch (e) {} }, []);
   if (!C) return null;
 
   let obs = [], miss = [];

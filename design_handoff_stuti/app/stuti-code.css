@@ -20,12 +20,12 @@
    The mic sits beside the stotra's title (user's call), pulsing while
    following with the same voice-pulse the search mic uses; the chip sits
    above the reciter bar. */
-.reader-topbar-name .rd-follow-btn { display: inline-flex; vertical-align: middle; width: 36px; height: 36px; min-width: 36px; margin-left: 4px; border-radius: 999px; color: var(--ink-soft); }
+.reader-topbar-name .rd-follow-btn { display: inline-flex; vertical-align: middle; width: 36px; height: 36px; min-width: 36px; margin-left: 4px; border-radius: 10px; color: var(--ink-soft); }
 .rd-follow-btn.is-on { color: var(--accent-ink); background: var(--accent-soft); animation: voice-pulse 1.1s ease-in-out infinite; }
 .rd-follow-btn.is-on.is-lost { animation: none; color: var(--ink-faint); }
 .rd-follow-chip {
   position: sticky; bottom: 8px; margin: 0 auto 8px; width: max-content; max-width: calc(100% - 32px);
-  display: flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 999px;
+  display: flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 10px;
   background: var(--surface); border: 1px solid var(--line); color: var(--ink-soft);
   font-size: 13px; line-height: 1.3; box-shadow: 0 2px 10px color-mix(in oklab, var(--ink) 10%, transparent);
   z-index: 3;
@@ -45,7 +45,7 @@
 /* the one-time model consent: a small sheet, not a chip */
 .rd-follow-chip.is-needs-model { flex-direction: column; align-items: stretch; gap: 10px; width: auto; max-width: calc(100% - 24px); padding: 12px 14px; border-radius: 14px; color: var(--ink); text-wrap: pretty; }
 .rd-follow-actions { display: flex; gap: 8px; justify-content: flex-end; }
-.rd-follow-act { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-soft); font: inherit; font-size: 13px; font-weight: 600; }
+.rd-follow-act { padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-soft); font: inherit; font-size: 13px; font-weight: 600; }
 .rd-follow-act.primary { background: var(--gold-deep); border-color: var(--gold-deep); color: var(--bg); } /* not #fff: at night --gold-deep is white */
 
 /* (A phone-width rule that moved the tools panels to the bottom of the
@@ -67,7 +67,7 @@
 .rd-follow-where { font-size: 12px; color: var(--ink-faint); }
 .rd-follow-chip.is-kept { cursor: pointer; }
 .rd-follow-act.danger { background: color-mix(in oklab, var(--caution) 18%, var(--surface)); color: color-mix(in oklab, var(--caution) 82%, var(--ink)); }
-.reader-topbar-name .rd-rec-btn { display: inline-flex; align-items: center; gap: 3px; height: 30px; padding: 0 9px; margin-left: 2px; border-radius: 999px; color: var(--accent-ink); background: var(--accent-soft); font-size: 12px; line-height: 1; }
+.reader-topbar-name .rd-rec-btn { display: inline-flex; align-items: center; gap: 3px; height: 30px; padding: 0 9px; margin-left: 2px; border-radius: 10px; color: var(--accent-ink); background: var(--accent-soft); font-size: 12px; line-height: 1; }
 .rd-rec-count { font-weight: 700; }
 /* absolute, not fixed: the sheet is mounted in .app-overlay, which is the app
    frame. On a phone the frame is the window and the two are the same; on a
@@ -331,7 +331,7 @@
 .formbar, .formbar *, .gs-head-medal, .gs-head-medal * { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 /* the name in a pill shaped like the vrata search field (user, 30 Dec 2026) */
 .gs-head.gs-head-medal::before { content: ""; position: absolute; z-index: 0; left: 52px; right: 136px; top: 50%; height: 64px; transform: translateY(-50%);
-  border-radius: 999px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
+  border-radius: 10px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
   box-shadow: 0 0 0 4px color-mix(in oklab, var(--gold) 12%, transparent); }
 .gs-head.gs-head-medal { padding-left: 76px; }
 .gs-head-medal .gs-name { font-size: clamp(26px, 7.4vw, 32px); }
@@ -403,7 +403,7 @@
 .cal-mine .tt-card { clear: both; }
 .tt-card .tt-row { grid-template-columns: auto 1fr auto auto; align-items: center; column-gap: 12px; }
 .tt-card .tt-row .cal-leaf { width: 72px; }
-.tt-row-del { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 30px; margin-left: 8px; border-radius: 999px; color: var(--ink-soft, var(--ink)); border: 1px solid var(--line); flex-shrink: 0; padding: 0 6px; }
+.tt-row-del { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 30px; margin-left: 8px; border-radius: 10px; color: var(--ink-soft, var(--ink)); border: 1px solid var(--line); flex-shrink: 0; padding: 0 6px; }
 .tt-row-del.armed { color: var(--surface); background: var(--accent-ink); border-color: var(--accent-ink); font-size: 0.8rem; padding: 0 10px; }
 .cal-mine-item { display: flex; align-items: baseline; gap: 8px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; color: var(--ink); }
 .cal-mine-item.on { border-color: var(--gold); }
@@ -464,7 +464,7 @@
 /* compact: a small popover under the title, rows 36px, the band a slim pill */
 .cal-picker:has(.cal-wheels) { width: 250px; margin: -4px auto 10px; padding: 4px; border-radius: 18px; box-shadow: var(--shadow-md, var(--shadow-sm)); }
 .cal-wheels { max-width: none; padding: 0 4px; grid-template-columns: 1.4fr 1fr; }
-.cal-wheels::before { left: 4px; right: 4px; height: 36px; border-radius: 999px; border: none; }
+.cal-wheels::before { left: 4px; right: 4px; height: 36px; border-radius: 10px; border: none; }
 .cal-wheel { height: 108px; padding: 36px 0; }
 .cal-wheel-opt { height: 36px; font-size: 0.95rem; padding: 0 8px; }
 /* closing: the ✕ beside the wheels, or a tap anywhere outside */
@@ -915,7 +915,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .deity-hero-row { position: relative; align-items: center; min-height: 128px; margin-left: -18px; margin-right: -18px; padding: 0 18px 0 18px; background: var(--bg);
   border-top: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); border-bottom: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); box-sizing: border-box; }
 .view .deity-hero-row::before { content: ""; position: absolute; z-index: 0; left: 64px; right: 18px; top: 50%; height: 72px; transform: translateY(-50%);
-  border-radius: 999px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
+  border-radius: 10px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
   box-shadow: 0 0 0 4px color-mix(in oklab, var(--gold) 12%, transparent); }
 .view .deity-hero-row > * { position: relative; z-index: 1; }
 .view .deity-hero-row > :first-child { width: 96px !important; height: 96px !important; flex: 0 0 96px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0,0,0,0.12); }
@@ -984,7 +984,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
   border: 1.5px solid #7a5235 !important; box-shadow: inset 0 0 0 4px #f7efe4, inset 0 0 0 5px rgba(122,82,53,0.55), 0 2px 8px rgba(60,40,20,0.14) !important; }
 .vr-medal-m, .vr-medal-y { font-size: 0.68rem !important; line-height: 1.15 !important; max-width: 70px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .vr-medal-d { font-size: 2rem !important; line-height: 1 !important; margin: 1px 0; }
-.vr-away-chip { align-self: flex-start; margin-top: 4px; font-size: 0.74rem; padding: 2px 10px; border-radius: 999px; background: color-mix(in oklab, #7a5235 10%, transparent); color: #7a5235; }
+.vr-away-chip { align-self: flex-start; margin-top: 4px; font-size: 0.74rem; padding: 2px 10px; border-radius: 10px; background: color-mix(in oklab, #7a5235 10%, transparent); color: #7a5235; }
 .vr-away-chip.soon { background: color-mix(in oklab, #b3261e 12%, transparent); color: #9c2a1c; }
 .view .deity-hero-row:has(.vr-medal) { padding: 22px 12px !important; }
 .view .deity-hero-row:has(.vr-medal)::before { top: 12px !important; bottom: 12px !important; height: auto !important; transform: none !important; border-radius: 48px !important; }
@@ -1100,7 +1100,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero > .hero-back-l { top: 8px; }
 .view .vr-hero:has(> .hero-back-l) { padding-top: 40px; }
 /* the back button says its word (user, 31 Dec 2026) */
-.view .vr-hero > .hero-back-l.hero-back-word { width: auto !important; flex: none; padding: 0 12px !important; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: var(--ink, #2b2017); }
+.view .vr-hero > .hero-back-l.hero-back-word { width: auto !important; flex: none; padding: 0 12px !important; border-radius: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: var(--ink, #2b2017); }
 /* the resources list sits on the page, no card (user, 31 Dec 2026) */
 .lens-pad:has(.vr-tabbar) .sam-block { background: transparent !important; border: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
 /* nomu kathā on the page, no card, as on vrata pages (user, 31 Dec 2026) */
@@ -1219,7 +1219,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .par-cd-n { font-size: 15px; font-weight: 600; color: #1d1712; }
 .par-row { flex-wrap: wrap; }
 .par-pick { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 8px; }
-.par-pick button { border: 1px solid #c9ad84; background: #fffdf8; color: #7a5a2e; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.par-pick button { border: 1px solid #c9ad84; background: #fffdf8; color: #7a5a2e; border-radius: 10px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
 /* counter sits inside the pill, clear of its edge (user, 31 Dec 2026) */
 .view .vr-hero.par-head .par-cd { flex: 0 0 56px !important; width: 56px !important; height: 56px !important; margin: 0 0 0 18px !important; border-width: 1px; }
 .view .vr-hero.par-head:has(.par-cd) .deity-hero-text { padding-left: 8px !important; }
@@ -1261,3 +1261,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .lens-pad .tb-card .tb-head .eyebrow { font-family: var(--font-display) !important; font-size: 1.4375rem !important; line-height: 1.1 !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; font-weight: 400 !important; }
 .lens-pad .tb-card .tb-row { padding: 6px 0 !important; }
 .lens-pad .tb-card .tb-row-ico { width: 32px !important; height: 32px !important; }
+/* Nomu and Saṅkalpa lenses: no card; the heading becomes a band like the other Sādhana sections (user, 31 Dec 2026) */
+.lens-pad > .vows.keep { border: 0 !important; box-shadow: none !important; background: transparent !important; padding: 0 !important; border-radius: 0 !important; margin: 0 0 14px !important; }
+.lens-pad > .vows.keep > .vows-head { padding: 12px 16px !important; margin: 0 calc(-1 * var(--bleed, 18px)) 10px !important; background: var(--surface-2) !important; border-top: 1px solid var(--line) !important; border-bottom: 1px solid var(--line) !important; align-items: center; }
+.lens-pad > .vows.keep > .vows-head .eyebrow { display: none !important; }
+.lens-pad > .vows.keep > .vows-head .vows-title { font-size: 1.4375rem !important; line-height: 1.1 !important; margin: 0 !important; }
+.lens-pad > .vows.keep .vow-card, .lens-pad > .vows.keep article { box-shadow: none !important; background: transparent !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
