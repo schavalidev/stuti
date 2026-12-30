@@ -164,7 +164,7 @@ function maDated(list, rng) {
   return list.map((v) => ({ v, d: maDateIn(v, rng) })).sort((a, b) => (a.d && b.d) ? a.d - b.d : a.d ? -1 : b.d ? 1 : 0);
 }
 
-const MA_TABS = [["gist", "significance", "book"], ["nishta", "masaNishtas", "list"], ["parva", "masaParvaHead", "calendar"], ["nomu", "masaNomuHead", "marigold"], ["vrata", "masaVrathaluHead", "kalasha"], ["parayana", "masaParayana", "lotus"], ["dana", "masaDana", "pray"]].map(([id, key, icon]) => ({ id, key, icon }));
+const MA_TABS = [["gist", "significance", "md-book"], ["nishta", "masaNishtas", "md-scroll"], ["parva", "masaParvaHead", "calendar"], ["nomu", "masaNomuHead", "marigold"], ["vrata", "masaVrathaluHead", "md-kalash"], ["parayana", "masaParayana", "md-diya"], ["dana", "masaDana", "pray"]].map(([id, key, icon]) => ({ id, key, icon }));
 
 function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const S = window.STUTI, L = window.STUTI_L, MA = window.STUTI_MASA, LIB = window.STUTI_LIB;
@@ -227,12 +227,12 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
         {rng && rng.adhikaShifted && <div className="vr-brief">{L.t("masaAdhikaNote", lang)}</div>}
 
         <div className="md-panel md-index">
-          <div className="md-ph"><Icon name="book" size={20} /><span style={{ fontFamily: font }}>{L.t("masaIn", lang)}</span></div>
+          <div className="md-ph"><Icon name="md-book" size={20} /><span style={{ fontFamily: font }}>{L.t("masaIn", lang)}</span></div>
           {tabs.map((t) => (
             <button key={t.id} type="button" data-lens={t.id} {...arr.pill(t.id)} aria-current={cur === t.id}
               className={"md-row" + (cur === t.id ? " on" : "") + (arr.dragId === t.id ? " dragging" : "")}
               onClick={() => { if (!arr.arranging) open(t.id); }}>
-              <span className="md-row-ic"><Icon name={t.icon} size={22} /></span>
+              <span className="md-row-ic"><Icon name={t.icon} size={26} /></span>
               <span className="md-row-tx">
                 <b style={{ fontFamily: font }}>{L.t(t.key, lang)}</b>
                 <span style={{ fontFamily: font }}>{peek[t.id]}</span>
