@@ -27,8 +27,8 @@ export const STUTI = (function () {
       epithet: "The preserver",
       line: "Sustainer of the worlds — and his sweetness as Kṛṣṇa.",
       hue: 224 },  // deep indigo
-    { id: "subrahmanya", name: "Subrahmaṇya", deva: "सुब्रह्मण्य", tel: "సుబ్రహ్మణ్య",
-      epithet: "Skanda · Murugan",
+    { id: "subrahmanya", name: "Skanda", deva: "स्कन्द", tel: "స్కంద",   /* Skanda on the tiles (user, 30 Dec 2026) */
+      epithet: "Subrahmaṇya · Murugan",
       line: "The six-faced commander of the gods, riding the peacock — Guha.",
       hue: 130 },  // peacock green
     { id: "surya",       name: "Sūrya",       deva: "सूर्य",     tel: "సూర్య",
