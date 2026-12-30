@@ -721,3 +721,7 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-row[data-k="rahuKala"] .rhb-row-g svg, .pdrow[data-k="rahu"] .pdrow-g svg { animation: none !important; }
 .rhb-row[data-k="durmuhurta"] .rhb-row-g svg, .pdrow[data-k="durmuhurta"] .pdrow-g svg { animation: durPulse 1.8s ease-in-out infinite !important; transform-origin: 50% 50%; }
 @media (prefers-reduced-motion: reduce) { .rahu-shadow, .rahu-corona, .rhb-row[data-k="durmuhurta"] svg, .pdrow[data-k="durmuhurta"] svg { animation: none !important; } }
+/* one glyph size in both ledgers, home and calendar alike */
+.rhb-rows .rhb-row-g svg, .cal-detail-grid .pdrow-g svg { width: 24px !important; height: 24px !important; margin: 0 !important; }
+.rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g { width: 38px; height: 38px; }
+.rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { grid-template-columns: 38px 1fr; }
