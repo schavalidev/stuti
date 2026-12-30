@@ -28,7 +28,7 @@ const TT = {
   noneToday:{ roman: "No tithi today.", deva: "आज कोई तिथि नहीं।", telugu: "ఈ రోజు తిథి లేదు." },
   lede:     { roman: "A janma tithi, an ābdikam, a day the house keeps — the app finds it every year and says so the day before.", deva: "जन्म तिथि, आब्दिक, या घर का कोई दिन — ऐप हर वर्ष उसे ढूँढकर एक दिन पहले बताता है।", telugu: "జన్మ తిథి, ఆబ్దికం, ఇల్లు పాటించే రోజు — యాప్ ప్రతి సంవత్సరం దాన్ని కనుగొని ముందు రోజే చెబుతుంది." },
   empty:    { roman: "No tithis of your own yet.", deva: "अभी आपकी कोई तिथि नहीं।", telugu: "మీ తిథులు ఇంకా లేవు." },
-  who:      { roman: "Whose day, or what", deva: "किसका दिन, या क्या — अंग्रेज़ी अक्षरों में", telugu: "ఎవరి రోజు, లేదా ఏమిటి — ఇంగ్లిష్ అక్షరాలలో" },
+  who:      { roman: "Whose day, or what", deva: "किसका दिन, या क्या", telugu: "ఎవరి రోజు, లేదా ఏమిటి" },
   whoPh:    { roman: "e.g. amma janma tithi", deva: "जैसे — amma janma tithi", telugu: "ఉదా. amma janma tithi" },
   whoPhSh:  { roman: "e.g. nanna abdikam", deva: "जैसे — nanna abdikam", telugu: "ఉదా. nanna abdikam" },
   whoAlso:  { roman: "Written out in Hindi and Telugu too. Correct either one if it is wrong.", deva: "हिन्दी और तेलुगु में भी लिखा गया। कोई ठीक न हो तो सुधार लें।", telugu: "హిందీ, తెలుగులలో కూడా వ్రాయబడింది. సరిగా లేకపోతే సరిదిద్దండి." },
@@ -318,16 +318,15 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
             {kind === "shraddha" && <p className="fb-hint">{ttT("shraddhaNote", lang)}</p>}
             <label className="acc-field" style={{ marginTop: 14 }}>
               <span>{ttT("who", lang)}</span>
-              <input value={nm.roman} onChange={(e) => setNmK("roman", e.target.value)} placeholder={ttT(kind === "shraddha" ? "whoPhSh" : "whoPh", lang)} />
+              {/* one box per name (user, 30 Dec 2026): English letters are spelt into the script; Telugu or Hindi typed stands as written */}
+              <input value={scriptKey && nmOwn[scriptKey] ? nm[scriptKey] : nm.roman}
+                style={{ fontFamily: scriptKey && nmOwn[scriptKey] ? NM_FONT[scriptKey] : "var(--font-ui)" }}
+                onChange={(e) => { const v = e.target.value;
+                  if (scriptKey && /[^\u0000-\u024F\u1E00-\u1EFF]/.test(v.replace(/[\s\d.,'’·-]/g, ""))) {   /* any script not Latin stands as typed */ setNm((o) => Object.assign({}, o, { roman: "" })); setNmK(scriptKey, v); }
+                  else { if (scriptKey) setNmOwn((o) => Object.assign({}, o, { [scriptKey]: false })); onNmRoman(v); } }}
+                onBlur={() => { const TR = STUTI_TRANSLIT; if (!scriptKey || !nmOwn[scriptKey] || !TR) return; const v = nm[scriptKey]; if (!/[\u0900-\u097F\u0C00-\u0C7F]/.test(v) || /[^\u0900-\u097F\u0C00-\u0C7F\s\d.,'’·-]/.test(v)) return; const d = TR.toDeva(v); const w = scriptKey === "tel" ? TR.convert(d, "telugu") : d; if (w !== v) setNmK(scriptKey, w); }}
+                placeholder={ttT(kind === "shraddha" ? "whoPhSh" : "whoPh", lang)} />
             </label>
-            <p className="fb-hint" style={{ margin: "10px 2px 0" }}>{ttT("whoAlsoOne", lang)}</p>
-            {scriptKey && (
-              <label className="acc-field" style={{ marginTop: 8 }}>
-                <span>{ttT(NM_LABEL[scriptKey], lang)}</span>
-                <input value={nm[scriptKey]} onChange={(e) => setNmK(scriptKey, e.target.value)} style={{ fontFamily: NM_FONT[scriptKey] }}
-                  onBlur={() => { const TR = STUTI_TRANSLIT, v = nm[scriptKey]; if (!TR || !v || !/[\u0900-\u097F\u0C00-\u0C7F]/.test(v)) return; const d = TR.toDeva(v); const w = scriptKey === "tel" ? TR.convert(d, "telugu") : d; if (w !== v) setNmK(scriptKey, w); }} />
-              </label>
-            )}
             {/* date and place are one question — the day, and where it was kept */}
             <div className="tt-row">
               <label className="acc-field">
