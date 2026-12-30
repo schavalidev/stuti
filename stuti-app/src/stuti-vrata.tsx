@@ -350,13 +350,16 @@ function EkadashiNamed({ v, lang, font }) {
   const lbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
   return (
     <React.Fragment>
-      <div className="vr-sect ek-named">
-        <div className="eyebrow">{named ? lbl("The Ekādaśī", "एकादशी", "ఏకాదశి") : lbl("This fortnight’s Ekādaśī", "इस पक्ष की एकादशी", "ఈ పక్షపు ఏకాదశి")}</div>
-        <h2 className="ek-name display" style={{ fontFamily: font }}>{g(ek.name)}</h2>
-        <div className="ek-when">{g(ekWhen(ek))}</div>
-        {ek.also && <div className="ek-also">{lbl("Also", "अन्य नाम", "ఇతర పేర్లు")} · {g(ek.also)}</div>}
-        {ek.differs && <div className="ek-flag">{lbl("Kept its own way", "अपने ढंग से रखी जाती है", "దీనికి సొంత నియమం ఉంది")}</div>}
-      </div>
+      {/* the band above already names this ekādaśī and its month: the card repeated it (user, 30 Dec 2026) */}
+      {!named && (
+        <div className="vr-sect ek-named">
+          <div className="eyebrow">{named ? lbl("The Ekādaśī", "एकादशी", "ఏకాదశి") : lbl("This fortnight’s Ekādaśī", "इस पक्ष की एकादशी", "ఈ పక్షపు ఏకాదశి")}</div>
+          <h2 className="ek-name display" style={{ fontFamily: font }}>{g(ek.name)}</h2>
+          <div className="ek-when">{g(ekWhen(ek))}</div>
+          {ek.also && <div className="ek-also">{lbl("Also", "अन्य नाम", "ఇతర పేర్లు")} · {g(ek.also)}</div>}
+          {ek.differs && <div className="ek-flag">{lbl("Kept its own way", "अपने ढंग से रखी जाती है", "దీనికి సొంత నియమం ఉంది")}</div>}
+        </div>
+      )}
       <div className="vr-sect">
         <div className="eyebrow">{lbl("Introduction", "आरंभिक संवाद", "పూర్వభాగం")}</div>
         <p className="vr-para">{g(ek.meaning)}</p>
@@ -427,15 +430,18 @@ function PurnimaNamed({ v, lang, font }) {
     );
   }
 
+  const purNamed = !!Pu.forVrata(v.id);
   const pur = Pu.forVrata(v.id) || (V.nextDate(v) ? Pu.pick(V.nextDate(v)) : null);
   if (!pur) return null;
   return (
     <React.Fragment>
+      {!purNamed && (
       <div className="vr-sect ek-named">
         <div className="eyebrow">{lbl("The Pūrṇimā", "पूर्णिमा", "పౌర్ణమి")}</div>
         <h2 className="ek-name display" style={{ fontFamily: font }}>{g(pur.name)}</h2>
         <div className="ek-when">{g(ekWhen(pur))}</div>
       </div>
+      )}
       {g(pur.meaning) && (
         <div className="vr-sect">
           <div className="eyebrow">{lbl("Introduction", "आरंभिक संवाद", "పూర్వభాగం")}</div>
