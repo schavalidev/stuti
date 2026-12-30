@@ -89,7 +89,7 @@ function CalendarView({ go, lang = "deva" }) {
   const [myTick, bumpMy] = React.useState(0);
   React.useEffect(() => STUTI_TITHIS ? STUTI_TITHIS.subscribe(() => bumpMy((n) => n + 1)) : undefined, []);
   const [tithiSheet, setTithiSheet] = React.useState(null);
-  const [myTab, setMyTab] = React.useState("day");   /* మా తిథులు: this day | my tithis, as tabs (user, 30 Dec 2026) */
+  const [myTab, setMyTab] = React.useState("month");   /* the day tab removed (user, 30 Dec 2026) */   /* మా తిథులు: this day | my tithis, as tabs (user, 30 Dec 2026) */
   const monthFestMap = useCM(() => {
     const map = {};
     if (!V) return map;
@@ -583,7 +583,6 @@ function CalendarView({ go, lang = "deva" }) {
       {lens === "tithis" && (
         <React.Fragment>
           <div className="cal-mytabs fsel fsel-printed" role="tablist"><div className="fsel-track"><div className="fsel-inner">
-            <button role="tab" aria-selected={myTab === "day"} className={"fsel-item" + (myTab === "day" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("day")}>{sameDay(sel, today) ? STUTI_L.t("vrataToday", lang) : sel.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "long" })}</button>
             <button role="tab" aria-selected={myTab === "month"} className={"fsel-item" + (myTab === "month" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("month")}>{lang === "telugu" ? "ఈ నెల తిథులు" : lang === "deva" ? "इस मास की तिथियाँ" : "This month"}</button>
             <button role="tab" aria-selected={myTab === "mine"} className={"fsel-item" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{lang === "telugu" ? "ముఖ్య తిథులు" : lang === "deva" ? "मुख्य तिथियाँ" : "Important tithis"}</button>
           </div></div></div>
@@ -610,14 +609,14 @@ function CalendarView({ go, lang = "deva" }) {
           {myTab === "month" && (
             <div className="cal-mine-side cal-mine-month">
           {(() => { const out = []; for (let d = 1; d <= new Date(cursor.y, cursor.m + 1, 0).getDate(); d++) { const dt = new Date(cursor.y, cursor.m, d); ((V && monthFestMap[V.dayKey(dt)]) || []).filter((f) => f.personal).forEach((f) => out.push({ d, dt, f })); } return out.length ? out.map(({ d, dt, f }) => (
-            <button key={f.id + d} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); setMyTab("day"); }}>
+            <button key={f.id + d} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); if (f.rec) setTithiSheet({ rec: f.rec }); }}>
               <span className="cal-leaf" aria-hidden="true"><span className="cal-leaf-m" style={{ fontFamily: calFont(lang) }}>{dt.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span><span className="cal-leaf-d">{d}</span></span>
               <span className="cal-mine-n" style={{ fontFamily: calFont(lang) }}>{nameOf(f.name)}</span>
             </button>
           )) : <span className="cal-mine-none" style={{ fontFamily: calFont(lang) }}>{ttT("empty", lang)}</span>; })()}
         </div>
           )}
-          {myTab === "mine" && <MyTithisCard lang={lang} onJump={(d) => { setMyTab("day"); jumpTo(d); }} />}
+          {myTab === "mine" && <MyTithisCard lang={lang} onJump={(d) => { jumpTo(d); }} />}
         </React.Fragment>
       )}
 
