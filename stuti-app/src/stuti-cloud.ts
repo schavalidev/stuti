@@ -36,7 +36,7 @@ import { STUTI_CLOUD_CONFIG as CFG } from "./stuti-cloud-config";
 import { readMeta, writeMeta, rawSet, rawRemove, onLocalChange, syncs } from "./stuti-sync-hook";
 
 const native = Capacitor.isNativePlatform();
-const NATIVE_REDIRECT = "com.stuti.app://auth-callback";
+const NATIVE_REDIRECT = "com.nityaanushtaanam.app://auth-callback";
 
 export const configured = () => !!(CFG.supabaseUrl && CFG.supabaseAnonKey);
 

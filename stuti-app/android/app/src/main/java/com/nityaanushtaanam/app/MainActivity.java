@@ -1,4 +1,4 @@
-package com.stuti.app;
+package com.nityaanushtaanam.app;
 
 import android.os.Bundle;
 import com.getcapacitor.BridgeActivity;

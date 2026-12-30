@@ -30,6 +30,8 @@ Blocks the other three in practice: real identity sits under all of them.
 - [x] Paste the anon / publishable key into `supabaseAnonKey` (never `service_role`)
 - [x] Authentication → URL Configuration → Site URL `https://stuti-app.netlify.app`
 - [x] Redirect URLs: `https://stuti-app.netlify.app/**`, `http://localhost:4173/**`, `com.stuti.app://auth-callback`
+- [ ] Package name became `com.nityaanushtaanam.app` (30 Dec 2026, S119): add
+      `com.nityaanushtaanam.app://auth-callback` to the Redirect URLs
 - [x] Magic Link email template → show `{{ .Token }}`, because the app asks for six digits, not a link
 - [x] Custom SMTP — Resend, 19 October 2026 (S83), `smtp.resend.com:465`, sending as
       `no-reply@stutiapp.com`. Not optional in the end: Supabase now locks template

@@ -8,7 +8,7 @@
 // replacement already there and passes as "upstream"; when every patch
 // reports upstream this step can come out.
 //
-// Only the name the reader sees changes. The app id (com.stuti.app), the
+// Only the name the reader sees changes. The app id (com.nityaanushtaanam.app), the
 // storage keys, the file names, Stuti.html, the APK name Stuti-vNN.apk the
 // relay checks for, and the Stuti Sans typeface all keep the old word: those
 // are identities, and changing them would cost a reciter their data or their

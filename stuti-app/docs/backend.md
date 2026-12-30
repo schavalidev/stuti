@@ -15,7 +15,7 @@ feedback, and Razorpay's Payment Buttons take the money.
    `service_role` key anywhere in the app.
 4. Authentication → URL Configuration:
    - Site URL: `https://stuti-app.netlify.app`
-   - Redirect URLs: `https://stuti-app.netlify.app/**`, `http://localhost:4173/**`, `com.stuti.app://auth-callback`
+   - Redirect URLs: `https://stuti-app.netlify.app/**`, `http://localhost:4173/**`, `com.nityaanushtaanam.app://auth-callback`
 5. Authentication → Email templates → "Magic Link": make the body show the code,
    `{{ .Token }}`, since the app asks for the six digits, not a link.
    The built-in mailer sends only a few mails an hour; before a public release set a

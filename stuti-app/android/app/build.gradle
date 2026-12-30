@@ -34,10 +34,10 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.stuti.app"
+    namespace = "com.nityaanushtaanam.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.stuti.app"
+        applicationId "com.nityaanushtaanam.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode stutiBuildNumber()

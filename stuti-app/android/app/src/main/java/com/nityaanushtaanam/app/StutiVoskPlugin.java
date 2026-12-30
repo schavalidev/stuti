@@ -1,4 +1,4 @@
-package com.stuti.app;
+package com.nityaanushtaanam.app;
 
 import android.Manifest;
 import android.content.Intent;
