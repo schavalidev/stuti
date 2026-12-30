@@ -90,6 +90,7 @@ function CalendarView({ go, lang = "deva" }) {
   React.useEffect(() => STUTI_TITHIS ? STUTI_TITHIS.subscribe(() => bumpMy((n) => n + 1)) : undefined, []);
   const [tithiSheet, setTithiSheet] = React.useState(null);
   const [myTab, setMyTab] = React.useState("month");   /* the day tab removed (user, 30 Dec 2026) */   /* మా తిథులు: this day | my tithis, as tabs (user, 30 Dec 2026) */
+  const [mineArm, setMineArm] = React.useState(null);   /* a row's ✕ asks once more before it removes */
   const monthFestMap = useCM(() => {
     const map = {};
     if (!V) return map;
@@ -609,10 +610,15 @@ function CalendarView({ go, lang = "deva" }) {
           {myTab === "month" && (
             <div className="cal-mine-side cal-mine-month">
           {(() => { const out = []; for (let d = 1; d <= new Date(cursor.y, cursor.m + 1, 0).getDate(); d++) { const dt = new Date(cursor.y, cursor.m, d); ((V && monthFestMap[V.dayKey(dt)]) || []).filter((f) => f.personal).forEach((f) => out.push({ d, dt, f })); } return out.length ? out.map(({ d, dt, f }) => (
-            <button key={f.id + d} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); if (f.rec) setTithiSheet({ rec: f.rec }); }}>
+            <div key={f.id + d} role="button" tabIndex={0} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); if (f.rec) setTithiSheet({ rec: f.rec }); }}>
               <span className="cal-leaf" aria-hidden="true"><span className="cal-leaf-m" style={{ fontFamily: calFont(lang) }}>{dt.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span><span className="cal-leaf-d">{d}</span></span>
               <span className="cal-mine-n" style={{ fontFamily: calFont(lang) }}>{nameOf(f.name)}</span>
-            </button>
+              {/* ✕ to remove: the first tap asks, the second removes (user, 30 Dec 2026) */}
+              {f.rec && <button className={"tt-row-del" + (mineArm === f.rec.id ? " arm" : "")} aria-label={STUTI_L.t("resetSure", lang)}
+                onClick={(e) => { e.stopPropagation(); const id = f.rec.id; if (mineArm === id) { STUTI_TITHIS.remove(id); setMineArm(null); } else { setMineArm(id); setTimeout(() => setMineArm((x) => (x === id ? null : x)), 4000); } }}>
+                {mineArm === f.rec.id ? STUTI_L.t("resetSure", lang) : <Icon name="close" size={15} />}
+              </button>}
+            </div>
           )) : <span className="cal-mine-none" style={{ fontFamily: calFont(lang) }}>{ttT("empty", lang)}</span>; })()}
         </div>
           )}
