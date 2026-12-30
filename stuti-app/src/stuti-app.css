@@ -786,6 +786,14 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows .rhb-row-k, .cal-detail-grid .pdrow-k { line-height: 1.15; }
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { row-gap: 1px !important; }
 .cal-detail-grid .pdrow-v > div + div { margin-top: 3px; }
+/* the diya's flame flickers and its glow breathes */
+@keyframes diyaFlicker { 0%,100% { transform: scale(1,1) skewX(0); } 25% { transform: scale(.94,1.06) skewX(-3deg); } 50% { transform: scale(1.04,.95) skewX(2deg); } 75% { transform: scale(.97,1.04) skewX(-1deg); } }
+@keyframes diyaGlow { 0%,100% { opacity: .25; } 50% { opacity: .5; } }
+.diya-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: diyaFlicker 1.6s ease-in-out infinite; }
+.diya-glow { animation: diyaGlow 2.4s ease-in-out infinite; }
+.rhb-row[data-k="yoga"], .pdrow[data-k="limbYoga"] { --rhb-c: #E39A1E; }
+.rhb-row[data-k="moonrise"], .rhb-row[data-k="moonset"], .pdrow[data-k="moonrise"], .pdrow[data-k="moonset"] { --rhb-c: #6C7FB0; }
+@media (prefers-reduced-motion: reduce) { .diya-flame, .diya-glow { animation: none !important; } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

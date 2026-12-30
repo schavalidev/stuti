@@ -212,7 +212,6 @@ function usePanchangaVM(lang, sk, deity) {
   const sun = [
     { key: "sunrise", main: PA.fmtTime(pa.sunrise) },
     { key: "sunset", main: PA.fmtTime(pa.sunset) },
-    { key: "dayLength", main: PA.fmtDur(pa.dayLen) },
     /* moonrise is not decoration — a nakta vrata is broken on sighting the
        moon, and Saṅkaṣṭī is kept to it. On the one date a month that has no
        moonrise, say so and give the next: a bare dash reads as a fault. */
@@ -439,7 +438,7 @@ const ttAheadT = (k, lg) => (TA_T[k] || {})[lg === "telugu" ? "telugu" : lg === 
 const PARVA_HIDE_KEY = "stuti-parva-hidden";
 const parvaDayKey = (date) => date.toDateString();
 /* the glyph beside each pañcāṅga label (user, 30 Dec 2026) */
-const RHB_ICON = { limbSamvatsara: "samvat", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sunrise", sunset: "sunset", rahuKala: "clock", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" };
+const RHB_ICON = { limbSamvatsara: "samvat", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sunrise", sunset: "sunset", rahuKala: "clock", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" , moonrise: "moonrise", moonset: "moonset" };
 
 function parvaHidden() { try { return JSON.parse(localStorage.getItem(PARVA_HIDE_KEY) || "[]"); } catch (e) { return []; } }
 function parvaHide(id, date) { const k = id + "|" + parvaDayKey(date), cur = parvaHidden(); if (cur.indexOf(k) === -1) { cur.push(k); try { localStorage.setItem(PARVA_HIDE_KEY, JSON.stringify(cur)); } catch (e) {} } }

@@ -79,6 +79,9 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
     /* sunrise and sunset: the sun climbing out of, or sinking into, the horizon */
     case "sunrise":
     case "sunset": return <svg {...p} style={{ overflow: "visible" }}><defs><clipPath id={"hz-" + name}><rect x="0" y="-6" width="24" height="23" /></clipPath></defs><g clipPath={"url(#hz-" + name + ")"}><g className={"hz-sun hz-" + name}><circle cx="12" cy="16" r="4.6" fill="currentColor" stroke="none" /><path className="hz-rays" d="M12 8.6V7M6.8 10.8l-1.1-1.1M17.2 10.8l1.1-1.1M4.6 16H3M21 16h-1.6" strokeWidth="1.5" /></g></g><path d="M2 17h20" strokeWidth="1.6" /><path d="M6 20h12" strokeWidth="1.2" opacity="0.55" /></svg>;
+    /* moonrise and moonset: a crescent climbing out of, or sinking into, the horizon */
+    case "moonrise":
+    case "moonset": return <svg {...p} style={{ overflow: "visible" }}><defs><clipPath id={"hz-" + name}><rect x="0" y="-6" width="24" height="23" /></clipPath><mask id={"cr-" + name}><rect x="-4" y="-8" width="32" height="40" fill="#fff" /><circle cx="14.4" cy="14.6" r="4.2" fill="#000" /></mask></defs><g clipPath={"url(#hz-" + name + ")"}><g className={"hz-sun hz-" + (name === "moonrise" ? "sunrise" : "sunset")}><circle cx="12" cy="16" r="4.8" fill="currentColor" stroke="none" mask={"url(#cr-" + name + ")"} /></g></g><path d="M2.5 17h19" strokeWidth="1.6" /><path d="M6 20.5h12" strokeWidth="1.2" opacity="0.6" /></svg>;
     /* the saṃvatsara: the wheel of sixty years turning, this year's mark lit at the top */
     case "samvat": return <svg {...p} style={{ overflow: "visible" }}><g className="samvat-wheel">{Array.from({ length: 12 }, (_, i) => <path key={i} d="M12 3.2v1.6" strokeWidth="1.3" transform={"rotate(" + i * 30 + " 12 12)"} />)}<circle cx="12" cy="12" r="6.4" strokeWidth="1.2" /></g><circle className="samvat-now" cx="12" cy="3.8" r="2" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" /></svg>;
     case "snow":   return <svg {...p}><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5" /><path d="M9.6 4.2L12 6.4l2.4-2.2M9.6 19.8L12 17.6l2.4 2.2M4.4 10.6l3.1-.9-.7-3.1M19.6 13.4l-3.1.9.7 3.1M4.4 13.4l3.1.9-.7 3.1M19.6 10.6l-3.1-.9.7-3.1" /></svg>;
@@ -319,11 +322,17 @@ function YearGlyph({ year, month, date, lang }) {
    centre, green on a good yoga, brick on one of the nine to avoid (user, 30 Dec 2026) */
 const YOGA_BAD = ["Viṣkambha", "Atigaṇḍa", "Śūla", "Gaṇḍa", "Vyāghāta", "Vajra", "Vyatīpāta", "Parigha", "Vaidhṛti"];
 function YogaGlyph({ name }) {
+  /* a lit clay diya; its body turns brick on one of the nine yogas to avoid */
   const bad = YOGA_BAD.indexOf(name) !== -1;
+  const body = bad ? "#A8635A" : "#B9733F";
   return (
-    <svg className={"yoga-glyph" + (bad ? " is-bad" : "")} width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
-      <circle cx="12" cy="12" r="7.5" fill="none" stroke={bad ? "#A8635A" : "#4E9A62"} strokeWidth="1" strokeDasharray="1.5 2" opacity="0.7" />
-      <g className="yoga-orbit"><circle cx="12" cy="4.5" r="3" fill="#F0B429" /><circle cx="12" cy="19.5" r="2.5" fill="#C9D2E6" stroke="#8C98B8" strokeWidth="0.6" /></g>
+    <svg className={"yoga-glyph" + (bad ? " is-bad" : "")} width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
+      <ellipse className="diya-glow" cx="12" cy="9" rx="5" ry="6" fill="#F7C85A" opacity="0.35" />
+      <path className="diya-flame" d="M12 3.2c1.9 2.4 2.6 4 2.6 5.4a2.6 2.6 0 0 1-5.2 0c0-1.4.7-3 2.6-5.4z" fill="#F0A21E" />
+      <path className="diya-flame" d="M12 6.4c.8 1.1 1.1 1.8 1.1 2.4a1.1 1.1 0 0 1-2.2 0c0-.6.3-1.3 1.1-2.4z" fill="#FFE7A0" />
+      <path d="M3.5 13.2h17c-.6 3.6-3.9 6-8.5 6s-7.9-2.4-8.5-6z" fill={body} />
+      <path d="M3.5 13.2h17" stroke="#7A4526" strokeWidth="0.8" />
+      <path d="M9 19.6h6" stroke={body} strokeWidth="1.6" strokeLinecap="round" />
     </svg>
   );
 }
