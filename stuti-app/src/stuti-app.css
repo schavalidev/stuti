@@ -723,6 +723,18 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .hz-sunset { animation: hzSet 4.2s ease-in-out infinite; }
 .hz-sunset .hz-rays { opacity: 0.6; }
 @media (prefers-reduced-motion: reduce) { .hz-sun, .hz-rays { animation: none !important; } }
+/* the year-wheel turns slowly beneath this year's lit mark, which pulses */
+@keyframes samvatNow { 0%,100% { transform: scale(0.85); opacity: 0.75; } 50% { transform: scale(1.25); opacity: 1; } }
+.rhb-row[data-k="limbSamvatsara"] .rhb-row-k svg, .pdrow[data-k="limbSamvatsara"] .pdrow-k svg { animation: none !important; }
+.samvat-wheel { transform-box: view-box; transform-origin: 12px 12px; animation: rhbSpin 30s linear infinite; }
+.samvat-now { transform-box: view-box; transform-origin: 12px 3.8px; animation: samvatNow 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .samvat-wheel, .samvat-now { animation: none !important; } }
+/* the year counter: the old year slides up and away, the new one settles in */
+@keyframes yearFlip { 0%,30% { transform: translateY(0); } 45%,90% { transform: translateY(-50%); } 100% { transform: translateY(0); } }
+.year-glyph { display: inline-block; height: 1.25em; overflow: hidden; line-height: 1.25em; padding: 0 5px; border-radius: 5px;
+  background: color-mix(in oklab, #B5674F 14%, transparent); color: #B5674F; font-family: var(--font-ui); font-size: 0.75rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.year-flip { display: flex; flex-direction: column; animation: yearFlip 6s cubic-bezier(.6,0,.3,1) infinite; }
+@media (prefers-reduced-motion: reduce) { .year-flip { animation: none; transform: translateY(-50%); } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

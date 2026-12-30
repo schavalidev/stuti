@@ -83,6 +83,8 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
     /* sunrise and sunset: the sun climbing out of, or sinking into, the horizon */
     case "sunrise":
     case "sunset": return <svg {...p} style={{ overflow: "visible" }}><defs><clipPath id={"hz-" + name}><rect x="0" y="-6" width="24" height="23" /></clipPath></defs><g clipPath={"url(#hz-" + name + ")"}><g className={"hz-sun hz-" + name}><circle cx="12" cy="16" r="4.6" fill="currentColor" stroke="none" /><path className="hz-rays" d="M12 8.6V7M6.8 10.8l-1.1-1.1M17.2 10.8l1.1-1.1M4.6 16H3M21 16h-1.6" strokeWidth="1.5" /></g></g><path d="M2 17h20" strokeWidth="1.6" /><path d="M6 20h12" strokeWidth="1.2" opacity="0.55" /></svg>;
+    /* the saṃvatsara: the wheel of sixty years turning, this year's mark lit at the top */
+    case "samvat": return <svg {...p} style={{ overflow: "visible" }}><g className="samvat-wheel">{Array.from({ length: 12 }, (_, i) => <path key={i} d="M12 3.2v1.6" strokeWidth="1.3" transform={"rotate(" + i * 30 + " 12 12)"} />)}<circle cx="12" cy="12" r="6.4" strokeWidth="1.2" /></g><circle className="samvat-now" cx="12" cy="3.8" r="2" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none" /></svg>;
     case "snow":   return <svg {...p}><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5" /><path d="M9.6 4.2L12 6.4l2.4-2.2M9.6 19.8L12 17.6l2.4 2.2M4.4 10.6l3.1-.9-.7-3.1M19.6 13.4l-3.1.9.7 3.1M4.4 13.4l3.1.9-.7 3.1M19.6 10.6l-3.1-.9.7-3.1" /></svg>;
     case "rain":   return <svg {...p}><path d="M7 15.5a4 4 0 0 1-.4-8A5.5 5.5 0 0 1 17 8a3.8 3.8 0 0 1 .3 7.5z" /><path d="M8.5 18.5l-1 2.5M12.5 18.5l-1 2.5M16.5 18.5l-1 2.5" /></svg>;
     case "leaf":   return <svg {...p}><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z" /><path d="M5 19l8-8" /></svg>;
@@ -299,6 +301,15 @@ function NakGlyph({ idx = 0, size = 18 }) {
     </svg>
   );
 }
+/* the saṃvatsara's glyph is the Western year itself, last year's number
+   turning over into this one (user, 30 Dec 2026) */
+function YearGlyph({ year }) {
+  return (
+    <span className="year-glyph" aria-hidden="true">
+      <span className="year-flip"><span>{year - 1}</span><span>{year}</span></span>
+    </span>
+  );
+}
 function DeityTile({ d, lang, i = 0, kept = false, onClick, children }) {
   const L = STUTI_L;
   return (
@@ -394,4 +405,4 @@ function DeityLink({ d, go, lang }) {
   );
 }
 
-export { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph };
+export { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph };
