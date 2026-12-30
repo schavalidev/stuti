@@ -85,7 +85,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
           <div className="deity-hero-row">
             {/* back sits beside the medallion, so the page has no empty bar on top (user, 30 Dec 2026) */}
             <button className="icon-btn hero-back" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
-            <Seal d={d} size={56} />
+            <Seal d={d} size={84} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
               <div className="deity-hero-epithet">{parP(p.source, lang)}</div>
