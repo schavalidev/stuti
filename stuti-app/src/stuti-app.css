@@ -933,15 +933,19 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .gs-ti .gs-sk { display: block; font-size: 0.8rem; line-height: 1.3; color: var(--ink-2, #6b6258); margin-top: 2px; }
 .hymn-card-sk { font-size: 0.8rem; line-height: 1.3; color: var(--ink-2, #6b6258); margin-top: 2px; }
 /* māsa: a calendar leaf flipping to the next month (user, 30 Dec 2026) */
-.mflip { position: relative; display: inline-block; width: 58px; height: 30px; perspective: 120px; }
+.mflip { position: relative; display: inline-block; width: 38px; height: 30px; perspective: 120px; }
 .mflip-ring { position: absolute; left: 0; right: 0; top: 0; height: 7px; border-radius: 4px 4px 0 0; background: #B5674F; z-index: 3; }
-.mflip-pg { position: absolute; left: 0; right: 0; top: 6px; bottom: 0; display: flex; align-items: center; justify-content: flex-start; font-size: 0.62rem; font-weight: 600; padding: 0 4px; line-height: 1; color: #5E4A3A; background: #FFF9EE; border: 1px solid color-mix(in oklab, #B5674F 45%, transparent); border-top: 0; border-radius: 0 0 4px 4px; white-space: nowrap; overflow: hidden; }
+.mflip-pg { position: absolute; left: 0; right: 0; top: 6px; bottom: 0; display: flex; align-items: center; justify-content: flex-start; font-size: 0.5rem; font-weight: 600; padding: 0 2px; letter-spacing: -0.02em; line-height: 1; color: #5E4A3A; background: #FFF9EE; border: 1px solid color-mix(in oklab, #B5674F 45%, transparent); border-top: 0; border-radius: 0 0 4px 4px; white-space: nowrap; overflow: hidden; }
 .mflip-cur { transform-origin: top center; animation: mflip 6s ease-in-out infinite; z-index: 2; backface-visibility: hidden; }
 @keyframes mflip { 0%, 40% { transform: rotateX(0); opacity: 1; } 60%, 85% { transform: rotateX(-100deg); opacity: 0; } 86% { transform: rotateX(0); opacity: 0; } 100% { transform: rotateX(0); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .mflip-cur { animation: none; } }
 .nak-bright { filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px rgba(190,210,255,0.8)); animation: nakTwinkle 2.4s ease-in-out infinite !important; }
 @keyframes nakTwinkle { 0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.8; } 50% { transform: scale(1.1) rotate(20deg); opacity: 1; } }
 .rhb-row-g:has(.nak-glyph), .pdrow-g:has(.nak-glyph) { overflow: hidden; }
+/* the calendar card reads like the home card: small label, bold value, same spacing (user, 30 Dec 2026) */
+.pdrow .pdrow-k { font-size: 12.15px !important; font-weight: 600; color: rgb(88, 75, 62) !important; }
+.pdrow .pdrow-v { font-size: 18px !important; font-weight: 600; }
+.pdrow { padding: 12px 8px 12px 0 !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
