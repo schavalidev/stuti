@@ -1377,7 +1377,15 @@ window.STUTI_L = (function () {
       const a = A[name];
       return a ? (a[lang] || name) : name;
     },
-    hymnTitle: (h, lang) => lang === "telugu" ? (h.tel || h.title) : lang === "deva" ? (h.deva || h.title) : h.title,
+    /* a Rāmāyaṇa sarga is listed under its kāṇḍa already, so the title drops the
+       "Śrīmad Vālmīki Rāmāyaṇa, such-and-such kāṇḍa" that opens it (user, 30 Dec 2026) */
+    hymnTitle: (h, lang) => {
+      const t = lang === "telugu" ? (h.tel || h.title) : lang === "deva" ? (h.deva || h.title) : h.title;
+      return String(t || "")
+        .replace(/^శ్రీమద్వాల్మీక[ిీ]య?\s?రామాయణ(?:మునందు|ే)\s+\S+కాండ(?:ే)?\s+/, "")
+        .replace(/^श्रीमद्वाल्मीकीयरामायणे\s+\S+काण्डे\s+/, "")
+        .replace(/^Śrīmad Vālmīki Rāmāyaṇa — [^,]+kāṇḍa, /, "");
+    },
     sakha: (key, lang) => pick(SAKHA[key], lang) || key,
     langName: (code, lang) => pick(LANGNAME[code], lang) || code,
     epithet: (d, lang) => pick(D[d.id] && D[d.id].epithet, lang) || d.epithet,
