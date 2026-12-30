@@ -35,6 +35,8 @@ import { STUTI_TRANSLIT } from "./stuti-translit";
 import { STUTI_VOICE } from "./stuti-voice";
 import { STUTI_VRATA } from "./stuti-vrata-data";
 
+/* the weekday line names its graha first (user, 30 Dec 2026) */
+const GRAHA_N = { roman: ["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn"], telugu: ["సూర్యుడు","చంద్రుడు","కుజుడు","బుధుడు","గురుడు","శుక్రుడు","శని"], deva: ["सूर्य","चंद्र","मंगल","बुध","गुरु","शुक्र","शनि"] };
 /* ============================================================
    STUTI — home (Today)
    The home greets you, gives you one prominent way to search all
@@ -206,7 +208,7 @@ function usePanchangaVM(lang, sk, deity) {
     { key: "limbAyana", main: ayanaP.main, sub: isUttar ? "northward" : "southward", script: true },
     { key: "limbRtu", main: rituP.main, sub: pa.ritu.en, script: true },
     { key: "limbMasa", main: masaP.main, sub: masaP.sub, script: true },
-    { key: "limbVara", main: varaP.main, sub: (() => { try { return (now).toLocaleDateString(L === "telugu" ? "te-IN" : L === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
+    { key: "limbVara", main: varaP.main, sub: (() => { try { return (GRAHA_N[L] || GRAHA_N.roman)[(now).getDay()] + " · " + (now).toLocaleDateString(L === "telugu" ? "te-IN" : L === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
     { key: "limbNakshatra", main: nakP.main, sub: nakP.sub, till: until(pa.nakEndMin), script: true },
   ];
   const sun = [

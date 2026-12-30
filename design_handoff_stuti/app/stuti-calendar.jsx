@@ -9,6 +9,8 @@ const { useState: useCS, useMemo: useCM, useRef: useCR, useEffect: useCE } = Rea
    which unmounts on that trip. */
 let calLens = "panchanga";
 
+/* the weekday line names its graha first (user, 30 Dec 2026) */
+const GRAHA_N = { roman: ["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn"], telugu: ["సూర్యుడు","చంద్రుడు","కుజుడు","బుధుడు","గురుడు","శుక్రుడు","శని"], deva: ["सूर्य","चंद्र","मंगल","बुध","गुरु","शुक्र","शनि"] };
 /* the Indic columns name the vāra rather than abbreviating it to one akshara —
    a lone శ or श does not tell śukra from śani */
 const CAL_WD = {
@@ -297,7 +299,7 @@ function CalendarView({ go, lang = "deva" }) {
     { k: "limbMasa", v: pick(window.masaShown(pa)).main
         + (pa.masaAdhika ? " (" + L.t("adhikaMark", lang) + ")" : "")
         + (pa.masaKshaya && pa.masaKshayaName ? " · " + pick(pa.masaKshayaName).main + " (" + L.t("kshayaMark", lang) + ")" : ""), script: true },
-    { k: "limbVara", v: pick({ iast: vara.iast, deva: vara.deva, tel: vara.tel }).main, sub: (() => { try { return (sel).toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
+    { k: "limbVara", v: pick({ iast: vara.iast, deva: vara.deva, tel: vara.tel }).main, sub: (() => { try { return (GRAHA_N[lang] || GRAHA_N.roman)[(sel).getDay()] + " · " + (sel).toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
     { k: "limbNakshatra", v: pick(pa.nak).main, sub: span(pa.nakStartMin, pa.nakEndMin).trim(), script: true },
     { k: "limbYoga", v: localName(pa.yoga, YD[pa.yoga]), sub: span(pa.yogaStartMin, pa.yogaEndMin).trim(), script: true },
     /* one line per karaṇa — the row grid right-aligns, and a single long
