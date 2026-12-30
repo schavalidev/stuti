@@ -322,3 +322,8 @@
 .gs-deity-head .jc-head { margin: 0; }
 .gs-deity-head .jc-toggle { width: 42px; height: 42px; border-radius: 50%; }
 .gs-deity-head .jc-strip, .gs-deity-head .gj-rows { flex: 1 1 100%; }
+/* name and count on one line: గణేశ – 42 స్తోత్రాలు (user, 30 Dec 2026) */
+.gs-head.gs-head-medal { flex-direction: row; flex-wrap: wrap; align-items: baseline; align-content: center; column-gap: 10px; }
+.gs-head-medal > .gs-rom { max-width: none; }
+.gs-head-medal .gs-count { display: inline; margin: 0; font-size: 1rem; }
+.gs-head-medal .gs-count::before { content: "– "; }
