@@ -207,7 +207,7 @@ function Seal({ d, size = 56, fontScale = 0.42, style }) {
 /* Square portraits drawn for the shelf tile — the figure on its own cream
    ground with no circle, so the frame can crop it freely. Falls back to the
    round colour painting, then to the ink emblem. */
-const DEITY_PORTRAIT = { rama: "emblems/rama-portrait.png", ganesha: "emblems/ganesha-portrait-v4.png", guru: "emblems/guru-portrait.png", hanuman: "emblems/hanuman-portrait.png", vishnu: "emblems/vishnu-portrait.png", surya: "emblems/surya-portrait.png", shiva: "emblems/shiva-portrait-v2.png", subrahmanya: "emblems/subrahmanya-portrait-v2.png", devi: "emblems/devi-portrait.png", pitr: "emblems/pitr-face-colour.png" };
+const DEITY_PORTRAIT = { ganesha: "emblems/ganesha-portrait-v4.png", guru: "emblems/guru-portrait.png", hanuman: "emblems/hanuman-portrait.png", vishnu: "emblems/vishnu-portrait.png", surya: "emblems/surya-portrait.png", shiva: "emblems/shiva-portrait-v2.png", subrahmanya: "emblems/subrahmanya-portrait-v2.png", devi: "emblems/devi-portrait.png", pitr: "emblems/pitr-face-colour.png" };
 /* A niche with no painting shows its headword instead of borrowed artwork — a
    typeset plate reads as a niche awaiting its image, which is the truth, where
    another deity's emblem would read as a claim. */
