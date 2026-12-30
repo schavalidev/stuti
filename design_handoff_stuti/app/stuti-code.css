@@ -779,3 +779,7 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g { align-self: start !important; margin-top: 2px; }
 .cal-detail-grid { grid-auto-rows: auto !important; }
 .cal-detail-grid .pdrow:not(.pdrow-sec) { min-height: 0 !important; }
+/* each time window on one line (user, 30 Dec 2026) */
+.cal-detail-grid .pdrow[data-k^="kala-"] .pdrow-v { white-space: nowrap; font-size: 1.0625rem !important; letter-spacing: -0.01em; }
+.cal-detail-grid .pdrow[data-k^="kala-"] .pdrow-v > * { white-space: nowrap; }
+.cal-detail-grid .pdrow[data-k="kala-abhijit"] .pdrow-v { white-space: normal; }
