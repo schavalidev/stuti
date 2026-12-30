@@ -53,6 +53,8 @@ window.STUTI_PARAYANA = (function () {
       id: "devi-mahatmyam", deity: "devi",
       name: { roman: "Devī Māhātmyam Pārāyaṇa", deva: "देवी माहात्म्य पारायण", tel: "దేవీ మాహాత్మ్య పారాయణం" },
       source: { roman: "Mārkaṇḍeya Purāṇa · Durgā Saptaśatī", deva: "मार्कण्डेय पुराण · दुर्गा सप्तशती", tel: "మార్కండేయ పురాణం · దుర్గా సప్తశతి" },
+      /* the whole text needs initiation; 1, 4, 5, 11 are open to all (user rule, 31 Dec 2026) */
+      diksha: { roman: "The whole Saptaśatī is recited only after initiation. Without initiation, recite adhyāyas 1, 4, 5 and 11 only.", deva: "सम्पूर्ण सप्तशती का पाठ दीक्षा के बाद ही किया जाता है। दीक्षा के बिना केवल अध्याय 1, 4, 5 और 11 का पाठ करें।", tel: "సంపూర్ణ సప్తశతి పారాయణ దీక్ష తీసుకున్న తరువాతే చేస్తారు. దీక్ష లేనివారు 1, 4, 5, 11 అధ్యాయాలు మాత్రమే పారాయణ చేయాలి." },
       span: { roman: "13 adhyāyas · 700 ślokas", deva: "१३ अध्याय · ७०० श्लोक", tel: "13 అధ్యాయాలు · 700 శ్లోకాలు" },
       tagline: { roman: "Seven hundred ślokas in three carita — the Goddess in her three acts.", deva: "तीन चरितों में सात सौ श्लोक हैं, जिनमें देवी के तीन कर्म हैं।", tel: "మూడు చరితాల్లో ఏడు వందల శ్లోకాలు — దేవి మూడు కార్యాలు." },
       gist: [
