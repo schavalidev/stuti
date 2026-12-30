@@ -674,7 +674,7 @@ function HomeA({ go, lang, overlayEl }) {
         <div className="rhb-hero">
           <window.MoonPhase phase={vm.pa.phase} size={62} />
           <div>
-            <div className={"rhb-tithi" + (L === "roman" ? " roman" : "")} style={{ fontFamily: sFont(L), fontWeight: 400, fontSize: "2.125rem" }}>
+            <div className={"rhb-tithi" + (L === "roman" ? " roman" : "")} style={{ fontFamily: sFont(L), fontWeight: 400, fontSize: "1.625rem" }}>
               {vm.tithi.paksha && <span style={{ marginRight: "0.35em" }}>{vm.tithi.paksha} ·</span>}
               {vm.tithi.main}
             </div>
