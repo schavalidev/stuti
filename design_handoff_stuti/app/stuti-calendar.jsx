@@ -634,7 +634,7 @@ function CalendarView({ go, lang = "deva" }) {
             )}
           </section>
           <div className="cal-pit-doors">
-            {window.PitruRegisterDoor && <window.PitruRegisterDoor lang={lang} onOpen={() => go("pitruRegister", { from: "calendar" })} />}
+            {window.PitruRegisterView && <window.PitruRegisterView embed go={go} lang={lang} />}
           </div>
         </React.Fragment>
       )}

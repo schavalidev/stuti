@@ -6,7 +6,7 @@ import { STUTI_L } from "./stuti-i18n";
 import { STUTI_MUHURTA } from "./stuti-muhurta";
 import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
 import { LocationControl, MoonPhase, SK_CONST, samvatsaraFor, useLoc } from "./stuti-panchanga";
-import { PitruRegisterDoor } from "./stuti-pitru-register";
+import { PitruRegisterView } from "./stuti-pitru-register";
 import { PitruDaysBody, piT } from "./stuti-pitru";
 import { masaShown } from "./stuti-reckoning";
 import { STUTI_SANDHYA } from "./stuti-sandhya-core";
@@ -653,7 +653,7 @@ function CalendarView({ go, lang = "deva" }) {
             )}
           </section>
           <div className="cal-pit-doors">
-            {PitruRegisterDoor && <PitruRegisterDoor lang={lang} onOpen={() => go("pitruRegister", { from: "calendar" })} />}
+            {PitruRegisterView && <PitruRegisterView embed go={go} lang={lang} />}
           </div>
         </React.Fragment>
       )}

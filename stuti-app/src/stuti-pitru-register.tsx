@@ -278,7 +278,7 @@ function RgSlotSheet({ slot, lang = "deva", onClose, onOpenAll }) {
    years. Every line stands open: a page has the room a sheet did not, and
    the whole point of this screen is to be read down in the order the rite
    names them. */
-function PitruRegisterView({ go, lang = "deva", backView }) {
+function PitruRegisterView({ go, lang = "deva", backView, embed = false }) {
   const P = useRegister();
   const L = STUTI_L;
   const [editing, setEditing] = useRgS(null);
@@ -297,7 +297,9 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
     return txt || (e.nr || e.nd || "");
   };
   return (
-    <div className="view rg-view scroll" data-private>
+    /* embed: shown in place on the pitṛ calendar, without its own page head (user, 30 Dec 2026) */
+    <div className={embed ? "rg-embed" : "view rg-view scroll"} data-private>
+      {!embed && <React.Fragment>
       <div className="topbar">
         <button className="icon-btn" onClick={() => go(backView || "calendar")} aria-label={L.a("aBack")}><Icon name="back" /></button>
         <div className="topbar-title display" style={{ fontFamily: font }}>{rgT("openReg", lang)}</div>
@@ -311,6 +313,7 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
         <div className="rg-count">{rgCount(P.count(), lang)}</div>
         <p className="rg-lede">{rgT("lede", lang)}</p>
       </div>
+      </React.Fragment>}
 
       <section className="tt-card rg-card">
         <div className="eyebrow">{rgT("varna", lang)}</div>
@@ -372,7 +375,7 @@ function PitruRegisterView({ go, lang = "deva", backView }) {
       })}
 
       <p className="rg-foot">{rgT("onlyDead", lang)} {rgT("privacy", lang)}</p>
-      <div style={{ height: 36 }} />
+      {!embed && <div style={{ height: 36 }} />}
 
       {editing && (
         <OverlayPortal>
