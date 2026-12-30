@@ -431,13 +431,13 @@ function MyTithisCard({ lang = "deva", onJump }) {
           {rows.map(({ r, v, d, away }) => (
             <button key={r.id} className="tt-row" onClick={() => setSheet({ rec: r })}>
               {/* the same calendar leaf as the tarpaṇa days (user, 30 Dec 2026) */}
-              {/* an ābdikam's calendar leaf carries the piṇḍas on a leaf (user, 30 Dec 2026) */}
-              {d && <span className={"cal-leaf" + (r.kind === "shraddha" ? " is-pinda" : "")} aria-hidden="true">
+              {/* an ābdikam has a small piṇḍa glyph beside its calendar leaf (user, 30 Dec 2026) */}
+              {d && <span className="cal-leaf" aria-hidden="true">
                 <span className="cal-leaf-m" style={{ fontFamily: font }}>{d.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span>
                 <span className="cal-leaf-d">{d.getDate()}</span>
               </span>}
               <span className="tt-row-body">
-                <span className="tt-row-name" style={{ fontFamily: font }}>{T.nameIn(r, lang)}</span>
+                <span className="tt-row-name" style={{ fontFamily: font }}>{r.kind === "shraddha" && <img className="tt-pinda" src="emblems/abdikam-pinda.png" alt="" aria-hidden="true" />}{T.nameIn(r, lang)}</span>
                 <span className="tt-row-rule" style={{ fontFamily: font }}>{ttPick(T.KINDS[r.kind].label, lang)} · {ttPick(v.rule, lang)}</span>
               </span>
               {d && <span className="tt-row-date" onClick={(e) => { if (onJump) { e.stopPropagation(); onJump(d); } }}><small>{away === 0 ? STUTI_L.t("vrataToday", lang) : away === 1 ? STUTI_L.t("vrataTomorrow", lang) : STUTI_L.t("vrataInDays", lang).replace("{n}", away)}</small></span>}
