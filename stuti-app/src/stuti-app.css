@@ -1006,6 +1006,24 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-leafbox .cal-leaf { box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0,0,0,0.12); background: var(--surface); }
 .vr-leafbox .vr-leaf-wd { font-size: 0.72rem; color: var(--ink-2, #6b6258); line-height: 1.1; margin-top: 2px; }
 .vr-leafbox .vr-when-away { font-size: 0.7rem; line-height: 1.1; white-space: nowrap; }
+/* the pill stops short of the leaf; the leaf is wider and carries the year (user, 30 Dec 2026) */
+.view .deity-hero-row:has(.vr-leafbox)::before { right: 112px !important; }
+.view .deity-hero-row:has(.vr-leafbox) .deity-hero-text { padding-right: 18px; margin-right: 102px; }
+.vr-leafbox { position: absolute !important; right: 18px; top: 50%; transform: translateY(-50%); margin-left: 0; }
+.vr-leafbox .cal-leaf { width: 78px !important; min-width: 78px; height: auto !important; padding-bottom: 4px; }
+.vr-leafbox .cal-leaf-m { font-size: 0.72rem !important; }
+.vr-leafbox .vr-leaf-y { display: block; font-size: 0.66rem; line-height: 1; text-align: center; color: var(--ink-2, #6b6258); }
+/* room for the name on a phone: a smaller medallion and leaf (user, 30 Dec 2026) */
+.view .deity-hero-row:has(.vr-leafbox) > :first-child { width: 80px !important; height: 80px !important; flex: 0 0 80px; }
+.view .deity-hero-row:has(.vr-leafbox)::before { left: 56px; right: 92px !important; }
+.view .deity-hero-row:has(.vr-leafbox) .deity-hero-text { margin-right: 76px; padding-right: 10px; }
+.vr-leafbox .cal-leaf { width: 66px !important; min-width: 66px; }
+@media (max-width: 340px) {
+  .view .deity-hero-row:has(.vr-leafbox) > :first-child { width: 60px !important; height: 60px !important; flex-basis: 60px; }
+  .view .deity-hero-row:has(.vr-leafbox)::before { left: 44px; right: 80px !important; }
+  .view .deity-hero-row:has(.vr-leafbox) .deity-hero-text { margin-right: 64px; }
+  .vr-leafbox .cal-leaf { width: 58px !important; min-width: 58px; }
+}
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
