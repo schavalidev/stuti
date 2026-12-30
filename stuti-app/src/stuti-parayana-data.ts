@@ -181,7 +181,7 @@ export const STUTI_PARAYANA = (function () {
       id: "valmiki-ramayana-parayana", deity: "vishnu",
       name: { roman: "Vālmīki Rāmāyaṇa", deva: "वाल्मीकि रामायण", tel: "వాల్మీకి రామాయణ" },
       source: { roman: "Vālmīki · the whole Rāmāyaṇa", deva: "वाल्मीकि · सम्पूर्ण रामायण", tel: "వాల్మీకి · సంపూర్ణ రామాయణం" },
-      span: { roman: "The kāṇḍas, sarga by sarga", deva: "काण्ड, सर्ग क्रम से", tel: "కాండలు, సర్గల వారీగా" },
+      span: { roman: "7 kāṇḍas · 645 sargas", deva: "७ काण्ड · ६४५ सर्ग", tel: "7 కాండలు · 645 సర్గలు" },
       tagline: { roman: "The whole of Vālmīki's poem, read from the first sarga to the last.", deva: "वाल्मीकि का पूरा काव्य, पहले सर्ग से आख़िरी सर्ग तक।", tel: "వాల్మీకి కావ్యం మొత్తం, మొదటి సర్గ నుంచి చివరి సర్గ వరకు." },
       gist: [
         { roman: "The text is given below, kāṇḍa by kāṇḍa, in the order it is read. The book prints no division into days. Read at the pace your family or your guru has set.", deva: "पाठ नीचे काण्डों के क्रम से दिया गया है। ग्रन्थ में दिनों का बँटवारा नहीं छपा है, इसलिए अपने परिवार या गुरु की रीति से पढ़ें।", tel: "పాఠం కింద కాండల వారీగా, చదివే క్రమంలోనే ఉంది. పుస్తకంలో రోజుల విభజన లేదు. మీ ఇంటి పద్ధతి ప్రకారం గానీ, గురువు చెప్పినట్టు గానీ చదవండి." },
