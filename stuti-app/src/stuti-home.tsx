@@ -438,6 +438,9 @@ const ttAheadT = (k, lg) => (TA_T[k] || {})[lg === "telugu" ? "telugu" : lg === 
    same parva reappears if it falls on another day */
 const PARVA_HIDE_KEY = "stuti-parva-hidden";
 const parvaDayKey = (date) => date.toDateString();
+/* the glyph beside each pañcāṅga label (user, 30 Dec 2026) */
+const RHB_ICON = { limbSamvatsara: "locate", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sun", sunset: "sun", rahuKala: "clock", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" };
+
 function parvaHidden() { try { return JSON.parse(localStorage.getItem(PARVA_HIDE_KEY) || "[]"); } catch (e) { return []; } }
 function parvaHide(id, date) { const k = id + "|" + parvaDayKey(date), cur = parvaHidden(); if (cur.indexOf(k) === -1) { cur.push(k); try { localStorage.setItem(PARVA_HIDE_KEY, JSON.stringify(cur)); } catch (e) {} } }
 const parvaIsHidden = (id, date) => parvaHidden().indexOf(id + "|" + parvaDayKey(date)) !== -1;
@@ -734,7 +737,7 @@ function HomeA({ go, lang, overlayEl }) {
             const Tag = tappable ? "button" : "div";
             return (
             <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-              <span className="rhb-row-k">{t(it.key)}</span>
+              <span className="rhb-row-k"><Icon name={RHB_ICON[it.key] || "clock"} size={17} />{t(it.key)}</span>
               <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                 {it.vals
                   ? it.vals.map((v, i) => (typeof v === "object" && v !== null
@@ -759,7 +762,7 @@ function HomeA({ go, lang, overlayEl }) {
               const Tag = tappable ? "button" : "div";
               return (
               <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-                <span className="rhb-row-k">{t(it.key)}</span>
+                <span className="rhb-row-k"><Icon name={RHB_ICON[it.key] || "clock"} size={17} />{t(it.key)}</span>
                 <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                   {it.vals
                     ? it.vals.map((v, i) => (typeof v === "object" && v !== null
