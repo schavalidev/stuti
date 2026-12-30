@@ -462,4 +462,7 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .jc-tithi .jc-tm, .jc-tithi .jc-tt { display: block; }
 .jc-rows .jc-tithi { font-size: 1.05rem; line-height: 1.25; }
 .jc-foot { display: block; margin-top: 6px; padding-top: 5px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--accent-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* a card's content starts at its top, so cards side by side line up row for row */
+.jc-rows .jc-row { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; }
+.jc-rows .jc-foot { margin-top: auto; }
 /* @design:end */
