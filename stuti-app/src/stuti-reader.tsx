@@ -889,6 +889,13 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
     return (nityaQueue.getAuto() && nityaQueue.getSpeed()) || (Number.isFinite(saved) ? saved : 1);
   });
   const [speedOpen, setSpeedOpen] = useState(false);
+  // a tap anywhere outside the speed strip (or its own button) folds it away (S142)
+  useEffect(() => {
+    if (!speedOpen) return;
+    const off = (e) => { const el = e.target; if (el && el.closest && el.closest(".spd-strip, .reciter-speed")) return; setSpeedOpen(false); };
+    document.addEventListener("pointerdown", off, true);
+    return () => document.removeEventListener("pointerdown", off, true);
+  }, [speedOpen]);
   const [loopMode, setLoopMode] = useState("off"); // off | all | verse (verse = drill one verse)
   /* ---- nitya parayana queue: after this stotra ends, count down and open the next ---- */
   const nq = nityaQueue.get();
