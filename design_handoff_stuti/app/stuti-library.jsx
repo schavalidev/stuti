@@ -385,7 +385,14 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
   const [arranging, setArranging] = React.useState(false);
   const [dragId, setDragId] = React.useState(null);
   const [resetHold, setResetHold] = React.useState(false);
-  const pressRef = React.useRef(null), resetRef = React.useRef(null);
+  const pressRef = React.useRef(null), resetRef = React.useRef(null), dragging = React.useRef(false);
+  /* a held finger must move the tab, not scroll the row; this has to be
+     listening before the touch begins, so it lives as long as the bar */
+  React.useEffect(() => {
+    const hold = (e) => { if (dragging.current && e.cancelable) e.preventDefault(); };
+    window.addEventListener("touchmove", hold, { passive: false });
+    return () => window.removeEventListener("touchmove", hold);
+  }, []);
 
   const commit = (next) => {
     setOrder(next);
@@ -399,7 +406,7 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
     const esc = (e) => { if (e.key === "Escape") exit(); };
     /* a press anywhere off the bar also leaves the mode: the pills swallow taps
        while arranging, so the way out must not depend on hitting one control */
-    const out = (e) => { if (!e.target.closest || !e.target.closest(".lensbar")) exit(); };
+    const out = (e) => { if (!e.target.closest || !e.target.closest(".lensbar, .cal-lenses, .lens-arrange-note")) exit(); };
     window.addEventListener("keydown", esc);
     window.addEventListener("pointerdown", out, true);
     return () => { window.removeEventListener("keydown", esc); window.removeEventListener("pointerdown", out, true); };
@@ -417,7 +424,7 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
     if (!dragId) return;
     const move = (e) => {
       const el = document.elementFromPoint(e.clientX, e.clientY);
-      const over = el && el.closest && el.closest(".lens-pill");
+      const over = el && el.closest && el.closest("[data-lens]:is(.lens-pill, .cal-lens)");
       const overId = over && over.getAttribute("data-lens");
       if (!overId || overId === dragId) return;
       const next = orderRef.current.slice();
@@ -426,12 +433,13 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
       next.splice(from_, 1); next.splice(to_, 0, dragId);
       commit(next);
     };
-    const up = () => setDragId(null);
+    const up = () => { dragging.current = false; setDragId(null); };
     const nodrag = (e) => e.preventDefault();
     window.addEventListener("pointermove", move, true);
     window.addEventListener("pointerup", up, true);
     window.addEventListener("pointercancel", up, true);
     window.addEventListener("dragstart", nodrag, true);
+    dragging.current = true;
     return () => {
       window.removeEventListener("pointermove", move, true);
       window.removeEventListener("pointerup", up, true);
@@ -454,7 +462,7 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
       clearPress();
       const x = e.clientX, y = e.clientY;
       pressRef.current = { x, y, t: setTimeout(() => {
-        pressRef.current = null; setArranging(true);
+        pressRef.current = null; setArranging(true); setDragId(id); dragging.current = true;
         try { navigator.vibrate && navigator.vibrate(12); } catch (err) {}
       }, 480) };
     },

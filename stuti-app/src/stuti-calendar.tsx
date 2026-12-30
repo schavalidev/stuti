@@ -1,5 +1,6 @@
 import { Icon } from "./stuti-icons";
 import React from "react";
+import { useLensArrange } from "./stuti-library";
 import { STUTI_EPHEM } from "./stuti-ephemeris";
 import { STUTI_L } from "./stuti-i18n";
 import { STUTI_MUHURTA } from "./stuti-muhurta";
@@ -339,6 +340,7 @@ function CalendarView({ go, lang = "deva" }) {
     : pakshaP.main + " · " + tithiP.main;
   const selDateStr = sel.toLocaleDateString(dateLocale, { weekday: "long", day: "numeric", month: "long" });
 
+  const arr = useLensArrange({ lenses: [["panchanga", L.t("calendar", lang)], ["tithis", ttT("cap", lang)], ["pitru", piT ? piT("cap", lang) : "Pitṛ"], ["tarpana", piT ? piT("title", lang) : "Tarpaṇa"]].map(([id, label]) => ({ id, label })), storageKey: "stuti-calendar-lens-order", lang });
   return (
     <div className="view cal-view scroll">
       <div className="topbar">
@@ -487,12 +489,14 @@ function CalendarView({ go, lang = "deva" }) {
 
       {/* the month is never tabbed away from: the tabs sit under it and change
           what is being asked of it */}
-      <div className="cal-lenses" role="tablist">
-        {[["panchanga", L.t("calendar", lang)], ["tithis", ttT("cap", lang)], ["pitru", piT ? piT("cap", lang) : "Pitṛ"], ["tarpana", piT ? piT("title", lang) : "Tarpaṇa"]].map(([id, label]) => (
-          <button key={id} role="tab" aria-selected={lens === id} className={"cal-lens" + (lens === id ? " on" : "")}
-            style={{ fontFamily: calFont(lang) }} onClick={() => setLens(id)}>{label}</button>
+      <div className={"cal-lenses" + (arr.arranging ? " arranging" : "")} role="tablist">
+        {arr.ordered.map(({ id, label }) => (
+          <button key={id} role="tab" aria-selected={lens === id} data-lens={id} {...arr.pill(id)}
+            className={"cal-lens" + (lens === id ? " on" : "") + (arr.dragId === id ? " dragging" : "")}
+            style={{ fontFamily: calFont(lang) }} onClick={() => { if (!arr.arranging) setLens(id); }}>{label}</button>
         ))}
       </div>
+      {arr.note}
 
       {lens === "panchanga" && selFests.length > 0 && (
         <div className="cal-fest-card">

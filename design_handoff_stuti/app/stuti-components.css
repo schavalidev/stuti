@@ -4542,3 +4542,7 @@ button.set-row:active{transform:scale(.99)}
 
 /* pointer and scroll are two small marks, like the record dot; the words stay as their labels */
 .rd-pace .rd-view-btn{width:40px;min-width:40px;padding:0;display:inline-grid;place-items:center}
+
+/* the calendar's and the vratas' tabs arrange by the same hold */
+.cal-lenses.arranging .cal-lens{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.cal-lenses.arranging .cal-lens.dragging{opacity:.55}

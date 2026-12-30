@@ -1,4 +1,5 @@
 import React from "react";
+import { useLensArrange } from "./stuti-library";
 import { STUTI } from "./stuti-data";
 import { STUTI_EKADASHI } from "./stuti-ekadashi-data";
 import { STUTI_L } from "./stuti-i18n";
@@ -184,6 +185,7 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
   const [q, setQ0] = useStateV2(() => vrataLensQ[only] || "");
   const setQ = (val) => { const v = typeof val === "function" ? val(vrataLensQ[only] || "") : val; vrataLensQ[only] = v; setQ0(v); };
   const [tab, setTab] = useStateV2("year");
+  const arr = useLensArrange({ lenses: [{ id: "year", key: "vrataTabYear" }, { id: "vow", key: "vrataTabVow" }], storageKey: "stuti-vrata-tab-order", lang });
   const now = new Date();
   const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v)));
   /* the vows bound to no month sit on their own tab; the dated list is annual */
@@ -228,11 +230,14 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
       </div>
 
       {only === "vratam" && !hits && (
-        <div className="cal-lenses vr-tabs" role="tablist">
-          {[["year", "vrataTabYear"], ["vow", "vrataTabVow"]].map(([id, key]) => (
-            <button key={id} role="tab" aria-selected={tab === id} className={"cal-lens" + (tab === id ? " on" : "")} style={{ fontFamily: vFont(lang) }} onClick={() => setTab(id)}>{L.t(key, lang)}</button>
+        <React.Fragment>
+        <div className={"cal-lenses vr-tabs" + (arr.arranging ? " arranging" : "")} role="tablist">
+          {arr.ordered.map(({ id, key }) => (
+            <button key={id} role="tab" aria-selected={tab === id} data-lens={id} {...arr.pill(id)} className={"cal-lens" + (tab === id ? " on" : "") + (arr.dragId === id ? " dragging" : "")} style={{ fontFamily: vFont(lang) }} onClick={() => { if (!arr.arranging) setTab(id); }}>{L.t(key, lang)}</button>
           ))}
         </div>
+        {arr.note}
+        </React.Fragment>
       )}
 
       {hits ? (
