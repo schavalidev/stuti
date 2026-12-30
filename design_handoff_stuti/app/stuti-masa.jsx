@@ -163,9 +163,14 @@ function maDated(list, rng) {
   return list.map((v) => ({ v, d: maDateIn(v, rng) })).sort((a, b) => (a.d && b.d) ? a.d - b.d : a.d ? -1 : b.d ? 1 : 0);
 }
 
+const MA_TABS = [["gist", "significance"], ["nishta", "masaNishtas"], ["parva", "masaParvaHead"], ["nomu", "masaNomuHead"], ["vrata", "masaVrathaluHead"], ["parayana", "masaParayana"], ["dana", "masaDana"]].map(([id, key]) => ({ id, key }));
+
 function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const S = window.STUTI, L = window.STUTI_L, MA = window.STUTI_MASA, LIB = window.STUTI_LIB;
   const m = MA.byId[masaId];
+  /* one section at a time, as tabs, in the reciter's own order */
+  const [sec, setSec] = React.useState(null);
+  const arr = window.useLensArrange({ lenses: MA_TABS, storageKey: "stuti-masa-tab-order", lang });
   if (!m) return null;
   const font = maFont(lang);
   const rng = MA.rangeOf ? MA.rangeOf(m.idx) : null;
@@ -173,6 +178,9 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const parvas = maDated(MA.parvasOf(m.idx), rng);
   const parayanas = MA.parayanaOf(m.idx);
   const nomus = MA.nomuOf(m.idx);
+  const has = { gist: !!m.gist, nishta: !!(m.nishtas && m.nishtas.length), parva: parvas.length > 0, nomu: nomus.length > 0, vrata: vratas.length > 0, parayana: parayanas.length > 0, dana: !!m.dana };
+  const tabs = arr.ordered.filter((t) => has[t.id]);
+  const cur = (tabs.find((t) => t.id === sec) || tabs[0] || {}).id;
   const prog = maProgress(m.idx);
   const rtu = maRtu(m.id);
 
@@ -205,14 +213,28 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
 
         {rng && rng.adhikaShifted && <div className="vr-brief">{L.t("masaAdhikaNote", lang)}</div>}
 
-        {m.gist && (
+        <div className="lensbar md-tabs">
+          <div className="lensbar-track">
+            <div className={"lensbar-inner" + (arr.arranging ? " arranging" : "")} role="tablist">
+              {tabs.map((t) => (
+                <button key={t.id} role="tab" aria-selected={cur === t.id} data-lens={t.id} {...arr.pill(t.id)}
+                  className={"lens-pill" + (cur === t.id ? " on" : "") + (arr.dragId === t.id ? " dragging" : "")}
+                  onClick={() => { if (!arr.arranging) setSec(t.id); }}><span>{L.t(t.key, lang)}</span></button>
+              ))}
+            </div>
+          </div>
+          {arr.note}
+        </div>
+
+        <div className="md-tabbed" role="tabpanel">
+        {cur === "gist" && (
           <div className="md-card">
             <div className="eyebrow">{L.t("significance", lang)}</div>
             {m.gist.map((g, i) => <p key={i} className="vr-para">{maP(g, lang)}</p>)}
           </div>
         )}
 
-        {m.nishtas && m.nishtas.length > 0 && (
+        {cur === "nishta" && (
           <div className="md-card">
             <div className="eyebrow">{L.t("masaNishtas", lang)}</div>
             {m.nishtas.map((n, i) => {
@@ -237,7 +259,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
           </div>
         )}
 
-        {parvas.length > 0 && (
+        {cur === "parva" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaParvaHead", lang)}</div>
             <div className="vr-list">
@@ -249,7 +271,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
           </div>
         )}
 
-        {nomus.length > 0 && (
+        {cur === "nomu" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaNomuHead", lang)}</div>
             <div className="vr-list">
@@ -261,7 +283,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
           </div>
         )}
 
-        {vratas.length > 0 && (
+        {cur === "vrata" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaVrathaluHead", lang)}</div>
             <div className="vr-list">
@@ -273,7 +295,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
           </div>
         )}
 
-        {parayanas.length > 0 && (
+        {cur === "parayana" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaParayana", lang)}</div>
             <div className="vr-list">
@@ -285,12 +307,14 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
           </div>
         )}
 
-        {m.dana && (
+        {cur === "dana" && (
           <div className="md-card">
             <div className="eyebrow">{L.t("masaDana", lang)}</div>
             <p className="vr-para">{maP(m.dana, lang)}</p>
           </div>
         )}
+
+        </div>
 
         <div className="vr-caveat">{L.t("masaNote", lang)}</div>
         <div style={{ height: 40 }} />

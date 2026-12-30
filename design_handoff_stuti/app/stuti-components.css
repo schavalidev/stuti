@@ -4546,3 +4546,8 @@ button.set-row:active{transform:scale(.99)}
 /* the calendar's and the vratas' tabs arrange by the same hold */
 .cal-lenses.arranging .cal-lens{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .cal-lenses.arranging .cal-lens.dragging{opacity:.55}
+
+/* the month's sections are tabs: the tab names the section, so the card and its heading go */
+.masa-detail-page .lensbar.md-tabs{position:static;margin:14px -18px 12px;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+.masa-detail-page .md-tabbed .eyebrow{display:none}
+.masa-detail-page .md-tabbed :is(.md-card,.md-list){background:none;box-shadow:none;border:0;border-radius:0;padding:0;margin:0}
