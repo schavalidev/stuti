@@ -1,6 +1,7 @@
 import React from "react";
 import { STUTI } from "./stuti-data";
 import { STUTI_L } from "./stuti-i18n";
+import { useLensArrange } from "./stuti-library";
 import { DeityLink, Icon, Seal, deityStyle } from "./stuti-icons";
 import { STUTI_PARAYANA } from "./stuti-parayana-data";
 import { STUTI_TRANSLIT } from "./stuti-translit";
@@ -91,12 +92,19 @@ function ParayanaLens({ go, lang, onOpen }) {
   );
 }
 
+const PR_TABS = [["why", "significance"], ["days", "parayanaSchedule"], ["when", "parayanaWhen"], ["niyama", "parayanaNiyama"]].map(([id, key]) => ({ id, key }));
+
 function ParayanaDetail({ parayanaId, go, lang, onBack }) {
   const S = STUTI, L = STUTI_L, P = STUTI_PARAYANA;
   const p = P.get(parayanaId);
+  const arr = useLensArrange({ lenses: PR_TABS, storageKey: "stuti-parayana-tab-order", lang });
+  const [sec, setSec] = React.useState(null);
   if (!p) return null;
   const d = S.deityById[p.deity];
   const font = parFont(lang);
+  const has = { why: !!p.gist, days: !!p.schedules, when: !!p.when, niyama: true };
+  const tabs = arr.ordered.filter((t) => has[t.id]);
+  const cur = (tabs.find((t) => t.id === sec) || tabs[0]).id;
 
   return (
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
@@ -120,14 +128,28 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
           </div>
         </header>
 
-        {p.gist && (
+        <div className="lensbar pr-tabs">
+          <div className="lensbar-track">
+            <div className={"lensbar-inner" + (arr.arranging ? " arranging" : "")} role="tablist">
+              {tabs.map((t) => (
+                <button key={t.id} type="button" role="tab" aria-selected={cur === t.id} data-lens={t.id} {...arr.pill(t.id)}
+                  className={"lens-pill" + (cur === t.id ? " on" : "") + (arr.dragId === t.id ? " dragging" : "")}
+                  onClick={() => { if (!arr.arranging) setSec(t.id); }}><span style={{ fontFamily: font }}>{L.t(t.key, lang)}</span></button>
+              ))}
+            </div>
+          </div>
+          {arr.note}
+        </div>
+
+        <div className="pr-panel" role="tabpanel">
+        {cur === "why" && p.gist && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("significance", lang)}</div>
             {p.gist.map((g, i) => <p key={i} className="vr-para">{parP(g, lang)}</p>)}
           </div>
         )}
 
-        {p.schedules && (
+        {cur === "days" && p.schedules && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("parayanaSchedule", lang)}</div>
             <div className="vr-naiv">
@@ -141,13 +163,14 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
           </div>
         )}
 
-        {p.when && (
+        {cur === "when" && p.when && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("parayanaWhen", lang)}</div>
             <p className="vr-para">{parP(p.when, lang)}</p>
           </div>
         )}
 
+        {cur === "niyama" && (
         <div className="vr-sect" id={"vidhi-" + p.id}>
           <div className="eyebrow">{L.t("parayanaNiyama", lang)}</div>
           <ol className="vr-vidhi">
@@ -160,6 +183,8 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
               </li>
             ))}
           </ol>
+        </div>
+        )}
         </div>
 
         <ParayanaTexts p={p} go={go} lang={lang} />

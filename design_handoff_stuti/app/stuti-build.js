@@ -82,7 +82,7 @@ window.STUTI_BUILD = (function () {
     "stuti-readmode", "stuti-fontscale2", "stuti-frame", "stuti-ritual", "stuti-desa", "stuti-tirtha",
     "stuti-compass", "stuti-pradakshina", "stuti-repeat-count", "stuti-tarpana-occasion",
     "stuti-abdikam-prep", "stuti-mokku", "stuti-parva-hidden", "stuti-pin-here", "stuti-rdbar-pin",
-    "stuti-cal-detail", "stuti-ledger-span", "stuti-library-lens-order", "stuti-calendar-lens-order", "stuti-vrata-tab-order", "stuti-masa-tab-order", "stuti-nitya-lens-order",
+    "stuti-cal-detail", "stuti-ledger-span", "stuti-library-lens-order", "stuti-calendar-lens-order", "stuti-vrata-tab-order", "stuti-masa-tab-order", "stuti-parayana-tab-order", "stuti-nitya-lens-order",
     "stuti.deityCols", "stuti.follow.faceDown", "stuti.rg.open",
   ]);
   const APP_PREFIX = PRACTICE_PREFIX.concat(["stuti-pos-", "stuti-fold-", "stuti-samagri-"]);
