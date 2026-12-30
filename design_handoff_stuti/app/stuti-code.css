@@ -512,3 +512,10 @@
 .rhb-rows .rhb-row-k svg { flex: none; opacity: 0.8; color: var(--ink-soft); filter: grayscale(1); }
 .rhb-rows .rhb-row-v { text-align: left; font-size: 1.5rem; font-weight: 600; }
 .rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-v { font-size: 1.5rem; }
+/* sandhyāvandanam rows: a coloured bar and a sun for each juncture (user, 30 Dec 2026) */
+.sy-row { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; column-gap: 12px; padding-left: 14px; }
+.sy-row::before { content: ""; position: absolute; left: 0; top: 50%; width: 3px; height: 30px; transform: translateY(-50%); border-radius: 2px; background: var(--sy-c); }
+.sy-row-pratah { --sy-c: #C9776A; }
+.sy-row-madhyahnika { --sy-c: #C99A4E; }
+.sy-row-sayam { --sy-c: #8C6FA8; }
+.sy-glyph { color: var(--sy-c); flex: none; }
