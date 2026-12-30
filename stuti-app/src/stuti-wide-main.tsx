@@ -174,7 +174,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
   return (
     <div className="view browse scroll">
       <div className="topbar search-topbar">
-        <button className="icon-btn" onClick={() => go(backView)} aria-label="Back"><Icon name="back" /></button>
+        <button className="icon-btn" onClick={() => go(backView)} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
         <div className="search-field">
           <Icon name="search" size={18} />
           <input className="search-input" value={q} onChange={(e) => setQ(e.target.value)} autoFocus
@@ -278,7 +278,7 @@ function BrowseView({ go, lang = "deva" }) {
   return (
     <div className="view browse scroll">
       <div className="topbar">
-        <button className="icon-btn" onClick={() => go("home")} aria-label="Home"><Icon name="back" /></button>
+        <button className="icon-btn" onClick={() => go("home")} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
         <div className="topbar-title display">{L.t("deities", lang)}</div>
         <button className="icon-btn" onClick={() => go("search", { from: "browse" })} aria-label={L.t("search", lang)}><Icon name="search" /></button>
       </div>

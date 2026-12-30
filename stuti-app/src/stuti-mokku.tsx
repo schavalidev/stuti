@@ -145,7 +145,7 @@ function MokkuSheet({ lang = "telugu", onClose }) {
   return (
     <div className="nm-sheet vow-sheet">
       <div className="nm-head">
-        <button className="icon-btn" onClick={onClose} aria-label={L.a("aClose")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={L.a("aBack")}><Icon name="back" /></button>
         <div className="nm-title">
           <div className="nm-title-name display" style={{ fontFamily: font }}>{L.t("mkSheetTitle", lang)}</div>
           <div className="nm-title-sub">{L.t("mkSheetSub", lang)}</div>

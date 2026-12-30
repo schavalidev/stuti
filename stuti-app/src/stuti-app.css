@@ -1388,3 +1388,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* the month glyph is still; the snowflake a little smaller (user, 31 Dec 2026, S141) */
 :is(.rhb-row, .pdrow)[data-k="limbMasa"] :is(.rhb-row-g, .pdrow-g), :is(.rhb-row, .pdrow)[data-k="limbMasa"] :is(.rhb-row-g, .pdrow-g) * { animation: none !important; }
 :is(.rhb-rows .rhb-row, .cal-detail-grid .pdrow)[data-k="limbRtu"] :is(.rhb-row-g, .pdrow-g) svg { width: 18px !important; height: 18px !important; }
+
+/* Every back arrow says "Back" beside it, in the reader's language (S142) */
+.icon-btn:has(> svg[data-icon="back"]) { display: inline-flex; flex-direction: row; align-items: center; width: auto; gap: 2px; padding: 0 12px 0 6px; border-radius: 999px; }
+.icon-btn:has(> svg[data-icon="back"])::after { content: attr(aria-label); font-family: var(--font-ui); font-size: 15px; font-weight: 500; white-space: nowrap; }

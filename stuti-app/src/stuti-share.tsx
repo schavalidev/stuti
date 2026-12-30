@@ -137,7 +137,7 @@ function ShareSheet({ hymn, verse, num, lang, theme, onClose }) {
   return (
     <div className="nm-sheet share-sheet">
       <div className="nm-head">
-        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aClose")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
         <div className="nm-title">
           <div className="nm-title-name display">{L.t("shareVerse", lang)}</div>
           <div className="nm-title-sub">{L.t("shareSub", lang)}</div>

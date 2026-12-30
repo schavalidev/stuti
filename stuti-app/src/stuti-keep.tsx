@@ -125,7 +125,7 @@ function KeepMonthSheet({ lang, onClose, onPick, current }) {
   return (
     <div className="nm-sheet keep-sheet">
       <div className="nm-head">
-        <button className="icon-btn" onClick={onClose} aria-label={L.a("aClose")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={L.a("aBack")}><Icon name="back" /></button>
         <div className="nm-title">
           <div className="nm-title-name display" style={{ fontFamily: font }}>{L.t("keepPickMonth", lang)}</div>
           <div className="nm-title-sub">{L.t("keepPickMonthSub", lang)}</div>
