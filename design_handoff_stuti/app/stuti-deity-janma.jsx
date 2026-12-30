@@ -39,7 +39,7 @@ function JanmaCals({ items, lang, lead }) {
               <span className="jc-m" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "long" }) : ""}</span>
             </span>
             <span className="jc-what" style={{ fontFamily: font }}>
-              {x.tithi && <span className="jc-tithi">{x.tithi}</span>}
+              {x.tithi && <span className="jc-tithi">{/* the month on top, the fortnight and tithi below */}<span className="jc-tm">{x.tithi.split(" ")[0]}</span><span className="jc-tt">{x.tithi.split(" ").slice(1).join(" ")}</span></span>}
               <span className="jc-name">{x.name}</span>
             </span>
           </button>
