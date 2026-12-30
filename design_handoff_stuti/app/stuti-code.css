@@ -601,3 +601,12 @@
 .cal-detail-grid .pdrow { padding-top: 10px; padding-bottom: 10px; gap: 4px; }
 .cal-detail-grid .pdrow-k { font-size: 0.8438rem; }
 .cal-detail-grid .pdrow-v { font-size: 1.2rem; }
+/* winter's snowflake glows and turns slowly (user, 30 Dec 2026) */
+@keyframes rtuGlow { 0%,100% { filter: drop-shadow(0 0 1px #8FB8E0); } 50% { filter: drop-shadow(0 0 5px #9CC8F0) drop-shadow(0 0 2px #fff); } }
+html[data-rtu="hemanta"] .rhb-row[data-k="limbRtu"], html[data-rtu="sisira"] .rhb-row[data-k="limbRtu"],
+html[data-rtu="hemanta"] .pdrow[data-k="limbRtu"], html[data-rtu="sisira"] .pdrow[data-k="limbRtu"] { --rhb-c: #5E93C8; }
+html[data-rtu="hemanta"] .rhb-row[data-k="limbRtu"] .rhb-row-k svg, html[data-rtu="sisira"] .rhb-row[data-k="limbRtu"] .rhb-row-k svg,
+html[data-rtu="hemanta"] .pdrow[data-k="limbRtu"] .pdrow-k svg, html[data-rtu="sisira"] .pdrow[data-k="limbRtu"] .pdrow-k svg { animation: rhbSpin 16s linear infinite, rtuGlow 2.8s ease-in-out infinite; transform-origin: 50% 50%; }
+html[data-rtu="varsa"] .rhb-row[data-k="limbRtu"], html[data-rtu="varsa"] .pdrow[data-k="limbRtu"] { --rhb-c: #5F8FA8; }
+html[data-rtu="grisma"] .rhb-row[data-k="limbRtu"], html[data-rtu="grisma"] .pdrow[data-k="limbRtu"] { --rhb-c: #D9822B; }
+html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow[data-k="limbRtu"] { --rhb-c: #B9773A; }
