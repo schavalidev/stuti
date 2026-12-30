@@ -17,6 +17,10 @@ const CAL_WD = {
   telugu: ["ఆది", "సోమ", "మంగళ", "బుధ", "గురు", "శుక్ర", "శని"],
 };
 
+/* a coloured glyph for each limb of the day, as on the home card (user, 30 Dec 2026) */
+const CAL_ICON = { limbSamvatsara: "locate", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", limbYoga: "lotus", limbKarana: "clock", sunrise: "sun", sunset: "sun", moonrise: "moon", moonset: "moon" };
+function calIcon(k) { return CAL_ICON[k] || (/^sy-/.test(k) ? "diya" : /rahu|yama|gulika|dur|varjyam/.test(k) ? "warn" : /abhijit|amrit|brahma/.test(k) ? "spark" : "clock"); }
+
 function calFont(s) {
   return s === "telugu" ? "var(--font-telugu)" : s === "roman" ? "var(--font-display)" : "var(--font-deva)";
 }
@@ -525,9 +529,9 @@ function CalendarView({ go, lang = "deva" }) {
           {shownRows.map(r => r.sec ? (
             <div className="pdrow pdrow-sec" key={r.k}><span className="eyebrow">{L.t(r.sec, lang)}</span></div>
           ) : (
-            <div className={"pdrow" + (r.tone ? " pdrow-" + r.tone : "") + (r.now ? " now" : "")} key={r.k}>
+            <div className={"pdrow" + (r.tone ? " pdrow-" + r.tone : "") + (r.now ? " now" : "")} key={r.k} data-k={r.k}>
               <span className="pdrow-k" style={r.label ? { fontFamily: calFont(lang) } : undefined}>
-                {r.label || L.t(r.k, lang)}
+                <window.Icon name={calIcon(r.k)} size={19} />{r.label || L.t(r.k, lang)}
                 {r.now && <span className="pdrow-now">{L.t("nowTag", lang)}</span>}
               </span>
               <span className={"pdrow-v" + (r.muted ? " muted" : "")} style={r.script ? { fontFamily: calFont(lang) } : undefined}>

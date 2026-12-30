@@ -620,16 +620,16 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .rhb-rows > .rhb-row:nth-child(8) .rhb-row-k svg { animation-delay: -4.2s; }
 @media (prefers-reduced-motion: reduce) { .sy-glyph, .rhb-rows .rhb-row-k svg { animation: none !important; } }
 /* a soft colour for each pañcāṅga glyph, in the sandhyā rows' palette */
-.rhb-row[data-k="limbSamvatsara"] { --rhb-c: #B5674F; }
-.rhb-row[data-k="limbAyana"] { --rhb-c: #C99A4E; }
-.rhb-row[data-k="limbRtu"] { --rhb-c: #6F9A63; }
-.rhb-row[data-k="limbMasa"] { --rhb-c: #6C7FB0; }
-.rhb-row[data-k="limbVara"] { --rhb-c: #B0708E; }
-.rhb-row[data-k="limbNakshatra"] { --rhb-c: #8C6FA8; }
-.rhb-row[data-k="sunrise"] { --rhb-c: #E0893A; }
-.rhb-row[data-k="sunset"] { --rhb-c: #A8487A; }
-.rhb-row[data-k="rahuKala"], .rhb-row[data-k="durmuhurta"] { --rhb-c: #A8635A; }
-.rhb-row[data-k="yoga"], .rhb-row[data-k="karana"] { --rhb-c: #5F9298; }
+.rhb-row[data-k="limbSamvatsara"], .pdrow[data-k="limbSamvatsara"] { --rhb-c: #B5674F; }
+.rhb-row[data-k="limbAyana"], .pdrow[data-k="limbAyana"] { --rhb-c: #C99A4E; }
+.rhb-row[data-k="limbRtu"], .pdrow[data-k="limbRtu"] { --rhb-c: #6F9A63; }
+.rhb-row[data-k="limbMasa"], .pdrow[data-k="limbMasa"] { --rhb-c: #6C7FB0; }
+.rhb-row[data-k="limbVara"], .pdrow[data-k="limbVara"] { --rhb-c: #B0708E; }
+.rhb-row[data-k="limbNakshatra"], .pdrow[data-k="limbNakshatra"] { --rhb-c: #8C6FA8; }
+.rhb-row[data-k="sunrise"], .pdrow[data-k="sunrise"] { --rhb-c: #E0893A; }
+.rhb-row[data-k="sunset"], .pdrow[data-k="sunset"] { --rhb-c: #A8487A; }
+.rhb-row[data-k="rahuKala"], .rhb-row[data-k="durmuhurta"], .pdrow[data-k="durmuhurta"] { --rhb-c: #A8635A; }
+.rhb-row[data-k="yoga"], .rhb-row[data-k="karana"], .pdrow[data-k="karana"] { --rhb-c: #5F9298; }
 /* each ledger glyph moves in its own way, plainly enough to be seen (user, 30 Dec 2026) */
 @keyframes rhbBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 @keyframes rhbSpin { to { transform: rotate(360deg); } }
@@ -638,15 +638,36 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 @keyframes rhbPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18); } }
 @keyframes rhbUp { 0%,100% { transform: translateY(3px); opacity: 0.7; } 50% { transform: translateY(-3px); opacity: 1; } }
 @keyframes rhbDown { 0%,100% { transform: translateY(-3px); opacity: 1; } 50% { transform: translateY(3px); opacity: 0.6; } }
-.rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-k svg { animation: rhbBob 2.4s ease-in-out infinite; }
-.rhb-rows .rhb-row[data-k="limbAyana"] .rhb-row-k svg { animation: rhbSpin 9s linear infinite; transform-origin: 50% 50%; }
-.rhb-rows .rhb-row[data-k="limbRtu"] .rhb-row-k svg { animation: rhbSpin 14s linear infinite; transform-origin: 50% 50%; }
-.rhb-rows .rhb-row[data-k="limbMasa"] .rhb-row-k svg { animation: rhbRock 3.6s ease-in-out infinite; transform-origin: 50% 50%; }
-.rhb-rows .rhb-row[data-k="limbVara"] .rhb-row-k svg { animation: rhbPulse 2.8s ease-in-out infinite; }
-.rhb-rows .rhb-row[data-k="limbNakshatra"] .rhb-row-k svg { animation: rhbTwinkle 1.8s ease-in-out infinite; transform-origin: 50% 50%; }
-.rhb-rows .rhb-row[data-k="sunrise"] .rhb-row-k svg { animation: rhbUp 3s ease-in-out infinite; }
-.rhb-rows .rhb-row[data-k="sunset"] .rhb-row-k svg { animation: rhbDown 3s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-k svg, .pdrow[data-k="limbSamvatsara"] .pdrow-k svg { animation: rhbBob 2.4s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="limbAyana"] .rhb-row-k svg, .pdrow[data-k="limbAyana"] .pdrow-k svg { animation: rhbSpin 9s linear infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbRtu"] .rhb-row-k svg, .pdrow[data-k="limbRtu"] .pdrow-k svg { animation: rhbSpin 14s linear infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbMasa"] .rhb-row-k svg, .pdrow[data-k="limbMasa"] .pdrow-k svg { animation: rhbRock 3.6s ease-in-out infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbVara"] .rhb-row-k svg, .pdrow[data-k="limbVara"] .pdrow-k svg { animation: rhbPulse 2.8s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="limbNakshatra"] .rhb-row-k svg, .pdrow[data-k="limbNakshatra"] .pdrow-k svg { animation: rhbTwinkle 1.8s ease-in-out infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="sunrise"] .rhb-row-k svg, .pdrow[data-k="sunrise"] .pdrow-k svg { animation: rhbUp 3s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="sunset"] .rhb-row-k svg, .pdrow[data-k="sunset"] .pdrow-k svg { animation: rhbDown 3s ease-in-out infinite; }
 .rhb-rows .rhb-row-k svg { width: 19px; height: 19px; }
+/* the calendar's day card in the home card's ledger: two columns, a coloured
+   glyph and the label above, the value large beneath (user, 30 Dec 2026) */
+.cal-detail-grid { grid-template-columns: 1fr 1fr; }
+.cal-detail-grid .pdrow { display: flex !important; flex-direction: column !important; align-items: flex-start !important; justify-content: flex-start !important; padding: 14px 12px 14px 0; border-top: 1px solid var(--line-2); gap: 6px; }
+.cal-detail-grid .pdrow:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line-2); }
+.cal-detail-grid .pdrow-sec { grid-column: 1 / -1; border-left: none !important; padding-left: 0 !important; }
+.cal-detail-grid .pdrow-k { display: inline-flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 0.9375rem; color: var(--ink-soft); }
+.cal-detail-grid .pdrow-k svg { flex: none; color: var(--rhb-c, #9A7B4F); }
+.cal-detail-grid .pdrow-v { text-align: left !important; justify-self: start; margin: 0; font-size: 1.3rem; font-weight: 600; }
+.pdrow[data-k="moonrise"] { --rhb-c: #7C8FC0; }
+.pdrow[data-k="moonset"] { --rhb-c: #6C6FA0; }
+.pdrow[data-k^="sy-"] { --rhb-c: #D08A3C; }
+.pdrow[data-k^="kala-"] { --rhb-c: #A8635A; }
+.pdrow[data-k="kala-abhijit"] { --rhb-c: #6F9A63; }
+.pdrow[data-k="moonrise"] .pdrow-k svg { animation: rhbUp 3.4s ease-in-out infinite; }
+.pdrow[data-k="moonset"] .pdrow-k svg { animation: rhbDown 3.4s ease-in-out infinite; }
+.pdrow[data-k^="sy-"] .pdrow-k svg { animation: rhbPulse 2.6s ease-in-out infinite; }
+.pdrow[data-k^="kala-"] .pdrow-k svg { animation: rhbBob 2.8s ease-in-out infinite; }
+.pdrow[data-k="limbYoga"] .pdrow-k svg { animation: rhbPulse 3.2s ease-in-out infinite; }
+.pdrow[data-k="limbKarana"] .pdrow-k svg { animation: rhbSpin 12s linear infinite; transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: reduce) { .pdrow-k svg { animation: none !important; } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
