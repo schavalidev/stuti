@@ -493,3 +493,9 @@
 .cal-mine-month .cal-mine-item .cal-mine-n { flex: 1; }
 .cal-mine-month .cal-mine-item .tt-row-del { margin-left: auto; flex-shrink: 0; }
 .lib-sk-tabs { margin: 4px 0 12px; }
+/* one ground for every deity tile (user, 30 Dec 2026): each painting was made
+   on its own white or cream, so it is multiplied onto the shared frame cream —
+   the whites take the cream and the figures are unchanged */
+.niche-pic .niche-img { mix-blend-mode: multiply; }
+.niche-pic { isolation: isolate; }
+[data-theme="night"] .niche-pic .niche-img { mix-blend-mode: multiply; }
