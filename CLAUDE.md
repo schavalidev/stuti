@@ -11,6 +11,11 @@
 - **Update `Changelog.html` at the end of every run.** Add to the current version's section, or open a new one when the work starts a new arc. Follow the house voice: name the cause, not the symptom; entries are prose, not bullet dumps of file names.
 - **End every run with a handoff summary** — a short block the user can paste into a new chat: what changed, what's pending, and any context a fresh session would otherwise have to rediscover.
 
+## Readers never see sources (strict rule, 30 Dec 2026)
+- **Never show a source, edition, publisher, website, compiler, transcriber or reviewer's name to the reader — anywhere in the app.** Not in a title, author line (`by`), blurb, about/story, colophon, note, guide text, proof line or a "sources" list. Sourcing is apparatus: it lives in code comments, corpus headers that `stotras/bin/reader_view.py` withholds, and the repo's docs. A text may name its own scriptural origin (Garuḍa Purāṇa 89, Ṛgveda 10.15) and its traditional composer (Ādi Śaṅkarācārya); that identifies the text, it is not a source.
+- Corpus: `stotras/bin/build_corpus.py` gates on `reader_view.py --audit`; never pass `--no-audit` for a real publish. App bundled data (`stuti-app/src/*-data.ts`, `stuti-text-*.ts`, i18n): grep reader-visible strings for Press/GRETIL/stotranidhi/vignanam/edition/printed/consulted before shipping.
+- The one exception is `public/legal/attributions.html`, where a licence requires attribution.
+
 ## Design preferences
 - **No italics, ever.** Always use regular (upright) font. This applies to IAST/transliteration, glosses, captions, notes — everything. Do not use `font-style: italic` or `fontStyle: "italic"`.
 

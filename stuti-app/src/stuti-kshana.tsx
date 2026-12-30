@@ -159,14 +159,7 @@ function KshanaCard({ k, date, lang = "deva", onClose }) {
 
             {k.note && <p className="pit-rule">{kPick(k.note, lang)}</p>}
 
-            {k.sources && k.sources.length > 0 && (
-              <div className="pit-src">
-                <div className="eyebrow">{kPick(KS.T.sources, lang)}</div>
-                {k.sources.map((s, i) => s.url
-                  ? <a key={i} href={s.url} target="_blank" rel="noreferrer noopener" className="pit-src-row"><span>{s.label}</span><Icon name="chev" size={14} /></a>
-                  : <div key={i} className="pit-src-row is-plain"><span>{s.label}</span></div>)}
-              </div>
-            )}
+            {/* sources are apparatus, never shown to the reader (strict rule, 30 Dec 2026) */}
             <div style={{ height: 24 }} />
           </div>
         </div>

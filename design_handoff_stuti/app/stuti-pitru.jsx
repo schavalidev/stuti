@@ -112,16 +112,7 @@ function TarpanaWhy({ id, date, lang = "deva", onClose }) {
               </div>
             )}
             <p className="pit-rule">{piPick(w.rule, lang)}</p>
-            {w.sources && w.sources.length > 0 && (
-              <div className="pit-src">
-                <div className="eyebrow">{piT("sources", lang)}</div>
-                {w.sources.map((s, i) => (
-                  <a key={i} href={s.url} target="_blank" rel="noreferrer noopener" className="pit-src-row">
-                    <span>{s.label}</span><window.Icon name="chev" size={14} />
-                  </a>
-                ))}
-              </div>
-            )}
+            {/* sources are apparatus, never shown to the reader (strict rule, 30 Dec 2026) */}
             <div style={{ height: 24 }} />
           </div>
         </div>

@@ -44,8 +44,8 @@ function ProofLine({ proof, lang, onReport }) {
     <div className={"rd-proof" + (proof.proofed ? " is-proofed" : "")}>
       <span className="rd-proof-mark" aria-hidden="true">{proof.proofed ? "✓" : "·"}</span>
       <span className="rd-proof-text">
-        {proof.proofed ? L.t("proofYes", lang).replace("{src}", proof.src) : L.t("proofNo", lang)}
-        {proof.by ? " · " + L.t("proofBy", lang).replace("{by}", proof.by) : ""}
+        {/* the source and the reviewer are apparatus, never named to the reader */}
+        {proof.proofed ? L.t("proofYes", lang) : L.t("proofNo", lang)}
       </span>
       <button className="rd-proof-btn" onClick={onReport}>{L.t("fbKind_text", lang)}</button>
     </div>

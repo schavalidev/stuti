@@ -616,7 +616,7 @@ window.STUTI_L = (function () {
     remindOpenOnly: { roman: "rings while Stuti is open", deva: "स्तुति खुली हो तभी बजेगा", telugu: "స్తుతి తెరిచి ఉంటేనే మోగుతుంది" },
 
     /* provenance */
-    proofYes:   { roman: "Proofed against {src}", deva: "{src} से मिलान किया गया", telugu: "{src} తో సరిచూసినది" },
+    proofYes:   { roman: "Checked against a printed source", deva: "मुद्रित स्रोत से मिलाया गया", telugu: "ముద్రిత మూలంతో సరిచూసినది" },
     proofNo:    { roman: "Awaiting proof against a printed source", deva: "मुद्रित स्रोत से मिलान शेष", telugu: "ముద్రిత మూలంతో సరిచూడటం మిగిలింది" },
     proofBy:    { roman: "reviewed by {by}", deva: "{by} द्वारा जाँचा गया", telugu: "{by} పరిశీలించారు" },
     aboutProof: { roman: "{p} texts proofed against a printed source, {a} awaiting proof. Each says which at its end.", deva: "{p} पाठ मुद्रित स्रोत से मिलाए गए, {a} शेष। हर पाठ अपने अन्त में यह बताता है।", telugu: "{p} పాఠాలు ముద్రిత గ్రంథంతో సరిచూశాం, ఇంకా {a} మిగిలాయి. ప్రతి పాఠం చివరలో ఈ సంగతి చెబుతుంది." },
