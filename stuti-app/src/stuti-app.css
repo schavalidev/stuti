@@ -401,7 +401,7 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-deity-head .jc { display: contents; }
 .gs-deity-head .jc-head { margin: 0; }
 .gs-deity-head .jc-toggle { width: 42px; height: 42px; border-radius: 50%; }
-.gs-deity-head .jc-strip, .gs-deity-head .gj-rows { flex: 1 1 100%; }
+.gs-deity-head .jc-strip, .gs-deity-head .jc-rows, .gs-deity-head .gj-rows { flex: 1 1 100%; }
 /* name and count on one line: గణేశ – 42 స్తోత్రాలు (user, 30 Dec 2026) */
 .gs-head.gs-head-medal { flex-direction: row; flex-wrap: wrap; align-items: baseline; align-content: center; column-gap: 10px; }
 .gs-head-medal > .gs-rom { max-width: none; }
@@ -431,4 +431,17 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .hymn-list-plain .hymn-card-lead { font-size: 17px !important; }
 /* one colour for every deity's title in a list of texts; no deity is told apart by colour (user, 30 Dec 2026) */
 .hymn-card .hymn-card-lead { color: var(--ink) !important; }
+/* the deity's days as dated rows: 2027 ◆ 10 ◆ ఫిబ్రవరి over a gold rule, then tithi | name */
+.jc-rows { display: flex; flex-direction: column; gap: 10px; margin: 4px 0 6px; }
+.jc-row { display: block; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px 12px; box-shadow: var(--shadow-sm); color: var(--ink); }
+.jc-row.on { border-color: var(--gold); }
+.jc-date { display: flex; align-items: center; gap: 12px; padding-bottom: 8px; border-bottom: 1.5px solid color-mix(in oklab, var(--gold) 70%, transparent); }
+.jc-y { font-family: var(--font-ui); font-weight: 700; letter-spacing: 0.12em; font-size: 1rem; }
+.jc-d { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; line-height: 1; color: var(--accent-ink); }
+.jc-m { font-size: 1.05rem; color: var(--accent-ink); }
+.jc-dia { width: 8px; height: 8px; background: var(--gold); transform: rotate(45deg); flex-shrink: 0; }
+.jc-what { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; padding-top: 8px; font-size: 1.15rem; line-height: 1.3; }
+.jc-tithi { color: var(--ink-soft, var(--ink-2, #5a4a3a)); }
+.jc-tithi + .jc-name { padding-left: 14px; border-left: 1.5px solid var(--line); }
+.jc-name { font-weight: 700; }
 /* @design:end */

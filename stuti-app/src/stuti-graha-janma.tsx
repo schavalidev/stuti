@@ -23,7 +23,7 @@ function GrahaJanmaTable({ lang = "deva", form = "all" }) {
     try { const v = V.lookup(G.vratId(r)); return (v && V.nextDate(v)) || null; } catch (e) { return null; }
   };
   const items = rows.map((r) => ({
-    id: r.id, name: gjPick(r.graha, lang), date: next(r), vratId: G.vratId(r),
+    id: r.id, name: gjPick(r.graha, lang), tithi: gjPick(r.tithi, lang), date: next(r), vratId: G.vratId(r),
     detail: (
       <React.Fragment>
         <div className="gj-graha" style={{ fontFamily: font }}>{gjPick(r.graha, lang)}</div>

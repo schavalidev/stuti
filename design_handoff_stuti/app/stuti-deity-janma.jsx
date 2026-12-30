@@ -26,14 +26,21 @@ function JanmaCals({ items, lang, lead }) {
       <button type="button" className={"jc-toggle" + (shown ? " on" : "")} aria-expanded={shown} aria-label={djPick(window.STUTI_DEITY_JANMA.T.cap, lang)}
         onClick={() => { setShown(!shown); setOpen(null); }}><window.Icon name="calendar" size={18} /></button>
       </div>
-      {shown && <div className="jc-strip">
+      {/* each day as one dated row: year ◆ date ◆ month over the tithi and the day's name (user, 30 Dec 2026) */}
+      {shown && <div className="jc-rows">
         {list.map((x) => (
-          <button key={x.id} type="button" className={"jc-item" + (open === x.id ? " on" : "")} aria-expanded={open === x.id} aria-label={x.name}
+          <button key={x.id} type="button" className={"jc-row" + (open === x.id ? " on" : "")} aria-expanded={open === x.id}
             onClick={() => setOpen(open === x.id ? null : x.id)}>
-            <span className="jc-cal">
-              <span className="jc-year">{x.date ? String(x.date.getFullYear()) : ""}</span>
-              <span className="jc-day">{(x.date ? String(x.date.getDate()).padStart(2, "0") : "\u2014\u2014").split("").map((c, i) => <span key={i} className="jc-digit">{c}</span>)}</span>
-              <span className="jc-month" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "long" }) : ""}</span>
+            <span className="jc-date">
+              <span className="jc-y">{x.date ? String(x.date.getFullYear()) : ""}</span>
+              <span className="jc-dia" aria-hidden="true" />
+              <span className="jc-d">{x.date ? String(x.date.getDate()) : "\u2014"}</span>
+              <span className="jc-dia" aria-hidden="true" />
+              <span className="jc-m" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "long" }) : ""}</span>
+            </span>
+            <span className="jc-what" style={{ fontFamily: font }}>
+              {x.tithi && <span className="jc-tithi">{x.tithi}</span>}
+              <span className="jc-name">{x.name}</span>
             </span>
           </button>
         ))}
@@ -59,7 +66,7 @@ function DeityJanmaTable({ deity, lang = "deva", form = "all", lead }) {
     try { const v = V.lookup(G.vratId(r)); return (v && V.nextDate(v)) || null; } catch (e) { return null; }
   };
   const items = rows.map((r) => ({
-    id: r.id, name: djPick(r.name, lang), date: next(r), vratId: G.vratId(r),
+    id: r.id, name: djPick(r.name, lang), tithi: djPick(r.tithi, lang), date: next(r), vratId: G.vratId(r),
     detail: (
       <React.Fragment>
         <div className="gj-graha" style={{ fontFamily: font }}>{djPick(r.name, lang)}</div>
