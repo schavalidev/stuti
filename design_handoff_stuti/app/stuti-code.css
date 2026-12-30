@@ -425,3 +425,8 @@
 .pit-day.pit-day-leaf { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: none; padding: 0; }
 .pit-day-leaf .cal-leaf { width: 72px; }
 .pit-day-leaf i { font-style: normal; font-size: 0.75rem; text-align: center; line-height: 1.2; }
+/* the tab already names the card: the message and the add button share one line */
+.cal-mine .tt-card { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.cal-mine .tt-card .tt-head { order: 2; margin: 0 0 0 auto; }
+.cal-mine .tt-card .tt-empty { order: 1; margin: 0; flex: 1 1 auto; }
+.cal-mine .tt-card .tt-list { order: 3; flex: 1 1 100%; }
