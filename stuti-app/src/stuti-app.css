@@ -355,3 +355,11 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 }
 [data-theme="night"] .view.lens-olive, [data-theme="night"] .lens-pad.lens-olive { --accent-ink:var(--ink) }
 /* @design:end */
+
+/* the verse tab is one page: no card round the verse, no shaded line, no pill
+   on the word. The line being read takes the accent; the word is underlined. */
+.view.reader .reader-verse-stage .verse-active{background:transparent;box-shadow:none;border-radius:0;margin:0;padding:8px 6px 16px}
+.view.reader .reader-verse-stage .line-on{background:none}
+.view.reader .reader-verse-stage .line-off{opacity:1}
+.view.reader .reader-verse-stage .w-next{opacity:1}
+.view.reader .reader-verse-stage .w-now{background:none;box-shadow:none;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
