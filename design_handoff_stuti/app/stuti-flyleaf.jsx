@@ -16,7 +16,16 @@
    ============================================================ */
 const { useState: useStateF, useEffect: useEffectF, useMemo: useMemoF } = React;
 
-function flFold(x) { return (x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim(); }
+/* one key for the ordinary spellings of a gotra: Bharadwaja, Bhardwaj, Bhāradvāja;
+   Gowthama, Goutama, Gautama (user, 30 Dec 2026) */
+function flFold(x) {
+  let s = (x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+  s = s.replace(/o[wu]/g, "au").replace(/w/g, "v").replace(/sh/g, "s").replace(/ri/g, "r");
+  s = s.replace(/([kgcjtdpb])h/g, "$1").replace(/(.)\1+/g, "$1");
+  return s.replace(/[^a-z]/g, "");
+}
+/* the keys a typed gotra may stand for: as typed, and without the spoken "-sa" ending */
+function flKeys(q) { const k = flFold(q); const b = /sa$/i.test((q || "").trim()) ? flFold(q.trim().replace(/sa$/i, "")) : ""; return b ? [k, b] : [k]; }
 function flFont(s) { return s === "telugu" ? "var(--font-telugu)" : s === "roman" ? "var(--font-display)" : "var(--font-deva)"; }
 
 /* reactive read of the flyleaf, with the same field-wise interface the
@@ -46,14 +55,17 @@ function GotraField({ value, onChange, lang, id }) {
   useEffectF(() => { setQ(value || ""); }, [value]);
   const script = (g) => lang === "telugu" ? TR.convert(g[1], "telugu") : lang === "roman" ? g[0] : g[1];
   const hits = useMemoF(() => {
-    const f = flFold(q);
-    if (!f) return [];
+    const ks = flKeys(q).filter(Boolean);
+    if (!ks.length) return [];
     const list = (SK.GOTRAS || []);
-    const starts = list.filter((g) => flFold(g[0]).indexOf(f) === 0);
-    const rest = list.filter((g) => flFold(g[0]).indexOf(f) > 0);
+    /* typed in Telugu or Devanāgarī: match on the script form */
+    const dq = /[\u0C00-\u0C7F]/.test(q) ? TR.toDeva(q.trim()) : /[\u0900-\u097F]/.test(q) ? q.trim() : "";
+    if (dq) return list.filter((g) => g[1].indexOf(dq) === 0).slice(0, 6);
+    const starts = list.filter((g) => ks.some((f) => flFold(g[0]).indexOf(f) === 0));
+    const rest = list.filter((g) => !starts.includes(g) && ks.some((f) => flFold(g[0]).indexOf(f) > 0));
     return starts.concat(rest).slice(0, 6);
   }, [q]);
-  const exact = (SK.GOTRAS || []).find((g) => flFold(g[0]) === flFold(q));
+  const exact = (SK.GOTRAS || []).find((g) => flKeys(q).includes(flFold(g[0])) || (/[\u0C00-\u0C7F\u0900-\u097F]/.test(q) && g[1] === (/[\u0C00-\u0C7F]/.test(q) ? TR.toDeva(q.trim()) : q.trim())));
   const take = (g) => { setQ(g[0]); onChange(g[0]); setOpen(false); };
   return (
     <div className={"fl-auto" + (open && hits.length ? " open" : "")}>
