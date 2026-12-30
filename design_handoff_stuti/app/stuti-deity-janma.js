@@ -66,7 +66,7 @@ window.STUTI_DEITY_JANMA = (function () {
       tithi: { roman: "Vaiśākha · Śukla Navamī", deva: "वैशाख शुक्ल नवमी", tel: "వైశాఖ శుక్ల నవమి" },
       meta:  { roman: "Janaka and Sunayanā", deva: "जनक और सुनयना", tel: "జనకుడు, సునయన" },
       origin:  { roman: "Born of the Earth", deva: "पृथ्वी से जन्म", tel: "భూమి నుండి జన్మ" } },
-    { id: "rukmini-dvadashi", deity: "vishnu", form: "krishna", masa: M.vaisakha, ti: 11,
+    { id: "rukmini-dvadashi", deity: "devi", form: "devi", masa: M.vaisakha, ti: 11,
       name:  { roman: "Rukmiṇī Dvādaśī", deva: "रुक्मिणी द्वादशी", tel: "రుక్మిణీ ద్వాదశి" },
       tithi: { roman: "Vaiśākha · Śukla Dvādaśī", deva: "वैशाख शुक्ल द्वादशी", tel: "వైశాఖ శుక్ల ద్వాదశి" },
       meta:  { roman: "Bhīṣmaka of Vidarbha · Bhoja line", deva: "विदर्भ के भीष्मक · भोज वंश", tel: "విదర్భ భీష్మకుడు · భోజ వంశం" } },
