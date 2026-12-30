@@ -1013,6 +1013,7 @@ window.STUTI_L = (function () {
     masaAhead:  { roman: "The months ahead", deva: "आगामी मास", telugu: "రాబోయే మాసాలు" },
     masaLeft:   { roman: "days still to run", deva: "दिन शेष", telugu: "రోజులు మిగిలాయి" },
     masaKept:   { roman: "kept days", deva: "व्रत-दिन", telugu: "వ్రత దినాలు" },
+    masaIn:     { roman: "In this month", deva: "इस मास में", telugu: "ఈ మాసంలో" },
     masaNishtas:{ roman: "Niṣṭhas kept this month", deva: "इस मास के नियम", telugu: "ఈ మాసపు నియమాలు" },
     masaVrathaluHead: { roman: "Vratālu of the month", deva: "इस मास के व्रत", telugu: "ఈ మాసపు వ్రతాలు" },
     masaParvaHead: { roman: "Important dates", deva: "प्रमुख तिथियाँ", telugu: "ముఖ్యమైన రోజులు" },

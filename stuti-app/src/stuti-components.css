@@ -4547,7 +4547,21 @@ button.set-row:active{transform:scale(.99)}
 .cal-lenses.arranging .cal-lens{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .cal-lenses.arranging .cal-lens.dragging{opacity:.55}
 
-/* the month's sections are tabs: the tab names the section, so the card and its heading go */
-.masa-detail-page .lensbar.md-tabs{position:static;margin:14px -18px 12px;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+/* the month page: a list of what the month holds, and the chosen part open below */
+.masa-detail-page .md-orn{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:-4px 0 12px}
+.masa-detail-page .md-orn span{width:110px;height:1px;background:var(--gold);opacity:.55}
+.masa-detail-page .md-left{border-left:1px solid var(--line);padding-left:12px}
+.masa-detail-page .md-panel{margin:0 0 16px;border:1px solid color-mix(in oklab,var(--gold) 40%,transparent);border-radius:18px;background:var(--surface);overflow:hidden}
+.masa-detail-page .md-ph{display:flex;align-items:center;gap:10px;padding:12px 16px;background:color-mix(in oklab,var(--gold) 14%,var(--surface));color:var(--gold-deep);font-size:1.125rem;font-weight:600}
+.masa-detail-page .md-row{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;text-align:left;color:var(--ink);border-bottom:1px solid var(--line-2);user-select:none;-webkit-user-select:none}
+.masa-detail-page .md-row:last-of-type{border-bottom:0}
+.masa-detail-page .md-row-ic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:color-mix(in oklab,var(--gold) 12%,transparent);color:var(--gold-deep)}
+.masa-detail-page .md-row-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.masa-detail-page .md-row-tx b{font-size:1.125rem;line-height:1.35}
+.masa-detail-page .md-row-tx span{font-size:.875rem;line-height:1.45;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.masa-detail-page .md-row.on .md-row-ic{background:color-mix(in oklab,var(--gold) 28%,transparent)}
+.masa-detail-page .md-row.dragging{opacity:.55}
+.masa-detail-page .md-index:has(.lens-arrange-note) .md-row{touch-action:none;cursor:grab}
+.masa-detail-page .md-panel .md-tabbed{padding:6px 14px 12px}
 .masa-detail-page .md-tabbed .eyebrow{display:none}
 .masa-detail-page .md-tabbed :is(.md-card,.md-list){background:none;box-shadow:none;border:0;border-radius:0;padding:0;margin:0}

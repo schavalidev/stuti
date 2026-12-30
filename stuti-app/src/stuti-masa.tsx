@@ -174,13 +174,14 @@ function maDated(list, rng) {
   return list.map((v) => ({ v, d: maDateIn(v, rng) })).sort((a, b) => (a.d && b.d) ? a.d - b.d : a.d ? -1 : b.d ? 1 : 0);
 }
 
-const MA_TABS = [["gist", "significance"], ["nishta", "masaNishtas"], ["parva", "masaParvaHead"], ["nomu", "masaNomuHead"], ["vrata", "masaVrathaluHead"], ["parayana", "masaParayana"], ["dana", "masaDana"]].map(([id, key]) => ({ id, key }));
+const MA_TABS = [["gist", "significance", "book"], ["nishta", "masaNishtas", "list"], ["parva", "masaParvaHead", "calendar"], ["nomu", "masaNomuHead", "marigold"], ["vrata", "masaVrathaluHead", "kalasha"], ["parayana", "masaParayana", "lotus"], ["dana", "masaDana", "pray"]].map(([id, key, icon]) => ({ id, key, icon }));
 
 function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const S = STUTI, L = STUTI_L, MA = STUTI_MASA, LIB = STUTI_LIB;
   const m = MA.byId[masaId];
   /* one section at a time, as tabs, in the reciter's own order */
   const [sec, setSec] = React.useState(null);
+  const bodyRef = React.useRef(null);
   const arr = useLensArrange({ lenses: MA_TABS, storageKey: "stuti-masa-tab-order", lang });
   if (!m) return null;
   const font = maFont(lang);
@@ -192,6 +193,16 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const has = { gist: !!m.gist, nishta: !!(m.nishtas && m.nishtas.length), parva: parvas.length > 0, nomu: nomus.length > 0, vrata: vratas.length > 0, parayana: parayanas.length > 0, dana: !!m.dana };
   const tabs = arr.ordered.filter((t) => has[t.id]);
   const cur = (tabs.find((t) => t.id === sec) || tabs[0] || {}).id;
+  const curTab = tabs.find((t) => t.id === cur);
+  /* the line under each row is the section's own first words */
+  const names = (list, of) => list.map((x) => maP(of(x), lang)).join(" · ");
+  const peek = {
+    gist: has.gist ? maP(m.gist[0], lang) : "",
+    nishta: has.nishta ? names(m.nishtas, (n) => (n.span && MA.spans[n.span] ? MA.spans[n.span].name : n.name || {})) : "",
+    parva: names(parvas, (x) => x.v.name), nomu: names(nomus, (n) => n.name), vrata: names(vratas, (x) => x.v.name),
+    parayana: names(parayanas, (x) => x.name), dana: has.dana ? maP(m.dana, lang) : "",
+  };
+  const open = (id) => { setSec(id); setTimeout(() => bodyRef.current && bodyRef.current.scrollIntoView({ behavior: "smooth", block: "nearest" }), 30); };
   const prog = maProgress(m.idx);
   const rtu = maRtu(m.id);
 
@@ -203,6 +214,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
         <h1 className="topbar-title md-name display" style={{ fontFamily: font }}>{maP(m.name, lang)}</h1>
         <div style={{ width: 50 }} />
       </div>
+      <div className="md-orn" aria-hidden="true"><span /><Icon name="lotus" size={18} /><span /></div>
       <div className="lens-pad">
         <header className="md-hero">
           <div className="md-meta">
@@ -224,20 +236,26 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
 
         {rng && rng.adhikaShifted && <div className="vr-brief">{L.t("masaAdhikaNote", lang)}</div>}
 
-        <div className="lensbar md-tabs">
-          <div className="lensbar-track">
-            <div className={"lensbar-inner" + (arr.arranging ? " arranging" : "")} role="tablist">
-              {tabs.map((t) => (
-                <button key={t.id} role="tab" aria-selected={cur === t.id} data-lens={t.id} {...arr.pill(t.id)}
-                  className={"lens-pill" + (cur === t.id ? " on" : "") + (arr.dragId === t.id ? " dragging" : "")}
-                  onClick={() => { if (!arr.arranging) setSec(t.id); }}><span>{L.t(t.key, lang)}</span></button>
-              ))}
-            </div>
-          </div>
+        <div className="md-panel md-index">
+          <div className="md-ph"><Icon name="book" size={20} /><span style={{ fontFamily: font }}>{L.t("masaIn", lang)}</span></div>
+          {tabs.map((t) => (
+            <button key={t.id} type="button" data-lens={t.id} {...arr.pill(t.id)} aria-current={cur === t.id}
+              className={"md-row" + (cur === t.id ? " on" : "") + (arr.dragId === t.id ? " dragging" : "")}
+              onClick={() => { if (!arr.arranging) open(t.id); }}>
+              <span className="md-row-ic"><Icon name={t.icon} size={22} /></span>
+              <span className="md-row-tx">
+                <b style={{ fontFamily: font }}>{L.t(t.key, lang)}</b>
+                <span style={{ fontFamily: font }}>{peek[t.id]}</span>
+              </span>
+              <Icon name="chevron-right" size={18} />
+            </button>
+          ))}
           {arr.note}
         </div>
 
-        <div className="md-tabbed" role="tabpanel">
+        <div className="md-panel" ref={bodyRef}>
+        {curTab && <div className="md-ph"><Icon name={curTab.icon} size={20} /><span style={{ fontFamily: font }}>{L.t(curTab.key, lang)}</span></div>}
+        <div className="md-tabbed">
         {cur === "gist" && (
           <div className="md-card">
             <div className="eyebrow">{L.t("significance", lang)}</div>
@@ -325,6 +343,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
           </div>
         )}
 
+        </div>
         </div>
 
         <div className="vr-caveat">{L.t("masaNote", lang)}</div>

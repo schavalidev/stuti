@@ -429,7 +429,7 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
     const esc = (e) => { if (e.key === "Escape") exit(); };
     /* a press anywhere off the bar also leaves the mode: the pills swallow taps
        while arranging, so the way out must not depend on hitting one control */
-    const out = (e) => { if (!e.target.closest || !e.target.closest(".lensbar, .cal-lenses, .lens-arrange-note")) exit(); };
+    const out = (e) => { if (!e.target.closest || !e.target.closest(".lensbar, .cal-lenses, .md-index, .lens-arrange-note")) exit(); };
     window.addEventListener("keydown", esc);
     window.addEventListener("pointerdown", out, true);
     return () => { window.removeEventListener("keydown", esc); window.removeEventListener("pointerdown", out, true); };
@@ -447,7 +447,7 @@ function useLensArrange({ lenses, storageKey, lang = "deva" }) {
     if (!dragId) return;
     const move = (e) => {
       const el = document.elementFromPoint(e.clientX, e.clientY);
-      const over = el && el.closest && el.closest("[data-lens]:is(.lens-pill, .cal-lens)");
+      const over = el && el.closest && el.closest("[data-lens]:is(.lens-pill, .cal-lens, .md-row)");
       const overId = over && over.getAttribute("data-lens");
       if (!overId || overId === dragId) return;
       const next = orderRef.current.slice();
