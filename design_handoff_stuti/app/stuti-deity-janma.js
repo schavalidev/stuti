@@ -22,7 +22,7 @@ window.STUTI_DEITY_JANMA = (function () {
       meta:  { roman: "Śiva and Pārvatī", deva: "शिव और पार्वती", tel: "శివుడు, పార్వతి" } },
 
     /* ---- Śiva ---- */
-    { id: "kalabhairava-jayanti", deity: "shiva", form: "kalabhairava", masa: M.kartika, ti: 22, kala: "pradosha",
+    { id: "kalabhairava-jayanti", deity: "shiva", form: "kalabhairava", vrata: "kalabhairava-jayanti", masa: M.kartika, ti: 22, kala: "pradosha",
       name:  { roman: "Kālabhairava Jayantī", deva: "कालभैरव जयन्ती", tel: "కాలభైరవ జయంతి" },
       tithi: { roman: "Kārtika · Kṛṣṇa Aṣṭamī", deva: "कार्तिक कृष्ण अष्टमी", tel: "కార్తిక బహుళ అష్టమి" } },
     { id: "lingodbhava", deity: "shiva", form: "shiva", vrata: "shivaratri",
@@ -31,7 +31,7 @@ window.STUTI_DEITY_JANMA = (function () {
       origin:  { roman: "Unborn", deva: "अजन्मा", tel: "అజుడు" } },
 
     /* ---- Devī ---- */
-    { id: "annapurna-jayanti", deity: "devi", form: "annapurna", masa: M.margashirsha, ti: 14,
+    { id: "annapurna-jayanti", deity: "devi", form: "annapurna", vrata: "annapurna-jayanti", masa: M.margashirsha, ti: 14,
       name:  { roman: "Annapūrṇā Jayantī", deva: "अन्नपूर्णा जयन्ती", tel: "అన్నపూర్ణా జయంతి" },
       tithi: { roman: "Mārgaśīrṣa · Pūrṇimā", deva: "मार्गशीर्ष पूर्णिमा", tel: "మార్గశిర పౌర్ణమి" },
       meta:  { roman: "Himavān and Menā", deva: "हिमवान् और मेना", tel: "హిమవంతుడు, మేన" } },
@@ -41,14 +41,14 @@ window.STUTI_DEITY_JANMA = (function () {
     { id: "lalita-janma", deity: "devi", form: "lalita", vrata: "lalita-jayanti",
       name:  { roman: "Lalitā Jayantī", deva: "ललिता जयन्ती", tel: "లలితా జయంతి" },
       tithi: { roman: "Māgha · Pūrṇimā", deva: "माघ पूर्णिमा", tel: "మాఘ పౌర్ణమి" } },
-    { id: "lakshmi-jayanti", deity: "devi", form: "lakshmi", masa: M.phalguna, ti: 14,
+    { id: "lakshmi-jayanti", deity: "devi", form: "lakshmi", vrata: "lakshmi-jayanti", masa: M.phalguna, ti: 14,
       name:  { roman: "Lakṣmī Jayantī", deva: "लक्ष्मी जयन्ती", tel: "లక్ష్మీ జయంతి" },
       tithi: { roman: "Phālguna · Pūrṇimā", deva: "फाल्गुन पूर्णिमा", tel: "ఫాల్గుణ పౌర్ణమి" },
       meta:  { roman: "Bhṛgu and Khyāti", deva: "भृगु और ख्याति", tel: "భృగువు, ఖ్యాతి" },
       origin:  { roman: "Risen from the Ocean of Milk in another account · consort of Viṣṇu", deva: "अन्य कथा में क्षीरसागर से प्रकट · विष्णु की पत्नी", tel: "మరొక కథలో క్షీరసాగరం నుండి ఆవిర్భావం · విష్ణువు పత్ని" } },
 
     /* ---- Viṣṇu and the avatāras ---- */
-    { id: "matsya-jayanti", deity: "vishnu", form: "narayana", masa: M.caitra, ti: 2,
+    { id: "matsya-jayanti", deity: "vishnu", form: "narayana", vrata: "matsya-jayanti", masa: M.caitra, ti: 2,
       name:  { roman: "Matsya Jayantī", deva: "मत्स्य जयन्ती", tel: "మత్స్య జయంతి" },
       tithi: { roman: "Caitra · Śukla Tṛtīyā", deva: "चैत्र शुक्ल तृतीया", tel: "చైత్ర శుక్ల తదియ" },
       origin:  { roman: "Viṣṇu's avatāra", deva: "विष्णु का अवतार", tel: "విష్ణువు అవతారం" } },
@@ -74,11 +74,11 @@ window.STUTI_DEITY_JANMA = (function () {
       name:  { roman: "Narasiṁha Jayantī", deva: "नरसिंह जयन्ती", tel: "నరసింహ జయంతి" },
       tithi: { roman: "Vaiśākha · Śukla Caturdaśī", deva: "वैशाख शुक्ल चतुर्दशी", tel: "వైశాఖ శుక్ల చతుర్దశి" },
       origin:  { roman: "Viṣṇu's avatāra", deva: "विष्णु का अवतार", tel: "విష్ణువు అవతారం" } },
-    { id: "kurma-jayanti", deity: "vishnu", form: "narayana", masa: M.vaisakha, ti: 14,
+    { id: "kurma-jayanti", deity: "vishnu", form: "narayana", vrata: "kurma-jayanti", masa: M.vaisakha, ti: 14,
       name:  { roman: "Kūrma Jayantī", deva: "कूर्म जयन्ती", tel: "కూర్మ జయంతి" },
       tithi: { roman: "Vaiśākha · Pūrṇimā", deva: "वैशाख पूर्णिमा", tel: "వైశాఖ పౌర్ణమి" },
       origin:  { roman: "Viṣṇu's avatāra", deva: "विष्णु का अवतार", tel: "విష్ణువు అవతారం" } },
-    { id: "kalki-jayanti", deity: "vishnu", form: "narayana", masa: M.shravana, ti: 5, kala: "sayahna", tie: "second",
+    { id: "kalki-jayanti", deity: "vishnu", form: "narayana", vrata: "kalki-jayanti", masa: M.shravana, ti: 5, kala: "sayahna", tie: "second",
       name:  { roman: "Kalki Jayantī", deva: "कल्कि जयन्ती", tel: "కల్కి జయంతి" },
       tithi: { roman: "Śrāvaṇa · Śukla Ṣaṣṭhī", deva: "श्रावण शुक्ल षष्ठी", tel: "శ్రావణ శుక్ల షష్ఠి" },
       meta:  { roman: "Viṣṇuyaśas and Sumati", deva: "विष्णुयशस् और सुमति", tel: "విష్ణుయశస్, సుమతి" },
@@ -106,8 +106,8 @@ window.STUTI_DEITY_JANMA = (function () {
       meta:  { roman: "Vṛṣabhānu and Kīrtidā", deva: "वृषभानु और कीर्तिदा", tel: "వృషభానుడు, కీర్తిద" } },
     /* added on the user's ruling, 30 Dec 2026: Durgāṣṭamī is a Navarātri day, not a birth day,
        and Kālī Jayantī is kept on Janmāṣṭamī night by some calendars only (Yogamāyā born to Yaśodā) */
-    { id: "durgashtami", deity: "devi", form: "devi", masa: M.ashvina, ti: 7,
-      name:  { roman: "Durgāṣṭamī", deva: "दुर्गाष्टमी", tel: "దుర్గాష్టమి" },
+    { id: "durgashtami", deity: "devi", form: "devi", vrata: "durgashtami", masa: M.ashvina, ti: 7,
+      name:  { roman: "Durgā Aṣṭamī", deva: "दुर्गा अष्टमी", tel: "దుర్గా అష్టమి" },
       tithi: { roman: "Āśvayuja · Śukla Aṣṭamī", deva: "आश्विन शुक्ल अष्टमी", tel: "ఆశ్వయుజ శుక్ల అష్టమి" } },
     { id: "kali-jayanti", deity: "devi", form: "devi", vrata: "janmashtami",
       name:  { roman: "Kālī Jayantī", deva: "काली जयन्ती", tel: "కాళీ జయంతి" },
@@ -118,7 +118,7 @@ window.STUTI_DEITY_JANMA = (function () {
       tithi: { roman: "Bhādrapada · Śukla Dvādaśī", deva: "भाद्रपद शुक्ल द्वादशी", tel: "భాద్రపద శుక్ల ద్వాదశి" },
       meta:  { roman: "Kaśyapa and Aditi", deva: "कश्यप और अदिति", tel: "కశ్యపుడు, అదితి" },
       naks:  { roman: "Śravaṇa nakṣatra", deva: "श्रवण नक्षत्र", tel: "శ్రవణ నక్షత్రం" } },
-    { id: "dhanvantari-jayanti", deity: "vishnu", form: "narayana", masa: M.ashvina, ti: 27, kala: "pradosha",
+    { id: "dhanvantari-jayanti", deity: "vishnu", form: "narayana", vrata: "dhana-trayodashi", masa: M.ashvina, ti: 27, kala: "pradosha",
       name:  { roman: "Dhanvantarī Jayantī", deva: "धन्वन्तरि जयन्ती", tel: "ధన్వంతరి జయంతి" },
       tithi: { roman: "Āśvayuja · Kṛṣṇa Trayodaśī", deva: "आश्विन कृष्ण त्रयोदशी", tel: "ఆశ్వయుజ బహుళ త్రయోదశి" },
       origin:  { roman: "Risen from the Ocean of Milk", deva: "क्षीरसागर से प्रकट", tel: "క్షీరసాగరం నుండి ఆవిర్భావం" } },
@@ -136,7 +136,7 @@ window.STUTI_DEITY_JANMA = (function () {
       naks:  { roman: "Kṛttikā nakṣatra, the nurturing stars", deva: "कृत्तिका नक्षत्र, पालक तारे", tel: "కృత్తికా నక్షత్రం, పెంచిన తారలు" } },
 
     /* ---- Sūrya ---- */
-    { id: "gayatri-jayanti", deity: "devi", form: "gayatri", masa: M.jyeshtha, ti: 10,
+    { id: "gayatri-jayanti", deity: "devi", form: "gayatri", vrata: "gayatri-jayanti", masa: M.jyeshtha, ti: 10,
       name:  { roman: "Gāyatrī Jayantī", deva: "गायत्री जयन्ती", tel: "గాయత్రీ జయంతి" },
       tithi: { roman: "Jyeṣṭha · Śukla Ekādaśī", deva: "ज्येष्ठ शुक्ल एकादशी", tel: "జ్యేష్ఠ శుక్ల ఏకాదశి" },
       origin:  { roman: "The Gāyatrī metre personified", deva: "गायत्री छन्द का स्वरूप", tel: "గాయత్రీ ఛందం మూర్తి" } },

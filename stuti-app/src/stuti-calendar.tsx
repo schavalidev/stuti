@@ -163,7 +163,8 @@ function CalendarView({ go, lang = "deva" }) {
     }
     return arr;
   }, [cursor.y, cursor.m, loc, monthFestMap]);
-  const selFests = (V && monthFestMap[V.dayKey(sel)]) || [];
+  /* a span (Kārtika, a maṇḍala) is listed on its first day only, not on every day it runs (user, 30 Dec 2026) */
+  const selFests = ((V && monthFestMap[V.dayKey(sel)]) || []).filter((f) => !f.spanMid && !(f.dayNo > 1));
   const selMine = selFests.filter((f) => f.personal);
   const selTarp = useCM(() => { try { return TP.occasionsOn(sel, loc) || []; } catch (e) { return []; } }, [sel, loc]);
   /* one implementation, in STUTI_TARPANA — the door below this card reads the
