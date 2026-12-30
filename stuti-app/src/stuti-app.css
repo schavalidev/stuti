@@ -1029,6 +1029,16 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-leafbox .cal-leaf-d { font-size: 1.7rem !important; line-height: 1.05 !important; font-weight: 600; }
 .vr-leafbox .vr-leaf-y { font-size: 0.82rem !important; }
 .vr-leafbox .vr-when-away { font-size: 0.8rem !important; margin-top: 3px; }
+/* the date line under a rite's title (user, 30 Dec 2026) */
+.view .deity-hero-row .deity-hero-text { margin-right: 0 !important; }
+.view .deity-hero-row::before { right: 18px !important; }
+.view .deity-hero-row:has(.vr-dateline)::before { height: 104px; }
+.view .deity-hero-row:has(.vr-dateline) { min-height: 150px; }
+.vr-dateline { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 6px; color: #7a2e1c; }
+.vr-dl-y, .vr-dl-m { font-size: 1rem; }
+.vr-dl-d { font-size: 1.6rem; line-height: 1; }
+.vr-dl-dia { width: 8px; height: 8px; background: #b8862e; transform: rotate(45deg); flex: 0 0 8px; }
+.vr-dateline .vr-when-away { flex-basis: 100%; font-size: 0.8rem; color: var(--ink-2, #6b6258); margin-top: -2px; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
