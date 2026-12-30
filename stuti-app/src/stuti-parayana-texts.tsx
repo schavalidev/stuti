@@ -182,9 +182,10 @@ function orderFor(id: string, lang: string): Item[] {
   } else if (id === "hanuman-chalisa-mandala") {
     const h = bundled("hanuman", /c[aā]l[iī]s[aā]/i, /awadhi/i);
     if (h) out.push({ h, no: "" }); else add("hanuman/02", "");
+  } else if (id === "rudram-ekadasini") {
+    /* written into the corpus 5 Dec 2026; listed here at last (user, 30 Dec 2026) */
+    add("veda/taittiriya/08", ""); add("veda/taittiriya/09", "");
   }
-  /* rudram-ekadasini: the Namakam and Camakam are not in the library yet,
-     so nothing is listed */
   /* a day heading with nothing under it is dropped */
   return out.filter((it, i) => !("head" in it) || (out[i + 1] && !("head" in out[i + 1])));
 }
