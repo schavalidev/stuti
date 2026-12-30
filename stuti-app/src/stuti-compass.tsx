@@ -336,7 +336,6 @@ function CompassDial({ lang, loc }) {
      turned by the bearing alone — and on a device with no sensor the ring
      stands at zero and the needle reads off a fixed north, as on a map. */
   const rot = hd == null ? 0 : -hd;
-  const dirs = lang === "telugu" ? ["ఉ", "తూ"] : lang === "deva" ? ["उ", "पू"] : ["N", "E"];
   const deg = hd == null ? "" : " " + Math.round(hd) + "°";
   const fold = (s) => STUTI_TRANSLIT.fold(s);
   const qf = fold(q).trim();
@@ -350,13 +349,8 @@ function CompassDial({ lang, loc }) {
         aria-label={label + deg} aria-haspopup="dialog" aria-expanded={sheet}>
         <span className="cp-ring" style={{ transform: `rotate(${rot}deg)` }}>
           <span className="cp-n" />
-          <span className="cp-e" />
-          <span className="cp-l cp-l-n">{dirs[0]}</span>
-          <span className="cp-l cp-l-e">{dirs[1]}</span>
           {aim && <span className="cp-aim" style={{ transform: `rotate(${aim.bearing.toFixed(1)}deg)` }} />}
-          {sun && sun.alt > -0.833 && <span className="cp-sun" style={{ transform: `rotate(${sun.az.toFixed(1)}deg)` }} />}
         </span>
-        <span className="cp-pin" />
       </button>
       {sheet && (
         <Portal>

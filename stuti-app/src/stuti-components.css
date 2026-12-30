@@ -146,26 +146,17 @@ i, em, cite, var, dfn, address { font-style: normal; }
    (which sits later in the file and would otherwise force relative flow). */
 .locctl { position: relative; flex: none; display: inline-flex; align-items: center; gap: 8px; }
 /* the compass beside the place */
-/* an instrument, not a hint: an opaque enamel face in a gold bezel, a
-   two-tone needle pivoting on the pin, and four rose marks at the rim.
-   The ring's box is the face inside the 1.5px bezel — 35px, centre 17.5 —
-   so the needle is centred from 50% rather than measured from the top. */
-.cp-dial{position:relative;width:38px;height:38px;min-width:38px;padding:0;border-radius:50%;border:1.5px solid var(--gold);background:var(--surface);box-shadow:inset 0 0 0 2px var(--surface-2),0 1px 2px rgba(60,44,24,.18);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
+/* one needle on the same glass as the place chip beside it: no letters, no
+   rose, no enamel. North is the bright half; the chosen tīrtha is a gold
+   point at the rim. The sun is in the sheet, not on the face. */
+.cp-dial{position:relative;width:32px;height:32px;min-width:32px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
 .cp-ring{position:absolute;inset:0;transition:transform .25s ease-out}
-/* the rose marks sit on the diagonals, clear of the needle and the east dot */
-.cp-ring::before,.cp-ring::after{content:"";position:absolute;left:50%;top:2px;bottom:2px;width:1px;margin-left:-.5px;background:linear-gradient(var(--ink-faint) 0 4px,transparent 4px calc(100% - 4px),var(--ink-faint) calc(100% - 4px) 100%);transform:rotate(45deg)}
-.cp-ring::after{transform:rotate(-45deg)}
-.cp-n{position:absolute;left:50%;top:50%;width:2.5px;height:20px;margin-left:-1.25px;transform:translateY(-50%);background:linear-gradient(var(--accent-ink) 0 50%,var(--ink) 50% 100%);border-radius:1.25px}
-.cp-e{position:absolute;top:50%;right:3.5px;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:var(--gold)}
-.cp-l{position:absolute;font-size:.44rem;letter-spacing:.04em;line-height:1;color:var(--ink-soft);font-family:var(--font-ui);font-weight:600}
-.cp-l-n{left:50%;top:1px;transform:translateX(-50%)}
-.cp-l-e{top:50%;right:9px;transform:translateY(-50%)}
-.cp-pin{width:5px;height:5px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 1.5px var(--surface)}
-.cp-dial.live{border-color:var(--accent-ink)}
-.sky .cp-dial{background:var(--surface);border-color:var(--gold);box-shadow:inset 0 0 0 2px var(--surface-2),0 1px 3px rgba(0,0,0,.28)}
-/* the chosen tīrtha's needle: a gold pointer from the pin to the rim, turned
-   inside the ring so the heading it already carries is not applied twice */
-.cp-aim{position:absolute;left:50%;top:50%;width:0;height:0;margin-left:-3px;border-left:3px solid transparent;border-right:3px solid transparent;border-bottom:15px solid var(--gold);transform-origin:50% 100%;margin-top:-15px}
+.cp-n{position:absolute;left:50%;top:50%;width:8px;height:20px;margin:-10px 0 0 -4px;background:linear-gradient(var(--accent-ink) 0 50%,var(--ink-faint) 50% 100%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.sky .cp-dial{background:rgba(255,251,240,.16);border-color:rgba(255,251,240,.34);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.sky .cp-n{background:linear-gradient(#FFF7E8 0 50%,rgba(255,247,232,.42) 50% 100%)}
+.sky .cp-dial.live{border-color:#FFF7E8}
+.cp-aim{position:absolute;inset:0;pointer-events:none}
+.cp-aim::after{content:"";position:absolute;left:50%;top:1.5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--gold)}
 /* ---------- the tīrtha sheet (opened from the dial) ---------- */
 .cp-sheet{gap:0}
 .cp-sw{margin-top:12px}
@@ -210,10 +201,6 @@ i, em, cite, var, dfn, address { font-style: normal; }
 .tpl-card-src button{font:inherit;font-size:0.75rem;color:var(--accent-ink);font-weight:600;text-decoration:underline}
 .cp-mini-n{position:absolute;left:50%;top:50%;width:0;height:0;margin-left:-2.5px;margin-top:-11px;border-left:2.5px solid transparent;border-right:2.5px solid transparent;border-bottom:11px solid var(--accent-ink);transform-origin:50% 100%;transition:transform .25s ease-out}
 .cp-row.on .cp-mini-n{border-bottom-color:var(--gold)}
-/* the sun is a disc at the rim, not a needle: it is a body standing in a
-   direction, and the eye should not read it as something chosen or aimed at */
-.cp-sun{position:absolute;inset:0;transform-origin:50% 50%;pointer-events:none;transition:transform .25s ease-out}
-.cp-sun::after{content:"";position:absolute;left:50%;top:2.5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px var(--surface),0 0 3px 1px var(--accent-soft)}
 .cp-mini-s{position:absolute;inset:0;transform-origin:50% 50%;transition:transform .25s ease-out}
 .cp-mini-s::after{content:"";position:absolute;left:50%;top:2px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px var(--surface-2)}
 /* ---------- the rites, the sun and the pradakṣiṇā count ---------- */
