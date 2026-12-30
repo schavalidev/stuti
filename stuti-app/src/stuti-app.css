@@ -1231,6 +1231,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.par-head .deity-hero-text { flex: 1 1 auto !important; text-align: left !important; padding: 0 12px 0 22px !important; min-width: 0; }
 .view .vr-hero.par-head .deity-hero-epithet { white-space: normal; }
 .view .vr-hero.par-head .seal { margin-left: -40px; position: relative; z-index: 2; }
+/* the pill runs straight into the medallion, no curve at its right end (user, 31 Dec 2026) */
+.view .vr-hero.par-head .deity-hero-row::before { border-radius: 999px 0 0 999px !important; border-right: 0 !important; right: 70px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
