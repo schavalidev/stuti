@@ -303,7 +303,7 @@ function grahaPic(h) {
 /* the weekday's graha as its navagraha sticker (user, 30 Dec 2026) */
 const VARA_PHOTO = ["surya", "chandra", "mangala", "budha", "guru", "shukra", "shani"];
 function VaraGlyph({ idx = 0, size = 18 }) {
-  return <img className={"vara-photo vara-" + idx} src={"emblems/graha-" + (VARA_PHOTO[idx] || "surya") + ".png"} alt="" aria-hidden="true" width={size + 6} height={size + 6} />;
+  return <img className={"vara-photo vara-" + idx} src={idx === 3 ? "emblems/graha-mercury.jpg" /* Budha as the planet itself (user, 30 Dec 2026) */ : "emblems/graha-" + (VARA_PHOTO[idx] || "surya") + ".png"} alt="" aria-hidden="true" width={size + 6} height={size + 6} />;
 }
 function VaraGlyphDrawn({ idx = 0, size = 18 }) {
   const c = VARA_C[idx] || VARA_C[0];
