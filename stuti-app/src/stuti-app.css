@@ -1270,6 +1270,11 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .rd-occ-name { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
 .reader-topbar-name,
 .thread-strip-note>span { display: block !important; -webkit-line-clamp: unset !important; overflow: visible !important; }
+/* today's pañcāṅga grid: more room between glyph and text, less height per row (user, 31 Dec 2026) */
+.rhb-rows .rhb-row { column-gap: 14px !important; row-gap: 1px !important; padding-top: 9px !important; padding-bottom: 9px !important; align-items: center; }
+.rhb-rows .rhb-row-k { font-size: 0.875rem !important; line-height: 1.25; }
+.rhb-rows .rhb-row-v { font-size: 1.375rem !important; line-height: 1.2; }
+.rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-v { font-size: 1.375rem !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
