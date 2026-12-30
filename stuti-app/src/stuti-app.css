@@ -691,10 +691,10 @@ html[data-rtu="varsa"] .rhb-row[data-k="limbRtu"], html[data-rtu="varsa"] .pdrow
 html[data-rtu="grisma"] .rhb-row[data-k="limbRtu"], html[data-rtu="grisma"] .pdrow[data-k="limbRtu"] { --rhb-c: #D9822B; }
 html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow[data-k="limbRtu"] { --rhb-c: #B9773A; }
 /* the ayana sun travels the meridian: top to bottom in Dakṣiṇāyana, bottom to top in Uttarāyaṇa */
-@keyframes ayanaDown { 0% { transform: translateY(-7px); opacity: 0; } 15%,85% { opacity: 1; } 100% { transform: translateY(7px); opacity: 0; } }
+@keyframes ayanaDown { 0% { transform: translateY(-6px); opacity: 0.2; } 12%,88% { opacity: 1; } 100% { transform: translateY(6px); opacity: 0.2; } }
 .ayana-sun { transform-box: view-box; }
-.ayana-sun.ayana-down { animation: ayanaDown 3.6s ease-in-out infinite; }
-.ayana-sun.ayana-up { animation: ayanaDown 3.6s ease-in-out infinite reverse; }
+.ayana-sun.ayana-down { animation: ayanaDown 5s ease-in-out infinite; }
+.ayana-sun.ayana-up { animation: ayanaDown 5s ease-in-out infinite reverse; }
 @media (prefers-reduced-motion: reduce) { .ayana-sun { animation: none !important; } }
 /* the month's glyph is tonight's moon itself, in its true phase; it does not rock */
 .rhb-row[data-k="limbMasa"] .moonp, .pdrow[data-k="limbMasa"] .moonp { animation: none !important; filter: drop-shadow(0 0 2px rgba(108,127,176,0.45)); }
@@ -753,6 +753,7 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 /* the month tag waxes and wanes like the moon: a soft shadow crosses it and withdraws */
 @property --mx-phase { syntax: "<percentage>"; inherits: false; initial-value: 120%; }
 @keyframes monthPhase { 0% { --mx-phase: 160%; } 50% { --mx-phase: -60%; } 100% { --mx-phase: 160%; } }
+.rhb-row[data-k="limbAyana"] .rhb-row-k svg, .pdrow[data-k="limbAyana"] .pdrow-k svg { width: 23px; height: 23px; margin: -3px 0; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

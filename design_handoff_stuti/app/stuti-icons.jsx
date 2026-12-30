@@ -75,7 +75,7 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
     /* the six seasons' glyphs (user, 30 Dec 2026) */
     /* the ayana: the sun sliding along the meridian line — down in Dakṣiṇāyana, up in Uttarāyaṇa */
     case "ayana-down":
-    case "ayana-up": return <svg {...p}><path d="M12 2.5v19" strokeWidth="1.3" strokeDasharray="1.5 2.2" /><g className={"ayana-sun " + name}><circle cx="12" cy="12" r="3.4" fill="currentColor" stroke="none" /><path d="M12 6.6v-1.2M12 18.6v-1.2M6.6 12h-1.2M18.6 12h-1.2" strokeWidth="1.3" /></g></svg>;
+    case "ayana-up": return <svg {...p} style={{ overflow: "visible" }}><path d="M12 1.5v21" strokeWidth="1.1" strokeDasharray="1.4 2" opacity="0.6" /><g className={"ayana-sun " + name}><circle cx="12" cy="12" r="3.6" fill="#F0B429" stroke="#C98A1E" strokeWidth="0.8" />{[0, 45, 90, 135, 180, 225, 270, 315].map((d) => <path key={d} d="M12 7.2V4.8" stroke="#E39A1E" strokeWidth="1.7" strokeLinecap="round" transform={"rotate(" + d + " 12 12)"} />)}</g></svg>;
     /* sunrise and sunset: the sun climbing out of, or sinking into, the horizon */
     case "sunrise":
     case "sunset": return <svg {...p} style={{ overflow: "visible" }}><defs><clipPath id={"hz-" + name}><rect x="0" y="-6" width="24" height="23" /></clipPath></defs><g clipPath={"url(#hz-" + name + ")"}><g className={"hz-sun hz-" + name}><circle cx="12" cy="16" r="4.6" fill="currentColor" stroke="none" /><path className="hz-rays" d="M12 8.6V7M6.8 10.8l-1.1-1.1M17.2 10.8l1.1-1.1M4.6 16H3M21 16h-1.6" strokeWidth="1.5" /></g></g><path d="M2 17h20" strokeWidth="1.6" /><path d="M6 20h12" strokeWidth="1.2" opacity="0.55" /></svg>;
