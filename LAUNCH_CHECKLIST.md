@@ -648,3 +648,5 @@ page also shows a "Vidhānam — soon" pill because no entry sets `vidhiText`.
       with the Rāma Stuti; corrected, and the designer should carry the new gist
 - [ ] **Tell the designer** two text fixes now carried by fix-parayana-seam.mjs: Bhāgavata month
       "about eleven adhyāyas a day", VSN Ekādaśī "once each fortnight"
+
+- [ ] Feature video: screen-record each feature on the phone (~30 s each), stitch in Descript with captions and music; shot list drawn from the changelog. (Added 30 Dec 2026, after launch work.)
