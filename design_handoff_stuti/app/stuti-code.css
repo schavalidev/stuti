@@ -288,4 +288,9 @@
 /* the deity page's head borrows the vrata tab's: the medallion sits right of the search */
 .gs-deity-head { position: relative; margin: 4px 0 6px; }
 .gs-deity-head .gs-wm-vrata .emblem-img, .gs-deity-head .gs-wm-vrata img { width: 88%; height: 88%; object-fit: contain; }
-.gs-deity-head .vr-find-side { margin: 0; }
+.gs-head-medal { position: relative; padding-right: 128px; min-height: 120px; }
+.gs-head-medal .gs-wm-vrata { top: 0; right: 0; width: 116px; height: 116px; }
+.gs-head-medal .gs-wm-vrata .emblem-img, .gs-head-medal .gs-wm-vrata img { width: 88%; height: 88%; object-fit: contain; }
+/* the view is a flex column: without this the head shrinks to nothing and the tabs ride over the search */
+.gs-deity-head { flex-shrink: 0; margin: 0 0 10px; }
+.gs-head-medal { flex-shrink: 0; }

@@ -544,16 +544,16 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <button className="icon-btn gs-back" onClick={() => go(backView, { from: retView })} aria-label={STUTI_L.a("aBackDeities")}>
         <Icon name="back" />
       </button>
-      <header className="gs-head gs-head-nb">
+      <header className="gs-head gs-head-nb gs-head-medal">
+        <div className="gs-wm gs-wm-nomu gs-wm-vrata"><Emblem d={deity} variant="ink" /></div>
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
         <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">· {L.hymnsCount(allHymns.length)}</span></div>
         <div className="gs-rule" />
       </header>
 
       {/* the vrata tab's head: search beside the medallion (user, 30 Dec 2026) */}
-      <div className="nomu-lens-head gs-deity-head">
-        <div className="gs-wm gs-wm-nomu gs-wm-vrata"><Emblem d={deity} variant="ink" /></div>
-        <div className="vr-find vr-find-compact vr-find-side gs-find">
+      <div className="gs-deity-head">
+        <div className="vr-find vr-find-compact gs-find">
           <div className="search-field search-field-sm">
             <Icon name="search" size={17} />
             <input className="search-input" type="search" value={q} onChange={e => setQ(e.target.value)}
