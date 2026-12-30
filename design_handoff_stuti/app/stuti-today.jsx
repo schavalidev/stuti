@@ -16,6 +16,20 @@
    ============================================================ */
 const { useState: useStateT, useEffect: useEffectT } = React;
 
+/* a chapter row shows only the chapter's own name: the work and kāṇḍa it
+   repeats are dropped, and so is a Latin gloss after the name (user, 30 Dec 2026) */
+function chapName(t) {
+  let best = String(t || "");
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
+    best = tail;
+  }
+  return best.replace(/\s*,.*$/, ""); /* only the name's first part (user, 30 Dec 2026) */
+}
+
 function TodayBand({ go, lang = "deva" }) {
   const L = window.STUTI_L, C = window.STUTI_CUES;
   const [, bump] = useStateT(0);
@@ -81,13 +95,13 @@ function TodayBand({ go, lang = "deva" }) {
         if (o.kind === "vow") {
           if (o.vkind === "japa") return row(o.id, japaVowName(o.deity, o.label), L.t("bandVow", lang), malaHas(o.deity) ? () => goJapa(o.deity) : null, null, "mala");
           const h = hymnOf(o.hymn); if (!h) return null;
-          return row(o.id, L.hymnTitle(h, lang), L.t("bandVow", lang),
+          return row(o.id, chapName(L.hymnTitle(h, lang)), L.t("bandVow", lang),
             () => go("reader", { deity: h.deity, hymn: h.id, from: "daily" }), null, "diya");
         }
         if (o.kind === "plan") {
           const h = hymnOf(o.hymn); if (!h) return null;
           const note = L.t("digestPlanDay", lang).replace("{n}", o.day) + (o.days ? " / " + o.days : "") + since("plan", o.ref);
-          return row(o.id, L.hymnTitle(h, lang), note, () => go("plan", { plan: o.hymn, from: "daily" }), null, "diya");
+          return row(o.id, chapName(L.hymnTitle(h, lang)), note, () => go("plan", { plan: o.hymn, from: "daily" }), null, "diya");
         }
         if (o.kind === "japa") return row(o.id, L.t("bandJapa", lang), L.t("bandJapaNote", lang) + since("japa", o.ref), () => go("japa"), null, "mala");
         if (o.kind === "mytithi") {
