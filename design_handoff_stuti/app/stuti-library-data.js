@@ -54,24 +54,49 @@ window.STUTI_LIB = (function () {
 
   /* ---------------- AUTHOR lens ---------------- */
   /* fold a `by` string to a primary attribution (drop "· source" tails) */
-  function primaryAuthor(by) {
-    if (!by) return "Traditional";
-    if (norm(by).includes("traditional")) return "Traditional";
-    const a = by.split("·")[0].trim();
-    return a || "Traditional";
+  /* Named composers only (user, 30 Dec 2026). A `by` line is free prose —
+     "Vedavyāsa, by tradition.", "Traditionally attributed to Ādi Śaṅkarācārya"
+     — so it is matched against this list, earliest name in the line winning.
+     Traditional and anonymous texts are not an author and are left out, and
+     so are chapters of a long work (a corpus id of three parts, such as
+     mahabharata/01_adi/006): those are read through Pārāyaṇa, and two
+     thousand adhyāyas would bury Vyāsa's stotras. */
+  const AUTHORS = [
+    { id: "shankara",   re: /śaṅkara|shankara/i,           roman: "Ādi Śaṅkarācārya",         deva: "आदि शङ्कराचार्य",        tel: "ఆది శంకరాచార్య" },
+    { id: "vyasa",      re: /vyāsa/i,                       roman: "Vedavyāsa",                deva: "वेदव्यास",               tel: "వేదవ్యాస" },
+    { id: "valmiki",    re: /vālmīki/i,                     roman: "Vālmīki",                  deva: "वाल्मीकि",               tel: "వాల్మీకి" },
+    { id: "tulasi",     re: /tuls[iī]|tulas[iī]/i,          roman: "Gosvāmī Tulasīdāsa",       deva: "गोस्वामी तुलसीदास",      tel: "గోస్వామి తులసీదాస" },
+    { id: "bhattatiri", re: /bhaṭṭatiri/i,                  roman: "Nārāyaṇa Bhaṭṭatiri",      deva: "नारायण भट्टतिरि",        tel: "నారాయణ భట్టతిరి" },
+    { id: "vasudev",    re: /vāsudevānanda/i,               roman: "Vāsudevānanda Sarasvatī",  deva: "वासुदेवानन्द सरस्वती",    tel: "వాసుదేవానంద సరస్వతీ" },
+    { id: "desika",     re: /vedānta deśika/i,              roman: "Vedānta Deśika",           deva: "वेदान्त देशिक",          tel: "వేదాంత దేశిక" },
+    { id: "ashtavakra", re: /aṣṭāvakra/i,                   roman: "Aṣṭāvakra",                deva: "अष्टावक्र",              tel: "అష్టావక్ర" },
+    { id: "appayya",    re: /appayya/i,                     roman: "Appayya Dīkṣita",          deva: "अप्पय्य दीक्षित",         tel: "అప్పయ్య దీక్షిత" },
+    { id: "vallabha",   re: /vallabhācārya/i,               roman: "Vallabhācārya",            deva: "वल्लभाचार्य",            tel: "వల్లభాచార్య" },
+    { id: "kalidasa",   re: /kālidāsa/i,                    roman: "Kālidāsa",                 deva: "कालिदास",               tel: "కాళిదాస" },
+    { id: "pushpadanta",re: /puṣpadanta/i,                  roman: "Puṣpadanta",               deva: "पुष्पदन्त",              tel: "పుష్పదంత" },
+    { id: "andal",      re: /āṇṭāḷ|āṇḍāḷ|godā devi/i,       roman: "Āṇḍāḷ",                    deva: "आण्डाळ्",               tel: "ఆండాళ్" },
+    { id: "jagannatha", re: /jagannātha/i,                  roman: "Paṇḍitarāja Jagannātha",   deva: "पण्डितराज जगन्नाथ",      tel: "పండితరాజ జగన్నాథ" },
+    { id: "nrsimha",    re: /śivābhinava nṛsiṁha/i,         roman: "Śivābhinava Nṛsiṁha Bhāratī", deva: "शिवाभिनव नृसिंह भारती", tel: "శివాభినవ నృసింహ భారతీ" },
+    { id: "agastya",    re: /agastya/i,                     roman: "Agastya",                  deva: "अगस्त्य",                tel: "అగస్త్య" },
+    { id: "parashara",  re: /parāśara bhaṭṭar/i,            roman: "Parāśara Bhaṭṭar",         deva: "पराशर भट्टर्",            tel: "పరాశర భట్టర్" },
+  ];
+  function authorOf(h) {
+    if (!h || !h.by || (h.corpus && h.corpus.split("/").length > 2)) return null;
+    const by = String(h.by).slice(0, 160);
+    if (/^(traditional|anonymous|unattributed|no |not )/i.test(by) && !/attributed to/i.test(by)) return null;
+    let best = null, at = 1e9;
+    for (const a of AUTHORS) { const m = by.search(a.re); if (m !== -1 && m < at) { at = m; best = a; } }
+    return best;
   }
+  const primaryAuthor = (by) => { const a = authorOf({ by }); return a ? a.roman : "Traditional"; };
   function authorList() {
     const counts = {};
-    S.hymns.forEach((h) => { const a = primaryAuthor(h.by); counts[a] = (counts[a] || 0) + 1; });
-    return Object.keys(counts)
-      .sort((a, b) => {
-        if (a === "Traditional") return 1;
-        if (b === "Traditional") return -1;
-        return counts[b] - counts[a] || a.localeCompare(b);
-      })
-      .map((a) => ({ author: a, count: counts[a] }));
+    S.hymns.forEach((h) => { const a = authorOf(h); if (a) counts[a.id] = (counts[a.id] || 0) + 1; });
+    return AUTHORS.filter((a) => counts[a.id]).map((a) => ({ ...a, author: a.id, count: counts[a.id] }))
+      .sort((a, b) => b.count - a.count || a.roman.localeCompare(b.roman));
   }
-  const hymnsByAuthor = (a) => S.hymns.filter((h) => primaryAuthor(h.by) === a);
+  const hymnsByAuthor = (id) => S.hymns.filter((h) => { const a = authorOf(h); return a && a.id === id; });
+  const authorById = (id) => AUTHORS.find((a) => a.id === id);
 
   /* ---------------- OCCASION lens ---------------- */
   /* weekday → deity (STUTI.weekday), with day names in three scripts */
@@ -159,7 +184,7 @@ window.STUTI_LIB = (function () {
     // type
     typeList, hymnsOfType, siblingsOf, TYPE_LABELS, typeLabel,
     // author
-    authorList, hymnsByAuthor, primaryAuthor,
+    authorList, hymnsByAuthor, primaryAuthor, authorById,
     // weekday plan (still used by the deity-of-the-day reference)
     weekPlan, todayIdx, resolveStotras,
     // practices

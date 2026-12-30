@@ -219,6 +219,50 @@ function TypeLens({ go, lang, onOpen }) {
   );
 }
 
+/* By author: the named composers, each opening onto their texts (user, 30 Dec 2026) */
+function AuthorLens({ lang, onOpen }) {
+  const L = window.STUTI_L, LIB = window.STUTI_LIB;
+  const list = LIB.authorList();
+  return (
+    <div className="lens-pad">
+      <div className="lens-list">
+        {list.map((a, i) => (
+          <button key={a.id} className="lens-row" style={{ animationDelay: `${i * 35}ms` }} onClick={() => onOpen(a.id)}>
+            <div className="lens-row-body">
+              <div className="lens-row-name display" style={{ fontFamily: L.font(lang) }}>{pick3({ roman: a.roman, deva: a.deva, tel: a.tel }, lang)}</div>
+            </div>
+            <span className="lens-row-count">{a.count}</span>
+            <span className="lens-row-chev"><Icon name="chev" size={18} /></span>
+          </button>
+        ))}
+      </div>
+      <div style={{ height: 32 }} />
+    </div>
+  );
+}
+
+function AuthorDetail({ authorId, go, lang, onBack }) {
+  const L = window.STUTI_L, LIB = window.STUTI_LIB;
+  const a = LIB.authorById(authorId);
+  const hymns = LIB.hymnsByAuthor(authorId);
+  return (
+    <div className="view libhub scroll">
+      <div className="topbar">
+        <button className="icon-btn" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
+        <div className="topbar-title display" style={{ fontFamily: L.font(lang) }}>{a ? pick3({ roman: a.roman, deva: a.deva, tel: a.tel }, lang) : ""}</div>
+        <div style={{ width: 50 }} />
+      </div>
+      <div className="lens-pad">
+        <div className="lens-detail-head"><span className="eyebrow">{hymns.length} {L.t("hymns", lang)}</span></div>
+        <div className="hymn-list">
+          {hymns.map((h, i) => <HymnRow key={h.id} h={h} go={go} lang={lang} i={i} />)}
+        </div>
+        <div style={{ height: 40 }} />
+      </div>
+    </div>
+  );
+}
+
 function TypeDetail({ typeKey, go, lang, onBack }) {
   const L = window.STUTI_L, LIB = window.STUTI_LIB;
   /* order by the declared `sort` (decoupled from the id number), then keep
@@ -253,12 +297,14 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
 /* ---------------- The hub ---------------- */
 const LENSES = [
   { id: "deity",    key: "lensDeity",    icon: "grid" },
-  { id: "type",     key: "lensType",     icon: "list" },
-  { id: "masa",     key: "lensMasa",     icon: "moon" },
   { id: "vrata",    key: "lensVrata",    icon: "md-kalash" },
   { id: "festival", key: "lensFestival", icon: "diya" },
   { id: "nomu",     key: "lensNomu",     icon: "vayanam" },
   { id: "parayana", key: "parayana",     icon: "book" },
+  /* māsa, type and author last (user, 30 Dec 2026) */
+  { id: "masa",     key: "lensMasa",     icon: "moon" },
+  { id: "type",     key: "lensType",     icon: "list" },
+  { id: "author",   key: "lensAuthor",   icon: "pen" },
 ];
 
 /* `lens` and `sub` are owned by App, not by this component. The hub is
@@ -518,7 +564,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
   const viewRef = React.useRef(null);
   const trackRef = React.useRef(null);
   const effLens = (lens === "nomu" && lang === "deva") ? "vrata" : lens;
-  const arr = useLensArrange({ lenses: LENSES, storageKey: "stuti-library-lens-order", lang });
+  const arr = useLensArrange({ lenses: LENSES, storageKey: "stuti-library-lens-order-2", lang });
   const swipeLenses = arr.ordered.filter((l) => l.id !== "nomu" || lang !== "deva");
   const pickLens = React.useCallback((id) => { setLens(id); setSub(null); }, [setLens, setSub]);
   useLensSwipe({ viewRef, trackRef, lenses: swipeLenses, lens: effLens, onChange: pickLens, disabled: !!sub || arr.arranging });
@@ -530,6 +576,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
     if (sub.kind === "parayana") return <window.ParayanaDetail parayanaId={sub.key} go={go} lang={lang} onBack={back} />;
     if (sub.kind === "vrata") return <window.VrataDetail vrataId={sub.key} go={go} lang={lang} onBack={back} />;
     if (sub.kind === "nomu") return <window.NomuDetail nomuId={sub.key} go={go} lang={lang} onBack={back} />;
+    if (sub.kind === "author") return <AuthorDetail authorId={sub.key} go={go} lang={lang} onBack={back} />;
     if (sub.kind === "masa") return <window.MasaDetail masaId={sub.key} go={go} lang={lang} onBack={back} onOpen={(kind, key) => setSub({ kind, key })} />;
   }
 
@@ -541,6 +588,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
   else if (lens === "festival") body = <window.FestivalLens go={go} lang={lang} onOpen={(k) => setSub({ kind: "vrata", key: k })} />;
   else if (lens === "nomu") body = <window.NomuLens go={go} lang={lang} onOpen={(k) => setSub({ kind: "nomu", key: k })} />;
   else if (lens === "parayana") body = <window.ParayanaLens go={go} lang={lang} onOpen={(k) => setSub({ kind: "parayana", key: k })} />;
+  else if (lens === "author") body = <AuthorLens lang={lang} onOpen={(k) => setSub({ kind: "author", key: k })} />;
   else if (lens === "masa") body = <window.MasaLens go={go} lang={lang} onOpen={(k) => setSub({ kind: "masa", key: k })} />;
   /* deity is the default and the fallback — an unrecognised lens must still
      render a library rather than an empty screen */
