@@ -119,12 +119,10 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
               <div className="deity-hero-epithet">{parP(p.source, lang)}</div>
+              <div className="deity-hero-epithet par-count">{parP(p.span, lang)}</div>
             </div>
           </div>
           {/* no tagline under a pārāyaṇa's title: it said nothing the page does not (user, 30 Dec 2026) */}
-          <div className="vr-meta">
-            <span>{parP(p.span, lang)}</span>
-          </div>
         </header>
         <ParayanaVidhi p={p} go={go} lang={lang} />
 
