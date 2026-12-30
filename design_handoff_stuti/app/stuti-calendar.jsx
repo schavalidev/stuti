@@ -323,7 +323,7 @@ function CalendarView({ go, lang = "deva" }) {
 
   const arr = window.useLensArrange({ lenses: [["panchanga", L.t("calendar", lang)], ["tithis", window.ttT("cap", lang)], ["pitru", window.piT ? window.piT("cap", lang) : "Pitṛ"], ["tarpana", window.piT ? window.piT("title", lang) : "Tarpaṇa"]].map(([id, label]) => ({ id, label })), storageKey: "stuti-calendar-lens-order", lang });
   return (
-    <div className="view cal-view scroll">
+    <div className={"view cal-view scroll" + (lens === "pitru" || lens === "tarpana" ? " cal-nomonth" : "")}>{/* the pitṛ tabs are lists, so no month above them (user, 30 Dec 2026) */}
       <div className="topbar">
         <div className="topbar-title display">{L.t("calendar", lang)}</div>
         <div style={{ display: "flex", alignItems: "center", gap: 4, marginLeft: "auto", marginRight: 26 }}>
