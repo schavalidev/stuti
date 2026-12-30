@@ -163,7 +163,7 @@ function CalendarView({ go, lang = "deva" }) {
       const fests = (V && monthFestMap[V.dayKey(date)]) || [];
       /* the house's own days and the tarpaṇa days are read here so the grid can
          mark them, which no lens could do while they lived in lists below */
-      const mine = fests.some((f) => f.personal);
+      const mineF = fests.find((f) => f.personal); const mine = mineF ? ((mineF.rec && mineF.rec.kind) || "other") : false;
       let tarp = false;
       try { tarp = !!(TP && TP.occasionsOn(date, loc) || []).length; } catch (e) {}
       /* a quiet span (a dīkṣā, a month of lamps) is listed on each of its days
@@ -502,8 +502,8 @@ function CalendarView({ go, lang = "deva" }) {
               {lens === "panchanga" && !fest && vrata && <span className="cal-dot" />}
               {/* the house's own days stay faintly marked under the pañcāṅga,
                   so they are seen before anyone thinks to tap a tab */}
-              {lens === "panchanga" && mine && <span className="cal-dot cal-dot-mine is-faint" />}
-              {lens === "tithis" && mine && <span className="cal-dot cal-dot-mine" />}
+              {lens === "panchanga" && mine && <span className={"cal-dot cal-dot-mine is-faint is-" + mine} />}
+              {lens === "tithis" && mine && <span className={"cal-dot cal-dot-mine is-" + mine} />}
               {(lens === "pitru" || lens === "tarpana") && tarp && <span className="cal-dot cal-dot-pitru" />}
             </span>
           </button>

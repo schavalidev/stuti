@@ -821,7 +821,11 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .tt-who-img { filter: grayscale(1) sepia(.35); }
 .tt-row-name .tt-pinda, .cal-mine-item .tt-pinda { width: 36px !important; height: 36px !important; vertical-align: -11px; margin: 0 6px 0 0; display: inline-block; }
 /* each kind of one's own tithi has its own leaf colour (user, 30 Dec 2026) */
-.cal-leaf.is-janma { border-color: #d9a441; }
-.cal-leaf.is-janma .cal-leaf-m { background: #c9822b; }
-.cal-leaf.is-shraddha { border-color: #9a9488; }
-.cal-leaf.is-shraddha .cal-leaf-m { background: #6b6558; }
+.cal-leaf.is-janma { border-color: #e8902e; }
+.cal-leaf.is-janma .cal-leaf-m { background: #d9731a; }
+.cal-leaf.is-shraddha { border-color: #7d838c; }
+.cal-leaf.is-shraddha .cal-leaf-m { background: #474d56; }
+/* the grid dots wear the same colours as the leaves */
+.cal-dot-mine.is-janma { background: #d9731a !important; }
+.cal-dot-mine.is-shraddha { background: #474d56 !important; }
+.cal-dot-mine.is-other { background: var(--accent-ink) !important; }
