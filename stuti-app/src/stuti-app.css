@@ -1291,6 +1291,14 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.par-head .deity-hero-row::before { height: calc(100% - 8px) !important; min-height: 76px; }
 .view .vr-hero.par-head .deity-hero-text { padding-top: 10px !important; padding-bottom: 10px !important; }
 .view .vr-hero.par-head:has(> .hero-back-l) { padding-top: 46px !important; padding-bottom: 6px !important; }
+/* pārāyaṇa list: a diya beside each, lit once taken up; header counter (user, 31 Dec 2026) */
+.par-row { display: flex; align-items: center; gap: 6px; }
+.par-row .par-item { flex: 1 1 auto; min-width: 0; }
+.par-diya { flex: 0 0 36px; width: 36px; height: 36px; border: 0; background: transparent; border-radius: 50%; display: grid; place-items: center; color: #b9a98f; opacity: .55; cursor: pointer; }
+.par-diya.lit { color: #d9822b; opacity: 1; background: #fbecd6; }
+.view .vr-hero.par-head .par-cd { position: relative; z-index: 2; flex: 0 0 64px; width: 64px; height: 64px; margin-right: -24px; border-radius: 50%; background: #fffdf8; border: 1.5px solid #c9ad84; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; color: #7a5a2e; }
+.par-cd-day { font-size: 11.5px; }
+.par-cd-n { font-size: 15px; font-weight: 600; color: #1d1712; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

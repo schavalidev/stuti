@@ -5,7 +5,7 @@ import { useLensArrange } from "./stuti-library";
 import { DeityLink, Icon, Seal, deityStyle } from "./stuti-icons";
 import { STUTI_PARAYANA } from "./stuti-parayana-data";
 import { STUTI_TRANSLIT } from "./stuti-translit";
-import { ParayanaTexts, ParayanaVidhi } from "./stuti-parayana-texts";
+import { ParayanaTexts, ParayanaVidhi, PAR_RUN, useParRun, parTotal } from "./stuti-parayana-texts";
 import { VoiceButton } from "./stuti-voice";
 
 /* ============================================================
@@ -79,7 +79,10 @@ function ParayanaLens({ go, lang, onOpen }) {
               <div className="par-stitch" aria-hidden="true"><i /><i /><i /><i /></div>
               <div className="par-leaf par-leaf-list">
                 {(hits || P.list).filter((p) => p.deity === id).map((p) => (
-                  <button key={p.id} className="par-item" style={{ fontFamily: parFont(lang) }} onClick={() => onOpen(p.id)}>{parP(p.name, lang)}</button>
+                  <div key={p.id} className="par-row">
+                    <button className="par-item" style={{ fontFamily: parFont(lang) }} onClick={() => onOpen(p.id)}>{parP(p.name, lang)}</button>
+                    <ParDiya id={p.id} lang={lang} />
+                  </div>
                 ))}
               </div>
             </div>
@@ -88,6 +91,37 @@ function ParayanaLens({ go, lang, onOpen }) {
       </div>
       <div className="vr-caveat">{L.t("parayanaCaveat", lang)}</div>
       <div style={{ height: 32 }} />
+    </div>
+  );
+}
+
+/* the diya beside a pārāyaṇa: tap to take it up (lit), tap again to lay it down (user, 31 Dec 2026) */
+const PD_L: Record<string, [string, string, string]> = {
+  roman: ["Begin this pārāyaṇa", "Stop this pārāyaṇa?", "Day"],
+  deva: ["यह पारायण आरम्भ करें", "यह पारायण रोकें?", "दिन"],
+  tel: ["ఈ పారాయణ మొదలుపెట్టండి", "ఈ పారాయణ ఆపాలా?", "వ రోజు"],
+};
+const pdl = (lang: string) => PD_L[lang === "telugu" || lang === "tel" ? "tel" : lang === "roman" ? "roman" : "deva"];
+function ParDiya({ id, lang }: { id: string; lang: string }) {
+  const r = useParRun(id);
+  const t = pdl(lang);
+  return (
+    <button type="button" className={"par-diya" + (r ? " lit" : "")} aria-pressed={!!r} aria-label={t[0]}
+      onClick={(e) => { e.stopPropagation(); if (!r) PAR_RUN.start(id); else if (window.confirm(t[1])) PAR_RUN.stop(id); }}>
+      <Icon name="diya" size={22} />
+    </button>
+  );
+}
+/* the day and the chapters read, in a circle beside the title, once the pārāyaṇa is taken up */
+function ParCounter({ id, lang }: { id: string; lang: string }) {
+  const r = useParRun(id);
+  if (!r) return null;
+  const all = parTotal(id, lang), n = r.read.filter((h) => all.includes(h)).length;
+  const t = pdl(lang), d = PAR_RUN.day(r);
+  return (
+    <div className="par-cd" aria-label={t[0]}>
+      <span className="par-cd-day">{t[2] === "వ రోజు" ? d + "వ రోజు" : t[2] + " " + d}</span>
+      <span className="par-cd-n">{n} / {all.length}</span>
     </div>
   );
 }
@@ -121,6 +155,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
               {/* source on the first line, counts on the second; each wraps only between whole phrases (user, 31 Dec 2026) */}
               {[parP(p.source, lang), parP(p.span, lang)].filter(Boolean).map((ln, j) => <div key={j} className="deity-hero-epithet par-one">{ln.split(" · ").map((x, i) => <React.Fragment key={i}>{i > 0 && " · "}<span className="par-bit">{x}</span></React.Fragment>)}</div>)}
             </div>
+            <ParCounter id={p.id} lang={lang} />
           </div>
           {/* no tagline under a pārāyaṇa's title: it said nothing the page does not (user, 30 Dec 2026) */}
         </header>

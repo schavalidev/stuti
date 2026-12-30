@@ -217,6 +217,27 @@ function TextRows({ items, go, lang }: { items: Item[]; go: any; lang: string })
   );
 }
 
+/* ---- a pārāyaṇa the reciter has taken up: the day it began and the chapters opened since (user, 31 Dec 2026) ---- */
+const parSubs = new Set<() => void>();
+const parToday = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+export const PAR_RUN = {
+  key: (id: string) => "stuti-par-run-" + id,
+  get(id: string): { start: string; read: string[] } | null { try { return JSON.parse(localStorage.getItem(PAR_RUN.key(id)) || "null"); } catch { return null; } },
+  put(id: string, r: any) { if (r) localStorage.setItem(PAR_RUN.key(id), JSON.stringify(r)); else localStorage.removeItem(PAR_RUN.key(id)); parSubs.forEach((fn) => fn()); },
+  start(id: string) { PAR_RUN.put(id, { start: parToday(), read: [] }); },
+  stop(id: string) { PAR_RUN.put(id, null); },
+  read(id: string, hid: string) { const r = PAR_RUN.get(id); if (!r || r.read.includes(hid)) return; r.read.push(hid); PAR_RUN.put(id, r); },
+  day(r: { start: string }) { const [y, m, d] = r.start.split("-").map(Number); const t = new Date(); t.setHours(0, 0, 0, 0); return Math.max(1, Math.round((t.getTime() - new Date(y, m - 1, d).getTime()) / 86400000) + 1); },
+  subscribe(fn: () => void) { parSubs.add(fn); return () => { parSubs.delete(fn); }; },
+};
+export function useParRun(id: string) {
+  const [, bump] = React.useState(0);
+  React.useEffect(() => PAR_RUN.subscribe(() => bump((x) => x + 1)), []);
+  return PAR_RUN.get(id);
+}
+/* the chapters a pārāyaṇa counts: every row of its order that is a text */
+export function parTotal(id: string, lang: string) { return orderFor(id, lang).filter((it: any) => !("head" in it) && it.h).map((it: any) => it.h.id as string); }
+
 function ParayanaTexts({ p, go, lang }: { p: any; go: any; lang: string }) {
   const tick = useCatalogueTick();
   const items = React.useMemo(() => orderFor(p.id, lang), [p.id, lang, tick]);
@@ -226,7 +247,7 @@ function ParayanaTexts({ p, go, lang }: { p: any; go: any; lang: string }) {
   return (
     <div className="vr-sect">
       <div className="eyebrow">{lbl("inOrder", lang)}</div>
-      <TextRows items={items} go={go} lang={lang} />
+      <TextRows items={items} go={(v: any, a: any) => { if (v === "reader" && a && a.hymn) PAR_RUN.read(p.id, a.hymn); go(v, a); }} lang={lang} />
     </div>
   );
 }
