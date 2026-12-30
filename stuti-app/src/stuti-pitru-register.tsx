@@ -319,16 +319,7 @@ function PitruRegisterView({ go, lang = "deva", backView, embed = false }) {
       </div>
       </React.Fragment>}
 
-      <section className="tt-card rg-card">
-        <div className="eyebrow">{rgT("varna", lang)}</div>
-        <div className="rg-varna-row">
-          {P.VARNA.map((v) => (
-            <button key={v.id} className={"rg-chip" + (P.varna() === v.id ? " on" : "")}
-              style={{ fontFamily: font }} onClick={() => P.setVarna(v.id)}>{rgPick(v.label, lang)}</button>
-          ))}
-        </div>
-        <p className="rg-note">{rgT("varnaNote", lang)}</p>
-      </section>
+      {/* the name-ending choice is removed (user, 30 Dec 2026); the line keeps the default ending */}
 
       {P.LINES.map((ln) => {
         const slots = P.SLOTS.filter((s) => s.ln === ln.id);
