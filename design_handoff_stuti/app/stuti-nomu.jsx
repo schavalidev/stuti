@@ -179,7 +179,7 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
       <div className="lens-pad">
         {/* deity medallion on the right (user, 31 Dec 2026) */}
-        <header className="vr-hero hero-flip">
+        <header className="vr-hero hero-flip par-head">
           {/* back as a word, top-left, as on vrata pages (user, 31 Dec 2026) */}
           <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : window.STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
