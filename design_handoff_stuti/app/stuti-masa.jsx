@@ -164,7 +164,7 @@ function maDated(list, rng) {
   return list.map((v) => ({ v, d: maDateIn(v, rng) })).sort((a, b) => (a.d && b.d) ? a.d - b.d : a.d ? -1 : b.d ? 1 : 0);
 }
 
-const MA_TABS = [["gist", "significance", "md-book"], ["nishta", "masaNishtas", "md-scroll"], ["parva", "masaParvaHead", "calendar"], ["nomu", "masaNomuHead", "marigold"], ["vrata", "masaVrathaluHead", "md-kalash"], ["parayana", "masaParayana", "md-diya"], ["dana", "masaDana", "pray"]].map(([id, key, icon]) => ({ id, key, icon }));
+const MA_TABS = [["gist", "significance", "md-book"], ["nishta", "masaNishtas", "md-scroll"], ["parva", "masaParvaHead", "calendar"], ["nomu", "masaNomuHead", "marigold"], ["vrata", "masaVrathaluHead", "md-kalash"], ["parayana", "masaParayana", "md-diya"], ["dana", "masaDana", "md-dana"]].map(([id, key, icon]) => ({ id, key, icon }));
 
 function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
   const S = window.STUTI, L = window.STUTI_L, MA = window.STUTI_MASA, LIB = window.STUTI_LIB;
