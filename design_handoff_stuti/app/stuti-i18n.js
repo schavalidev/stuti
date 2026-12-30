@@ -989,7 +989,7 @@ window.STUTI_L = (function () {
     mahabharatamSub: { roman: "Vyāsa — eighteen parvas", deva: "व्यास — अठारह पर्व", telugu: "వ్యాసుడు — పద్దెనిమిది పర్వాలు" },
     parayana:    { roman: "Pārāyaṇa",   deva: "पारायण",       telugu: "పారాయణం" },
     parayanaUndertake: { roman: "To undertake", deva: "पारायण हेतु", telugu: "చేపట్టేవి" },
-    parayanaSchedule:  { roman: "Division", deva: "दिन-विभाजन", telugu: "రోజులవారీ విభజన" },
+    parayanaSchedule:  { roman: "Division", deva: "दिन-विभाजन", telugu: "విభజన" },
     parayanaWhen:      { roman: "When it is begun", deva: "आरम्भ काल", telugu: "ఎప్పుడు ప్రారంభించాలి" },
     parayanaText:      { roman: "Pārāyaṇa", deva: "पारायण", telugu: "పారాయణం" },
     parayanaNiyama:    { roman: "What holds it together", deva: "नियम", telugu: "నియమాలు" },
