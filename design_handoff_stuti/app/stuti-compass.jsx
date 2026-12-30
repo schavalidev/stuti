@@ -320,8 +320,13 @@ function CompassDial({ lang, loc }) {
   const dirName = (b) => {
     const d = cpDir8(b);
     if (!d) return Math.round(b) + "°";
-    return lang === "deva" ? d.deva : lang === "telugu" ? window.STUTI_TRANSLIT.convert(d.deva, "telugu") : d.iast;
-  };
+    /* the Sanskrit name with the everyday one beside it (user, 30 Dec 2026) */
+    const i = (window.STUTI_DESA.DIR8 || []).indexOf(d);
+    const EV = {
+      roman: ["east", "south-east", "south", "south-west", "west", "north-west", "north", "north-east"],
+      telugu: ["తూర్పు", "ఆగ్నేయం", "దక్షిణం", "నైరుతి", "పడమర", "వాయవ్యం", "ఉత్తరం", "ఈశాన్యం"],
+      deva: ["पूरब", "दक्षिण-पूर्व", "दक्षिण", "दक्षिण-पश्चिम", "पश्चिम", "उत्तर-पश्चिम", "उत्तर", "उत्तर-पूर्व"],
+    };
   const dirOf = (b) => dirName(b) + " · " + Math.round(b) + "°";
 
   /* The ring already carries the heading, so the aiming needle inside it is
