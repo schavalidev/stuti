@@ -98,6 +98,8 @@ window.STUTI_TITHIS = (function () {
     const nm = { roman: (rm || k.label.roman).trim(),
                  deva:  ((N.deva || "").trim() || sp.deva || k.label.deva).trim(),
                  tel:   ((N.tel  || "").trim() || sp.tel  || k.label.tel).trim() };
+    /* an ābdikam is the elder's: their name carries గారి in Telugu (user, 30 Dec 2026) */
+    if (r.kind === "shraddha" && nm.tel !== k.label.tel && !/గార[ుి]$/.test(nm.tel)) nm.tel += " గారి";
     return {
       id: "my-" + r.id, personal: true, rec: r, deity: k.deity, kind: r.kind, brief: true,
       name: nm,
