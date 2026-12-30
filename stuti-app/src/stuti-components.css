@@ -4533,3 +4533,8 @@ button.set-row:active{transform:scale(.99)}
 /* three across at phone width the name plate gives its side padding to the
    name, so the longest deity names (Subrahmaṇya, Navagrahas) sit whole */
 @media (max-width: 420px) { .lib-deity-grid-3 .gtile:not(.gtile-full) .gtile-name.niche-name { padding-left: 2px; padding-right: 2px; font-size: clamp(0.8125rem, 4vw, 1.1875rem); letter-spacing: 0; hyphens: auto; } }
+
+/* lamp and mic beside a text's title: the unlit bowl is drawn in the lower
+   half of its box, so it is raised to the mic's line, and the two stand apart */
+.reader-topbar-name .fav-btn:not(.on) svg{transform:translateY(-3px)}
+.reader-topbar-name .rd-follow-btn{margin-left:10px}
