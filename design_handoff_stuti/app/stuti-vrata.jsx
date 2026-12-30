@@ -535,7 +535,6 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
                   <span className="cal-leaf-d">{date.getDate()}</span>
                   <span className="vr-leaf-y">{date.getFullYear()}</span>
                 </span>
-                <span className="vr-leaf-wd">{vDateStr(date, lang, { weekday: "short" })}</span>
                 <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
               </div>
             )}
