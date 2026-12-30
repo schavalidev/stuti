@@ -106,6 +106,8 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
     case "anjali": return pig2(p,
       <g transform="translate(12 12.2) scale(1.2) translate(-12 -12.2)"><path d="M11.4 3.4c-.9.1-1.3 1-1.6 1.8L7.3 12.2c-.6 1.7-.3 2.9.1 4.2.4 1.4-.4 2.7-2.6 4.6M12.6 3.4c.9.1 1.3 1 1.6 1.8l2.5 7c.6 1.7.3 2.9-.1 4.2-.4 1.4.4 2.7 2.6 4.6" /><path d="M12 3.8v11.4c0 2.2-1.3 3.6-2.6 5.8M12 15.2c0 2.2 1.3 3.6 2.6 5.8" /><path d="M10.4 6.6 8.9 12.4M13.6 6.6l1.5 5.8" /></g>,
       <g transform="translate(12 12.2) scale(1.2) translate(-12 -12.2)"><path d="M12 3.6c-.4-.3-.8-.3-1.2-.1-.6.4-.9 1.1-1.1 1.7L7.3 12.2c-.6 1.7-.3 2.9.1 4.2.4 1.4-.4 2.7-2.6 4.6h4.4c1.2-2 2.8-3.4 2.8-5.8 0 2.4 1.6 3.8 2.8 5.8h4.4c-2.2-1.9-3-3.2-2.6-4.6.4-1.3.7-2.5.1-4.2l-2.4-7c-.2-.6-.5-1.3-1.1-1.7-.4-.2-.8-.2-1.2.1z" fill={C.goldPale} stroke={C.goldInk} strokeWidth="1.3" strokeLinejoin="round" /><path d="M12 4v11.2M10.4 6.6 8.9 12.4M13.6 6.6l1.5 5.8" fill="none" stroke={C.goldInk} strokeWidth="1.1" strokeLinecap="round" /></g>);
+    /* a reed pen — the composer's lens */
+    case "pen":    return <svg {...p}><path d="M19.5 4.5c-5.6.4-10 4.3-11.6 10.4L6.6 19l4.1-1.3c6.1-1.6 10-6 10.4-11.6z" /><path d="M6.6 19 12 13.6M4 21l2.6-2" /></svg>;
     case "list":   return pig2(p,
       <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" />,
       <React.Fragment><path d="M8 6h12M8 12h12M8 18h12" stroke="oklch(0.45 0.03 60)" strokeWidth="2" strokeLinecap="round" /><g fill={C.gold}><circle cx="4" cy="6" r="1.6" /><circle cx="4" cy="12" r="1.6" /><circle cx="4" cy="18" r="1.6" /></g></React.Fragment>);
