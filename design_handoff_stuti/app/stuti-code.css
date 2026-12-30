@@ -394,7 +394,8 @@
 .cal-nomonth .cal-nav, .cal-nomonth .cal-month-grid, .cal-nomonth .cal-grid { display: none; }
 /* మా తిథులు: a small month to one side, the day beside it, the family's days below (user, 30 Dec 2026) */
 .cal-mine .tt-card { clear: both; }
-.tt-card .tt-row { grid-template-columns: 1fr auto auto; align-items: center; }
+.tt-card .tt-row { grid-template-columns: auto 1fr auto auto; align-items: center; column-gap: 12px; }
+.tt-card .tt-row .cal-leaf { width: 72px; }
 .tt-row-del { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 30px; margin-left: 8px; border-radius: 999px; color: var(--ink-soft, var(--ink)); border: 1px solid var(--line); flex-shrink: 0; padding: 0 6px; }
 .tt-row-del.armed { color: var(--surface); background: var(--accent-ink); border-color: var(--accent-ink); font-size: 0.8rem; padding: 0 10px; }
 .cal-mine-item { display: flex; align-items: baseline; gap: 8px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; color: var(--ink); }

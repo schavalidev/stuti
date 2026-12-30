@@ -408,11 +408,16 @@ function MyTithisCard({ lang = "deva", onJump }) {
         <div className="tt-list">
           {rows.map(({ r, v, d, away }) => (
             <button key={r.id} className="tt-row" onClick={() => setSheet({ rec: r })}>
+              {/* the same calendar leaf as the tarpaṇa days (user, 30 Dec 2026) */}
+              {d && <span className="cal-leaf" aria-hidden="true">
+                <span className="cal-leaf-m" style={{ fontFamily: font }}>{d.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span>
+                <span className="cal-leaf-d">{d.getDate()}</span>
+              </span>}
               <span className="tt-row-body">
                 <span className="tt-row-name" style={{ fontFamily: font }}>{T.nameIn(r, lang)}</span>
                 <span className="tt-row-rule" style={{ fontFamily: font }}>{ttPick(T.KINDS[r.kind].label, lang)} · {ttPick(v.rule, lang)}</span>
               </span>
-              {d && <span className="tt-row-date" onClick={(e) => { if (onJump) { e.stopPropagation(); onJump(d); } }}>{d.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "short" })}<small>{away === 0 ? window.STUTI_L.t("vrataToday", lang) : away === 1 ? window.STUTI_L.t("vrataTomorrow", lang) : window.STUTI_L.t("vrataInDays", lang).replace("{n}", away)}</small></span>}
+              {d && <span className="tt-row-date" onClick={(e) => { if (onJump) { e.stopPropagation(); onJump(d); } }}><small>{away === 0 ? window.STUTI_L.t("vrataToday", lang) : away === 1 ? window.STUTI_L.t("vrataTomorrow", lang) : window.STUTI_L.t("vrataInDays", lang).replace("{n}", away)}</small></span>}
               <span role="button" tabIndex={0} className={"tt-row-del" + (arm === r.id ? " armed" : "")} aria-label={ttT("del", lang)}
                 onClick={(e) => { e.stopPropagation(); if (arm === r.id) { T.remove(r.id); setArm(null); } else { setArm(r.id); setTimeout(() => setArm((x) => (x === r.id ? null : x)), 4000); } }}>
                 {arm === r.id ? <span style={{ fontFamily: font }}>{ttT("del", lang)}</span> : <Icon name="close" size={15} />}
