@@ -336,10 +336,8 @@ function NakGlyph({ idx = 0, size = 18 }) {
   const star = (x, y, r) => `M${x} ${y - r}L${x + r * 0.3} ${y - r * 0.3}L${x + r} ${y}L${x + r * 0.3} ${y + r * 0.3}L${x} ${y + r}L${x - r * 0.3} ${y + r * 0.3}L${x - r} ${y}L${x - r * 0.3} ${y - r * 0.3}Z`;
   return (
     <svg className="nak-glyph" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
-      {/* a night sky with one bright white star twinkling (user, 30 Dec 2026) */}
-      <circle cx="12" cy="12" r="13" fill="#1B2340" />
-      <circle cx="5" cy="7" r="0.6" fill="#fff" opacity="0.55" /><circle cx="18" cy="17" r="0.5" fill="#fff" opacity="0.45" /><circle cx="17" cy="5.5" r="0.45" fill="#fff" opacity="0.4" /><circle cx="6.5" cy="18" r="0.4" fill="#fff" opacity="0.35" />
-      <path className="nak-star nak-bright" d={star(12, 12, 6)} fill="#fff" style={{ transformOrigin: "12px 12px" }} />
+      {/* one black star with a warm glow, no disc behind it (user, 31 Dec 2026, S141) */}
+      <path className="nak-star nak-bright" d={star(12, 12, 9)} fill="#1c1712" style={{ transformOrigin: "12px 12px" }} />
     </svg>
   );
 }
