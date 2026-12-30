@@ -298,9 +298,9 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
             {!editing && <div className="rm-head-sub">{ttT("lede", lang)}</div>}
           </div>
           <div className="pd-body scroll">
-            <div className="fb-kinds">
+            <div className="fb-kinds tt-kind-tabs" role="tablist">
               {Object.keys(T.KINDS).map((k) => (
-                <button key={k} className={"fb-kind" + (kind === k ? " on" : "")} onClick={() => onKind(k)} aria-pressed={kind === k} style={{ fontFamily: font }}>{ttPick(T.KINDS[k].label, lang)}</button>
+                <button key={k} role="tab" aria-selected={kind === k} className={"fb-kind tt-kind-tab is-" + k + (kind === k ? " on" : "")} onClick={() => onKind(k)} aria-pressed={kind === k} style={{ fontFamily: font }}>{ttPick(T.KINDS[k].label, lang)}</button>
               ))}
             </div>
             {kind === "shraddha" && <p className="fb-hint">{ttT("shraddhaNote", lang)}</p>}

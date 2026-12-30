@@ -490,6 +490,11 @@ function CalendarView({ go, lang = "deva" }) {
         ))}
       </div>
       </div>
+      {/* what the dot colours mean (user, 30 Dec 2026) */}
+      {lens === "tithis" && <div className="cal-legend" style={{ fontFamily: calFont(lang) }}>
+        {[["janma", "పుట్టిన రోజు", "जन्म तिथि", "Birthday"], ["shraddha", "ఆబ్దికం", "आब्दिक", "Ābdikam"], ["other", "తిథి", "तिथि", "Other tithi"]].map(([k, te, de, en]) =>
+          <span key={k} className="cal-legend-i"><span className={"cal-dot cal-dot-mine is-" + k} />{lang === "telugu" ? te : lang === "deva" ? de : en}</span>)}
+      </div>}
 
 
       {lens === "panchanga" && selFests.length > 0 && (

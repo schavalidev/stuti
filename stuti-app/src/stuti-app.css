@@ -909,6 +909,16 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .cal-dot-mine.is-janma { background: #d9731a !important; }
 .cal-dot-mine.is-shraddha { background: #474d56 !important; }
 .cal-dot-mine.is-other { background: var(--accent-ink) !important; }
+/* kind of tithi: tabs, each in its kind's colour (user, 30 Dec 2026) */
+.tt-kind-tabs { display: flex; gap: 0; border-bottom: 1px solid var(--line); flex-wrap: nowrap; }
+.tt-kind-tab { flex: 1; border: 0 !important; border-radius: 0 !important; background: none !important; padding: 10px 4px 9px !important; border-bottom: 3px solid transparent !important; margin-bottom: -1px; color: var(--ink-2, #6b6258) !important; }
+.tt-kind-tab.on { font-weight: 600; }
+.tt-kind-tab.is-janma.on { color: #d9731a !important; border-bottom-color: #d9731a !important; }
+.tt-kind-tab.is-shraddha.on { color: #474d56 !important; border-bottom-color: #474d56 !important; }
+.tt-kind-tab.is-other.on { color: var(--accent-ink) !important; border-bottom-color: var(--accent-ink) !important; }
+.cal-legend { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 0.78rem; color: var(--ink-2, #6b6258); margin: 8px 0 4px; }
+.cal-legend-i { display: inline-flex; align-items: center; gap: 6px; }
+.cal-legend .cal-dot { position: static; margin: 0; width: 9px; height: 9px; opacity: 1; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
