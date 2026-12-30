@@ -105,6 +105,19 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
   <div class="release-body">
     <h2 class="release-title">The text is data, so the engine may read it as data</h2>
     <div class="entry">
+      <div class="entry-head"><span class="tag tag-new">Added</span><h3>A pārāyaṇa can be taken up, and the app keeps its count</h3></div>
+      <p>Nothing recorded that a reciter had begun a pārāyaṇa, so the app could not say which day of it they were on. Each pārāyaṇa in the library now carries the same diya used for every addition; lighting it starts the pārāyaṇa. Its page then shows the day and the chapters read in a circle inside the title band, and the Sādhana page lists every pārāyaṇa begun under Nitya pārāyaṇam, beside Nitya stotra paṭhanam. A chapter counts once it is opened from the pārāyaṇa's own list.</p>
+      <p>The whole Durgā Saptaśatī is recited by those with dīkṣā or from a Vedādhyayana tradition; others recite adhyāyas 1, 4, 5 and 11. Devī Māhātmyam now says so on its pages, and taking it up asks which of the two is meant, so the count is four or thirteen.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Changed</span><h3>Pārāyaṇa, vrata and nomu pages share one header</h3></div>
+      <p>The three kinds of page each had their own top bar, tagline and card stack. They now share the deity page's band: the word Back in the corner, a snug pill with the title centred, its subtitle wrapping only between whole phrases, and the medallion at the right. Sections became short tabs. Text across the app now wraps on narrow screens instead of ending in an ellipsis.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>The Sādhana page no longer opens blank</h3></div>
+      <p>Removing a line from the daily-recitation card left a bare comment where an element had been, and React read it as an empty object and stopped. The comment now stands outside the condition.</p>
+    </div>
+    <div class="entry">
       <div class="entry-head"><span class="tag tag-new">Added</span><h3>The Vālmīki Rāmāyaṇa pārāyaṇa has its vidhi</h3></div>
       <p>The guide for the Vālmīki Rāmāyaṇa opened straight on Nārada and Vālmīki, because the corpus held no order of worship for it. Only Tulsīdās's Sundarkāṇḍ had one. Gītā Press prints a pāṭhavidhi at the front of volume 1 (pp. 25–30). It is now in the corpus as rama/valmiki/00, read off the page images. It gives the saṅkalpa, the pūjā of Śrī Rāma and of the book, the viniyoga, nyāsa and dhyāna, the Rāmāyaṇa-kavaca, the maṅgalācaraṇa, where to stop on each of the nine days, and the closing maṅgalāśāsana. The guide lists it first and shows the Vidhānam pill. The optional nyāsas for reading one kāṇḍa for one wish are left out and recorded in the file. It shows in the app once the corpus is uploaded.</p>
     </div>
