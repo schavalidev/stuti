@@ -145,6 +145,30 @@ function ParCounter({ id, lang }: { id: string; lang: string }) {
   );
 }
 
+/* Sādhana: the pārāyaṇas taken up, each with its day and chapters read (user, 31 Dec 2026) */
+const PR_HEAD: Record<string, string> = { roman: "Pārāyaṇas taken up", deva: "आरम्भ किए पारायण", tel: "మొదలుపెట్టిన పారాయణలు" };
+function ParayanaRuns({ go, lang }: { go: any; lang: string }) {
+  const P = STUTI_PARAYANA;
+  const [, bump] = React.useState(0);
+  React.useEffect(() => PAR_RUN.subscribe(() => bump((x) => x + 1)), []);
+  const runs = P.list.map((p) => ({ p, r: PAR_RUN.get(p.id) })).filter((x) => x.r);
+  if (!runs.length) return null;
+  const t = pdl(lang), k = lang === "telugu" ? "tel" : lang === "roman" ? "roman" : "deva";
+  return (
+    <div className="vows keep par-runs">
+      <div className="vows-head"><div className="vows-title display" style={{ fontFamily: parFont(lang) }}>{PR_HEAD[k]}</div></div>
+      <div className="vows-list">
+        {runs.map(({ p }) => (
+          <button key={p.id} type="button" className="par-run" onClick={() => go("browse", { libSub: { kind: "parayana", key: p.id, returnTo: "daily" } })}>
+            <span className="par-run-name" style={{ fontFamily: parFont(lang) }}>{parP(p.name, lang)}</span>
+            <ParCounter id={p.id} lang={lang} />
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 const PR_TABS = [["text", "parayanaText"], ["why", "significance"], ["days", "parayanaSchedule"], ["when", "parayanaWhen"], ["niyama", "parayanaNiyama"]].map(([id, key]) => ({ id, key }));
 
 function ParayanaDetail({ parayanaId, go, lang, onBack }) {
@@ -249,4 +273,4 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
   );
 }
 
-export { ParayanaLens, ParayanaDetail };
+export { ParayanaLens, ParayanaDetail, ParayanaRuns };

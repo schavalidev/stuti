@@ -6,6 +6,7 @@ import { DailyCard } from "./stuti-home";
 import { STUTI_L } from "./stuti-i18n";
 import { JapaView } from "./stuti-japa";
 import { NomuTracker } from "./stuti-keep";
+import { ParayanaRuns } from "./stuti-parayana";
 import { JapaTracker, LearnTracker, LedgerLens, ReciteTracker } from "./stuti-ledger";
 import { STUTI_LIB } from "./stuti-library-data";
 import { pick3, useLensArrange, useLensSwipe } from "./stuti-library";
@@ -215,6 +216,7 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         {lens === "patha" ? (
           <React.Fragment>
             <ReciteTracker lang={lang} />
+            <ParayanaRuns go={go} lang={lang} />
             <DailyCard go={go} lang={lang} />
           </React.Fragment>
         ) : lens === "learn" ? (
@@ -238,6 +240,7 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
             <TodayBand go={go} lang={lang} />
             {openRemind && <RemindCard lang={lang} onOpen={openRemind} />}
             <VowsCard go={go} lang={lang} />
+            <ParayanaRuns go={go} lang={lang} />
             <WatchCard go={go} lang={lang} />
             {showPractices && (
               <React.Fragment>

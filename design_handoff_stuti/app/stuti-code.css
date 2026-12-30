@@ -1223,3 +1223,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* counter sits inside the pill, clear of its edge (user, 31 Dec 2026) */
 .view .vr-hero.par-head .par-cd { flex: 0 0 56px !important; width: 56px !important; height: 56px !important; margin: 0 0 0 18px !important; border-width: 1px; }
 .view .vr-hero.par-head:has(.par-cd) .deity-hero-text { padding-left: 8px !important; }
+/* Sādhana: started pārāyaṇas */
+.par-runs .par-run { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 10px 2px; border: 0; border-top: 1px solid var(--line, #eadfce); background: none; text-align: left; cursor: pointer; }
+.par-runs .par-run:first-child { border-top: 0; }
+.par-run-name { font-size: 1.125rem; color: var(--ink, #1d1712); }
+.par-runs .par-cd { flex: 0 0 56px; width: 56px; height: 56px; border-radius: 50%; background: #fffdf8; border: 1px solid #c9ad84; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; color: #7a5a2e; }
