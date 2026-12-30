@@ -89,7 +89,7 @@ const OB_PITR = {
   sub: {
     roman: "Add the tithis of those you offer tarpaṇam to. The app will remind you every year. You can also add them later in the Calendar.",
     deva: "जिन पितरों का आप तर्पण करते हैं, उनकी तिथियाँ जोड़ें। ऐप हर वर्ष याद दिलाएगा। बाद में कैलेंडर में भी जोड़ सकते हैं।",
-    telugu: "మీరు తర్పణం ఇచ్చే పెద్దల తిథులు చేర్చండి. యాప్ ప్రతి సంవత్సరం గుర్తు చేస్తుంది. తరువాత క్యాలెండర్‌లో కూడా చేర్చవచ్చు.",
+    telugu: "మీరు తర్పణం ఇచ్చే పెద్దల తిథులు ఇక్కడ చేర్చండి; ప్రతి సంవత్సరం యాప్ మీకు గుర్తు చేస్తుంది. తరువాత కావాలంటే క్యాలెండర్‌లో కూడా చేర్చుకోవచ్చు.",
   },
 };
 /* a new one opens on today, so the date shown and the tithi shown agree */

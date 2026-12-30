@@ -57,11 +57,11 @@ const T: Record<string, Record<string, string>> = {
   unsupported: { roman: "Voice follow isn't available here", deva: "यहाँ आवाज़-अनुसरण उपलब्ध नहीं",   telugu: "ఇక్కడ గొంతును అనుసరించడం కుదరదు" },
   needsModel:  { roman: "Follow needs a {mb} MB {label} voice model, downloaded once (Wi-Fi recommended). It stays on this phone and works offline.",
                  deva:  "अनुसरण के लिए {mb} MB का {label} वॉइस मॉडल एक बार डाउनलोड होगा (Wi-Fi बेहतर)। यह फ़ोन पर रहेगा और ऑफ़लाइन चलेगा।",
-                 telugu:"అనుసరణకు {mb} MB {label} వాయిస్ మోడల్ ఒకసారి డౌన్‌లోడ్ అవుతుంది (Wi-Fi మంచిది). ఇది ఫోన్‌లోనే ఉండి ఆఫ్‌లైన్‌లో పనిచేస్తుంది." },
+                 telugu:"అనుసరణకు {mb} MB {label} వాయిస్ మోడల్ ఒకసారి డౌన్‌లోడ్ అవుతుంది (Wi-Fi మంచిది). ఇది ఫోన్‌లోనే ఉంటుంది, ఇంటర్నెట్ లేకపోయినా పనిచేస్తుంది." },
   download:    { roman: "Download",                         deva: "डाउनलोड करें",                     telugu: "డౌన్‌లోడ్" },
   notNow:      { roman: "Not now",                          deva: "अभी नहीं",                          telugu: "ఇప్పుడు కాదు" },
   downloading: { roman: "Downloading the voice model… {pct}%", deva: "वॉइस मॉडल डाउनलोड हो रहा है… {pct}%", telugu: "వాయిస్ మోడల్ డౌన్‌లోడ్ అవుతోంది… {pct}%" },
-  failed:      { roman: "Download failed — check the connection and try again", deva: "डाउनलोड विफल — कनेक्शन देखकर फिर कोशिश करें", telugu: "డౌన్‌లోడ్ విఫలం — కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి" },
+  failed:      { roman: "Download failed — check the connection and try again", deva: "डाउनलोड विफल — कनेक्शन देखकर फिर कोशिश करें", telugu: "డౌన్‌లోడ్ కాలేదు — ఇంటర్నెట్ ఉందో లేదో చూసి మళ్లీ ప్రయత్నించండి" },
   langLabel:   { roman: "{label}", deva: "{label}", telugu: "{label}" },
   /* recording a recitation */
   recordTitle: { roman: "Record this recitation",           deva: "यह पाठ रिकॉर्ड करें",                telugu: "ఈ పాఠం రెకార్డు చేయి" },
@@ -71,10 +71,10 @@ const T: Record<string, Record<string, string>> = {
                  telugu:"ఈ పాఠం ఉంచాలా? {dur} · {n}లో {lit} పంక్తులు గుర్తించబడ్డాయి." },
   keepWhere:   { roman: "It stays on this phone only, under this stotra. Nothing is uploaded.",
                  deva:  "यह केवल इस फ़ोन पर, इसी स्तोत्र के नीचे रहेगा। कुछ भी अपलोड नहीं होता।",
-                 telugu:"ఇది ఈ ఫోన్‌లోనే, ఈ స్తోత్రం కింద ఉంటుంది. ఏదీ అప్‌లోడ్ కాదు." },
+                 telugu:"ఇది ఈ ఫోన్‌లోనే, ఈ స్తోత్రం కిందే ఉంటుంది. దీన్ని ఎక్కడికీ అప్‌లోడ్ చేయము." },
   keepWhereWeb:{ roman: "It stays in this browser only, under this stotra. Nothing is uploaded.",
                  deva:  "यह केवल इस ब्राउज़र में, इसी स्तोत्र के नीचे रहेगा। कुछ भी अपलोड नहीं होता।",
-                 telugu:"ఇది ఈ బ్రౌజర్‌లోనే, ఈ స్తోత్రం కింద ఉంటుంది. ఏదీ అప్‌లోడ్ కాదు." },
+                 telugu:"ఇది ఈ బ్రౌజర్‌లోనే, ఈ స్తోత్రం కిందే ఉంటుంది. దీన్ని ఎక్కడికీ అప్‌లోడ్ చేయము." },
   /* The two lines above are true only while the diagnostics switch in Settings
      is off. With it on — which is its default on a test or beta build — a kept
      session's log and its audio go to the makers as well, and the reciter is
@@ -89,7 +89,7 @@ const T: Record<string, Record<string, string>> = {
                  telugu:"ఉంచాం · {dur}. {learn} → {listen}లో, లేదా శీర్షిక పక్క ● నుండి వినండి." },
   keepFailed:  { roman: "Could not keep it — try again",    deva: "रख नहीं सका — फिर कोशिश करें",        telugu: "ఉంచలేకపోయాం — మళ్లీ ప్రయత్నించండి" },
   shelf:       { roman: "My recitations",                   deva: "मेरे पाठ",                           telugu: "నా పఠనాలు" },
-  shelfEmpty:  { roman: "None yet. Tap the mic beside the title, then Record.", deva: "अभी कोई नहीं। शीर्षक के पास माइक दबाएँ, फिर रिकॉर्ड।", telugu: "ఇంకా లేవు. శీర్షిక పక్క మైక్ నొక్కి, రెకార్డు నొక్కండి." },
+  shelfEmpty:  { roman: "None yet. Tap the mic beside the title, then Record.", deva: "अभी कोई नहीं। शीर्षक के पास माइक दबाएँ, फिर रिकॉर्ड।", telugu: "ఇంకా ఏమీ రికార్డు చేయలేదు. శీర్షిక పక్కన ఉన్న మైక్ నొక్కి, తరువాత రెకార్డు నొక్కండి." },
   /* (labels of the learn bar come from the app's own strings at render time) */
   linesOf:     { roman: "{lit} of {n} lines",               deva: "{n} में से {lit} पंक्तियाँ",          telugu: "{n}లో {lit} పంక్తులు" },
   share:       { roman: "Share",                            deva: "साझा करें",                           telugu: "పంచు" },

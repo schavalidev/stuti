@@ -34,7 +34,7 @@ const TO_T = {
   ask:    { roman: "Which tarpaṇam is this?", deva: "यह कौन-सा तर्पण है?", tel: "ఇది ఏ తర్పణం?" },
   lede:   { roman: "The saṅkalpa for the occasion you choose is the one the scroll will show.",
             deva: "आप जो अवसर चुनेंगे, उसी का संकल्प पाठ में दिखेगा।",
-            tel: "మీరు ఎంచుకున్న సందర్భపు సంకల్పమే పాఠంలో కనిపిస్తుంది." },
+            tel: "మీరు ఏ సందర్భం ఎంచుకుంటే, ఆ సంకల్పమే పాఠంలో కనిపిస్తుంది." },
   today:  { roman: "Today", deva: "आज", tel: "ఈ రోజుకి" },
   change: { roman: "Change", deva: "बदलें", tel: "మార్చు" },
   all:    { roman: "Show all six", deva: "छहों दिखाएँ", tel: "ఆరింటినీ చూపు" },
