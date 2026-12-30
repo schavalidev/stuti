@@ -272,12 +272,17 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
   const label = LIB.TYPE_LABELS[typeKey];
   /* tabs by śākhā, where the texts carry one (user, 30 Dec 2026) */
   const SK_ORDER = ["rigveda", "taittiriya", "kanva", "madhyandina"];
-  const sakhas = SK_ORDER.filter((k) => hymns.some((h) => h.sakha === k));
-  const hasOther = hymns.some((h) => !h.sakha || SK_ORDER.indexOf(h.sakha) < 0);
+  /* Vedic sūktas the corpus files without a śākhā go to their own (user, 30 Dec 2026);
+     only the Paurāṇika and Tāntrika sūktas stay under సాధారణ */
+  const SK_FIX = { "pitr/04": "rigveda", "pitr/03": "madhyandina", "devi/lakshmi/06": "rigveda",
+    "devi/durga/19": "taittiriya", "devi/durga/39": "rigveda", "devi/durga/42": "rigveda" };
+  const skOf = (h) => (/Pitṛ/.test(h.title || "") && /Ṛgved/.test(h.title || "") ? "rigveda" : null) || SK_FIX[h.corpus] || h.sakha || SK_FIX[h.id] || null;
+  const sakhas = SK_ORDER.filter((k) => hymns.some((h) => skOf(h) === k));
+  const hasOther = hymns.some((h) => !skOf(h) || SK_ORDER.indexOf(skOf(h)) < 0);
   const tabs = sakhas.length ? (hasOther ? ["_other"] : []).concat(sakhas) : [];
   const [skTab, setSkTab] = React.useState(null);
   const cur = tabs.length > 1 ? (tabs.indexOf(skTab) >= 0 ? skTab : tabs[0]) : null;
-  const inTab = (h) => !cur || (cur === "_other" ? (!h.sakha || SK_ORDER.indexOf(h.sakha) < 0) : h.sakha === cur);
+  const inTab = (h) => !cur || (cur === "_other" ? (!skOf(h) || SK_ORDER.indexOf(skOf(h)) < 0) : skOf(h) === cur);
   const otherLabel = lang === "telugu" ? "సాధారణ" : lang === "deva" ? "सामान्य" : "General";
   return (
     <div className="view libhub scroll">
@@ -299,6 +304,12 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
             ))}
           </div></div></div>
         )}
+        {/* who may recite what (user, 30 Dec 2026) */}
+        {typeKey === "Sūkta" && <p className="lib-sk-note" style={{ fontFamily: L.font(lang) }}>{lang === "telugu"
+          ? "వేద సూక్తాలను వేదాధ్యయన అధికారం ఉన్నవారు మాత్రమే పఠించాలి. అధికారం లేకుండా పఠిస్తే వ్యతిరేక ఫలితాలు రావచ్చు. సాధారణ సూక్తాలు పురాణాలలోనివి. వాటిని ఎవరైనా పఠించవచ్చు."
+          : lang === "deva"
+          ? "वैदिक सूक्तों का पाठ वही करें जिन्हें वेदाध्ययन का अधिकार है। बिना अधिकार के पाठ करने से विपरीत फल हो सकता है। सामान्य सूक्त पुराणों से हैं, उनका पाठ कोई भी कर सकता है।"
+          : "Vedic sūktas should be recited only by those with the adhikāra for Vedic study; recited without it, they may bring adverse effects. The General sūktas come from the Purāṇas, and anyone may recite them."}</p>}
         {/* the deity page's plain numbered list (user, 30 Dec 2026) */}
         <div className="gs-ix lib-type-ix">
           {hymns.filter(inTab).map((h, i) => (
