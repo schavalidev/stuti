@@ -61,6 +61,8 @@ function place(rows: Row[]) {
   const S: any = STUTI as any, X = S._corpus;
   if (!S || !X) return 0;
   const hymns: any[] = S.hymns;
+  /* one colour for every deity across the app: no deity is told apart by hue (user, 30 Dec 2026) */
+  (S.deities || []).forEach((d: any) => { d.hue = 36; });
   /* the honorific allowance: the corpus writes "Śrī Subrahmaṇya Bhujaṅgam"
      where a seed shelf does not, and that is the same text */
   const norm = (s: string) => X.normTitle(s).replace(/^(sri|shri)/, "");

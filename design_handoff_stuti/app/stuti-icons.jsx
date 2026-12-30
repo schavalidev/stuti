@@ -159,8 +159,7 @@ function Flame({ size = 28, lit = true }) {
    (ash/white, not blue) — near-neutral chroma; others keep full chroma. */
 const DEITY_CHROMA = { shiva: 0.15 };
 function deityStyle(d, extra) {
-  const s = { ...(extra || {}), "--deity-hue": d ? d.hue : 36 };
-  if (d && DEITY_CHROMA[d.id] != null) s["--deity-chroma"] = DEITY_CHROMA[d.id];
+  const s = { ...(extra || {}), "--deity-hue": 36 };   /* one colour for every deity (user, 30 Dec 2026) */
   return s;
 }
 
