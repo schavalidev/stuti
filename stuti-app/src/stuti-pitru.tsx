@@ -187,6 +187,11 @@ function PitruDaysBody({ lang = "deva" }) {
             return (
               <div className="pit-row" key={u.v.id + u.date.getTime()}>
                 {KeepBell && <span className="pit-row-bell"><KeepBell kind="vrata" id={u.v.id} lang={lang} size={18} /></span>}
+                {/* the same calendar leaf as the next tarpaṇa (user, 30 Dec 2026) */}
+                <span className="cal-leaf" aria-hidden="true">
+                  <span className="cal-leaf-m" style={{ fontFamily: font }}>{u.date.toLocaleDateString(piLocale(lang), { month: "long" })}</span>
+                  <span className="cal-leaf-d">{u.date.getDate()}</span>
+                </span>
                 <div className="pit-row-body">
                   <div className="pit-row-name" style={{ fontFamily: font }}>{piPick(u.v.name, lang)}</div>
                   <div className="pit-row-sub">{piDate(u.date, lang)}{u.away === 0 ? " · " + L.t("vrataToday", lang) : u.away === 1 ? " · " + L.t("vrataTomorrow", lang) : ""}</div>
