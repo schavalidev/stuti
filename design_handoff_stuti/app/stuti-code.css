@@ -509,7 +509,7 @@
 .rhb-rows > .rhb-row:nth-child(-n+2) { border-top: none; }
 .rhb-rows > .rhb-row:nth-child(even) { padding-left: 16px; padding-right: 0; border-left: 1px solid var(--line-2); }
 .rhb-rows .rhb-row-k { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 0.9375rem; color: var(--ink-soft); }
-.rhb-rows .rhb-row-k svg { flex: none; opacity: 0.8; color: var(--ink-soft); filter: grayscale(1); }
+.rhb-rows .rhb-row-k svg { flex: none; color: var(--rhb-c, var(--ink-soft)); }
 .rhb-rows .rhb-row-v { text-align: left; font-size: 1.5rem; font-weight: 600; }
 .rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-v { font-size: 1.5rem; }
 /* sandhyāvandanam rows: a coloured bar and a sun for each juncture (user, 30 Dec 2026) */
@@ -539,3 +539,14 @@
 .rhb-rows > .rhb-row:nth-child(7) .rhb-row-k svg { animation-delay: -3.6s; }
 .rhb-rows > .rhb-row:nth-child(8) .rhb-row-k svg { animation-delay: -4.2s; }
 @media (prefers-reduced-motion: reduce) { .sy-glyph, .rhb-rows .rhb-row-k svg { animation: none !important; } }
+/* a soft colour for each pañcāṅga glyph, in the sandhyā rows' palette */
+.rhb-row[data-k="limbSamvatsara"] { --rhb-c: #B5674F; }
+.rhb-row[data-k="limbAyana"] { --rhb-c: #C99A4E; }
+.rhb-row[data-k="limbRtu"] { --rhb-c: #6F9A63; }
+.rhb-row[data-k="limbMasa"] { --rhb-c: #6C7FB0; }
+.rhb-row[data-k="limbVara"] { --rhb-c: #B0708E; }
+.rhb-row[data-k="limbNakshatra"] { --rhb-c: #8C6FA8; }
+.rhb-row[data-k="sunrise"] { --rhb-c: #C9776A; }
+.rhb-row[data-k="sunset"] { --rhb-c: #8C6FA8; }
+.rhb-row[data-k="rahuKala"], .rhb-row[data-k="durmuhurta"] { --rhb-c: #A8635A; }
+.rhb-row[data-k="yoga"], .rhb-row[data-k="karana"] { --rhb-c: #5F9298; }
