@@ -783,11 +783,6 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
           </div>
         )}
 
-        {/* the app names no hymn for a day; the reader chooses from the deity's shelf */}
-        <div className="vr-sect">
-          <div className="eyebrow">{L.t("toRecite", lang)}</div>
-          <DeityLink d={d} go={go} lang={lang} />
-        </div>
 
         {(v.dos || v.donts) && (
           <div className="vr-sect vr-rules">
