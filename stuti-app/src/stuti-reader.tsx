@@ -287,7 +287,7 @@ function NamesSheet({ hymn, lang, onClose }) {
   return (
     <div className="nm-sheet">
       <div className="nm-head">
-        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aClose")}><Icon name="back" /></button>
         <div className="nm-title">
           <div className="nm-title-name display" style={{ fontFamily: font }}>{rdBigTitle(hymnTitle(hymn, lang))}</div>
           <div className="nm-title-sub">{N.names.length} {L.t("namesLbl", lang)}</div>
@@ -575,7 +575,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
 
   return (
     <div className="view deity-view deity-index scroll" style={deityStyle(deity, { flex: 1 })}>
-      <button className="icon-btn gs-back" onClick={() => go(backView, { from: retView })} aria-label={STUTI_L.a("aBack")}>
+      <button className="icon-btn gs-back" onClick={() => go(backView, { from: retView })} aria-label={STUTI_L.a("aBackDeities")}>
         <Icon name="back" />
       </button>
       <header className="gs-head gs-head-nb gs-head-medal">
@@ -775,7 +775,7 @@ function SizePicker({ dec, inc, atMin, atMax }) {
   return (
     <div className="nm-sheet">
       <div className="nm-head">
-        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aClose")}><Icon name="back" /></button>
         <div className="nm-title">
           <div className="nm-title-name display" style={{ fontFamily: scriptFontFor(lang) }}>{rdBigTitle(hymnTitle(hymn, lang))}</div>
           <div className="nm-title-sub">{a.ref}</div>

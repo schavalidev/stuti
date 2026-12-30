@@ -33,7 +33,7 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
   const C = PIG_C;
   /* the lotus bud is retired everywhere; the hibiscus stands in (user, 30 Dec 2026) */
   switch (name === "lotus" ? "flower" : name) {
-    case "back":   return <svg {...p} data-icon="back"><path d="M15 5l-7 7 7 7" /></svg>;
+    case "back":   return <svg {...p}><path d="M15 5l-7 7 7 7" /></svg>;
     case "arrow":  return <svg {...p}><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
     case "home":   return pig2(p,
       <React.Fragment><path d="M4 11l8-7 8 7" /><path d="M6 10v9h12v-9" /></React.Fragment>,

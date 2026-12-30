@@ -215,7 +215,7 @@ function VowSheet({ lang = "deva", onClose }) {
   return (
     <div className="nm-sheet vow-sheet">
       <div className="nm-head">
-        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aClose")}><Icon name="back" /></button>
         <div className="nm-title">
           <div className="nm-title-name display" style={{ fontFamily: font }}>{L.t("takeVow", lang)}</div>
           <div className="nm-title-sub">{L.t("vowSheetSub", lang)}</div>

@@ -1033,7 +1033,7 @@ function DailyView({ go, lang = "deva" }) {
   return (
     <div className="view browse scroll">
       <div className="topbar">
-        <button className="icon-btn" onClick={() => go("home")} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
+        <button className="icon-btn" onClick={() => go("home")} aria-label={STUTI_L.a("aHome")}><Icon name="back" /></button>
         <div className="topbar-title display">{L.t("dailyRecitation", lang)}</div>
         <button className="icon-btn" onClick={() => go("search", { from: "daily" })} aria-label={L.t("search", lang)}><Icon name="search" /></button>
       </div>
