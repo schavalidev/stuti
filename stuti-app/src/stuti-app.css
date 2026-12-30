@@ -837,6 +837,10 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .sy-glyph { display: inline-grid; place-items: center; }
 .pdrow[data-k="sy-pratah"] { --rhb-c: #E0893A; } .pdrow[data-k="sy-madhyahnika"] { --rhb-c: #E39A1E; } .pdrow[data-k="sy-sayam"] { --rhb-c: #A8487A; }
 .sy-row-pratah .sy-glyph { color: #E0893A; } .sy-row-sayam .sy-glyph { color: #A8487A; }
+/* the tithi moon floats and glows softly, on the home card and the calendar alike */
+@keyframes tithiMoon { 0%,100% { transform: translateY(0) rotate(-3deg); filter: drop-shadow(0 0 2px rgba(240,220,160,.35)); } 50% { transform: translateY(-2px) rotate(3deg); filter: drop-shadow(0 0 9px rgba(240,220,160,.85)); } }
+.rhb-hero > svg:first-child, .cal-detail-head > svg:first-child { animation: tithiMoon 6s ease-in-out infinite; transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: reduce) { .rhb-hero > svg:first-child, .cal-detail-head > svg:first-child { animation: none; } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
