@@ -101,6 +101,13 @@ function rowTitle(h: any, lang: string) {
      unless that part is only a number or a description (user, 30 Dec 2026) */
   /* a Rāmāyaṇa sarga sits under its kāṇḍa already: "శ్రీమద్వాల్మీకీయరామాయణే బాలకాండే ప్రథమః సర్గః" shows only "ప్రథమః సర్గః" (user, 31 Dec 2026) */
   let best = t.replace(/^(?:శ్రీమద్వాల్మీక(?:ీయ|ి)\s*రామాయణ(?:ే|మునందు)|श्रीमद्वाल्मीकीय\s*रामायणे)\s+\S+\s+/, "");
+  if (best !== t && !/sundarakanda/.test(String(h.corpus || ""))) return best.split(/\s+[–—]\s+/)[0];
+  /* a Mānasa portion: only "దోహా ౧–౫", the work, sopāna and kāṇḍa dropped (user, 31 Dec 2026) */
+  const dh = /(?:^|[–—]\s*)((?:దోహా|दोहा|Dohā)\s.*)$/.exec(best);
+  if (dh) { const kk = /((?:కిష్కింధా?కాండ|किष्किन्धाकाण्ड|Kiṣkindhākāṇḍa)\s*[–—]\s*)/.exec(best); return kk ? best.slice(kk.index) : dh[1]; }
+  /* "పారాయణ-విధి (శ్రీరామచరితమానస – …)": the bracket is the work's name; the row shows only what comes before it */
+  const pv = /^([^(]+?)\s*\([^)]*\)\s*$/.exec(best);
+  if (pv && /[–—]/.test(best.slice(pv[1].length))) return pv[1];
   for (const sep of [" — ", " – ", ": ", " · "]) {
     const i = best.lastIndexOf(sep);
     if (i <= 0) continue;
