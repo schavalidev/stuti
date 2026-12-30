@@ -80,7 +80,7 @@ export const STUTI_L = (function () {
     vows:         { roman: "Dīkṣā",            deva: "दीक्षा",          telugu: "దీక్ష" },
     sankalpaVow:  { roman: "Saṅkalpa",        deva: "सङ्कल्प",        telugu: "సంకల్పం" },
     takeVow:      { roman: "Take a dīkṣā",      deva: "दीक्षा लें",     telugu: "దీక్ష తీసుకోండి" },
-    vowsEmpty:    { roman: "Pick a stotra or japa and a day — every pradoṣa, ekādaśī, or Tuesday. Nitya Anushtaanam remembers the dates.", deva: "कोई स्तोत्र या जप और एक दिन चुनें — हर प्रदोष, एकादशी, या मंगलवार। तारीख़ें नित्यानुष्ठानम् याद रखेगा।", telugu: "ఒక స్తోత్రం లేదా జపం, ఒక రోజు ఎంచుకోండి — ప్రతి ప్రదోషం, ఏకాదశి, లేదా మంగళవారం. తేదీలు నిత్యానుష్ఠానం గుర్తుపెట్టుకుంటుంది." },
+    vowsEmpty:    { roman: "Pick a stotra or japa and a day — every pradoṣa, ekādaśī, or Tuesday. Nityānuṣṭhānam remembers the dates.", deva: "कोई स्तोत्र या जप और एक दिन चुनें — हर प्रदोष, एकादशी, या मंगलवार। तारीख़ें नित्यानुष्ठानम् याद रखेगा।", telugu: "ఒక స్తోత్రం లేదా జపం, ఒక రోజు ఎంచుకోండి — ప్రతి ప్రదోషం, ఏకాదశి, లేదా మంగళవారం. తేదీలు నిత్యానుష్ఠానం గుర్తుపెట్టుకుంటుంది." },
     vowSheetSub:  { roman: "Which dīkṣā, on which days, for how long", deva: "कौन-सी दीक्षा, किन दिनों, कितने दिन", telugu: "ఏ దీక్ష, ఏ రోజుల్లో, ఎంతకాలం" },
     vowWhenSpecial: { roman: "Marked days", deva: "ख़ास दिन", telugu: "విశేష రోజులు" },
     vowWhenOther:   { roman: "Or", deva: "या", telugu: "లేదా" },
@@ -524,9 +524,9 @@ export const STUTI_L = (function () {
     paceQuick:     { roman: "A little quick — let the line breathe", deva: "थोड़ा शीघ्र — पंक्ति को सांस दें", telugu: "కొంచెం వేగంగా ఉంది — నెమ్మదిగా చదవండి" },
     paceSlow:      { roman: "A little slow — keep it moving", deva: "थोड़ा मंद — गति बनाये रखें", telugu: "కొంచెం నెమ్మదిగా ఉంది — వేగం పెంచండి" },
     nothingHeard:  { roman: "Nothing heard — recite a little louder", deva: "कुल सुनाई नहीं — थोड़ा ऊँचा पाठ करें", telugu: "ఏమీ వినబడలేదు — కొంచెం పెద్దగా పలకండి" },
-    micDenied:     { roman: "The microphone was refused. Allow it for Nitya Anushtaanam in Settings → Apps → Nitya Anushtaanam → Permissions, then switch Record on again.",
-                     deva: "माइक्रोफ़ोन को अनुमति नहीं मिली। सेटिंग्स → ऐप्स → Nitya Anushtaanam → अनुमतियाँ में माइक्रोफ़ोन चालू करें, फिर रिकॉर्ड दोबारा चालू करें।",
-                     telugu: "మైక్రోఫోన్ అనుమతి నిరాకరించబడింది. సెట్టింగ్స్ → యాప్స్ → Nitya Anushtaanam → అనుమతులు లో మైక్రోఫోన్ అనుమతించి, రికార్డు మళ్లీ ఆన్ చేయండి." },
+    micDenied:     { roman: "The microphone was refused. Allow it for Nityānuṣṭhānam in Settings → Apps → Nityānuṣṭhānam → Permissions, then switch Record on again.",
+                     deva: "माइक्रोफ़ोन को अनुमति नहीं मिली। सेटिंग्स → ऐप्स → Nityānuṣṭhānam → अनुमतियाँ में माइक्रोफ़ोन चालू करें, फिर रिकॉर्ड दोबारा चालू करें।",
+                     telugu: "మైక్రోఫోన్ అనుమతి నిరాకరించబడింది. సెట్టింగ్స్ → యాప్స్ → Nityānuṣṭhānam → అనుమతులు లో మైక్రోఫోన్ అనుమతించి, రికార్డు మళ్లీ ఆన్ చేయండి." },
 
     /* Follow: the phone set down on the mat */
     followFaceDown:     { roman: "Hold when face down", deva: "उलटा रखने पर रुके", telugu: "బోర్లించినప్పుడు ఆపు" },
@@ -603,17 +603,17 @@ export const STUTI_L = (function () {
 
     /* the beta latch */
     gateTitle:   { roman: "A quiet beta", deva: "एक शान्त बीटा", telugu: "ఒక నిశ్శబ్ద బీటా" },
-    gateLede:    { roman: "Nitya Anushtaanam is being tried by a few invited households before it opens to everyone. If you were sent the word, enter it here.", deva: "नित्यानुष्ठानम् सबके लिए खुलने से पहले कुछ आमंत्रित परिवारों में परखा जा रहा है। यदि आपको शब्द भेजा गया है, यहाँ लिखें।", telugu: "నిత్యానుష్ఠానాన్ని అందరికీ తెరవడానికి ముందు కొన్ని ఆహ్వానిత కుటుంబాలు పరీక్షిస్తున్నాయి. మీకు పదం పంపి ఉంటే ఇక్కడ రాయండి." },
+    gateLede:    { roman: "Nityānuṣṭhānam is being tried by a few invited households before it opens to everyone. If you were sent the word, enter it here.", deva: "नित्यानुष्ठानम् सबके लिए खुलने से पहले कुछ आमंत्रित परिवारों में परखा जा रहा है। यदि आपको शब्द भेजा गया है, यहाँ लिखें।", telugu: "నిత్యానుష్ఠానాన్ని అందరికీ తెరవడానికి ముందు కొన్ని ఆహ్వానిత కుటుంబాలు పరీక్షిస్తున్నాయి. మీకు పదం పంపి ఉంటే ఇక్కడ రాయండి." },
     gatePh:      { roman: "The word you were sent", deva: "जो शब्द आपको भेजा गया", telugu: "మీకు పంపిన పదం" },
     gateGo:      { roman: "Enter", deva: "प्रवेश", telugu: "ప్రవేశం" },
     gateHint:    { roman: "It is one small word. Capitals and spaces do not matter.", deva: "एक छोटा शब्द है। बड़े-छोटे अक्षर या रिक्त स्थान से अन्तर नहीं पड़ता।", telugu: "ఒక చిన్న పదం. పెద్ద-చిన్న అక్షరాలు, ఖాళీలు పట్టవు." },
     gateNo:      { roman: "That is not it — but no harm done. Try once more, or ask whoever sent you the link.", deva: "यह नहीं — कोई बात नहीं। एक बार फिर देखें, या जिसने लिंक भेजा उनसे पूछें।", telugu: "అది కాదు — పరవాలేదు. మరోసారి ప్రయత్నించండి, లేదా లింక్ పంపినవారిని అడగండి." },
-    gateNoAgain: { roman: "Still not it. Nitya Anushtaanam opens to everyone in a few weeks; if you would rather not wait, write to us and we will send you the word.", deva: "अभी भी नहीं। कुछ सप्ताह में नित्यानुष्ठानम् सबके लिए खुलेगा; प्रतीक्षा न करनी हो तो हमें लिखें, हम शब्द भेज देंगे।", telugu: "ఇంకా కాదు. కొన్ని వారాల్లో నిత్యానుష్ఠానం అందరికీ తెరుస్తుంది; వేచి ఉండలేకపోతే మాకు రాయండి, పదం పంపుతాము." },
+    gateNoAgain: { roman: "Still not it. Nityānuṣṭhānam opens to everyone in a few weeks; if you would rather not wait, write to us and we will send you the word.", deva: "अभी भी नहीं। कुछ सप्ताह में नित्यानुष्ठानम् सबके लिए खुलेगा; प्रतीक्षा न करनी हो तो हमें लिखें, हम शब्द भेज देंगे।", telugu: "ఇంకా కాదు. కొన్ని వారాల్లో నిత్యానుష్ఠానం అందరికీ తెరుస్తుంది; వేచి ఉండలేకపోతే మాకు రాయండి, పదం పంపుతాము." },
 
     /* saying plainly what is not real yet */
     accComing:    { roman: "Accounts and syncing — coming later", deva: "खाता और सिंक — बाद में", telugu: "ఖాతా, సింక్ — తర్వాత" },
-    accComingSub: { roman: "For now your practice is saved on this phone only. Install Nitya Anushtaanam to your home screen to keep it, or save a copy under Device.", deva: "अभी आपका अभ्यास केवल इसी फ़ोन पर सुरक्षित है। इसे रखने के लिए नित्यानुष्ठानम् को होम स्क्रीन पर जोड़ें, या 'उपकरण' में प्रतिलिपि सुरक्षित करें।", telugu: "ప్రస్తుతం మీ సాధన ఈ ఫోన్‌లోనే భద్రంగా ఉంది. దాన్ని ఉంచుకోవడానికి నిత్యానుష్ఠానాన్ని హోమ్ స్క్రీన్‌కు జోడించండి, లేదా 'ఫోన్'లో ప్రతిని భద్రపరచండి." },
-    remindOpenOnly: { roman: "rings while Nitya Anushtaanam is open", deva: "नित्यानुष्ठानम् खुला हो तभी बजेगा", telugu: "నిత్యానుష్ఠానం తెరిచి ఉంటేనే మోగుతుంది" },
+    accComingSub: { roman: "For now your practice is saved on this phone only. Install Nityānuṣṭhānam to your home screen to keep it, or save a copy under Device.", deva: "अभी आपका अभ्यास केवल इसी फ़ोन पर सुरक्षित है। इसे रखने के लिए नित्यानुष्ठानम् को होम स्क्रीन पर जोड़ें, या 'उपकरण' में प्रतिलिपि सुरक्षित करें।", telugu: "ప్రస్తుతం మీ సాధన ఈ ఫోన్‌లోనే భద్రంగా ఉంది. దాన్ని ఉంచుకోవడానికి నిత్యానుష్ఠానాన్ని హోమ్ స్క్రీన్‌కు జోడించండి, లేదా 'ఫోన్'లో ప్రతిని భద్రపరచండి." },
+    remindOpenOnly: { roman: "rings while Nityānuṣṭhānam is open", deva: "नित्यानुष्ठानम् खुला हो तभी बजेगा", telugu: "నిత్యానుష్ఠానం తెరిచి ఉంటేనే మోగుతుంది" },
 
     /* provenance */
     proofYes:   { roman: "Proofed against {src}", deva: "{src} से मिलान किया गया", telugu: "{src} తో సరిచూసినది" },
@@ -658,7 +658,7 @@ export const STUTI_L = (function () {
     carryDo:     { roman: "Replace what is here", deva: "यहाँ का सब बदल दें", telugu: "ఇక్కడ ఉన్నది మార్చండి" },
     carryMerge:  { roman: "Fill gaps only", deva: "केवल रिक्त भरें", telugu: "ఖాళీలు మాత్రమే నింపండి" },
     carryCancel: { roman: "Cancel", deva: "रहने दें", telugu: "వదిలెయ్యండి" },
-    carryBad:    { roman: "That file was not written by Nitya Anushtaanam.", deva: "यह फाइल नित्यानुष्ठानम् ने नहीं लिखी।", telugu: "ఈ ఫైలును నిత్యానుష్ఠానం రాయలేదు." },
+    carryBad:    { roman: "That file was not written by Nityānuṣṭhānam.", deva: "यह फाइल नित्यानुष्ठानम् ने नहीं लिखी।", telugu: "ఈ ఫైలును నిత్యానుష్ఠానం రాయలేదు." },
     carrySaved:  { roman: "Copy saved", deva: "प्रतिलिपि सुरक्षित", telugu: "ప్రతి భద్రమైంది" },
     carryDone:   { roman: "Restored — reopening…", deva: "पुनःस्थापित — फिर खुल रहा है…", telugu: "తిరిగి వచ్చింది — మళ్ళీ తెరుచుకుంటోంది…" },
     story:       { roman: "Story", deva: "कथा", telugu: "కథ" },

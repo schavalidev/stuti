@@ -1,4 +1,4 @@
-// The app is named Nitya Anushtaanam (नित्यानुष्ठानम्, నిత్యానుష్ఠానం) from
+// The app is named Nityānuṣṭhānam (नित्यानुष्ठानम्, నిత్యానుష్ఠానం) from
 // 28 Dec 2026 (S119); Anushtaanam alone was taken. It was Stuti before S103.
 //
 // This has to be a codemod and not an edit: every screen below comes from
@@ -30,7 +30,7 @@ import { patcher } from "./seam-lib.mjs";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SRC = join(HERE, "../../src");
 
-const R = "Nitya Anushtaanam", D = "नित्यानुष्ठानम्", T = "నిత్యానుష్ఠానం";
+const R = "Nityānuṣṭhānam", D = "नित्यानुष्ठानम्", T = "నిత్యానుష్ఠానం";
 const BRAND_OLD = `const BRAND_SCRIPT = { deva: "स्तुति", telugu: "స్తుతి" };`;
 const BRAND_NEW = `const BRAND_SCRIPT = { deva: "${D}", telugu: "${T}" };`;
 const STOPPED = [`>Open Stuti again to come back`, `>Open ${R} again to come back`, "the screen-stopped fallback"];

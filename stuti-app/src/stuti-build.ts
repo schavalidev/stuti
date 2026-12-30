@@ -22,7 +22,7 @@ export const STUTI_BUILD = (function () {
   const SUPPORT = "feedback@stutiapp.com";
   const REPLY_DAYS = 3;
 
-  const label = () => "Nitya Anushtaanam " + VERSION + " · " + BUILD + " · " + CHANNEL;
+  const label = () => "Nityānuṣṭhānam " + VERSION + " · " + BUILD + " · " + CHANNEL;
 
   function texts() {
     try {

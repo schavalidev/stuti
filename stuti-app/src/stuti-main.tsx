@@ -764,7 +764,7 @@ function App() {
               <Icon name="cog" size={20} />
             </button>
             <div className="brand">
-              <span className="brand-name display">{uiLang === "telugu" ? "నిత్యానుష్ఠానం" : uiLang === "deva" ? "नित्यानुष्ठानम्" : "Nitya Anushtaanam"}</span>
+              <span className="brand-name display">{uiLang === "telugu" ? "నిత్యానుష్ఠానం" : uiLang === "deva" ? "नित्यानुष्ठानम्" : "Nityānuṣṭhānam"}</span>
             </div>
           </div>
         )}
@@ -831,7 +831,7 @@ class StutiBoundary extends React.Component {
         <div style={{minHeight:"100vh",display:"grid",placeItems:"center",padding:"32px",textAlign:"center",background:"var(--bg)",color:"var(--ink)"}}>
           <div style={{maxWidth:"30ch"}}>
             <h1 style={{fontFamily:"var(--font-display)",fontWeight:400,fontSize:"26px",lineHeight:1.2,margin:"0 0 10px"}}>This screen stopped</h1>
-            <p style={{color:"var(--ink-soft)",fontSize:"16px",lineHeight:1.6,margin:"0 0 22px",textWrap:"pretty"}}>Open Nitya Anushtaanam again to come back to where you were. Your place and your practice are kept.</p>
+            <p style={{color:"var(--ink-soft)",fontSize:"16px",lineHeight:1.6,margin:"0 0 22px",textWrap:"pretty"}}>Open Nityānuṣṭhānam again to come back to where you were. Your place and your practice are kept.</p>
             <button onClick={()=>location.reload()} style={{font:"inherit",fontSize:"15px",fontWeight:600,padding:"12px 24px",borderRadius:"999px",border:"none",background:"var(--accent)",color:"var(--bg)",cursor:"pointer"}}>Open again</button>
           </div>
         </div>

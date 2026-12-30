@@ -21,7 +21,7 @@ const WORDS: Record<string, { privacy: string; privacySub: string; terms: string
     privacy:    "Privacy policy",
     privacySub: "What the app knows, where it goes, and how to have it erased",
     terms:      "Terms of use",
-    termsSub:   "What Nitya Anushtaanam offers, and what it does not promise",
+    termsSub:   "What Nityānuṣṭhānam offers, and what it does not promise",
     credits:    "Credits and licences",
     creditsSub: "The editions, typefaces, software and data this app stands on",
     before:     "Before you begin, these say what the app knows and what it promises.",
