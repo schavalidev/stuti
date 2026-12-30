@@ -306,7 +306,11 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
           <button className="pd-x" onClick={onClose} aria-label={L.t("close", lang)}><Icon name="close" size={18} /></button>
           <div className="rm-head">
             <div className="eyebrow" style={{ color: "var(--accent-ink)" }}>{ttT("cap", lang)}</div>
-            <div className="rm-head-title display" style={{ fontFamily: font }}>{ttT(editing ? "edit" : "add", lang)}</div>
+            <div className="tt-head-row">
+              <div className="rm-head-title display" style={{ fontFamily: font }}>{ttT(editing ? "edit" : "add", lang)}</div>
+              {/* save at the top, so a long form need not be scrolled to its end (user, 30 Dec 2026) */}
+              <button className="dana-cta tt-save-top" onClick={save} disabled={!nameText}>{ttT("save", lang)}</button>
+            </div>
             {!editing && <div className="rm-head-sub">{ttT("lede", lang)}</div>}
           </div>
           <div className="pd-body scroll">
@@ -397,7 +401,6 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
             <p className="fb-hint" style={{ margin: "8px 2px 0" }}>{ttT("noticeNote", lang)}</p>
             <div className="tt-actions">
               {editing && <button className={"dana-later" + (delArm ? " arm" : "")} onClick={del}>{delArm ? L.t("resetSure", lang) : ttT("del", lang)}</button>}
-              <button className="dana-cta" onClick={save} disabled={!nameText}>{ttT("save", lang)}</button>
             </div>
           </div>
         </div>

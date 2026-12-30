@@ -516,4 +516,7 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-mine-month .cal-mine-item { align-items: center; gap: 14px; padding: 10px 2px; }
 .cal-mine-month .cal-leaf { width: 72px; }
 .cal-mine-month .cal-mine-n { font-size: 1.05rem; }
+.tt-head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-right: 44px; }
+.tt-save-top { margin: 0; padding: 8px 20px; flex-shrink: 0; }
+.tt-actions:not(:has(button)) { display: none; }
 /* @design:end */
