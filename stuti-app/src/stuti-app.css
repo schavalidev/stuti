@@ -1299,6 +1299,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.par-head .par-cd { position: relative; z-index: 2; flex: 0 0 64px; width: 64px; height: 64px; margin-right: -24px; border-radius: 50%; background: #fffdf8; border: 1.5px solid #c9ad84; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; color: #7a5a2e; }
 .par-cd-day { font-size: 11.5px; }
 .par-cd-n { font-size: 15px; font-weight: 600; color: #1d1712; }
+.par-row { flex-wrap: wrap; }
+.par-pick { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 8px; }
+.par-pick button { border: 1px solid #c9ad84; background: #fffdf8; color: #7a5a2e; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

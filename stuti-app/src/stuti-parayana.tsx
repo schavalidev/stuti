@@ -102,21 +102,39 @@ const PD_L: Record<string, [string, string, string]> = {
   tel: ["ఈ పారాయణ మొదలుపెట్టండి", "ఈ పారాయణ ఆపాలా?", "వ రోజు"],
 };
 const pdl = (lang: string) => PD_L[lang === "telugu" || lang === "tel" ? "tel" : lang === "roman" ? "roman" : "deva"];
+/* where the whole text needs initiation (p.diksha), taking it up asks which: the four open adhyāyas or all thirteen (user, 31 Dec 2026) */
+const OPEN_FOUR = [1, 4, 5, 11];
+const PD_PICK: Record<string, [string, string]> = { roman: ["4 adhyāyas (1, 4, 5, 11)", "All 13 adhyāyas"], deva: ["4 अध्याय (1, 4, 5, 11)", "सभी 13 अध्याय"], tel: ["4 అధ్యాయాలు (1, 4, 5, 11)", "మొత్తం 13 అధ్యాయాలు"] };
 function ParDiya({ id, lang }: { id: string; lang: string }) {
   const r = useParRun(id);
   const t = pdl(lang);
+  const [ask, setAsk] = React.useState(false);
+  const needs = !!(STUTI_PARAYANA.get(id) || {}).diksha;
+  const pk = PD_PICK[lang === "telugu" ? "tel" : lang === "roman" ? "roman" : "deva"];
   return (
-    <button type="button" className={"par-diya" + (r ? " lit" : "")} aria-pressed={!!r} aria-label={t[0]}
-      onClick={(e) => { e.stopPropagation(); if (!r) PAR_RUN.start(id); else if (window.confirm(t[1])) PAR_RUN.stop(id); }}>
-      <Icon name="diya" size={22} />
-    </button>
+    <>
+      <button type="button" className={"par-diya" + (r ? " lit" : "")} aria-pressed={!!r} aria-label={t[0]}
+        onClick={(e) => { e.stopPropagation(); if (r) { if (window.confirm(t[1])) PAR_RUN.stop(id); } else if (needs) setAsk((v) => !v); else PAR_RUN.start(id); }}>
+        <Icon name="diya" size={22} />
+      </button>
+      {ask && !r && (
+        <div className="par-pick">
+          <button type="button" onClick={() => { PAR_RUN.start(id, OPEN_FOUR); setAsk(false); }}>{pk[0]}</button>
+          <button type="button" onClick={() => { PAR_RUN.start(id); setAsk(false); }}>{pk[1]}</button>
+        </div>
+      )}
+    </>
   );
 }
 /* the day and the chapters read, in a circle beside the title, once the pārāyaṇa is taken up */
 function ParCounter({ id, lang }: { id: string; lang: string }) {
   const r = useParRun(id);
   if (!r) return null;
-  const all = parTotal(id, lang), n = r.read.filter((h) => all.includes(h)).length;
+  /* chapters only where the text is in adhyāyas; then the four or the thirteen, as chosen */
+  let all = parTotal(id, lang);
+  const ch = all.filter((h) => /adhyaya-(\d+)/.test(h));
+  if (STUTI_PARAYANA.get(id)?.diksha && ch.length) all = r.only ? ch.filter((h) => r.only!.includes(+(h.match(/adhyaya-(\d+)/)![1]))) : ch;
+  const n = r.read.filter((h) => all.includes(h)).length;
   const t = pdl(lang), d = PAR_RUN.day(r);
   return (
     <div className="par-cd" aria-label={t[0]}>

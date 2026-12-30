@@ -222,9 +222,9 @@ const parSubs = new Set<() => void>();
 const parToday = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
 export const PAR_RUN = {
   key: (id: string) => "stuti-par-run-" + id,
-  get(id: string): { start: string; read: string[] } | null { try { return JSON.parse(localStorage.getItem(PAR_RUN.key(id)) || "null"); } catch { return null; } },
+  get(id: string): { start: string; read: string[]; only?: number[] } | null { try { return JSON.parse(localStorage.getItem(PAR_RUN.key(id)) || "null"); } catch { return null; } },
   put(id: string, r: any) { if (r) localStorage.setItem(PAR_RUN.key(id), JSON.stringify(r)); else localStorage.removeItem(PAR_RUN.key(id)); parSubs.forEach((fn) => fn()); },
-  start(id: string) { PAR_RUN.put(id, { start: parToday(), read: [] }); },
+  start(id: string, only?: number[]) { PAR_RUN.put(id, { start: parToday(), read: [], ...(only ? { only } : {}) }); },
   stop(id: string) { PAR_RUN.put(id, null); },
   read(id: string, hid: string) { const r = PAR_RUN.get(id); if (!r || r.read.includes(hid)) return; r.read.push(hid); PAR_RUN.put(id, r); },
   day(r: { start: string }) { const [y, m, d] = r.start.split("-").map(Number); const t = new Date(); t.setHours(0, 0, 0, 0); return Math.max(1, Math.round((t.getTime() - new Date(y, m - 1, d).getTime()) / 86400000) + 1); },
