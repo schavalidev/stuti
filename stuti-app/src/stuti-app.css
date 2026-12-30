@@ -1177,6 +1177,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* back sits above the medallion, top-left, clear of it (user, 31 Dec 2026) */
 .view .vr-hero:has(> .hero-back-l) { padding-left: 0; padding-top: 36px; }
 .view .vr-hero > .hero-back-l { top: 0; left: 0; transform: none; }
+.view .vr-hero > .hero-back-l { top: 8px; }
+.view .vr-hero:has(> .hero-back-l) { padding-top: 40px; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
