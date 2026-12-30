@@ -81,7 +81,8 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
   return (
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
       <div className="lens-pad">
-        <header className="vr-hero">
+        {/* laid out as the deity page header: back at left, pill, medallion at right (user, 31 Dec 2026) */}
+        <header className="vr-hero hero-flip par-head">
           <div className="deity-hero-row">
             {/* back sits beside the medallion, so the page has no empty bar on top (user, 30 Dec 2026) */}
             <button className="icon-btn hero-back" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>

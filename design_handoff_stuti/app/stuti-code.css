@@ -1144,3 +1144,10 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero:has(.hero-back) .deity-hero-epithet { font-size: 13px !important; line-height: 1.4 !important; white-space: nowrap; }
 .view .vr-hero:has(.hero-back) .deity-hero-row::before { top: 50% !important; bottom: auto !important; height: 98px !important; transform: translateY(-50%) !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-text { padding-top: 0 !important; padding-bottom: 0 !important; }
+/* pārāyaṇa header as the deity page's: back at left, full pill, medallion overlapping its right end (user, 31 Dec 2026) */
+.view .vr-hero.par-head .deity-hero-row { width: 100% !important; margin-left: 0 !important; padding: 0 !important; }
+.view .vr-hero.par-head .hero-back { order: 99; margin: 0 10px 0 0 !important; flex: 0 0 36px !important; width: 36px !important; height: 36px !important; min-height: 36px !important; max-height: 36px !important; }
+.view .vr-hero.par-head .deity-hero-row::before { left: 46px !important; right: 56px !important; border-radius: 999px !important; border-left: 1.5px solid oklab(0.592415 0.0325384 0.102217 / 0.595882) !important; border-right: 1.5px solid oklab(0.592415 0.0325384 0.102217 / 0.595882) !important; }
+.view .vr-hero.par-head .deity-hero-text { flex: 1 1 auto !important; text-align: left !important; padding: 0 12px 0 22px !important; min-width: 0; }
+.view .vr-hero.par-head .deity-hero-epithet { white-space: normal; }
+.view .vr-hero.par-head .seal { margin-left: -40px; position: relative; z-index: 2; }
