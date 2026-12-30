@@ -56,7 +56,7 @@ function MaskedVerse({ text, lang }) {
 }
 
 /* ---------------- Nitya-tab entry ---------------- */
-function PlanEntryCard({ go, lang = "deva" }) {
+function PlanEntryCard({ go, lang = "deva", inline = false }) {
   const S = STUTI, L = STUTI_L, P = STUTI_PLANS;
   const [, force] = useStateL(0);
   useEffectL(() => P.subscribe(() => force(x => x + 1)), []);
@@ -64,6 +64,7 @@ function PlanEntryCard({ go, lang = "deva" }) {
   const [arm, setArm] = useStateL(null);
   useEffectL(() => { if (arm == null) return; const t = setTimeout(() => setArm(null), 3000); return () => clearTimeout(t); }, [arm]);
   if (ids.length === 0) {
+    if (inline) return null;
     return (
       <button className="japa-entry plan-hint" onClick={() => go("plans")}>
         <span className="japa-entry-beads"><Icon name="book" size={20} /></span>
@@ -99,15 +100,15 @@ function PlanEntryCard({ go, lang = "deva" }) {
       })}
       {/* the only way into the chooser once a plan is running — without it
          the screen that picks a text was reachable from nowhere at all */}
-      <button className="plan-more" onClick={() => go("plans")}>
+      {!inline && <button className="plan-more" onClick={() => go("plans")}>
         <Icon name="book" size={16} /> {L.t("planAnother", lang)}
-      </button>
+      </button>}
     </React.Fragment>
   );
 }
 
 /* ---------------- Choose a text ---------------- */
-function PlansView({ go, lang = "deva" }) {
+function PlansView({ go, lang = "deva", embedded = false }) {
   const S = STUTI, L = STUTI_L, P = STUTI_PLANS;
   const [, force] = useStateL(0);
   useEffectL(() => P.subscribe(() => force(x => x + 1)), []);
@@ -120,15 +121,16 @@ function PlansView({ go, lang = "deva" }) {
     : list;
   const toggle = (id) => setSel(s => { const n = new Set(s); n.has(id) ? n.delete(id) : n.add(id); return n; });
   const startSelected = () => { const ids = [...sel]; ids.forEach(id => P.start(id)); setSel(new Set()); if (ids.length === 1) go("plan", { plan: ids[0] }); };
+  /* embedded in the Kaṇṭhastham lens: the search sits on the page itself, results show as you type (user, 31 Dec 2026) */
   return (
-    <div className="view libhub scroll">
-      <div className="topbar">
+    <div className={embedded ? "plans-inline" : "view libhub scroll"}>
+      {!embedded && <div className="topbar">
         <button className="icon-btn" onClick={() => go("daily")} aria-label={STUTI_L.a("aBack")}><Icon name="back" /></button>
         <div className="topbar-title display">{L.t("learnByHeart", lang)}</div>
         <span style={{ width: 40 }} />
-      </div>
-      <div className="lens-pad">
-        <p className="plans-lede">{L.t("plansLede", lang)}</p>
+      </div>}
+      <div className={embedded ? "" : "lens-pad"}>
+        {!embedded && <p className="plans-lede">{L.t("plansLede", lang)}</p>}
         <div className="ssel">
           <div className="ssel-field">
             <Icon name="search" size={16} />
@@ -138,7 +140,7 @@ function PlansView({ go, lang = "deva" }) {
           </div>
         </div>
         <div className="hymn-list" style={{ marginTop: 14 }}>
-          {shown.map(h => {
+          {(embedded && !q.trim() ? [] : shown).map(h => {
             const d = S.deityById[h.deity], m = P.meta(h), p = P.get(h.id);
             const SealC = Seal;
             const picked = sel.has(h.id);
@@ -162,10 +164,10 @@ function PlansView({ go, lang = "deva" }) {
               </div>
             );
           })}
-          {shown.length === 0 && <div className="ssel-empty">{L.t("noTextsFound", lang)}</div>}
+          {(!embedded || q.trim()) && shown.length === 0 && <div className="ssel-empty">{L.t("noTextsFound", lang)}</div>}
         </div>
       </div>
-      <div style={{ height: 40 }} />
+      {!embedded && <div style={{ height: 40 }} />}
       {sel.size > 0 && (
         <div className="plan-selbar">
           <span className="plan-selbar-count">{L.t("textsSelected", lang).replace("{n}", sel.size)}</span>

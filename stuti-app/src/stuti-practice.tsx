@@ -11,7 +11,7 @@ import { JapaTracker, LearnTracker, LedgerLens, ReciteTracker } from "./stuti-le
 import { STUTI_LIB } from "./stuti-library-data";
 import { pick3, useLensArrange, useLensSwipe } from "./stuti-library";
 import { MokkuTracker } from "./stuti-mokku";
-import { PlanEntryCard } from "./stuti-plans";
+import { PlanEntryCard, PlansView } from "./stuti-plans";
 import { RemindCard } from "./stuti-remind";
 import { STUTI_THREAD } from "./stuti-sadhana";
 import { TodayBand } from "./stuti-today";
@@ -222,7 +222,8 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : lens === "learn" ? (
           <React.Fragment>
             <LearnTracker lang={lang} />
-            <PlanEntryCard go={go} lang={lang} />
+            <PlanEntryCard go={go} lang={lang} inline={true} />
+            <PlansView go={go} lang={lang} embedded={true} />
           </React.Fragment>
         ) : lens === "japa" ? (
           <React.Fragment>
