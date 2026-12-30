@@ -1109,3 +1109,6 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .lens-pad:has(.vr-tabbar) .vr-caveat, .lens-pad:has(.vr-tabbar) .vr-brief { background: transparent !important; border: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
 .nomu-chk { padding: 0; margin: 0; }
 .nomu-chk .nomu-chk-n { flex: 0 0 22px; font-size: 13px; color: var(--ink-3, #8a7a66); text-align: right; margin-right: 8px; font-variant-numeric: tabular-nums; }
+/* tabbed nomu and vrata pages read as one page: no strips behind band or tabs (user, 31 Dec 2026) */
+.lens-pad:has(.vr-tabbar) .vr-hero .deity-hero-row { background: transparent !important; border-top: 0 !important; border-bottom: 0 !important; }
+.lens-pad .vr-tabbar { background: transparent !important; }
