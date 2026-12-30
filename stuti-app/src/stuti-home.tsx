@@ -758,7 +758,7 @@ function HomeA({ go, lang, overlayEl }) {
                   ? it.vals.map((v, i) => (typeof v === "object" && v !== null
                       ? <div key={i}>{v.main}{v.till && <small>{v.till}</small>}</div>
                       : <div key={i}>{v}</div>))
-                  : <React.Fragment>{it.main}{it.sub && L === "roman" && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
+                  : <React.Fragment>{it.main}{it.sub && (L === "roman" || it.key === "limbVara") && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
               </span>
             </Tag>
             );
@@ -784,7 +784,7 @@ function HomeA({ go, lang, overlayEl }) {
                     ? it.vals.map((v, i) => (typeof v === "object" && v !== null
                         ? <div key={i}>{v.main}{v.till && <small>{v.till}</small>}</div>
                         : <div key={i}>{v}</div>))
-                    : <React.Fragment>{it.main}{it.sub && L === "roman" && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
+                    : <React.Fragment>{it.main}{it.sub && (L === "roman" || it.key === "limbVara") && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
                 </span>
               </Tag>
               );
