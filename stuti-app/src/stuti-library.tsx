@@ -320,13 +320,14 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
 /* ---------------- The hub ---------------- */
 const LENSES = [
   { id: "deity",    key: "lensDeity",    icon: "grid" },
-  { id: "type",     key: "lensType",     icon: "list" },
-  { id: "masa",     key: "lensMasa",     icon: "moon" },
-  { id: "author",   key: "lensAuthor",   icon: "pen" },
   { id: "vrata",    key: "lensVrata",    icon: "md-kalash" },
   { id: "festival", key: "lensFestival", icon: "diya" },
   { id: "nomu",     key: "lensNomu",     icon: "vayanam" },
   { id: "parayana", key: "parayana",     icon: "book" },
+  /* māsa, type and author last (user, 30 Dec 2026) */
+  { id: "masa",     key: "lensMasa",     icon: "moon" },
+  { id: "type",     key: "lensType",     icon: "list" },
+  { id: "author",   key: "lensAuthor",   icon: "pen" },
 ];
 
 /* `lens` and `sub` are owned by App, not by this component. The hub is
@@ -586,7 +587,7 @@ function LibraryHub({ go, lang = "deva", tileMode = "seal", lens = "deity", setL
   const viewRef = React.useRef(null);
   const trackRef = React.useRef(null);
   const effLens = (lens === "nomu" && lang === "deva") ? "vrata" : lens;
-  const arr = useLensArrange({ lenses: LENSES, storageKey: "stuti-library-lens-order", lang });
+  const arr = useLensArrange({ lenses: LENSES, storageKey: "stuti-library-lens-order-2", lang });
   const swipeLenses = arr.ordered.filter((l) => l.id !== "nomu" || lang !== "deva");
   const pickLens = React.useCallback((id) => { setLens(id); setSub(null); }, [setLens, setSub]);
   useLensSwipe({ viewRef, trackRef, lenses: swipeLenses, lens: effLens, onChange: pickLens, disabled: !!sub || arr.arranging });
