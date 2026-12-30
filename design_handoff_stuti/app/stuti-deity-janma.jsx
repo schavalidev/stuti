@@ -14,13 +14,16 @@ const djFont = (lang) => lang === "telugu" ? "var(--font-telugu)" : lang === "ro
 /* each day as a date leaf (year, date, month) the name shows on a tap. Tapping one opens what the tradition keeps. */
 function JanmaCals({ items, lang }) {
   const [open, setOpen] = React.useState(null);
+  const [shown, setShown] = React.useState(false);
   const locale = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN";
   const font = djFont(lang);
   const list = items.slice().sort((a, b) => (a.date ? a.date.getTime() : Infinity) - (b.date ? b.date.getTime() : Infinity));
   const cur = list.find((x) => x.id === open);
   return (
     <div className="jc">
-      <div className="jc-strip">
+      <button type="button" className={"jc-toggle" + (shown ? " on" : "")} aria-expanded={shown} aria-label={djPick(window.STUTI_DEITY_JANMA.T.cap, lang)}
+        onClick={() => { setShown(!shown); setOpen(null); }}><window.Icon name="calendar" size={20} /></button>
+      {shown && <div className="jc-strip">
         {list.map((x) => (
           <button key={x.id} type="button" className={"jc-item" + (open === x.id ? " on" : "")} aria-expanded={open === x.id} aria-label={x.name}
             onClick={() => setOpen(open === x.id ? null : x.id)}>
@@ -31,7 +34,7 @@ function JanmaCals({ items, lang }) {
             </span>
           </button>
         ))}
-      </div>
+      </div>}
       {cur && (
         <div className="gj-rows">
           <div className="gj-row">
