@@ -1044,3 +1044,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .deity-hero-row .hero-back { flex: 0 0 30px !important; width: 30px !important; height: 30px !important; min-height: 30px !important; max-height: 30px !important; margin-right: 6px !important; }
 .view .deity-hero-row .hero-back svg { width: 16px; height: 16px; }
 .view .vr-hero:has(.hero-back) .deity-hero-row::before { left: 110px !important; }
+/* back at the band's right end, inside the pill (user, 30 Dec 2026) */
+.view .deity-hero-row .hero-back { order: 99; margin: 0 6px 0 auto !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-row { padding-left: 12px !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-row::before { left: 70px !important; }
