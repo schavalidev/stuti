@@ -35,14 +35,14 @@ const W: Record<string, Record<string, string>> = {
   s_error:   { roman: "Syncing did not complete. It will try again.", deva: "सिंक पूरा नहीं हुआ। फिर से कोशिश होगी।", telugu: "సింక్ పూర్తి కాలేదు. కాసేపట్లో యాప్ తనంతట తానే మళ్ళీ ప్రయత్నిస్తుంది." },
   carryVows: { roman: "Vows, plans and reminders", deva: "व्रत, अभ्यास और स्मारक", telugu: "వ్రతాలు, అభ్యాసం, రిమైండర్‌లు" },
   syncNow:   { roman: "Sync now", deva: "अभी सिंक करें", telugu: "ఇప్పుడు సింక్ చేయండి" },
-  s_conflict: { roman: "This phone and your account hold different records. Choose which to keep.", deva: "इस फोन और आपके खाते में अलग-अलग रिकॉर्ड हैं। कौन-सा रखना है, चुनिये।", telugu: "ఈ ఫోన్‌లో ఒకలా, మీ ఖాతాలో మరోలా వివరాలు ఉన్నాయి. ఏవి ఉంచాలో మీరే ఎంచుకోండి." },
+  s_conflict: { roman: "This phone and your account hold different records. Choose which to keep.", deva: "इस फोन और आपके खाते में अलग-अलग रिकॉर्ड हैं। आप बताइए कि कौन-सा रखना है।", telugu: "ఈ ఫోన్‌లో ఒకలా, మీ ఖాతాలో మరోలా వివరాలు ఉన్నాయి. ఏవి ఉంచాలో మీరే ఎంచుకోండి." },
   cfCap:     { roman: "Which record to keep", deva: "कौन-सा रिकॉर्ड रखें", telugu: "ఏ వివరాలు ఉంచాలి" },
   cfNote:    { roman: "The one you keep replaces the other completely. They are not combined. The one you do not keep cannot be recovered.", deva: "जो आप रखेंगे, वह दूसरे की जगह पूरी तरह ले लेगा। दोनों जोड़े नहीं जाते। जो नहीं रखेंगे, वह वापस नहीं मिलेगा।", telugu: "మీరు ఏది ఉంచితే అదే మిగులుతుంది; రెండింటినీ కలపము. ఉంచనివి మళ్ళీ తిరిగి రావు." },
   cfPhone:   { roman: "This phone", deva: "यह फोन", telugu: "ఈ ఫోన్" },
   cfAcct:    { roman: "Your account", deva: "आपका खाता", telugu: "మీ ఖాతా" },
   cfKeepPhone: { roman: "Keep this phone's record", deva: "इस फोन का रिकॉर्ड रखें", telugu: "ఈ ఫోన్ వివరాలు ఉంచండి" },
   cfKeepAcct:  { roman: "Keep the account's record", deva: "खाते का रिकॉर्ड रखें", telugu: "ఖాతా వివరాలు ఉంచండి" },
-  cfSure:    { roman: "The other record will be removed. Are you sure?", deva: "दूसरा रिकॉर्ड हट जायेगा। क्या आप निश्चित हैं?", telugu: "అప్పుడు రెండోది పోతుంది. ఇలాగే చేయమంటారా?" },
+  cfSure:    { roman: "The other record will be removed. Are you sure?", deva: "दूसरा रिकॉर्ड हट जायेगा। क्या आप पक्का यही चाहते हैं?", telugu: "అప్పుడు రెండోది పోతుంది. ఇలాగే చేయమంటారా?" },
   cfYes:     { roman: "Yes, keep it", deva: "हाँ, यही रखें", telugu: "అవును, ఇదే ఉంచండి" },
   cancel:    { roman: "Cancel", deva: "रहने दें", telugu: "వద్దు" },
   mJapa:     { roman: "Japa counted", deva: "जप की गिनती", telugu: "జప సంఖ్య" },
@@ -56,7 +56,7 @@ const W: Record<string, Record<string, string>> = {
   delSure:   { roman: "This cannot be undone. Delete the account and its data on the server?", deva: "यह वापस नहीं होगा। खाता और सर्वर पर उसका डेटा हटा दें?", telugu: "ఒకసారి తొలగిస్తే ఇది తిరిగి రాదు. ఖాతాను, సర్వర్‌లో ఉన్న దాని వివరాలను తొలగించమంటారా?" },
   delYes:    { roman: "Yes, delete it", deva: "हाँ, हटा दें", telugu: "అవును, తొలగించండి" },
   delDone:   { roman: "Your account has been deleted.", deva: "आपका खाता हटा दिया गया।", telugu: "మీ ఖాతా తొలగించబడింది." },
-  realNote:  { roman: "Your account is kept on our server. Only you can read your data. The name and gotra in the saṅkalpa stay on this phone and are never sent.", deva: "आपका खाता हमारे सर्वर पर है। आपका डेटा केवल आप देख सकते हैं। संकल्प का नाम और गोत्र इसी फोन पर रहते हैं, कभी भेजे नहीं जाते।", telugu: "మీ ఖాతా మా సర్వర్‌లో ఉంటుంది, కానీ మీ వివరాలు మీరు తప్ప ఎవరూ చూడలేరు. సంకల్పంలో చెప్పే పేరు, గోత్రం మాత్రం ఈ ఫోన్‌లోనే ఉంటాయి; వాటిని ఎక్కడికీ పంపము." },
+  realNote:  { roman: "Your account is kept on our server. Only you can read your data. The name and gotra in the saṅkalpa stay on this phone and are never sent.", deva: "आपका खाता हमारे सर्वर पर है। आपका डेटा सिर्फ़ आप ही देख सकते हैं। संकल्प का नाम और गोत्र इसी फोन पर रहते हैं, कभी भेजे नहीं जाते।", telugu: "మీ ఖాతా మా సర్వర్‌లో ఉంటుంది, కానీ మీ వివరాలు మీరు తప్ప ఎవరూ చూడలేరు. సంకల్పంలో చెప్పే పేరు, గోత్రం మాత్రం ఈ ఫోన్‌లోనే ఉంటాయి; వాటిని ఎక్కడికీ పంపము." },
 };
 const w = (k: string, lang: string) => (W[k] && (W[k][lang] || W[k].roman)) || k;
 

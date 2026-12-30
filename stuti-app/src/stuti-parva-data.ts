@@ -27,7 +27,7 @@ export const STUTI_PARVA_EXTRA = (function () {
     {
       id: "holi", deity: "vishnu", brief: true, days: 2, kala: "pradosha", kalaDay: 1,
       name: { roman: "Holikā Dahana · Holi", deva: "होलिका दहन · होली", tel: "హోళికా దహనం · హోళీ" },
-      rule: { roman: "Phālguna · Pūrṇimā, the fire at pradoṣa; colours the next morning", deva: "फाल्गुन पूर्णिमा, प्रदोष में होलिका; अगली भोर रंग", tel: "ఫాల్గుణ పౌర్ణమి నాడు ప్రదోషవేళ హోళిక దహనం, మరుసటి ఉదయం రంగులు" },
+      rule: { roman: "Phālguna · Pūrṇimā, the fire at pradoṣa; colours the next morning", deva: "फाल्गुन पूर्णिमा को प्रदोष में होलिका दहन, अगली सुबह रंग", tel: "ఫాల్గుణ పౌర్ణమి నాడు ప్రదోషవేళ హోళిక దహనం, మరుసటి ఉదయం రంగులు" },
       find: L(MASA.phalguna, 14, "pradosha"),
       dayLines: [
         { roman: "Holikā Dahana at pradoṣa", deva: "प्रदोष में होलिका दहन", tel: "ప్రదోష వేళ హోళికా దహనం" },

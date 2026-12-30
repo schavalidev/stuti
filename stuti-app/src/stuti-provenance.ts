@@ -30,19 +30,19 @@ export const STUTI_PROV = (function () {
   /* what the reader is told, in one plain line, by status */
   const STATUS = {
     verified: { roman: "Checked against a named text.",
-                deva: "नामित ग्रन्थ से मिलाया गया है।",
+                deva: "इसे बताए गए ग्रन्थ से मिलाकर देखा गया है।",
                 tel: "పేరున్న గ్రంథంతో సరిచూశారు." },
     partial:  { roman: "The date is checked. The procedure follows household practice.",
-                deva: "तिथि मिलाई गई है। विधि घर की रीति से है।",
+                deva: "तिथि मिलाकर देखी गई है। विधि घर की रीति के अनुसार है।",
                 tel: "తేదీ సరిచూశాము. విధి మాత్రం ఇంటి ఆచారం ప్రకారం చేస్తారు." },
     living:   { roman: "Regional practice. Not a rule from śāstra.",
-                deva: "प्रादेशिक रीति। शास्त्र का नियम नहीं।",
+                deva: "यह इलाके की रीति है, शास्त्र का नियम नहीं।",
                 tel: "ఇది ఒక ప్రాంతపు ఆచారం; శాస్త్రంలో చెప్పిన నియమం కాదు." },
     modern:   { roman: "A recent devotional practice.",
                 deva: "आधुनिक भक्ति-परम्परा।",
                 tel: "ఇటీవలి భక్తి సంప్రదాయం." },
     backlog:  { roman: "The date is marked. The procedure is not yet written.",
-                deva: "तिथि अंकित है। विधि अभी नहीं लिखी गई।",
+                deva: "तिथि लिखी हुई है। विधि अभी लिखी नहीं गई है।",
                 tel: "తేదీ గుర్తు పెట్టాము. విధి ఇంకా వ్రాయవలసి ఉంది." },
   };
   const GRADES = {

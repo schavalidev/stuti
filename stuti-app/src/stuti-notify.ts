@@ -293,7 +293,7 @@ export function notifyNote(lang: string, perm: string) {
     if (!webOwns() || perm !== "granted") return null;
     const w = {
       roman: "Cues are sent to this browser from Nityānuṣṭhānam's server, so they arrive with Nityānuṣṭhānam closed. The week ahead is sent again each time you open the app.",
-      deva: "सूचनाएँ नित्यानुष्ठानम् के सर्वर से इस ब्राउज़र को भेजी जाती हैं, इसलिए नित्यानुष्ठानम् बंद होने पर भी आती हैं। हर बार ऐप खोलने पर आगे का सप्ताह फिर से भेजा जाता है।",
+      deva: "सूचनाएँ नित्यानुष्ठानम् के सर्वर से इस ब्राउज़र में आती हैं, इसलिए ऐप बंद होने पर भी आ जाती हैं। जब भी आप ऐप खोलते हैं, अगले हफ़्ते की सूचनाएँ फिर से भेज दी जाती हैं।",
       telugu: "గుర్తు చేసే సూచనలను మా సర్వర్ ఈ బ్రౌజర్‌కు పంపుతుంది, కాబట్టి యాప్ మూసి ఉన్నా అవి వస్తాయి. మీరు యాప్ తెరిచిన ప్రతిసారీ రాబోయే వారం సూచనలు మళ్లీ పంపుతాము.",
     };
     return lang === "telugu" ? w.telugu : lang === "roman" ? w.roman : w.deva;
@@ -301,12 +301,12 @@ export function notifyNote(lang: string, perm: string) {
   const s = perm === "denied"
     ? {
         roman: "Notifications are turned off for Nityānuṣṭhānam. Allow them in the phone's settings, then reopen this panel.",
-        deva: "नित्यानुष्ठानम् के लिए सूचनाएँ बंद हैं। फ़ोन की सेटिंग्स में उन्हें चालू करें, फिर यह पैनल दोबारा खोलें।",
+        deva: "नित्यानुष्ठानम् की सूचनाएँ बंद हैं। फ़ोन की सेटिंग्स में जाकर इन्हें चालू कीजिए, फिर यह पैनल दोबारा खोलिए।",
         telugu: "ఈ యాప్‌కు నోటిఫికేషన్‌లు ఆపి ఉన్నాయి. ఫోన్ సెట్టింగ్‌లలో వాటిని అనుమతించి, ఈ ప్యానెల్ మళ్లీ తెరవండి.",
       }
     : {
         roman: "Cues are handed to the phone, so they arrive with Nityānuṣṭhānam closed. The week ahead is laid out again each time you open the app.",
-        deva: "सूचनाएँ फ़ोन को सौंप दी जाती हैं, इसलिए नित्यानुष्ठानम् बंद होने पर भी आती हैं। हर बार ऐप खोलने पर आगे का सप्ताह फिर से तय हो जाता है।",
+        deva: "सूचनाएँ फ़ोन को सौंप दी जाती हैं, इसलिए ऐप बंद होने पर भी आ जाती हैं। जब भी आप ऐप खोलते हैं, अगले हफ़्ते की सूचनाएँ फिर से तय हो जाती हैं।",
         telugu: "గుర్తు చేసే సూచనలను ఫోన్‌కే అప్పగిస్తాము, కాబట్టి యాప్ మూసి ఉన్నా అవి వస్తాయి. మీరు యాప్ తెరిచిన ప్రతిసారీ రాబోయే వారం సూచనలు మళ్లీ సిద్ధం చేస్తాము.",
       };
   return lang === "telugu" ? s.telugu : lang === "roman" ? s.roman : s.deva;

@@ -16,13 +16,13 @@ window.STUTI_DIKSHA_EXTRA = (function () {
   const S = (step, detail) => ({ step, detail });
   const common = [
     S({ roman: "The mālā", deva: "माला", tel: "మాల" },
-      { roman: "Taken from the guru or at the temple, with the saṅkalpa. Worn until the dīkṣā ends.", deva: "गुरु से या मन्दिर में सङ्कल्प के साथ धारण। दीक्षा पूरी होने तक पहनते हैं।", tel: "గురువు దగ్గర లేదా గుడిలో సంకల్పంతో ధరిస్తారు. దీక్ష ముగిసేదాకా తీయరు." }),
+      { roman: "Taken from the guru or at the temple, with the saṅkalpa. Worn until the dīkṣā ends.", deva: "माला गुरु से या मन्दिर में सङ्कल्प लेकर पहनी जाती है। दीक्षा पूरी होने तक इसे पहने रखते हैं।", tel: "గురువు దగ్గర లేదా గుడిలో సంకల్పంతో ధరిస్తారు. దీక్ష ముగిసేదాకా తీయరు." }),
     S({ roman: "Food", deva: "आहार", tel: "ఆహారం" },
-      { roman: "One cooked meal a day, sattvika, without onion or garlic. No meat, no drink, no tobacco.", deva: "दिन में एक बार सात्त्विक भोजन, बिना प्याज़-लहसुन। मांस, मद्य, तम्बाकू वर्जित।", tel: "రోజుకు ఒక పూట సాత్త్విక భోజనం, ఉల్లి వెల్లుల్లి లేకుండా. మాంసం, మద్యం, పొగాకు ఉండవు." }),
+      { roman: "One cooked meal a day, sattvika, without onion or garlic. No meat, no drink, no tobacco.", deva: "दिन में एक बार सादा सात्त्विक भोजन करते हैं, बिना प्याज़-लहसुन के। मांस, शराब और तम्बाकू नहीं लेते।", tel: "రోజుకు ఒక పూట సాత్త్విక భోజనం, ఉల్లి వెల్లుల్లి లేకుండా. మాంసం, మద్యం, పొగాకు ఉండవు." }),
     S({ roman: "Conduct", deva: "आचरण", tel: "నడవడి" },
-      { roman: "Brahmacarya. Bare feet or plain footwear. Sleep on the floor. No harsh words.", deva: "ब्रह्मचर्य। नंगे पाँव या साधारण पादुका। भूमि पर शयन। कठोर वचन नहीं।", tel: "బ్రహ్మచర్యం. చెప్పులు లేకుండా లేదా సాధారణ చెప్పులు. నేలపై నిద్ర. కటువైన మాట లేదు." }),
+      { roman: "Brahmacarya. Bare feet or plain footwear. Sleep on the floor. No harsh words.", deva: "ब्रह्मचर्य रखते हैं। नंगे पाँव या सादी चप्पल में चलते हैं, ज़मीन पर सोते हैं, और कड़वा नहीं बोलते।", tel: "బ్రహ్మచర్యం. చెప్పులు లేకుండా లేదా సాధారణ చెప్పులు. నేలపై నిద్ర. కటువైన మాట లేదు." }),
     S({ roman: "Pūjā", deva: "पूजा", tel: "పూజ" },
-      { roman: "Bath before dawn and at dusk. The deity's names or the given stotra, twice a day, with the lamp.", deva: "प्रातः और सन्ध्या स्नान। दिन में दो बार दीप के साथ नाम या दिया गया स्तोत्र।", tel: "వేకువన, సాయంత్రం స్నానం. రోజుకు రెండు పూటలు దీపంతో నామాలు లేదా ఇచ్చిన స్తోత్రం." }),
+      { roman: "Bath before dawn and at dusk. The deity's names or the given stotra, twice a day, with the lamp.", deva: "सुबह और शाम नहाते हैं। दिन में दो बार दीया जलाकर नाम या गुरु का दिया स्तोत्र पढ़ते हैं।", tel: "వేకువన, సాయంత్రం స్నానం. రోజుకు రెండు పూటలు దీపంతో నామాలు లేదా ఇచ్చిన స్తోత్రం." }),
   ];
 
   const entries = [
@@ -34,12 +34,12 @@ window.STUTI_DIKSHA_EXTRA = (function () {
       tagline: { roman: "The black cloth, the mālā, and the irumudi. The dīkṣā ends at Śabarimalai, or at the local Ayyappa temple with the guru-svāmi.",
                  tel: "నల్లని బట్టలు, మాల, ఇరుముడి. దీక్ష శబరిమలలో గానీ, గురుస్వామితో కలిసి ఊరి అయ్యప్ప గుడిలో గానీ ముగుస్తుంది." },
       vidhi: common.concat([S({ roman: "Address", deva: "सम्बोधन", tel: "సంబోధన" },
-        { roman: "Every other dīkṣādhāri is called Svāmi; the greeting is Svāmiye Śaraṇam Ayyappā.", deva: "प्रत्येक दीक्षाधारी को स्वामी कहते हैं; अभिवादन स्वामिये शरणम् अय्यप्पा।", tel: "దీక్షలో ఉన్న ప్రతివారినీ స్వామి అని పిలుస్తారు; పలకరింపు స్వామియే శరణం అయ్యప్పా." })]),
+        { roman: "Every other dīkṣādhāri is called Svāmi; the greeting is Svāmiye Śaraṇam Ayyappā.", deva: "हर दीक्षा लेने वाले को स्वामी कहते हैं। आपस में स्वामिये शरणम् अय्यप्पा कहकर नमस्कार करते हैं।", tel: "దీక్షలో ఉన్న ప్రతివారినీ స్వామి అని పిలుస్తారు; పలకరింపు స్వామియే శరణం అయ్యప్పా." })]),
     },
     {
       id: "bhavani-diksha", masa: [MASA.bhadrapada, MASA.ashvina], deity: "devi", brief: true, kind: "vratam", type: "diksha", quiet: true,
       name: { roman: "Bhavānī Dīkṣā", deva: "भवानी दीक्षा", tel: "భవానీ దీక్ష" },
-      rule: { roman: "Forty-one days, ending on Vijayadaśamī. Some take twenty-one or eleven days.", deva: "इकतालीस दिन, विजयदशमी को समाप्त। कुछ इक्कीस या ग्यारह दिन लेते हैं।", tel: "నలభై ఒక్క రోజులు చేస్తారు, విజయదశమితో ముగుస్తుంది. కొందరు ఇరవై ఒక్క రోజులు గానీ పదకొండు రోజులు గానీ చేస్తారు." },
+      rule: { roman: "Forty-one days, ending on Vijayadaśamī. Some take twenty-one or eleven days.", deva: "इकतालीस दिन, जो विजयदशमी को पूरे होते हैं। कुछ लोग इक्कीस या ग्यारह दिन रखते हैं।", tel: "నలభై ఒక్క రోజులు చేస్తారు, విజయదశమితో ముగుస్తుంది. కొందరు ఇరవై ఒక్క రోజులు గానీ పదకొండు రోజులు గానీ చేస్తారు." },
       find: L(MASA.ashvina, 9), days: 41, lead: 40,
       tagline: { roman: "The red cloth and the mālā of Kanaka Durgā of Vijayavāḍa. The dīkṣā ends on Indrakīlādri at Dasarā.",
                  tel: "విజయవాడ కనకదుర్గమ్మ కోసం ఎర్రని బట్టలు, మాల వేసుకుంటారు. దీక్ష దసరా నాడు ఇంద్రకీలాద్రి మీద ముగుస్తుంది." },
@@ -48,7 +48,7 @@ window.STUTI_DIKSHA_EXTRA = (function () {
     {
       id: "kedara-gauri-diksha", udyapana: true, masa: MASA.ashvina, deity: "shiva", brief: true, kind: "vratam", type: "diksha", quiet: true,
       name: { roman: "Kedāra Gaurī Dīkṣā", deva: "केदार गौरी दीक्षा", tel: "కేదార గౌరీ దీక్ష" },
-      rule: { roman: "Twenty-one days, ending on Dīpāvalī Amāvāsyā.", deva: "इक्कीस दिन, दीपावली अमावस्या को समाप्त।", tel: "ఇరవై ఒక్క రోజులు, దీపావళి అమావాస్యతో ముగుస్తుంది." },
+      rule: { roman: "Twenty-one days, ending on Dīpāvalī Amāvāsyā.", deva: "इक्कीस दिन, जो दीपावली की अमावस्या को पूरे होते हैं।", tel: "ఇరవై ఒక్క రోజులు, దీపావళి అమావాస్యతో ముగుస్తుంది." },
       find: L(MASA.ashvina, 29, "pradosha"), days: 21, lead: 20,
       tagline: { roman: "The twenty-one-strand thread and the mālā. Twenty-one of each offering, the pūjā daily, and the udyāpana on Amāvāsyā at the Śiva temple. The one-day Kedāreśvara Vratam is under Nomus.",
                  tel: "ఇరవై ఒక్క పోగుల తోరం, మాల వేసుకుంటారు. ఒక్కొక్కటి ఇరవై ఒకటి చొప్పున రోజూ పూజ చేస్తారు. అమావాస్య నాడు శివాలయంలో ఉద్యాపన. ఒక్క రోజు చేసే కేదారేశ్వర వ్రతం నోముల్లో ఉంది." },
@@ -57,7 +57,7 @@ window.STUTI_DIKSHA_EXTRA = (function () {
     {
       id: "hanuman-diksha", masa: [MASA.caitra, MASA.vaisakha], deity: "hanuman", brief: true, kind: "vratam", type: "diksha", quiet: true,
       name: { roman: "Hanumān Dīkṣā", deva: "हनुमान् दीक्षा", tel: "హనుమాన్ దీక్ష" },
-      rule: { roman: "Forty-one days, ending on Hanumān Jayantī, Vaiśākha Kṛṣṇa Daśamī in the Telugu reckoning.", deva: "इकतालीस दिन, तेलुगु गणना की हनुमान् जयन्ती, वैशाख कृष्ण दशमी को समाप्त।", tel: "నలభై ఒక్క రోజులు చేస్తారు. వైశాఖ బహుళ దశమి, హనుమాన్ జయంతి నాడు ముగుస్తుంది." },
+      rule: { roman: "Forty-one days, ending on Hanumān Jayantī, Vaiśākha Kṛṣṇa Daśamī in the Telugu reckoning.", deva: "इकतालीस दिन, जो तेलुगु गणना की हनुमान् जयन्ती, यानी वैशाख कृष्ण दशमी को पूरे होते हैं।", tel: "నలభై ఒక్క రోజులు చేస్తారు. వైశాఖ బహుళ దశమి, హనుమాన్ జయంతి నాడు ముగుస్తుంది." },
       find: L(MASA.vaisakha, 24), days: 41, lead: 40,
       tagline: { roman: "The saffron cloth and the mālā. The dīkṣā ends at Koṇḍagaṭṭu or the family's Hanumān temple with the Cālīsā and the Sundarakāṇḍa.",
                  tel: "కాషాయ బట్టలు, మాల వేసుకుంటారు. దీక్ష కొండగట్టులో గానీ ఊరి హనుమాన్ గుడిలో గానీ, హనుమాన్ చాలీసా, సుందరకాండ చదువుకుని ముగిస్తారు." },
@@ -67,7 +67,7 @@ window.STUTI_DIKSHA_EXTRA = (function () {
       id: "govinda-mala", floating: true, days: 41, deity: "vishnu", brief: true, kind: "vratam", type: "diksha", optional: true,
       name: { roman: "Govinda Mālā · Veṅkaṭeśvara Dīkṣā", deva: "गोविन्द माला · वेङ्कटेश्वर दीक्षा", tel: "గోవింద మాల · వేంకటేశ్వర దీక్ష" },
       rule: { roman: "Begun on a Saturday. The length is set by the guru, often forty-one days, and ends at Tirumala or the local Veṅkaṭeśvara temple.",
-              deva: "शनिवार से आरम्भ। अवधि गुरु तय करते हैं, प्रायः इकतालीस दिन; तिरुमला या स्थानीय वेङ्कटेश्वर मन्दिर में समाप्त।",
+              deva: "शनिवार से शुरू करते हैं। कितने दिन, यह गुरु तय करते हैं, अक्सर इकतालीस दिन। दीक्षा तिरुमला या पास के वेङ्कटेश्वर मन्दिर में पूरी होती है।",
               tel: "శనివారం మొదలుపెడతారు. ఎన్ని రోజులు అనేది గురువు చెబుతారు, చాలాసార్లు నలభై ఒక్క రోజులు. తిరుమలలో గానీ ఊరి వేంకటేశ్వర గుడిలో గానీ ముగుస్తుంది." },
       tagline: { roman: "The blue cloth and the tulasī mālā. The Govinda nāmas morning and evening.",
                  tel: "నీలి బట్టలు, తులసి మాల వేసుకుంటారు. ఉదయం, సాయంత్రం గోవింద నామాలు చదువుకుంటారు." },

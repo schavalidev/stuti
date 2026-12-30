@@ -115,15 +115,15 @@ function RitualProfile({ uiLang }) {
   const tx = (roman, deva, tel) => uiLang === "telugu" ? tel : uiLang === "deva" ? deva : roman;
   const FIELDS = [
     { k: "veda", label: tx("Veda", "वेद", "వేదం"),
-      note: tx("Upākarman — and so the Kāṇḍarṣi tarpaṇam — falls on a different day for each Veda.", "उपाकर्म — और इसलिए काण्डर्षि तर्पण — प्रत्येक वेद के लिए भिन्न दिन पड़ता है।", "ఉపాకర్మ, దానితో పాటు కాండర్షి తర్పణం, ఒక్కో వేదానికి ఒక్కో రోజు వస్తాయి."),
+      note: tx("Upākarman — and so the Kāṇḍarṣi tarpaṇam — falls on a different day for each Veda.", "उपाकर्म, और इसलिए काण्डर्षि तर्पण भी, हर वेद के लिए अलग दिन पड़ता है।", "ఉపాకర్మ, దానితో పాటు కాండర్షి తర్పణం, ఒక్కో వేదానికి ఒక్కో రోజు వస్తాయి."),
       ph: tx("Yajurveda", "यजुर्वेद", "యజుర్వేదం") },
     { k: "shakha", label: tx("Śākhā", "शाखा", "శాఖ"), ph: tx("Taittirīya", "तैत्तिरीय", "తైత్తిరీయ") },
     { k: "sutra", label: tx("Sūtra", "सूत्र", "సూత్రం"),
-      note: tx("Recipient order, tīrtha, and añjali count come from the sūtra's own prayoga, not from a general list.", "स्मरण-क्रम, तीर्थ और अञ्जलि-संख्या सूत्र के प्रयोग से आते हैं, किसी सामान्य सूची से नहीं।", "ఎవరిని ఏ క్రమంలో స్మరించాలో, తీర్థం ఎలా వదలాలో, ఎన్ని అంజలులో, ఇవన్నీ మీ సూత్రపు ప్రయోగాన్ని బట్టే వస్తాయి; సాధారణ జాబితా నుంచి కాదు."),
+      note: tx("Recipient order, tīrtha, and añjali count come from the sūtra's own prayoga, not from a general list.", "किसका नाम किस क्रम में लेना है, कौन-सा तीर्थ और कितनी अञ्जलि, ये सब आपके सूत्र के प्रयोग से आते हैं, किसी आम सूची से नहीं।", "ఎవరిని ఏ క్రమంలో స్మరించాలో, తీర్థం ఎలా వదలాలో, ఎన్ని అంజలులో, ఇవన్నీ మీ సూత్రపు ప్రయోగాన్ని బట్టే వస్తాయి; సాధారణ జాబితా నుంచి కాదు."),
       ph: tx("Āpastamba", "आपस्तम्ब", "ఆపస్తంబ") },
     { k: "gotra", label: tx("Gotra", "गोत्र", "గోత్రం"), ph: tx("Bhāradvāja", "भारद्वाज", "భారద్వాజ") },
     { k: "pravara", label: tx("Pravara", "प्रवर", "ప్రవర"),
-      note: tx("Said in the saṅkalpa; kept here so it need not be recalled each time.", "सङ्कल्प में बोला जाता है; यहाँ रखा है जिससे हर बार स्मरण न करना पड़े।", "ఇది సంకల్పంలో చెబుతారు; ప్రతిసారీ గుర్తు తెచ్చుకోవలసిన పని లేకుండా ఇక్కడ ఉంచాము."),
+      note: tx("Said in the saṅkalpa; kept here so it need not be recalled each time.", "यह सङ्कल्प में बोला जाता है। इसे यहाँ रख दिया है ताकि हर बार याद न करना पड़े।", "ఇది సంకల్పంలో చెబుతారు; ప్రతిసారీ గుర్తు తెచ్చుకోవలసిన పని లేకుండా ఇక్కడ ఉంచాము."),
       ph: tx("Āṅgirasa · Bārhaspatya · Bhāradvāja", "आङ्गिरस · बार्हस्पत्य · भारद्वाज", "ఆంగిరస · బార్హస్పత్య · భారద్వాజ") },
   ];
   return (
@@ -436,7 +436,7 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
                 onChange={(k) => PR.set({ sampradaya: k })} />
             </SetField>
             <SetField label={uiLang === "telugu" ? "ఉత్తర / దక్షిణ సంప్రదాయం" : uiLang === "deva" ? "उत्तर / दक्षिण परम्परा" : "North or south"}
-              note={uiLang === "telugu" ? "కొన్ని పండుగ రోజులు వింధ్య పర్వతాలకు ఉత్తరాన ఒకలా, దక్షిణాన ఒకలా వస్తాయి. మీరు ఉన్న ప్రదేశాన్ని బట్టి తీసుకుంటాము; మీ ఇంట్లో వేరే పద్ధతి పాటిస్తే మార్చుకోండి." : uiLang === "deva" ? "कुछ पर्व विन्ध्य के दोनों ओर अलग दिन पड़ते हैं। स्थान तय करता है — परिवार की रीति अलग हो तो बदलें।" : "A few parva days fall differently either side of the Vindhyas. Your place decides — change it if your family keeps the other."}>
+              note={uiLang === "telugu" ? "కొన్ని పండుగ రోజులు వింధ్య పర్వతాలకు ఉత్తరాన ఒకలా, దక్షిణాన ఒకలా వస్తాయి. మీరు ఉన్న ప్రదేశాన్ని బట్టి తీసుకుంటాము; మీ ఇంట్లో వేరే పద్ధతి పాటిస్తే మార్చుకోండి." : uiLang === "deva" ? "कुछ पर्व विन्ध्य के इस पार और उस पार अलग-अलग दिन पड़ते हैं। आपकी जगह से यह तय होता है। आपके परिवार की रीति अलग हो, तो इसे बदल लीजिए।" : "A few parva days fall differently either side of the Vindhyas. Your place decides — change it if your family keeps the other."}>
               <SetChoice value={prefs.tradition || "place"} options={tradOptions} dropdown
                 onChange={(k) => PR.set({ tradition: k })} />
             </SetField>
@@ -452,7 +452,7 @@ function SettingsView({ go, lang, setLang, uiLang, setUiLang, theme, toggleTheme
             </SetField>
             {previewOptions.length > 1 && (
               <SetField label={uiLang === "telugu" ? "పర్వ కార్డ్ మున్దుచూపు" : uiLang === "deva" ? "पर्व कार्ड पूर्वदर्शन" : "Preview a festival day"}
-                note={uiLang === "telugu" ? "ముఖపుట పర్వ కార్డ్ను ఆ రోజు రాకమునెే చూడండి. పంచాంగం ఇవాళి తేదీనే చూపుతుంది." : uiLang === "deva" ? "घर का पर्व कार्ड उस दिन से पहले देखें। पञ्चाङ्ग आज की ही तिथि दिखाता रहेगा।" : "Shows the home festival card as it will look on that day. The pañcāṅga itself keeps today's date."}>
+                note={uiLang === "telugu" ? "ముఖపుట పర్వ కార్డ్ను ఆ రోజు రాకమునెే చూడండి. పంచాంగం ఇవాళి తేదీనే చూపుతుంది." : uiLang === "deva" ? "घर पर पर्व का कार्ड उस दिन से पहले देख लीजिए। पञ्चाङ्ग आज की ही तिथि दिखाता रहेगा।" : "Shows the home festival card as it will look on that day. The pañcāṅga itself keeps today's date."}>
                 <SetChoice value={previewDay} options={previewOptions} dropdown onChange={setPreview} />
               </SetField>
             )}

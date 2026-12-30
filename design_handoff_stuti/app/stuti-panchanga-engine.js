@@ -1001,8 +1001,8 @@ window.AKSHARA_PANCHANGA = (function () {
         observances.push({
           id: "grahana", name: ty.iast.charAt(0).toUpperCase() + ty.iast.slice(1) + " " + nm2.iast, deva: nm2.deva, tel: ty.tel + " " + nm2.tel, kind: "grahana",
           noteDeva: grahana.visible
-            ? `${ty.deva} ${nm2.deva}, यहाँ दिखाई देगा। ग्रहण काल में भोजन और पूजा नहीं होते; स्नान और जप इसी काल के हैं।`
-            : `${ty.deva} ${nm2.deva} पृथ्वी पर कहीं और है। यहाँ के आकाश में नहीं दिखेगा, इसलिए कोई व्रत नहीं।`,
+            ? `${ty.deva} ${nm2.deva}, यहाँ दिखाई देगा। ग्रहण के समय भोजन और पूजा नहीं करते, पर स्नान और जप इसी समय करते हैं।`
+            : `${ty.deva} ${nm2.deva} पृथ्वी पर कहीं और दिखेगा। यहाँ के आकाश में नहीं दिखेगा, इसलिए यहाँ कोई व्रत नहीं है।`,
           noteTel: grahana.visible
             ? `${ty.tel} ${nm2.tel}, ఇక్కడ కనిపిస్తుంది. గ్రహణ కాలంలో భోజనం, పూజ చేయరు; స్నానం, జపం ఈ కాలంలోనే చేస్తారు.`
             : `${ty.tel} ${nm2.tel} భూమి మీద వేరే చోట ఉంది. ఇక్కడి ఆకాశంలో కనిపించదు, కాబట్టి వ్రతం లేదు.`,
