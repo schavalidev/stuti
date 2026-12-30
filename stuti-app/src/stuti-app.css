@@ -872,6 +872,11 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows [data-k="brahma"] .rhb-row-v, .rhb-rows [data-k="abhijit"] .rhb-row-v, .rhb-rows [data-k="yama"] .rhb-row-v, .rhb-rows [data-k="gulika"] .rhb-row-v, .rhb-rows [data-k="varjyam"] .rhb-row-v, .rhb-rows [data-k="rahuKala"] .rhb-row-v, .rhb-rows [data-k="durmuhurta"] .rhb-row-v { font-size: 0.9375rem !important; letter-spacing: -0.02em; min-width: 0; }
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn { padding-right: 8px !important; }
 .rhb-rows .rhb-row-v { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* the More rows on home kept compact like the kāla rows */
+.rhb-rows [data-k="moonrise"] .rhb-row-v, .rhb-rows [data-k="moonset"] .rhb-row-v, .rhb-rows [data-k="yoga"] .rhb-row-v, .rhb-rows [data-k="karana"] .rhb-row-v { font-size: 1rem !important; line-height: 1.2 !important; }
+.rhb-rows [data-k="moonrise"] .rhb-row-v small, .rhb-rows [data-k="moonset"] .rhb-row-v small, .rhb-rows [data-k="yoga"] .rhb-row-v small, .rhb-rows [data-k="karana"] .rhb-row-v small { font-size: 0.625rem !important; line-height: 1.25; }
+.rhb-rows [data-k="karana"] .rhb-row-v > div + div { margin-top: 1px; }
+.rhb-rows [data-k="abhijit"] .rhb-row-v { white-space: normal !important; font-size: 0.8125rem !important; color: var(--ink-3, #7a6f66); }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

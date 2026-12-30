@@ -246,6 +246,9 @@ function usePanchangaVM(lang, sk, deity) {
   const winLabel = (w) => L === "telugu" ? w.label.tel : L === "roman" ? w.label.roman : w.label.deva;
   const kalaRow = (k) => { const g = winOf(k); return g.length ? { key: k, label: winLabel(g[0]), vals: g.map(fmtWindow), kala: true } : null; };
   const good = ["brahma", "abhijit"].map(kalaRow).filter(Boolean);
+  /* Abhijit is not kept on Wednesday: say so rather than drop the row */
+  if (MU && wins.length && !winOf("abhijit").length)
+    good.push({ key: "abhijit", label: winLabel({ label: MU.LABEL.abhijit }), vals: ["— " + STUTI_L.t("abhijitNone", L)], muted: true });
   const caution = [
     { key: "kalaGood", sec: true },
     ...good,
