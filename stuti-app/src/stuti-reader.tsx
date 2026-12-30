@@ -45,7 +45,19 @@ import { VoiceButton } from "./stuti-voice";
    ============================================================ */
 // A title like "… 1.2 — subtitle" is cut at the chapter number in the
 // reader's top bar; any other title passes through whole.
-const rdShortTitle = (s) => { const m = /^(.*?[0-9০-৯०-९౦-౯]+\.[0-9০-৯०-९౦-౯]+)\s*—\s/.exec(s || ""); return m ? m[1] : s; };
+/* the reader's title bar shows only the chapter's own name, its first part:
+   the work and kāṇḍa it repeats and any gloss after a comma are dropped (user, 30 Dec 2026) */
+const rdShortTitle = (t) => {
+  let best = String(t || "");
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
+    best = tail;
+  }
+  return best.replace(/\s*,.*$/, "");
+};
 const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = React;
 
 /* the title + font for the reader's chosen script */

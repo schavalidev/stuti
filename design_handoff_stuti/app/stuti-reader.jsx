@@ -9,6 +9,20 @@ const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = R
 /* the title + font for the reader's chosen script */
 /* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
 const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
+/* the reader's title bar shows only the chapter's own name, its first part:
+   the work and kāṇḍa it repeats and any gloss after a comma are dropped (user, 30 Dec 2026) */
+const rdShortTitle = (t) => {
+  let best = String(t || "");
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
+    best = tail;
+  }
+  return best.replace(/\s*,.*$/, "");
+};
+
 function hymnTitle(h, lang) {
   return lang === "telugu" ? (h.tel || h.title)
        : lang === "deva"   ? (h.deva || h.title)
@@ -1463,7 +1477,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
           <Icon name="back" />
         </button>
         <div className="reader-topbar-title">
-          <div className="reader-topbar-name display"><FavButton id={hymn.id} size={21} />{hymnTitle(hymn, lang)}<FollowButton follow={follow} lang={lang} /><RecitationsButton follow={follow} lang={lang} /></div>
+          <div className="reader-topbar-name display"><FavButton id={hymn.id} size={21} />{rdShortTitle(hymnTitle(hymn, lang))}<FollowButton follow={follow} lang={lang} /><RecitationsButton follow={follow} lang={lang} /></div>
         </div>
         {parts && <button className={"icon-btn rd-top-find" + (findOpen ? " is-on" : "")} onClick={() => setFindOpen(o => !o)} aria-expanded={findOpen}
           aria-label={window.STUTI_L.t("findPlace", lang)}>
