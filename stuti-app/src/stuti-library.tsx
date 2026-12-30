@@ -293,6 +293,15 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
   const hymns = shown.slice().sort((a, b) =>
     (rank(a) - rank(b)) || ((a.sort == null ? 1e9 : a.sort) - (b.sort == null ? 1e9 : b.sort)) || ((a.catalog ? 1 : 0) - (b.catalog ? 1 : 0)));
   const label = LIB.TYPE_LABELS[typeKey];
+  /* tabs by śākhā, where the texts carry one (user, 30 Dec 2026) */
+  const SK_ORDER = ["rigveda", "taittiriya", "kanva", "madhyandina"];
+  const sakhas = SK_ORDER.filter((k) => hymns.some((h) => h.sakha === k));
+  const hasOther = hymns.some((h) => !h.sakha || SK_ORDER.indexOf(h.sakha) < 0);
+  const tabs = sakhas.length ? (hasOther ? ["_other"] : []).concat(sakhas) : [];
+  const [skTab, setSkTab] = React.useState(null);
+  const cur = tabs.length > 1 ? (tabs.indexOf(skTab) >= 0 ? skTab : tabs[0]) : null;
+  const inTab = (h) => !cur || (cur === "_other" ? (!h.sakha || SK_ORDER.indexOf(h.sakha) < 0) : h.sakha === cur);
+  const otherLabel = lang === "telugu" ? "సాధారణ" : lang === "deva" ? "सामान्य" : "General";
   return (
     <div className="view libhub scroll">
       <div className="topbar">
@@ -305,8 +314,34 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
           <span className="eyebrow">{hymns.length} {L.t("hymns", lang)}</span>
           {label && label.note && <span className="lens-detail-note">· {label.note}</span>}
         </div>
-        <div className="hymn-list">
-          {hymns.map((h, i) => <HymnRow key={h.id} h={h} go={go} lang={lang} i={i} />)}
+        {cur && (
+          <div className="fsel fsel-printed lib-sk-tabs" role="tablist"><div className="fsel-track"><div className="fsel-inner">
+            {tabs.map((t) => (
+              <button key={t} role="tab" aria-selected={cur === t} className={"fsel-item" + (cur === t ? " on" : "")}
+                style={{ fontFamily: L.font(lang) }} onClick={() => setSkTab(t)}>{t === "_other" ? otherLabel : L.sakha(t, lang)}</button>
+            ))}
+          </div></div></div>
+        )}
+        {/* the deity page's plain numbered list (user, 30 Dec 2026) */}
+        <div className="gs-ix lib-type-ix">
+          {hymns.filter(inTab).map((h, i) => (
+            <div key={h.id} className="gs-en-wrap">
+              <div className={"gs-en" + (h.catalog ? " soon" : "")}>
+                <button className="gs-main" onClick={() => go("reader", { deity: h.deity, hymn: h.id, from: "browse" })}>
+                  <span className="gs-no" style={{ fontFamily: L.font(lang) }}>{i + 1}</span>
+                  <span className="gs-ti"><span className="gs-d" style={{ fontFamily: L.font(lang) }}>{L.hymnTitle(h, lang)}</span></span>
+                  <span className="gs-dl" />
+                  {h.catalog && <span className="gs-vc">{L.t("soon", lang)}</span>}
+                </button>
+                {!h.catalog && (
+                  <span className="gs-marks">
+                    <LearnButton id={h.id} size={20} go={go} from="browse" />
+                    <FavButton id={h.id} size={20} />
+                  </span>
+                )}
+              </div>
+            </div>
+          ))}
         </div>
         <div style={{ height: 40 }} />
       </div>
