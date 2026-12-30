@@ -163,7 +163,11 @@ function RgEntry({ entry, slot, lang, onDone }) {
   const timeVal = e.death && e.death.tm != null ? `${String(Math.floor(e.death.tm / 60)).padStart(2, "0")}:${String(e.death.tm % 60).padStart(2, "0")}` : "";
   return (
     <div className="rg-edit">
-      <div className="rg-edit-rel" style={{ fontFamily: rgFont(lang) }}>{rgPick(slot.rel, lang)}</div>
+      {/* save at the top, beside the relation (user, 30 Dec 2026) */}
+      <div className="rg-edit-top">
+        <div className="rg-edit-rel" style={{ fontFamily: rgFont(lang) }}>{rgPick(slot.rel, lang)}</div>
+        <button className="rg-btn is-keep" onClick={commit}>{rgT("save", lang)}</button>
+      </div>
       <div className="sk-field">
         <label className="sk-label">{rgT("nameL", lang)}</label>
         <input className="sk-input" value={typed} spellCheck="false" autoComplete="off"
@@ -229,7 +233,6 @@ function RgEntry({ entry, slot, lang, onDone }) {
         </div>
       )}
       <div className="rg-edit-acts">
-        <button className="rg-btn is-keep" onClick={commit}>{rgT("save", lang)}</button>
         {e.id && <button className={"rg-btn is-drop" + (dropArm ? " arm" : "")} onClick={drop}>{dropArm ? L.t("resetSure", lang) : rgT("removeE", lang)}</button>}
       </div>
     </div>
