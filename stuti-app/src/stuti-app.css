@@ -395,4 +395,11 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head-medal .gs-wm-tile .niche-img { width: 100%; height: 100%; object-fit: cover; }
 .gs-head-medal .gs-wm-tile .niche-img--fit { object-fit: contain; }
 .gs-head-medal .gs-wm-tile .niche-word { display: grid; place-items: center; width: 100%; height: 100%; font-size: 1.1rem; text-align: center; }
+/* the calendar button sits beside the deity search; its dates open full width below */
+.gs-deity-head:has(.jc) { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.gs-deity-head:has(.jc) > .gs-find { flex: 1 1 0; min-width: 0; margin: 0; }
+.gs-deity-head .jc { display: contents; }
+.gs-deity-head .jc-head { margin: 0; }
+.gs-deity-head .jc-toggle { width: 42px; height: 42px; border-radius: 50%; }
+.gs-deity-head .jc-strip, .gs-deity-head .gj-rows { flex: 1 1 100%; }
 /* @design:end */

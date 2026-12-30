@@ -549,7 +549,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         <div className="gs-wm gs-wm-nomu gs-wm-vrata gs-wm-tile"><Portrait d={deity} lang={lang} /></div>
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
         {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0
-          ? <DeityJanmaTable deity={deity.id} lang={lang} form="all" lead={<span className="gs-count">{L.hymnsCount(allHymns.length)}</span>} />
+          ? <div className="gs-rom"><span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>
           : <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>}
         <div className="gs-rule" />
       </header>
@@ -566,6 +566,8 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
             {q && <button className="icon-btn vr-find-x" onClick={() => setQ("")} aria-label={L.t("startOver", lang)}><Icon name="close" size={17} /></button>}
           </div>
         </div>
+        {/* the calendar button beside the search (user, 30 Dec 2026) */}
+        {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0 && <DeityJanmaTable deity={deity.id} lang={lang} form="all" />}
       </div>
 
       {GENRE_TABS.length > 0 && (
