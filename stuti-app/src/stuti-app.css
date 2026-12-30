@@ -1075,6 +1075,11 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-medal-disc { border: 1.5px solid #7a5235 !important; box-shadow: none !important; color: #5a3a22 !important; padding: 4px !important; }
 .vr-medal-m, .vr-medal-y { font-size: 0.84rem !important; font-weight: 500 !important; letter-spacing: 0 !important; max-width: 84px !important; }
 .vr-medal-d { font-size: 2.3rem !important; font-weight: 500 !important; }
+/* as the user's screenshot: the pill runs to the band's right edge and the date disc sits inside its end (user, 30 Dec 2026) */
+.view .deity-hero-row:has(.vr-medal)::before { right: 12px !important; }
+.vr-medal { right: 22px !important; }
+.vr-medal-disc { width: 80px !important; height: 80px !important; background: #f7efe4 !important; }
+.view .deity-hero-row:has(.vr-medal) .deity-hero-text { margin-right: 96px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
