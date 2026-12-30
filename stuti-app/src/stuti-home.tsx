@@ -239,10 +239,22 @@ function usePanchangaVM(lang, sk, deity) {
   ];
   const nowMin = now.getHours() * 60 + now.getMinutes() + now.getSeconds() / 60;
   const inWindow = w => w && nowMin >= w.start && nowMin <= w.end;
+  /* the whole of the day's kālas, as on the Calendar: auspicious hours first,
+     then the hours to avoid (user, 30 Dec 2026) */
+  const wins = MU && pa.sunrise != null ? MU.windows(now, loc, pa) : [];
+  const winOf = (k) => wins.filter((w) => w.id.replace(/\d+$/, "") === k);
+  const winLabel = (w) => L === "telugu" ? w.label.tel : L === "roman" ? w.label.roman : w.label.deva;
+  const kalaRow = (k) => { const g = winOf(k); return g.length ? { key: k, label: winLabel(g[0]), vals: g.map(fmtWindow), kala: true } : null; };
+  const good = ["brahma", "abhijit"].map(kalaRow).filter(Boolean);
   const caution = [
+    { key: "kalaGood", sec: true },
+    ...good,
+    { key: "kalaAvoid", sec: true },
     { key: "rahuKala", vals: [fmtWindow(pa.rahu)], active: inWindow(pa.rahu) },
+    ...["yama", "gulika"].map(kalaRow).filter(Boolean),
     { key: "durmuhurta", vals: pa.durmuhurta ? pa.durmuhurta.map(fmtWindow) : ["—"], active: pa.durmuhurta ? pa.durmuhurta.some(inWindow) : false },
-  ];
+    ...["varjyam"].map(kalaRow).filter(Boolean),
+  ].filter((r) => !(r.key === "kalaGood" && !good.length));
 
   /* a grahaṇa, on the four days a year one can fall. It stands with the
      limbs rather than under Caution: the hours are not to be avoided, they
@@ -438,7 +450,7 @@ const ttAheadT = (k, lg) => (TA_T[k] || {})[lg === "telugu" ? "telugu" : lg === 
 const PARVA_HIDE_KEY = "stuti-parva-hidden";
 const parvaDayKey = (date) => date.toDateString();
 /* the glyph beside each pañcāṅga label (user, 30 Dec 2026) */
-const RHB_ICON = { limbSamvatsara: "samvat", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sunrise", sunset: "sunset", rahuKala: "rahu", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" , moonrise: "moonrise", moonset: "moonset" };
+const RHB_ICON = { limbSamvatsara: "samvat", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sunrise", sunset: "sunset", rahuKala: "rahu", brahma: "brahma", abhijit: "abhijit", yama: "yama", gulika: "gulika", varjyam: "varjyam", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" , moonrise: "moonrise", moonset: "moonset" };
 
 function parvaHidden() { try { return JSON.parse(localStorage.getItem(PARVA_HIDE_KEY) || "[]"); } catch (e) { return []; } }
 function parvaHide(id, date) { const k = id + "|" + parvaDayKey(date), cur = parvaHidden(); if (cur.indexOf(k) === -1) { cur.push(k); try { localStorage.setItem(PARVA_HIDE_KEY, JSON.stringify(cur)); } catch (e) {} } }
@@ -736,7 +748,7 @@ function HomeA({ go, lang, overlayEl }) {
             const Tag = tappable ? "button" : "div";
             return (
             <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-              <span className="rhb-row-g">{it.key === "yoga" ? <YogaGlyph name={vm.pa.yoga} /> : it.key === "karana" ? <KaranaGlyph name={vm.pa.karana} /> : it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{t(it.key)}</span>
+              <span className="rhb-row-g">{it.key === "yoga" ? <YogaGlyph name={vm.pa.yoga} /> : it.key === "karana" ? <KaranaGlyph name={vm.pa.karana} /> : it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{it.label || t(it.key)}</span>
               <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                 {it.vals
                   ? it.vals.map((v, i) => (typeof v === "object" && v !== null
@@ -757,11 +769,12 @@ function HomeA({ go, lang, overlayEl }) {
         {moreOpen && (
           <div className="rhb-rows">
             {moreRows.map(it => {
+              if (it.sec) return <div className="rhb-sec" key={it.key}><span className="eyebrow">{t(it.key)}</span></div>;
               const tappable = it.active !== undefined || !!it.open;
               const Tag = tappable ? "button" : "div";
               return (
               <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-                <span className="rhb-row-g">{it.key === "yoga" ? <YogaGlyph name={vm.pa.yoga} /> : it.key === "karana" ? <KaranaGlyph name={vm.pa.karana} /> : it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{t(it.key)}</span>
+                <span className="rhb-row-g">{it.key === "yoga" ? <YogaGlyph name={vm.pa.yoga} /> : it.key === "karana" ? <KaranaGlyph name={vm.pa.karana} /> : it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{it.label || t(it.key)}</span>
                 <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                   {it.vals
                     ? it.vals.map((v, i) => (typeof v === "object" && v !== null

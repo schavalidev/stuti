@@ -774,12 +774,19 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { row-gap: 3px !important; }
 /* uniform cells: every row the same height, every label on the same line,
    every glyph at the same place; a note simply hangs below its value */
-.rhb-rows { grid-auto-rows: 1fr; }
+.rhb-rows { grid-auto-rows: auto; }
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { align-content: start !important; padding-top: 12px !important; padding-bottom: 12px !important; }
 .rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g { align-self: start !important; margin-top: 2px; }
 .cal-detail-grid { grid-auto-rows: auto !important; }
 .cal-detail-grid .pdrow:not(.pdrow-sec) { min-height: 0 !important; }
 /* each time window on one line (user, 30 Dec 2026) */
 .cal-detail-grid .pdrow[data-k^="kala-"] .pdrow-v { white-space: nowrap; font-size: 1.0625rem !important; letter-spacing: -0.01em; }
-.cal-detail-grid .pdrow[data-k^="kala-"] .pdrow-v > * { white-space: nowrap; }
+.cal-detail-grid .pdrow[data-k^="kala-"]:not([data-k="kala-abhijit"]) .pdrow-v > * { white-space: nowrap; }
 .cal-detail-grid .pdrow[data-k="kala-abhijit"] .pdrow-v { white-space: normal; }
+/* home's kāla rows: section captions across both columns, windows on one line */
+.rhb-sec { grid-column: 1 / -1; padding: 14px 0 4px; }
+.rhb-rows .rhb-row[data-k="brahma"], .rhb-rows .rhb-row[data-k="abhijit"], .rhb-rows .rhb-row[data-k="yama"], .rhb-rows .rhb-row[data-k="gulika"], .rhb-rows .rhb-row[data-k="varjyam"], .rhb-rows [data-k="rahuKala"], .rhb-rows [data-k="durmuhurta"] { --x: 0; }
+.rhb-rows [data-k="brahma"] .rhb-row-v, .rhb-rows [data-k="abhijit"] .rhb-row-v, .rhb-rows [data-k="yama"] .rhb-row-v, .rhb-rows [data-k="gulika"] .rhb-row-v, .rhb-rows [data-k="varjyam"] .rhb-row-v, .rhb-rows [data-k="rahuKala"] .rhb-row-v, .rhb-rows [data-k="durmuhurta"] .rhb-row-v { white-space: nowrap; font-size: 1.0625rem !important; letter-spacing: -0.01em; }
+.rhb-row[data-k="brahma"] { --rhb-c: #C98A6A; } .rhb-row[data-k="abhijit"] { --rhb-c: #E39A1E; } .rhb-row[data-k="yama"] { --rhb-c: #7A4A8C; } .rhb-row[data-k="gulika"] { --rhb-c: #4A4F6A; } .rhb-row[data-k="varjyam"] { --rhb-c: #A8635A; }
+.rhb-row[data-k="brahma"] .rhb-row-g svg, .rhb-row[data-k="abhijit"] .rhb-row-g svg, .rhb-row[data-k="yama"] .rhb-row-g svg, .rhb-row[data-k="gulika"] .rhb-row-g svg, .rhb-row[data-k="varjyam"] .rhb-row-g svg { animation: none !important; }
+.rhb-rows [data-k="brahma"] .rhb-row-v, .rhb-rows [data-k="abhijit"] .rhb-row-v, .rhb-rows [data-k="yama"] .rhb-row-v, .rhb-rows [data-k="gulika"] .rhb-row-v, .rhb-rows [data-k="varjyam"] .rhb-row-v, .rhb-rows [data-k="rahuKala"] .rhb-row-v, .rhb-rows [data-k="durmuhurta"] .rhb-row-v { font-size: 0.9375rem !important; letter-spacing: -0.02em; min-width: 0; }
