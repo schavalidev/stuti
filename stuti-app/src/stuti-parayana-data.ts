@@ -159,6 +159,17 @@ export const STUTI_PARAYANA = (function () {
       when: { roman: "Fridays, Pūrṇimā, Navarātri, and the Śrāvaṇa month.", deva: "शुक्रवार, पूर्णिमा, नवरात्रि, और श्रावण का महीना।", tel: "శుక్రవారాలు, పౌర్ణమి, నవరాత్రులు, శ్రావణ మాసం మంచి రోజులు." },
     },
     {
+      id: "saundaryalahari-parayana", deity: "devi",
+      name: { roman: "Saundaryalaharī", deva: "सौन्दर्यलहरी", tel: "సౌందర్యలహరి" },
+      source: { roman: "Ādi Śaṅkarācārya", deva: "आदि शङ्कराचार्य", tel: "ఆది శంకరాచార్యులు" },
+      span: { roman: "100 ślokas", deva: "१०० श्लोक", tel: "100 శ్లోకాలు" },
+      tagline: { roman: "A hundred verses to the Goddess, read whole.", deva: "देवी की सौ श्लोकों में स्तुति, पूरी पढ़ी जाती है।", tel: "అమ్మవారిపై వంద శ్లోకాలు. మొత్తం చదువుతారు." },
+      gist: [
+        { roman: "The first forty-one verses are the Ānandalaharī. The rest describe the Goddess from head to foot. Read the hundred at one sitting, or at the pace your family or your guru has set.", deva: "पहले इकतालीस श्लोक आनन्दलहरी हैं। बाकी श्लोक देवी का सिर से चरण तक वर्णन करते हैं। सौ श्लोक एक बैठक में पढ़ें, या अपने परिवार या गुरु की रीति से।", tel: "మొదటి నలభై ఒక్క శ్లోకాలు ఆనందలహరి. మిగిలినవి అమ్మవారిని శిరస్సు నుంచి పాదాల వరకు వర్ణిస్తాయి. వంద శ్లోకాలూ ఒకేసారి చదవండి, లేదా మీ ఇంటి పద్ధతి ప్రకారం గానీ, గురువు చెప్పినట్టు గానీ చదవండి." },
+      ],
+      when: { roman: "Fridays, Pūrṇimā and Navarātri.", deva: "शुक्रवार, पूर्णिमा और नवरात्रि।", tel: "శుక్రవారాలు, పౌర్ణమి, నవరాత్రులు మంచి రోజులు." },
+    },
+    {
       id: "valmiki-ramayana-parayana", deity: "vishnu",
       name: { roman: "Vālmīki Rāmāyaṇa", deva: "वाल्मीकि रामायण", tel: "వాల్మీకి రామాయణ" },
       source: { roman: "Vālmīki · the whole Rāmāyaṇa", deva: "वाल्मीकि · सम्पूर्ण रामायण", tel: "వాల్మీకి · సంపూర్ణ రామాయణం" },
