@@ -255,7 +255,7 @@ const LENSES = [
   { id: "deity",    key: "lensDeity",    icon: "grid" },
   { id: "type",     key: "lensType",     icon: "list" },
   { id: "masa",     key: "lensMasa",     icon: "moon" },
-  { id: "vrata",    key: "lensVrata",    icon: "kalasha" },
+  { id: "vrata",    key: "lensVrata",    icon: "md-kalash" },
   { id: "festival", key: "lensFestival", icon: "diya" },
   { id: "nomu",     key: "lensNomu",     icon: "vayanam" },
   { id: "parayana", key: "parayana",     icon: "book" },
