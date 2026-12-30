@@ -421,7 +421,7 @@ function MyTithisCard({ lang = "deva", onJump }) {
                 <span className="cal-leaf-d">{d.getDate()}</span>
               </span>}
               <span className="tt-row-body">
-                <span className="tt-row-name" style={{ fontFamily: font }}>{r.kind === "shraddha" && <img className="tt-pinda" src="emblems/abdikam-pinda.png" alt="" aria-hidden="true" />}{T.nameIn(r, lang)}</span>
+                <span className="tt-row-name" style={{ fontFamily: font }}>{T.nameIn(r, lang)}</span>
                 <span className="tt-row-rule" style={{ fontFamily: font }}>{ttPick(T.KINDS[r.kind].label, lang)} · {ttPick(v.rule, lang)}</span>
               </span>
               {d && <span className="tt-row-date" onClick={(e) => { if (onJump) { e.stopPropagation(); onJump(d); } }}><small>{away === 0 ? window.STUTI_L.t("vrataToday", lang) : away === 1 ? window.STUTI_L.t("vrataTomorrow", lang) : window.STUTI_L.t("vrataInDays", lang).replace("{n}", away)}</small></span>}

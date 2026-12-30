@@ -632,7 +632,7 @@ function CalendarView({ go, lang = "deva" }) {
           {(() => { const out = []; for (let d = 1; d <= new Date(cursor.y, cursor.m + 1, 0).getDate(); d++) { const dt = new Date(cursor.y, cursor.m, d); ((V && monthFestMap[V.dayKey(dt)]) || []).filter((f) => f.personal).forEach((f) => out.push({ d, dt, f })); } return out.length ? out.map(({ d, dt, f }) => (
             <div key={f.id + d} role="button" tabIndex={0} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); if (f.rec) setTithiSheet({ rec: f.rec }); }}>
               <span className="cal-leaf" aria-hidden="true"><span className="cal-leaf-m" style={{ fontFamily: calFont(lang) }}>{dt.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span><span className="cal-leaf-d">{d}</span></span>
-              {f.rec && f.rec.kind === "shraddha" && <img className="tt-pinda" src="emblems/abdikam-pinda.png" alt="" aria-hidden="true" />}<span className="cal-mine-n" style={{ fontFamily: calFont(lang) }}>{nameOf(f.name)}</span>
+              <span className="cal-mine-n" style={{ fontFamily: calFont(lang) }}>{nameOf(f.name)}</span>
               {/* ✕ to remove: the first tap asks, the second removes (user, 30 Dec 2026) */}
               {f.rec && <button className={"tt-row-del" + (mineArm === f.rec.id ? " arm" : "")} aria-label={STUTI_L.t("resetSure", lang)}
                 onClick={(e) => { e.stopPropagation(); const id = f.rec.id; if (mineArm === id) { STUTI_TITHIS.remove(id); setMineArm(null); } else { setMineArm(id); setTimeout(() => setMineArm((x) => (x === id ? null : x)), 4000); } }}>
