@@ -997,9 +997,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
         )}
       </div>
 
-      {items.length === 0 ? (
-        {/* "build your daily recitation" removed: the heading above already says it (user, 31 Dec 2026) */}
-      ) : null}
+      {/* "build your daily recitation" removed: the heading above already says it (user, 31 Dec 2026) */}
 
       <div className="daily-list">
         <button className="daily-add-row" onClick={() => go("search", { from: "daily" })}>

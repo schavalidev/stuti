@@ -238,8 +238,9 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : (
           <React.Fragment>
             <TodayBand go={go} lang={lang} />
-            {openRemind && <RemindCard lang={lang} onOpen={openRemind} />}
-            <VowsCard go={go} lang={lang} />
+            {/* notifications and dīkṣā as sections, headed like Nitya pārāyaṇam (user, 31 Dec 2026) */}
+            {openRemind && <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("remindTitle", lang)}</div></div></div><RemindCard lang={lang} onOpen={openRemind} /></section>}
+            <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("vows", lang)}</div></div></div><VowsCard go={go} lang={lang} /></section>
             <ParayanaRuns go={go} lang={lang} />
             <WatchCard go={go} lang={lang} />
             {showPractices && (
