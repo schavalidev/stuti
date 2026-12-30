@@ -797,3 +797,8 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows [data-k="moonrise"] .rhb-row-v small, .rhb-rows [data-k="moonset"] .rhb-row-v small, .rhb-rows [data-k="yoga"] .rhb-row-v small, .rhb-rows [data-k="karana"] .rhb-row-v small { font-size: 0.625rem !important; line-height: 1.25; }
 .rhb-rows [data-k="karana"] .rhb-row-v > div + div { margin-top: 1px; }
 .rhb-rows [data-k="abhijit"] .rhb-row-v { white-space: normal !important; font-size: 0.8125rem !important; color: var(--ink-3, #7a6f66); }
+/* the calendar's moon, yoga and karaṇa rows compact like home's */
+.cal-detail-grid [data-k="moonrise"] .pdrow-v, .cal-detail-grid [data-k="moonset"] .pdrow-v, .cal-detail-grid [data-k="limbYoga"] .pdrow-v, .cal-detail-grid [data-k="limbKarana"] .pdrow-v { font-size: 1rem !important; line-height: 1.2 !important; }
+.cal-detail-grid [data-k="moonrise"] .pdrow-v small, .cal-detail-grid [data-k="moonrise"] .pdrow-v > div + div, .cal-detail-grid [data-k="limbYoga"] .pdrow-sub, .cal-detail-grid [data-k="limbKarana"] .pdrow-sub { font-size: 0.625rem !important; line-height: 1.25; }
+.cal-detail-grid [data-k="limbKarana"] .pdrow-v > div + div { margin-top: 1px !important; }
+.cal-detail-grid [data-k="kala-abhijit"] .pdrow-v { font-size: 0.8125rem !important; }
