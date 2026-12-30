@@ -859,3 +859,6 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .mflip-cur { transform-origin: top center; animation: mflip 6s ease-in-out infinite; z-index: 2; backface-visibility: hidden; }
 @keyframes mflip { 0%, 40% { transform: rotateX(0); opacity: 1; } 60%, 85% { transform: rotateX(-100deg); opacity: 0; } 86% { transform: rotateX(0); opacity: 0; } 100% { transform: rotateX(0); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .mflip-cur { animation: none; } }
+.nak-bright { filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px rgba(190,210,255,0.8)); animation: nakTwinkle 2.4s ease-in-out infinite !important; }
+@keyframes nakTwinkle { 0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.8; } 50% { transform: scale(1.1) rotate(20deg); opacity: 1; } }
+.rhb-row-g:has(.nak-glyph), .pdrow-g:has(.nak-glyph) { overflow: hidden; }
