@@ -956,8 +956,10 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .mflip { width: 28px !important; max-width: 28px; }
 .mflip .mflip-pg { height: 20px; }
 .mflip.mcal { display: inline-flex !important; width: auto !important; max-width: none; padding: 0; color: #9A7B5E; }
-.vara-photo.vara-3 { border-radius: 50%; width: 34px !important; height: 34px !important; margin: 0 !important; animation: varaTurn 60s linear infinite; }
+.vara-photo { border-radius: 50%; width: 34px !important; height: 34px !important; margin: 0 !important; animation: varaTurn 60s linear infinite; }
 @keyframes varaTurn { to { transform: rotate(360deg); } }
+.vara-photo { object-fit: cover; background: #000; }
+.vara-photo.vara-6 { object-fit: contain; animation: none; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
