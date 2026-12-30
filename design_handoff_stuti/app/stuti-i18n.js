@@ -1384,7 +1384,13 @@ window.STUTI_L = (function () {
       return String(t || "")
         .replace(/^శ్రీమద్వాల్మీక[ిీ]య?\s?రామాయణ(?:మునందు|ే)\s+\S+కాండ(?:ే)?\s+/, "")
         .replace(/^श्रीमद्वाल्मीकीयरामायणे\s+\S+काण्डे\s+/, "")
-        .replace(/^Śrīmad Vālmīki Rāmāyaṇa — [^,]+kāṇḍa, /, "");
+        .replace(/^Śrīmad Vālmīki Rāmāyaṇa — [^,]+kāṇḍa, /, "")
+        /* the Mānasa's pieces: the work's name and the sopāna number go; the kāṇḍa stays */
+        .replace(/^శ్రీరామచరితమానస\s*[–-]\s*(?:\S+\s+సోపానం\s*[–-]\s*)?/, "")
+        .replace(/^श्रीरामचरितमानस\s*[–-]\s*(?:\S+\s+सोपान\s*[–-]\s*)?/, "")
+        /* numbers in ordinary digits (user, 30 Dec 2026) */
+        .replace(/[౦-౯]/g, (c) => String(c.charCodeAt(0) - 0x0C66))
+        .replace(/[०-९]/g, (c) => String(c.charCodeAt(0) - 0x0966));
     },
     sakha: (key, lang) => pick(SAKHA[key], lang) || key,
     langName: (code, lang) => pick(LANGNAME[code], lang) || code,
