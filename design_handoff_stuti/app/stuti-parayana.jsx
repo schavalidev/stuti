@@ -64,7 +64,7 @@ function ParayanaLens({ go, lang, onOpen }) {
   );
 }
 
-const PR_TABS = [["why", "significance"], ["days", "parayanaSchedule"], ["when", "parayanaWhen"], ["niyama", "parayanaNiyama"]].map(([id, key]) => ({ id, key }));
+const PR_TABS = [["text", "parayanaText"], ["why", "significance"], ["days", "parayanaSchedule"], ["when", "parayanaWhen"], ["niyama", "parayanaNiyama"]].map(([id, key]) => ({ id, key }));
 
 function ParayanaDetail({ parayanaId, go, lang, onBack }) {
   const S = window.STUTI, L = window.STUTI_L, P = window.STUTI_PARAYANA;
@@ -74,8 +74,8 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
   if (!p) return null;
   const d = S.deityById[p.deity];
   const font = parFont(lang);
-  const has = { why: !!p.gist, days: !!p.schedules, when: !!p.when, niyama: true };
-  const tabs = arr.ordered.filter((t) => has[t.id]);
+  const has = { text: !!window.ParayanaTexts, why: !!p.gist, days: !!p.schedules, when: !!p.when, niyama: true };
+  const tabs = arr.ordered.filter((t) => has[t.id]).sort((x, y) => (x.id === "text" ? -1 : y.id === "text" ? 1 : 0)); /* the text itself is always the first tab (user, 30 Dec 2026) */
   const cur = (tabs.find((t) => t.id === sec) || tabs[0]).id;
 
   return (
@@ -114,6 +114,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
         </div>
 
         <div className="pr-panel" role="tabpanel">
+        {cur === "text" && window.ParayanaTexts && React.createElement(window.ParayanaTexts, { p, go, lang })}
         {cur === "why" && p.gist && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("significance", lang)}</div>

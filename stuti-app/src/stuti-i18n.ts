@@ -993,6 +993,7 @@ export const STUTI_L = (function () {
     parayanaUndertake: { roman: "To undertake", deva: "पारायण हेतु", telugu: "చేపట్టేవి" },
     parayanaSchedule:  { roman: "How it is cut into days", deva: "दिन-विभाजन", telugu: "రోజులవారీ విభజన" },
     parayanaWhen:      { roman: "When it is begun", deva: "आरम्भ काल", telugu: "ఎప్పుడు ప్రారంభించాలి" },
+    parayanaText:      { roman: "Pārāyaṇa", deva: "पारायण", telugu: "పారాయణం" },
     parayanaNiyama:    { roman: "What holds it together", deva: "नियम", telugu: "నియమాలు" },
     parayanaWhat: { roman: "This is a schedule, not a text — how many days a long work takes, how much to read each day, and which rules to keep from the first day to the last. The texts are on the deities' pages.",
                     deva: "यहाँ पाठ नहीं, पढ़ने का क्रम दिया है: बड़ा ग्रंथ कितने दिनों में पूरा करें, रोज़ कितना पढ़ें, और पहले दिन से आख़िरी दिन तक कौन-से नियम रखें। पाठ देवताओं के पन्नों पर हैं।",
