@@ -154,6 +154,12 @@ window.STUTI_PITRU = (function () {
       if (fa) return fa.gotra.trim();
     }
     if (s.ln === "pitr" && s.id !== "pitrbhagini") return ownGotra();
+    /* the mother's line likewise takes her father's gotra; her sisters married out, so they are asked (user, 30 Dec 2026) */
+    if (s.ln === "matr" && s.id !== "matrbhagini" && slotId !== "matamaha") {
+      const mf = doc.entries.find((x) => x.slot === "matamaha" && (x.gotra || "").trim());
+      if (mf) return mf.gotra.trim();
+    }
+    if (s.ln === "matr" && s.id !== "matrbhagini") return doc.seeds.matr || "";
     if (s.gt === "own") return ownGotra();
     if (s.gt === "line") return (doc.seeds[LINES.find((l) => l.id === s.ln).id] || "") || "";
     return "";
