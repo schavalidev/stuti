@@ -1399,6 +1399,45 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
     setPada({ lineIdx, wordIdx });
     if (padaHint) { setPadaHint(false); try { localStorage.setItem("stuti-pada-seen", "1"); } catch (e) {} }
   };
+  /* Press and hold any paragraph to report a mistake in it. A tap stays the
+     word sheet; only a still hold of ~0.6 s opens the feedback sheet, with the
+     held paragraph quoted so the report names the exact place. */
+  const [fbQuote, setFbQuote] = useState("");
+  const holdFired = useRef(false);
+  useEffect(() => {
+    const sc = scrollRef.current; if (!sc) return;
+    let t = null, x0 = 0, y0 = 0;
+    const clear = () => { if (t) { clearTimeout(t); t = null; } };
+    const down = (e) => {
+      holdFired.current = false; clear();
+      const el = e.target && e.target.closest && e.target.closest(".flow-v, [class*='line-'], p");
+      if (!el || !sc.contains(el)) return;
+      x0 = e.clientX; y0 = e.clientY;
+      t = setTimeout(() => {
+        t = null; holdFired.current = true;
+        const q = (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 400);
+        setPlaying(false); setFbQuote(q); setFbOpen(true);
+        try { navigator.vibrate && navigator.vibrate(15); } catch (err) {}
+      }, 600);
+    };
+    const move = (e) => { if (t && (Math.abs(e.clientX - x0) > 10 || Math.abs(e.clientY - y0) > 10)) clear(); };
+    const click = (e) => { if (holdFired.current) { e.stopPropagation(); e.preventDefault(); holdFired.current = false; } };
+    const ctx = (e) => { if (holdFired.current || t) e.preventDefault(); };
+    sc.addEventListener("pointerdown", down, { passive: true });
+    sc.addEventListener("pointermove", move, { passive: true });
+    sc.addEventListener("pointerup", clear, { passive: true });
+    sc.addEventListener("pointercancel", clear, { passive: true });
+    sc.addEventListener("scroll", clear, { passive: true });
+    sc.addEventListener("click", click, true);
+    sc.addEventListener("contextmenu", ctx);
+    return () => {
+      clear();
+      sc.removeEventListener("pointerdown", down); sc.removeEventListener("pointermove", move);
+      sc.removeEventListener("pointerup", clear); sc.removeEventListener("pointercancel", clear);
+      sc.removeEventListener("scroll", clear); sc.removeEventListener("click", click, true);
+      sc.removeEventListener("contextmenu", ctx);
+    };
+  }, []);
   const jumpToOcc = (o) => {
     setPada(null);
     if (o.hymnId === hymn.id) { setActive(o.lineIdx); return; }
@@ -1719,7 +1758,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
             ritual={hidRitual} ritualOn={ritualOn} onRitual={toggleRitual} hide={occHide}
             onOpenNames={() => setNamesOpen(true)}
             scrollRef={scrollRef} hush={hush} plain={scrollOn} />
-          <div className="rd-proof-flow"><ProofLine proof={proof} lang={lang} onReport={() => setFbOpen(true)} /></div>
+          <div className="rd-proof-flow"><ProofLine proof={proof} lang={lang} onReport={() => { setFbQuote(""); setFbOpen(true); }} /></div>
           </React.Fragment>
         ) : (
         <div className="reader-verse-stage">
@@ -1821,7 +1860,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
                     {lang !== "telugu" && <div className="colophon-en">{hymn.colophon.en}</div>}
                   </div>
                 )}
-                {curVerse === hymn.verses.length - 1 && <ProofLine proof={proof} lang={lang} onReport={() => setFbOpen(true)} />}
+                {curVerse === hymn.verses.length - 1 && <ProofLine proof={proof} lang={lang} onReport={() => { setFbQuote(""); setFbOpen(true); }} />}
                 {curVerse === hymn.verses.length - 1 && (
                   <div className="reader-end">
                     <Flame size={28} />
@@ -1890,7 +1929,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
       {regOpen && <RgSlotSheet slot={regOpen} lang={lang} onClose={() => setRegOpen(null)}
         onOpenAll={() => { setRegOpen(null); go("pitruRegister", { from: "reader" }); }} />}
       {limAsk && <LimitSheet lang={lang} onClose={() => setLimAsk(false)} />}
-      {fbOpen && <FeedbackSheet lang={lang} kind="text" about={hymn.title} onClose={() => setFbOpen(false)} />}
+      {fbOpen && <FeedbackSheet lang={lang} kind="text" about={fbQuote ? hymn.title + " — “" + fbQuote + "”" : hymn.title} onClose={() => { setFbOpen(false); setFbQuote(""); }} />}
       {namesOpen && <OverlayPortal><NamesSheet hymn={hymn} lang={lang} onClose={() => setNamesOpen(false)} /></OverlayPortal>}
       {storyOpen && hymn.about && (
         <OverlayPortal>
