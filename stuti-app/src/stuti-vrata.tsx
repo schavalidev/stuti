@@ -363,7 +363,7 @@ function EkadashiNamed({ v, lang, font }) {
       )}
       {/* two tabs on a flat bar, as the daily-recitation bar: the story with its introduction, and the keeping (user, 30 Dec 2026) */}
       <div className="ek-tabbar" role="tablist">
-        {[["katha", lbl("Story", "कथा", "కథ")], ["niyama", ek.differs ? lbl("Its own keeping", "विशेष नियम", "ప్రత్యేక నియమం") : lbl("Keeping", "नियम", "నియమం")]].map(([id, t]) => (
+        {[["katha", lbl("Katha", "कथा", "కథ")], ["niyama", lbl("Niyama", "नियम", "నియమం")]].map(([id, t]) => (
           <button key={id} type="button" role="tab" aria-selected={ekTab === id} className={"ek-tab display" + (ekTab === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setEkTab(id)}>{t}</button>
         ))}
       </div>
@@ -427,7 +427,7 @@ function PurnimaNamed({ v, lang, font }) {
         {/* the same two tabs as an ekādaśī page (user, 30 Dec 2026) */}
         {s.niyama && g(s.niyama) && (
         <div className="ek-tabbar" role="tablist">
-          {[["katha", lbl("Story", "कथा", "కథ")], ["niyama", lbl("Keeping", "नियम", "నియమం")]].map(([id, t]) => (
+          {[["katha", lbl("Katha", "कथा", "కథ")], ["niyama", lbl("Niyama", "नियम", "నియమం")]].map(([id, t]) => (
             <button key={id} type="button" role="tab" aria-selected={puTab === id} className={"ek-tab display" + (puTab === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setPuTab(id)}>{t}</button>
           ))}
         </div>
@@ -468,7 +468,7 @@ function PurnimaNamed({ v, lang, font }) {
       )}
       {(pur.differs && pur.niyama && g(pur.niyama)) && (
         <div className="ek-tabbar" role="tablist">
-          {[["katha", lbl("Story", "कथा", "కథ")], ["niyama", lbl("Its own keeping", "विशेष नियम", "ప్రత్యేక నియమం")]].map(([id, t]) => (
+          {[["katha", lbl("Katha", "कथा", "కథ")], ["niyama", lbl("Niyama", "नियम", "నియమం")]].map(([id, t]) => (
             <button key={id} type="button" role="tab" aria-selected={puTab === id} className={"ek-tab display" + (puTab === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setPuTab(id)}>{t}</button>
           ))}
         </div>
