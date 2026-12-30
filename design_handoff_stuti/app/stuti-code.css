@@ -677,9 +677,8 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 /* glyph | text — the glyph stands in its own column beside the label and the
    value, two such cells to a row (user, 30 Dec 2026) */
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { display: grid !important; grid-template-columns: 36px 1fr; grid-template-rows: auto auto; column-gap: 8px; row-gap: 2px; align-items: center !important; }
-.rhb-row-g, .pdrow-g { grid-row: 1 / span 2; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #F3EEE6; align-self: center; }
+.rhb-row-g, .pdrow-g { grid-row: 1 / span 2; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: none; align-self: center; }
 /* one quiet circle for every glyph, so only the glyph carries colour (user, 31 Dec 2026, S141) */
-[data-theme="night"] :is(.rhb-row-g, .pdrow-g) { background: color-mix(in oklab, var(--ink) 8%, transparent); }
 .rhb-row-g > *, .pdrow-g > * { flex: none; }
 .rhb-rows .rhb-row-k, .cal-detail-grid .pdrow-k { grid-column: 2; }
 .rhb-rows .rhb-row-v, .cal-detail-grid .pdrow-v { grid-column: 2; }
