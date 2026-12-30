@@ -464,7 +464,9 @@ function CalendarView({ go, lang = "deva" }) {
         {Array.from({ length: startDow }).map((_, i) => <div key={"b" + i} className="cal-cell cal-cell-empty" />)}
         {days.map(({ d, date, phase, isFull, isNew, vrata, fest, mine, tarp }) => (
           <button key={d} className={"cal-cell" + (sameDay(date, sel) ? " sel" : "") + (sameDay(date, today) ? " today" : "")}
-            onClick={() => setSel(new Date(date))}>
+            onClick={() => { setSel(new Date(date));
+              /* on మా తిథులు a tap on a day opens that day's tithi, or the form to add one (user, 30 Dec 2026) */
+              if (lens === "tithis") { const own = ((V && monthFestMap[V.dayKey(date)]) || []).find((x) => x.personal && x.rec); setTithiSheet(own ? { rec: own.rec } : { seedDate: new Date(date) }); } }}>
             <span className="cal-daynum">{d}</span>
             <span className="cal-marks">
               {(isFull || isNew) && <MoonPhase phase={phase} size={13} />}
