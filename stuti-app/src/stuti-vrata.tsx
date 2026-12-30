@@ -408,6 +408,7 @@ function EkadashiNamed({ v, lang, font }) {
    account; Satyanārāyaṇa opens with its own vratakathā instead. */
 function PurnimaNamed({ v, lang, font }) {
   const Pu = STUTI_PURNIMA, V = STUTI_VRATA;
+  const [puTab, setPuTab] = React.useState("katha");
   if (!Pu) return null;
   const g = (o) => vp3(o, lang);
   const lbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
@@ -423,6 +424,15 @@ function PurnimaNamed({ v, lang, font }) {
           <h2 className="ek-name display" style={{ fontFamily: font }}>{g(s.name)}</h2>
           <div className="ek-when">{g(s.lead)}</div>
         </div>
+        {/* the same two tabs as an ekādaśī page (user, 30 Dec 2026) */}
+        {s.niyama && g(s.niyama) && (
+        <div className="ek-tabbar" role="tablist">
+          {[["katha", lbl("Story", "कथा", "కథ")], ["niyama", lbl("Keeping", "नियम", "నియమం")]].map(([id, t]) => (
+            <button key={id} type="button" role="tab" aria-selected={puTab === id} className={"ek-tab display" + (puTab === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setPuTab(id)}>{t}</button>
+          ))}
+        </div>
+        )}
+        {(puTab === "katha" || !(s.niyama && g(s.niyama))) && (<React.Fragment>
         {s.chapters.map((c, i) => (
           <div className="vr-sect" key={i}>
             <div className="eyebrow">{lbl("Chapter", "अध्याय", "అధ్యాయం")} {c.num}</div>
@@ -430,12 +440,15 @@ function PurnimaNamed({ v, lang, font }) {
             <Para src={c.body} />
           </div>
         ))}
+        </React.Fragment>)}
+        {puTab === "niyama" && (<React.Fragment>
         {s.niyama && g(s.niyama) && (
           <div className="vr-sect ek-differs">
             <div className="eyebrow">{lbl("How it is kept", "इसका नियम", "దీని నియమం")}</div>
             <Para src={s.niyama} />
           </div>
         )}
+        </React.Fragment>)}
         <div className="vr-sect"><div className="vr-source">{g(s.source)}</div></div>
       </React.Fragment>
     );
@@ -453,6 +466,14 @@ function PurnimaNamed({ v, lang, font }) {
         <div className="ek-when">{g(ekWhen(pur))}</div>
       </div>
       )}
+      {(pur.differs && pur.niyama && g(pur.niyama)) && (
+        <div className="ek-tabbar" role="tablist">
+          {[["katha", lbl("Story", "कथा", "కథ")], ["niyama", lbl("Its own keeping", "विशेष नियम", "ప్రత్యేక నియమం")]].map(([id, t]) => (
+            <button key={id} type="button" role="tab" aria-selected={puTab === id} className={"ek-tab display" + (puTab === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setPuTab(id)}>{t}</button>
+          ))}
+        </div>
+      )}
+      {(puTab === "katha" || !(pur.differs && pur.niyama && g(pur.niyama))) && (<React.Fragment>
       {g(pur.meaning) && (
         <div className="vr-sect">
           <div className="eyebrow">{lbl("Introduction", "आरंभिक संवाद", "పూర్వభాగం")}</div>
@@ -476,12 +497,15 @@ function PurnimaNamed({ v, lang, font }) {
           <Para src={pur.festival} />
         </div>
       )}
+      </React.Fragment>)}
+      {puTab === "niyama" && (<React.Fragment>
       {pur.differs && pur.niyama && g(pur.niyama) && (
         <div className="vr-sect ek-differs">
           <div className="eyebrow">{lbl("How this one is kept", "इसका अपना नियम", "దీని నియమం")}</div>
           <Para src={pur.niyama} />
         </div>
       )}
+      </React.Fragment>)}
     </React.Fragment>
   );
 }
