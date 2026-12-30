@@ -528,4 +528,10 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-wheel::-webkit-scrollbar { display: none; }
 .cal-wheel-opt { display: block; width: 100%; height: 44px; padding: 0 12px; border: none; background: none; font-size: 1.05rem; color: var(--ink-soft, var(--ink)); text-align: center; scroll-snap-align: center; }
 .cal-wheel-opt.on { color: var(--accent-ink); font-weight: 700; background: none; }
+/* tighter: three rows, no close row (the title toggles it), the pair centred */
+.cal-picker:has(.cal-wheels) { padding: 6px; }
+.cal-picker:has(.cal-wheels) .cal-picker-close { display: none; }
+.cal-wheels { max-width: 340px; margin: 0 auto; padding: 0 8px; }
+.cal-wheels::before { left: 8px; right: 8px; }
+.cal-wheel { height: 132px; padding: 44px 0; -webkit-mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); }
 /* @design:end */
