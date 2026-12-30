@@ -533,7 +533,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
                 <div className="vr-medal-disc">
                   <span className="vr-medal-m">{vDateStr(date, lang, { month: "long" })}</span>
                   <span className="vr-medal-d">{date.getDate()}</span>
-                  <span className="vr-medal-y">{date.getFullYear()}</span>
+                  <span className="vr-medal-y">{vDateStr(date, lang, { weekday: "long" })}</span>
                 </div>
                 <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
               </div>
