@@ -76,9 +76,9 @@ function ObPlace({ lang }) {
 function ObTemple({ lang }) {
   const TP = window.STUTI_TEMPLE;
   const [, force] = React.useState(0);
-  const q = lang === "telugu" ? ["మీరు గుడిలో ఉన్నప్పుడు యాప్ గుర్తించాలా?", "అప్పుడు ఆ గుడి దేవత స్తోత్రాలు, ప్రదక్షిణలు లెక్కించే లెక్కిని హోమ్‌లో కనిపిస్తాయి. యాప్ తెరిచినప్పుడు మాత్రమే మీ స్థానం చూస్తుంది; అది ఫోన్ దాటి వెళ్ళదు.", "సరే", "వద్దు"]
-    : lang === "deva" ? ["क्या आप मंदिर में हों तो ऐप पहचाने?", "तब उस मंदिर के देवता के स्तोत्र और प्रदक्षिणा गिनने वाला गणक होम पर दिखेंगे। ऐप खुलने पर ही स्थान देखा जाता है; वह फ़ोन से बाहर नहीं जाता।", "हाँ", "नहीं"]
-    : ["Notice when you are at a temple?", "Then home offers that temple's deity and a pradakṣiṇā counter that counts your rounds. The app looks at your location only when it opens; it never leaves your phone.", "Yes", "No"];
+  const q = lang === "telugu" ? ["గుడిలో ఉన్నప్పుడు మీ స్థానం తీసుకుని సూచనలు ఇవ్వమంటారా?", "అప్పుడు ఆ గుడి దేవత స్తోత్రాలు, ప్రదక్షిణలు లెక్కించే లెక్కిని హోమ్‌లో కనిపిస్తాయి. యాప్ తెరిచినప్పుడు మాత్రమే మీ స్థానం చూస్తుంది; అది ఫోన్ దాటి వెళ్ళదు.", "సరే", "వద్దు"]
+    : lang === "deva" ? ["मंदिर में होने पर ऐप आपका स्थान लेकर सुझाव दे?", "तब उस मंदिर के देवता के स्तोत्र और प्रदक्षिणा गिनने वाला गणक होम पर दिखेंगे। ऐप खुलने पर ही स्थान देखा जाता है; वह फ़ोन से बाहर नहीं जाता।", "हाँ", "नहीं"]
+    : ["Pick up your location at a temple and offer suggestions?", "Then home offers that temple's deity and a pradakṣiṇā counter that counts your rounds. The app looks at your location only when it opens; it never leaves your phone.", "Yes", "No"];
   const v = TP.asked() ? TP.mayNotice() : null;
   const set = (x) => { TP.setNotice(x); force((n) => n + 1); };
   return (
