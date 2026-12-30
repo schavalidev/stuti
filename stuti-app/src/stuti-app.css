@@ -1103,6 +1103,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .lensbar.pr-tabs .lensbar-inner { gap: 22px; background: none !important; padding: 0 !important; box-shadow: none !important; }
 .lensbar.pr-tabs .lens-pill { background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 14px 0 12px !important; font-size: 1.15rem; color: var(--ink-2, #6b6258) !important; border-bottom: 2.5px solid transparent !important; }
 .lensbar.pr-tabs .lens-pill.on { color: var(--ink, #1c1712) !important; border-bottom-color: var(--accent, #8a5a2b) !important; }
+/* the gloss after a chapter name, smaller on its own line (user, 30 Dec 2026) */
+.nm-title-gloss { display: block; font-size: 0.55em; line-height: 1.3; margin-top: 4px; color: var(--ink-2, #6b6258); }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

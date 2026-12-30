@@ -63,6 +63,22 @@ const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = R
 /* the title + font for the reader's chosen script */
 /* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
 const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
+/* the reader's big title: the chapter's own name, with the gloss after its first
+   comma set smaller beneath (user, 30 Dec 2026) */
+const rdBigTitle = (t) => {
+  let best = String(t || "");
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
+    best = tail;
+  }
+  const c = best.indexOf(",");
+  if (c <= 0) return best;
+  return <React.Fragment>{best.slice(0, c)}<span className="nm-title-gloss">{best.slice(c + 1).trim()}</span></React.Fragment>;
+};
+
 function hymnTitle(h, lang) {
   return lang === "telugu" ? (h.tel || h.title)
        : lang === "deva"   ? (h.deva || h.title)
@@ -270,7 +286,7 @@ function NamesSheet({ hymn, lang, onClose }) {
       <div className="nm-head">
         <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aClose")}><Icon name="back" /></button>
         <div className="nm-title">
-          <div className="nm-title-name display" style={{ fontFamily: font }}>{hymnTitle(hymn, lang)}</div>
+          <div className="nm-title-name display" style={{ fontFamily: font }}>{rdBigTitle(hymnTitle(hymn, lang))}</div>
           <div className="nm-title-sub">{N.names.length} {L.t("namesLbl", lang)}</div>
           {note && <div className="nm-title-note">{note}</div>}
         </div>
@@ -758,7 +774,7 @@ function SizePicker({ dec, inc, atMin, atMax }) {
       <div className="nm-head">
         <button className="icon-btn" onClick={onClose} aria-label={STUTI_L.a("aClose")}><Icon name="back" /></button>
         <div className="nm-title">
-          <div className="nm-title-name display" style={{ fontFamily: scriptFontFor(lang) }}>{hymnTitle(hymn, lang)}</div>
+          <div className="nm-title-name display" style={{ fontFamily: scriptFontFor(lang) }}>{rdBigTitle(hymnTitle(hymn, lang))}</div>
           <div className="nm-title-sub">{a.ref}</div>
         </div>
       </div>
