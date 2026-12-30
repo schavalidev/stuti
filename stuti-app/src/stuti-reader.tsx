@@ -550,6 +550,8 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">· {L.hymnsCount(allHymns.length)}</span></div>
         <div className="gs-rule" />
       </header>
+      {deity.id === "navagraha" && GrahaJanmaTable && <GrahaJanmaTable lang={lang} form="all" />}
+      {deity.id !== "navagraha" && DeityJanmaTable && <DeityJanmaTable deity={deity.id} lang={lang} form="all" />}
 
       {/* the vrata tab's head: search beside the medallion (user, 30 Dec 2026) */}
       <div className="gs-deity-head">
@@ -567,8 +569,6 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       {GENRE_TABS.length > 0 && (
         <FormSelector forms={GENRE_TABS} value={genre} onChange={setGenre} lang={lang} showCounts={false} variant="printed" />
       )}
-      {deity.id === "navagraha" && GrahaJanmaTable && <div className="gs-ix"><GrahaJanmaTable lang={lang} form="all" /></div>}
-      {deity.id !== "navagraha" && DeityJanmaTable && <div className="gs-ix"><DeityJanmaTable deity={deity.id} lang={lang} form="all" /></div>}
 
       {shown.length === 0 ? (
         <div className="form-empty">
