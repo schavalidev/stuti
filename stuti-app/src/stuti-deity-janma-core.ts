@@ -106,6 +106,10 @@ export const STUTI_DEITY_JANMA = (function () {
       meta:  { roman: "Vṛṣabhānu and Kīrtidā", deva: "वृषभानु और कीर्तिदा", tel: "వృషభానుడు, కీర్తిద" } },
     /* added on the user's ruling, 30 Dec 2026: Durgāṣṭamī is a Navarātri day, not a birth day,
        and Kālī Jayantī is kept on Janmāṣṭamī night by some calendars only (Yogamāyā born to Yaśodā) */
+    /* Śākambharī Jayantī on Pauṣa Pūrṇimā (user, 30 Dec 2026) */
+    { id: "shakambhari-jayanti", deity: "devi", form: "devi", vrata: "shakambhari-purnima", masa: M.pausha, ti: 14,
+      name:  { roman: "Śākambharī Jayantī", deva: "शाकम्भरी जयन्ती", tel: "శాకంభరీ జయంతి" },
+      tithi: { roman: "Pauṣa · Pūrṇimā", deva: "पौष पूर्णिमा", tel: "పుష్య పౌర్ణమి" } },
     { id: "durgashtami", deity: "devi", form: "devi", vrata: "durgashtami", masa: M.ashvina, ti: 7,
       name:  { roman: "Durgā Aṣṭamī", deva: "दुर्गा अष्टमी", tel: "దుర్గా అష్టమి" },
       tithi: { roman: "Āśvayuja · Śukla Aṣṭamī", deva: "आश्विन शुक्ल अष्टमी", tel: "ఆశ్వయుజ శుక్ల అష్టమి" } },
