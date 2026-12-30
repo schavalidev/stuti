@@ -998,7 +998,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
       </div>
 
       {items.length === 0 ? (
-        <div className="daily-empty-title display" style={{ fontFamily: L.font(lang) }}>{L.t("buildDaily", lang)}</div>
+        {/* "build your daily recitation" removed: the heading above already says it (user, 31 Dec 2026) */}
       ) : null}
 
       <div className="daily-list">
