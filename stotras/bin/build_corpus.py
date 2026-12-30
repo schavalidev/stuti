@@ -67,6 +67,9 @@ def units_of(text):
                     rows.append({k: v for k, v in zip(keys, cells) if v})
             out.append({"kind": "names", "sec": sec, "names": rows})
             continue
+        # editorial matter after the last unit must not run on into its last field
+        t = RV.TRAILING.search(body)
+        if t: body = body[:t.start()]
         u = {}
         for f in FIELD.finditer(body):
             u[f.group(1)] = f.group(2).strip()
@@ -184,6 +187,8 @@ def build_one(p, text, id_override=None):
             deity = []
         else:
             deity = [SHELF.get(top, "itara")] + [s for s in shelves if s and s != SHELF.get(top)]
+            # puja/ is a folder of rites, not a deity: a named shelf replaces itara
+            if top == "puja": deity = [s for s in shelves if s]
     else:
         deity = [SHELF.get(top, "itara")]
     genre = hdr("Genre") or genre_of(fields.get("Title", p.stem))

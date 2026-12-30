@@ -33,6 +33,9 @@ EDITORIAL_FIELDS = [
     "Note", "What it does not have", "Disambiguation for the reviewer",
     "Bracketed readings",
 ]
+# Read by build_corpus.py only. Named so that one ends the field above it: `Set:` under
+# `Telugu:` with no blank line used to reach the reader as part of the Telugu title.
+BUILD_FIELDS = ["Shelves", "Published", "Genre", "Form", "Set", "Sort", "Sakha"]
 VERSE_FIELDS = ["deva", "iast", "en", "tel", "hi", "vidhi", "variant"]
 
 # Words that mean a line is talking about where the text came from.
@@ -48,7 +51,7 @@ SOURCING = re.compile(
 # field name, or the free-form editorial headings the files use (`Dedup:`, `Numbering:`,
 # `Colophon (unnumbered):`, `… note:`).
 TRAILING = re.compile(
-    r"^(?:-{3,}\s*$|(?:" + "|".join(re.escape(n) for n in READER_FIELDS + EDITORIAL_FIELDS)
+    r"^(?:-{3,}\s*$|(?:" + "|".join(re.escape(n) for n in READER_FIELDS + EDITORIAL_FIELDS + BUILD_FIELDS)
     + r"|Dedup|Cross-reference[^:\n]*|Colophon \([^)]*\)|Numbering|On numbering|On the count"
     + r"|Counting|[A-Z][A-Za-z āīūṁṛṇśṣḍ/()-]{2,45} note):)", re.M)
 
@@ -63,7 +66,7 @@ def parse(text):
     contains prose with colons in it, so anything else that looks like `Word:` is not a field.
     """
     head = re.split(r"^--- (?:verse|unit|passage) ", text, maxsplit=1, flags=re.M)[0]
-    known = READER_FIELDS + EDITORIAL_FIELDS
+    known = READER_FIELDS + EDITORIAL_FIELDS + BUILD_FIELDS
     fields = {}
     for name in known:
         m = re.search(rf"^{re.escape(name)}: ?(.*?)(?=\n(?:{'|'.join(re.escape(k) for k in known)}): |\n\n|\Z)",
