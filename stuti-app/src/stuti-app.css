@@ -384,6 +384,9 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head-medal { background: var(--bg); margin-left: -18px; margin-right: -18px; padding-left: 24px; padding-right: 146px;
   border-top: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); border-bottom: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); }
 .gs-head-medal .gs-wm-vrata { right: 18px; width: 104px; height: 104px; }
+/* a shelf with no plate (Navagraha) shows no empty disc */
+.gs-head-medal .gs-wm-vrata:empty { display: none; }
+.gs-head-medal:has(.gs-wm-vrata:empty) { padding-right: 24px; }
 .gs-head-medal { box-sizing: border-box; min-height: 148px; margin-top: 0; padding-left: 60px; }
 /* the back arrow sits in the band, left of the name, not in a strip of its own above it */
 .deity-index:has(.gs-head-medal) > .gs-back, .deity-index > .icon-btn.gs-back:has(+ .gs-head-medal) { position: absolute; top: 40px; left: 10px; z-index: 20; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink-soft, currentColor); }
