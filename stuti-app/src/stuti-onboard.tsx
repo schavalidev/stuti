@@ -1,3 +1,4 @@
+import { STUTI_TEMPLE } from "./stuti-temple";
 import { Flame, Icon, Seal, deityStyle } from "./stuti-icons";
 import React from "react";
 import { STUTI_COUNT } from "./stuti-count";
@@ -121,6 +122,29 @@ function ObPitr({ lang }) {
   );
 }
 
+/* asked once at sign-up as well as on home: may the app notice a temple?
+   The pradakṣiṇā counter is named here so it is known before it is needed
+   (user, 30 Dec 2026) */
+function ObTemple({ lang }) {
+  const TP = STUTI_TEMPLE;
+  const [, force] = React.useState(0);
+  const q = lang === "telugu" ? ["మీరు గుడిలో ఉన్నప్పుడు యాప్ గుర్తించాలా?", "అప్పుడు ఆ గుడి దేవత స్తోత్రాలు, ప్రదక్షిణలు లెక్కించే లెక్కిని హోమ్‌లో కనిపిస్తాయి. యాప్ తెరిచినప్పుడు మాత్రమే మీ స్థానం చూస్తుంది; అది ఫోన్ దాటి వెళ్ళదు.", "సరే", "వద్దు"]
+    : lang === "deva" ? ["क्या आप मंदिर में हों तो ऐप पहचाने?", "तब उस मंदिर के देवता के स्तोत्र और प्रदक्षिणा गिनने वाला गणक होम पर दिखेंगे। ऐप खुलने पर ही स्थान देखा जाता है; वह फ़ोन से बाहर नहीं जाता।", "हाँ", "नहीं"]
+    : ["Notice when you are at a temple?", "Then home offers that temple's deity and a pradakṣiṇā counter that counts your rounds. The app looks at your location only when it opens; it never leaves your phone.", "Yes", "No"];
+  const v = TP.asked() ? TP.mayNotice() : null;
+  const set = (x) => { TP.setNotice(x); force((n) => n + 1); };
+  return (
+    <div className="ob-temple">
+      <div className="ob-temple-q" style={{ fontFamily: STUTI_L.font(lang) }}>{q[0]}</div>
+      <div className="rm-note" style={{ fontFamily: STUTI_L.font(lang) }}>{q[1]}</div>
+      <div className="ob-temple-acts">
+        <button className={"rm-time" + (v === true ? " on" : "")} onClick={() => set(true)}>{q[2]}</button>
+        <button className={"rm-time" + (v === false ? " on" : "")} onClick={() => set(false)}>{q[3]}</button>
+      </div>
+    </div>
+  );
+}
+
 function Onboarding({ lang, setLang, onDone }) {
   const S = STUTI, L = STUTI_L, P = STUTI_PREFS;
   const [i, setI] = useStateO(0);
@@ -181,6 +205,7 @@ function Onboarding({ lang, setLang, onDone }) {
           {i === 2 && (
             <ObStep lang={lang} title={L.tIn("obPlace", lang)} sub={L.tIn("obPlaceSub", lang)}>
               <ObPlace lang={lang} />
+              <ObTemple lang={lang} />
             </ObStep>
           )}
 
