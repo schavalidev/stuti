@@ -178,14 +178,15 @@ function usePanchangaVM(lang, sk, deity) {
        question. The Calendar, which browses any day, lists them all. */
     { key: "karana", vals: (() => {
         const E = window.STUTI_EPHEM;
-        const out = [{ main: karanaV, till: until(pa.karanaEndMin) }];
+        const noTom = (x) => (x || "").replace(/\s*\([^)]*\)\s*$/, "");
+        const out = [{ main: karanaV, till: noTom(until(pa.karanaEndMin)) }];
         const end1 = (E && pa.jdRef != null) ? E.karanaEnd(pa.jdRef) : null;
         if (end1 != null && pa.karanaEndMin != null) {
           const inNext = end1 + 1 / 2880;
           const end2 = E.karanaEnd(inNext);
           const nm = PA.forDay(E.toDate(inNext), loc, { instant: true }).karana;
           const endMin = end2 == null ? null : pa.karanaEndMin + (end2 - end1) * 1440;
-          out.push({ main: localName(nm, SK_CONST.KARANA_DEVA[nm]), till: until(endMin) });
+          out.push({ main: localName(nm, SK_CONST.KARANA_DEVA[nm]), till: noTom(until(endMin)) });
         }
         return out;
       })(), script: true },
