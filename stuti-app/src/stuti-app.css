@@ -974,6 +974,16 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .ob-temple { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(0,0,0,0.08); }
 .ob-temple-q { font-weight: 600; font-size: 1.02rem; margin-bottom: 6px; }
 .ob-temple-acts { display: flex; gap: 8px; margin-top: 10px; }
+/* brighter, clearly different tithi colours: birthday pink, ābdikam blue, other green (user, 30 Dec 2026) */
+.cal-leaf.is-janma { border-color: #f06292 !important; } .cal-leaf.is-janma .cal-leaf-m { background: #e91e63 !important; }
+.cal-leaf.is-shraddha { border-color: #64b5f6 !important; } .cal-leaf.is-shraddha .cal-leaf-m { background: #1e88e5 !important; }
+.cal-leaf.is-other { border-color: #66bb6a !important; } .cal-leaf.is-other .cal-leaf-m { background: #2e9d4f !important; }
+.cal-dot-mine.is-janma, .tt-legend .is-janma, .tt-legend-dot.is-janma { background: #e91e63 !important; }
+.cal-dot-mine.is-shraddha, .tt-legend .is-shraddha, .tt-legend-dot.is-shraddha { background: #1e88e5 !important; }
+.cal-dot-mine.is-other, .tt-legend .is-other, .tt-legend-dot.is-other { background: #2e9d4f !important; }
+.tt-kind-tab.is-janma.on { color: #e91e63 !important; border-bottom-color: #e91e63 !important; }
+.tt-kind-tab.is-shraddha.on { color: #1e88e5 !important; border-bottom-color: #1e88e5 !important; }
+.tt-kind-tab.is-other.on { color: #2e9d4f !important; border-bottom-color: #2e9d4f !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
