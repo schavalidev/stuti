@@ -194,7 +194,7 @@ function TextRows({ items, go, lang }: { items: Item[]; go: any; lang: string })
   const font = STUTI_L.font(lang);
   const open = (h: any) => go("reader", { hymn: h.id, deity: h.deity, from: "browse" });
   return (
-    <div className="gs-ix">
+    <div className="gs-ix par-flat">
       {items.map((it: any, i) =>
         "head" in it
           ? <div key={"h" + i} className="gs-sec" style={{ fontFamily: font }}>{it.head}</div>
