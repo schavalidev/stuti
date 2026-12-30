@@ -626,10 +626,27 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .rhb-row[data-k="limbMasa"] { --rhb-c: #6C7FB0; }
 .rhb-row[data-k="limbVara"] { --rhb-c: #B0708E; }
 .rhb-row[data-k="limbNakshatra"] { --rhb-c: #8C6FA8; }
-.rhb-row[data-k="sunrise"] { --rhb-c: #C9776A; }
-.rhb-row[data-k="sunset"] { --rhb-c: #8C6FA8; }
+.rhb-row[data-k="sunrise"] { --rhb-c: #E0893A; }
+.rhb-row[data-k="sunset"] { --rhb-c: #A8487A; }
 .rhb-row[data-k="rahuKala"], .rhb-row[data-k="durmuhurta"] { --rhb-c: #A8635A; }
 .rhb-row[data-k="yoga"], .rhb-row[data-k="karana"] { --rhb-c: #5F9298; }
+/* each ledger glyph moves in its own way, plainly enough to be seen (user, 30 Dec 2026) */
+@keyframes rhbBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes rhbSpin { to { transform: rotate(360deg); } }
+@keyframes rhbRock { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+@keyframes rhbTwinkle { 0%,100% { transform: scale(0.8); opacity: 0.6; } 50% { transform: scale(1.25); opacity: 1; } }
+@keyframes rhbPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+@keyframes rhbUp { 0%,100% { transform: translateY(3px); opacity: 0.7; } 50% { transform: translateY(-3px); opacity: 1; } }
+@keyframes rhbDown { 0%,100% { transform: translateY(-3px); opacity: 1; } 50% { transform: translateY(3px); opacity: 0.6; } }
+.rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-k svg { animation: rhbBob 2.4s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="limbAyana"] .rhb-row-k svg { animation: rhbSpin 9s linear infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbRtu"] .rhb-row-k svg { animation: rhbSpin 14s linear infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbMasa"] .rhb-row-k svg { animation: rhbRock 3.6s ease-in-out infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbVara"] .rhb-row-k svg { animation: rhbPulse 2.8s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="limbNakshatra"] .rhb-row-k svg { animation: rhbTwinkle 1.8s ease-in-out infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="sunrise"] .rhb-row-k svg { animation: rhbUp 3s ease-in-out infinite; }
+.rhb-rows .rhb-row[data-k="sunset"] .rhb-row-k svg { animation: rhbDown 3s ease-in-out infinite; }
+.rhb-rows .rhb-row-k svg { width: 19px; height: 19px; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
