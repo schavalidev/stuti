@@ -599,6 +599,26 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .sy-row-madhyahnika { --sy-c: #C99A4E; }
 .sy-row-sayam { --sy-c: #8C6FA8; }
 .sy-glyph { color: var(--sy-c); flex: none; }
+/* the home glyphs breathe (user, 30 Dec 2026): the suns rise, turn and set,
+   the ledger's glyphs sway gently, each a little after the last; still for
+   anyone who asks for reduced motion */
+@keyframes syRise { 0%,100% { transform: translateY(1.5px); } 50% { transform: translateY(-1.5px); } }
+@keyframes sySet  { 0%,100% { transform: translateY(-1px); } 50% { transform: translateY(2px); } }
+@keyframes syTurn { to { transform: rotate(360deg); } }
+@keyframes rhbSway { 0%,100% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(-6deg) scale(1.08); } }
+.sy-row-pratah .sy-glyph { animation: syRise 4.5s ease-in-out infinite; }
+.sy-row-madhyahnika .sy-glyph { animation: syTurn 24s linear infinite; transform-origin: 50% 50%; }
+.sy-row-sayam .sy-glyph { animation: sySet 4.5s ease-in-out infinite; }
+.sy-row.now .sy-glyph { filter: drop-shadow(0 0 4px var(--sy-c)); }
+.rhb-rows .rhb-row-k svg { animation: rhbSway 5s ease-in-out infinite; transform-origin: 50% 60%; }
+.rhb-rows > .rhb-row:nth-child(2) .rhb-row-k svg { animation-delay: -0.6s; }
+.rhb-rows > .rhb-row:nth-child(3) .rhb-row-k svg { animation-delay: -1.2s; }
+.rhb-rows > .rhb-row:nth-child(4) .rhb-row-k svg { animation-delay: -1.8s; }
+.rhb-rows > .rhb-row:nth-child(5) .rhb-row-k svg { animation-delay: -2.4s; }
+.rhb-rows > .rhb-row:nth-child(6) .rhb-row-k svg { animation-delay: -3s; }
+.rhb-rows > .rhb-row:nth-child(7) .rhb-row-k svg { animation-delay: -3.6s; }
+.rhb-rows > .rhb-row:nth-child(8) .rhb-row-k svg { animation-delay: -4.2s; }
+@media (prefers-reduced-motion: reduce) { .sy-glyph, .rhb-rows .rhb-row-k svg { animation: none !important; } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
