@@ -519,10 +519,13 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .tt-head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-right: 44px; }
 .tt-save-top { margin: 0; padding: 8px 20px; flex-shrink: 0; }
 .tt-actions:not(:has(button)) { display: none; }
-/* the month/year picker: two columns that scroll apart */
-.cal-wheels { display: grid; grid-template-columns: 3fr 2fr; gap: 10px; margin-top: 30px; }
-.cal-wheel { position: relative; height: 216px; overflow-y: auto; scroll-snap-type: y proximity; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 4px; scrollbar-width: none; }
+/* the month/year picker: two columns that scroll apart, one band across both for the chosen pair */
+.cal-picker:has(.cal-wheels) { padding: 8px 8px 8px; }
+.cal-picker:has(.cal-wheels) .cal-picker-close { top: 6px; right: 6px; z-index: 3; }
+.cal-wheels { position: relative; display: grid; grid-template-columns: 3fr 2fr; gap: 0; margin: 0; padding: 0 8px; }
+.cal-wheels::before { content: ""; position: absolute; left: 8px; right: 8px; top: 50%; height: 44px; transform: translateY(-50%); border-radius: 12px; background: var(--accent-soft); border: 1px solid color-mix(in oklab, var(--gold) 45%, transparent); pointer-events: none; }
+.cal-wheel { position: relative; z-index: 1; height: 220px; overflow-y: auto; scroll-snap-type: y mandatory; padding: 88px 0; scrollbar-width: none; border: none; background: none; -webkit-mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent); }
 .cal-wheel::-webkit-scrollbar { display: none; }
-.cal-wheel-opt { display: block; width: 100%; padding: 10px 12px; border: none; background: none; border-radius: 10px; font-size: 1rem; color: var(--ink); text-align: center; scroll-snap-align: center; }
-.cal-wheel-opt.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
+.cal-wheel-opt { display: block; width: 100%; height: 44px; padding: 0 12px; border: none; background: none; font-size: 1.05rem; color: var(--ink-soft, var(--ink)); text-align: center; scroll-snap-align: center; }
+.cal-wheel-opt.on { color: var(--accent-ink); font-weight: 700; background: none; }
 /* @design:end */

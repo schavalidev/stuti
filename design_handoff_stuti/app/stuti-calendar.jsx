@@ -429,7 +429,7 @@ function CalendarView({ go, lang = "deva" }) {
             <div className="cal-wheel" data-wheel="m">
               {Array.from({ length: 12 }).map((_, i) => (
                 <button key={i} className={"cal-wheel-opt" + (i === cursor.m ? " on" : "")}
-                  onClick={() => setCursor({ y: cursor.y, m: i })}>
+                  onClick={(e) => { const w = e.currentTarget.parentElement, el = e.currentTarget; w.scrollTo({ top: el.offsetTop - w.clientHeight / 2 + el.offsetHeight / 2, behavior: "smooth" }); setCursor({ y: cursor.y, m: i }); }}>
                   {new Date(2000, i, 1).toLocaleDateString(dateLocale, { month: "long" })}
                 </button>
               ))}
@@ -439,7 +439,7 @@ function CalendarView({ go, lang = "deva" }) {
                 const y = today.getFullYear() - 75 + i;
                 return (
                   <button key={y} className={"cal-wheel-opt" + (y === cursor.y ? " on" : "")}
-                    onClick={() => setCursor({ y: y, m: cursor.m })}>
+                    onClick={(e) => { const w = e.currentTarget.parentElement, el = e.currentTarget; w.scrollTo({ top: el.offsetTop - w.clientHeight / 2 + el.offsetHeight / 2, behavior: "smooth" }); setCursor({ y: y, m: cursor.m }); }}>
                     {new Date(y, 0, 1).toLocaleDateString(dateLocale, { year: "numeric" })}
                   </button>
                 );
