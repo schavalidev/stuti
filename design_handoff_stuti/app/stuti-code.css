@@ -761,3 +761,5 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 @keyframes tithiMoon { 0%,100% { transform: translateY(0) rotate(-3deg); filter: drop-shadow(0 0 2px rgba(240,220,160,.35)); } 50% { transform: translateY(-2px) rotate(3deg); filter: drop-shadow(0 0 9px rgba(240,220,160,.85)); } }
 .rhb-hero > svg:first-child, .cal-detail-head > svg:first-child { animation: tithiMoon 6s ease-in-out infinite; transform-origin: 50% 50%; }
 @media (prefers-reduced-motion: reduce) { .rhb-hero > svg:first-child, .cal-detail-head > svg:first-child { animation: none; } }
+.cal-sy { margin-top: 6px; }
+.cal-sy .sy-row-k { font-family: var(--font-deva-serif); }

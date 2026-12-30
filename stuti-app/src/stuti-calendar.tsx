@@ -10,6 +10,7 @@ import { PitruRegisterView } from "./stuti-pitru-register";
 import { PitruDaysBody, piT } from "./stuti-pitru";
 import { masaShown } from "./stuti-reckoning";
 import { STUTI_SANDHYA } from "./stuti-sandhya-core";
+import { SyGlyph } from "./stuti-sandhya";
 import { STUTI_TARPANA } from "./stuti-tarpana";
 import { STUTI_TITHIS } from "./stuti-tithis-core";
 import { MyTithisCard, TithiSheet, ttT } from "./stuti-tithis";
@@ -328,7 +329,7 @@ function CalendarView({ go, lang = "deva" }) {
     { k: "sunset", v: P.fmtTime(pa.sunset) },
     moonRow("moonrise", pa.moonrise, pa.moonriseNext),
     moonRow("moonset", pa.moonset, pa.moonsetNext),
-  ].concat(winRows).concat(syRows);
+  ].concat(winRows);
   /* the tithi's closing hour rides with the tithi itself, as on the home card */
   const untilW = L.t("untilTime", lang);
   /* The day's limbs run to two dozen rows, and under them sit the house's own
@@ -573,6 +574,20 @@ function CalendarView({ go, lang = "deva" }) {
           </button>
         )}
 
+        {/* sandhyāvandanam as on the home card: a coloured bar, the moving sun,
+           the name, and the best window with its grace beneath */}
+        {detailOpen && syList.length > 0 && <div className="cal-sy">
+          <div className="pdrow pdrow-sec"><span className="eyebrow">{L.t("sandhya", lang)}</span></div>
+          <div className="sy-rows">
+            {syList.map((k) => (
+              <div className={"sy-row sy-row-" + k.id + (nowMin != null && nowMin >= k.start && nowMin < k.end ? " now" : "")} key={k.id}>
+                <SyGlyph id={k.id} />
+                <span className="sy-row-k">{SY.name(k.label, lang)}</span>
+                <span className="sy-row-v">{clk(k.best.start) + " – " + clk(k.best.end)}<small>{L.t("sandhyaGrace", lang).replace("{t}", clk(k.end))}</small></span>
+              </div>
+            ))}
+          </div>
+        </div>}
         {pa.observances.length > 0 ? (
           <div className="cal-obs">
             {pa.observances.map(o => (

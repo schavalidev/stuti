@@ -106,4 +106,4 @@ function SandhyaCard({ lang = "deva", planOnly }) {
   );
 }
 
-export { SandhyaCard, syDur, syFont };
+export { SandhyaCard, SyGlyph, syDur, syFont };

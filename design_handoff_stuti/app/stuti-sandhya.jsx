@@ -99,4 +99,4 @@ function SandhyaCard({ lang = "deva", planOnly }) {
   );
 }
 
-Object.assign(window, { SandhyaCard, syDur, syFont });
+Object.assign(window, { SandhyaCard, SyGlyph, syDur, syFont });
