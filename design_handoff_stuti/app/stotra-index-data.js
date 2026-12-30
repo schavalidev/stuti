@@ -152,7 +152,6 @@ window.STOTRA_INDEX = {
         ["Sūrya Aṣṭottara Śatanāma Stotram", "सूर्याष्टोत्तरशतनामस्तोत्रम्", "సూర్యాష్టోత్తరశతనామ స్తోత్రం", ""],
         ["Sūrya Sahasranāma Stotram", "सूर्यसहस्रनामस्तोत्रम्", "సూర్య సహస్రనామ స్తోత్రం", ""],
         ["Ādityastavarāja", "आदित्यस्तवराजः", "ఆదిత్యస్తవరాజ", ""],
-        ["Sūrya Sūktam", "सूर्यसूक्तम्", "సూర్య సూక్తం", "Ṛgveda"],
         ["Sūryopaniṣad", "सूर्योपनिषत्", "సూర్యోపనిషత్", "Atharva Veda"],
       ] },
 
@@ -207,7 +206,6 @@ window.STOTRA_INDEX = {
       list: [
         ["Navagraha Stotram", "नवग्रहस्तोत्रम्", "నవగ్రహ స్తోత్రం", "Vyāsa"],
         ["Navagraha Kavacam", "नवग्रहकवचम्", "నవగ్రహ కవచం", ""],
-        ["Nakṣatra Sūktam", "नक्षत्रसूक्तम्", "నక్షత్ర సూక్తం", "Taittirīya Brāhmaṇa"],
         ["Daśaratha Kṛta Śani Stotram", "दशरथकृतशनिस्तोत्रम्", "దశరథకృత శని స్తోత్రం", "Daśaratha"],
         ["Śani Vajrapañjara Kavacam", "शनिवज्रपञ्जरकवचम्", "శని వజ్రపంజర కవచం", ""],
         ["Śani Aṣṭottara Śatanāmāvali", "शन्यष्टोत्तरशतनामावलिः", "శన్యష్టోత్తరశతనామావళి", ""],
@@ -224,7 +222,6 @@ window.STOTRA_INDEX = {
       epithet: "The other gods — Agni, Bhūmi, Dhanvantari, Kubera", hue: 96,
       list: [
         ["Agni Sūktam", "अग्निसूक्तम्", "అగ్ని సూక్తం", "Ṛgveda 1.1"],
-        ["Manyu Sūktam", "मन्युसूक्तम्", "మన్యు సూక్తం", "Ṛgveda 10.83–84"],
         ["Dhanvantari Stotram", "धन्वन्तरिस्तोत्रम्", "ధన్వంతరి స్తోత్రం", ""],
         ["Kubera Aṣṭottara Śatanāmāvali", "कुबेराष्टोत्तरशतनामावलिः", "కుబేరాష్టోత్తరశతనామావళి", ""],
         ["Tulasī Stotram", "तुलसीस्तोत्रम्", "తులసీ స్తోత్రం", ""],
