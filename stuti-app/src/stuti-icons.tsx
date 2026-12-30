@@ -307,17 +307,18 @@ function grahaPic(h) {
 }
 /* the weekday's graha as its navagraha sticker (user, 30 Dec 2026) */
 const VARA_PHOTO = ["surya", "chandra", "mangala", "budha", "guru", "shukra", "shani"];
-function VaraGlyphPhoto({ idx = 0, size = 18 }) {
+function VaraGlyph({ idx = 0, size = 18 }) {
   return <img className={"vara-photo vara-" + idx} src={"emblems/graha-" + (["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn"][idx] || "sun") + ".jpg" /* each day's planet as itself (user, 30 Dec 2026) */} alt="" aria-hidden="true" width={size + 6} height={size + 6} />;
 }
-function VaraGlyph({ idx = 0, size = 18 }) {
+function VaraGlyphDrawn({ idx = 0, size = 18 }) {
   const c = VARA_C[idx] || VARA_C[0];
   return (
     <svg className={"vara-glyph vara-" + idx} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
       {idx === 0 && <g className="vara-rays" stroke={c} strokeWidth="1.6" strokeLinecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></g>}
-      {/* flat, like the other pañcāṅga glyphs; Jupiter carries two bands (user, 31 Dec 2026, S141) */}
+      {/* a lit globe, not a seamed ball (user, 30 Dec 2026): light from the upper left, shade on the far side */}
+      <defs><radialGradient id={"vg" + idx} cx="0.36" cy="0.32" r="0.75"><stop offset="0" stopColor="#fff" stopOpacity="0.55" /><stop offset="0.45" stopColor="#fff" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.38" /></radialGradient></defs>
       <circle cx="12" cy="12" r={idx === 0 ? 4.6 : 6} fill={c} stroke="rgba(60,40,20,0.3)" strokeWidth="0.6" />
-      {idx === 4 && <g stroke="rgba(90,55,25,0.45)" strokeWidth="1" strokeLinecap="round"><path d="M7 10h10M6.6 13.6h10.8" /></g>}
+      {idx !== 0 && <circle cx="12" cy="12" r="6" fill={"url(#vg" + idx + ")"} />}
       {idx === 6 && <ellipse cx="12" cy="12" rx="10.4" ry="3" fill="none" stroke="#C9A85A" strokeWidth="1.3" transform="rotate(-18 12 12)" />}
     </svg>
   );
@@ -335,8 +336,9 @@ function NakGlyph({ idx = 0, size = 18 }) {
   const star = (x, y, r) => `M${x} ${y - r}L${x + r * 0.3} ${y - r * 0.3}L${x + r} ${y}L${x + r * 0.3} ${y + r * 0.3}L${x} ${y + r}L${x - r * 0.3} ${y + r * 0.3}L${x - r} ${y}L${x - r * 0.3} ${y - r * 0.3}Z`;
   return (
     <svg className="nak-glyph" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
-      {/* one black star with a warm glow, no disc behind it (user, 31 Dec 2026, S141) */}
-      <path className="nak-star nak-bright" d={star(12, 12, 9)} fill="#1c1712" style={{ transformOrigin: "12px 12px" }} />
+      {/* a five-pointed black star with a white light at its heart that swells and twinkles (user, 31 Dec 2026, S141) */}
+      <path className="nak-body" d={Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 4.4 : 11; return (i ? "L" : "M") + (12 + r * Math.cos(a)).toFixed(2) + " " + (12.6 + r * Math.sin(a)).toFixed(2); }).join("") + "Z"} fill="#1c1712" />
+      <circle className="nak-dot" cx="12" cy="12.6" r="2" fill="#fff" />
     </svg>
   );
 }
