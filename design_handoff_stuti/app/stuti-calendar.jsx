@@ -44,10 +44,13 @@ function CalendarView({ go, lang = "deva" }) {
   const [yearOpen, setYearOpen] = useCS(false);
   const yearListRef = useCR(null);
   useCE(() => {
-    if (!yearOpen || !yearListRef.current) return;
-    const el = yearListRef.current.querySelector(".cal-yearpick-opt.on");
-    if (el) yearListRef.current.scrollTop = el.offsetTop - yearListRef.current.clientHeight / 2 + el.offsetHeight / 2;
-  }, [yearOpen]);
+    if (!pickerOpen || !yearListRef.current) return;
+    /* each column opens centred on the month and year on screen */
+    yearListRef.current.querySelectorAll(".cal-wheel").forEach((w) => {
+      const el = w.querySelector(".cal-wheel-opt.on");
+      if (el) w.scrollTop = el.offsetTop - w.clientHeight / 2 + el.offsetHeight / 2;
+    });
+  }, [pickerOpen]);
   const dateLocale = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : undefined;
   const pick = (o) => lang === "telugu" ? { main: o.tel, sub: o.telIast || o.iast } : lang === "roman" ? { main: o.iast, sub: null } : { main: o.deva, sub: o.iast };
   const sameDay = (a, b) => a && b && a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
@@ -421,38 +424,27 @@ function CalendarView({ go, lang = "deva" }) {
       {pickerOpen && (
         <div className="cal-picker">
           <button className="icon-btn cal-picker-close" onClick={() => setPickerOpen(false)} aria-label={window.STUTI_L.a("aClose")}><Icon name="close" size={16} /></button>
-          <div className="cal-picker-year">
-            <button className="icon-btn" onClick={() => setPickYear(y => y - 1)} aria-label={window.STUTI_L.a("aPrevYear")}><Icon name="prev" size={18} /></button>
-            <div className="cal-yearpick">
-              <button className="cal-picker-y-btn" onClick={() => setYearOpen(o => !o)} aria-expanded={yearOpen}>
-                {new Date(pickYear, 0, 1).toLocaleDateString(dateLocale, { year: "numeric" })} <Icon name="chev" size={14} />
-              </button>
-              {yearOpen && (
-                <React.Fragment>
-                  <div className="cal-yearpick-scrim" onClick={() => setYearOpen(false)} />
-                  <div className="cal-yearpick-list" ref={yearListRef}>
-                    {Array.from({ length: 111 }).map((_, i) => {
-                      const y = today.getFullYear() - 75 + i;
-                      return (
-                        <button key={y} className={"cal-yearpick-opt" + (y === pickYear ? " on" : "")}
-                          onClick={() => { setPickYear(y); setYearOpen(false); }}>
-                          {new Date(y, 0, 1).toLocaleDateString(dateLocale, { year: "numeric" })}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </React.Fragment>
-              )}
+          {/* month and year each scroll on their own (user, 30 Dec 2026) */}
+          <div className="cal-wheels" ref={yearListRef}>
+            <div className="cal-wheel" data-wheel="m">
+              {Array.from({ length: 12 }).map((_, i) => (
+                <button key={i} className={"cal-wheel-opt" + (i === cursor.m ? " on" : "")}
+                  onClick={() => setCursor({ y: cursor.y, m: i })}>
+                  {new Date(2000, i, 1).toLocaleDateString(dateLocale, { month: "long" })}
+                </button>
+              ))}
             </div>
-            <button className="icon-btn" onClick={() => setPickYear(y => y + 1)} aria-label={window.STUTI_L.a("aNextYear")}><Icon name="next" size={18} /></button>
-          </div>
-          <div className="cal-month-grid">
-            {Array.from({ length: 12 }).map((_, i) => (
-              <button key={i} className={"cal-month" + (pickYear === cursor.y && i === cursor.m ? " on" : "")}
-                onClick={() => { setCursor({ y: pickYear, m: i }); setPickerOpen(false); }}>
-                {new Date(pickYear, i, 1).toLocaleDateString(dateLocale, { month: "long" })}
-              </button>
-            ))}
+            <div className="cal-wheel" data-wheel="y">
+              {Array.from({ length: 111 }).map((_, i) => {
+                const y = today.getFullYear() - 75 + i;
+                return (
+                  <button key={y} className={"cal-wheel-opt" + (y === cursor.y ? " on" : "")}
+                    onClick={() => setCursor({ y: y, m: cursor.m })}>
+                    {new Date(y, 0, 1).toLocaleDateString(dateLocale, { year: "numeric" })}
+                  </button>
+                );
+              })}
+            </div>
           </div>
         </div>
       )}

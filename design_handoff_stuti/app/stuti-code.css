@@ -439,3 +439,9 @@
 .tt-head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-right: 44px; }
 .tt-save-top { margin: 0; padding: 8px 20px; flex-shrink: 0; }
 .tt-actions:not(:has(button)) { display: none; }
+/* the month/year picker: two columns that scroll apart */
+.cal-wheels { display: grid; grid-template-columns: 3fr 2fr; gap: 10px; margin-top: 30px; }
+.cal-wheel { position: relative; height: 216px; overflow-y: auto; scroll-snap-type: y proximity; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 4px; scrollbar-width: none; }
+.cal-wheel::-webkit-scrollbar { display: none; }
+.cal-wheel-opt { display: block; width: 100%; padding: 10px 12px; border: none; background: none; border-radius: 10px; font-size: 1rem; color: var(--ink); text-align: center; scroll-snap-align: center; }
+.cal-wheel-opt.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
