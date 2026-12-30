@@ -51,7 +51,7 @@ export const STUTI_PARAYANA = (function () {
     },
     {
       id: "devi-mahatmyam", deity: "devi",
-      name: { roman: "Devī Māhātmyam", deva: "देवी माहात्म्य", tel: "దేవీ మాహాత్మ్య" },
+      name: { roman: "Devī Māhātmyam", deva: "देवी माहात्म्य", tel: "దేవీ మాహాత్మ్యం" },
       source: { roman: "Mārkaṇḍeya Purāṇa · Durgā Saptaśatī", deva: "मार्कण्डेय पुराण · दुर्गा सप्तशती", tel: "మార్కండేయ పురాణం · దుర్గా సప్తశతి" },
       span: { roman: "13 adhyāyas · 700 ślokas", deva: "१३ अध्याय · ७०० श्लोक", tel: "13 అధ్యాయాలు · 700 శ్లోకాలు" },
       tagline: { roman: "Seven hundred ślokas in three carita — the Goddess in her three acts.", deva: "तीन चरितों में सात सौ श्लोक हैं, जिनमें देवी के तीन कर्म हैं।", tel: "మూడు చరితాల్లో ఏడు వందల శ్లోకాలు — దేవి మూడు కార్యాలు." },

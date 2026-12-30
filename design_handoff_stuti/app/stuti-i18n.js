@@ -1297,7 +1297,7 @@ window.STUTI_L = (function () {
     "Brahmāṇḍa Purāṇa":    { deva: "ब्रह्माण्ड पुराण",       telugu: "బ్రహ్మాండ పురాణ" },
     "Budha Kauśika":       { deva: "बुध कौशिक",             telugu: "బుధ కౌశిక" },
     "Devarāya Svāmigaḷ":   { deva: "देवराय स्वामिगळ्",       telugu: "దేవరాయ స్వామిగళ్" },
-    "Devī Māhātmya":       { deva: "देवी माहात्म्य",         telugu: "దేవీ మాహాత్మ్య" },
+    "Devī Māhātmya":       { deva: "देवी माहात्म्य",         telugu: "దేవీ మాహాత్మ్యం" },
     "Jayadeva":            { deva: "जयदेव",                telugu: "జయదేవ" },
     "Kālidāsa":            { deva: "कालिदास",              telugu: "కాలిదాస" },
     "Kulaśekhara Āḻvār":   { deva: "कुलशेखर आऴ्वार्",        telugu: "కులశేఖర ఆళ్వార్" },
