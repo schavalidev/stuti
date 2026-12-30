@@ -280,7 +280,7 @@ function CompassDial({ lang, loc }) {
   };
   /* the home card hands the counter over when the reciter is at a temple */
   useCpE(() => {
-    const open = () => { setSheet(true); if (!prad) { pradRef.current.last = hd; setPrad(true); } };
+    const open = () => { setSheet(true); if (!prad) { pradRef.current.last = hd; setPrad(true); } setTimeout(() => { const el = document.querySelector(".cp-prad, .cp-prad-on"); if (el) el.scrollIntoView({ block: "center", behavior: "smooth" }); }, 350); };
     window.addEventListener("stuti-pradakshina", open);
     /* "that is not its name" on the home card: open the sheet and start the
        pin, so the correction is one tap from the thing being corrected */
@@ -426,7 +426,8 @@ function CompassDial({ lang, loc }) {
             )}
 
             <div className="cp-cap" style={{ fontFamily: font }}>{L.t("pradDik", lang)}</div>
-            {hd == null ? (
+            {/* the tally is always there to tap; the compass only adds counting by itself (user, 30 Dec 2026) */}
+            {hd == null && (
               <React.Fragment>
                 {sensorSays && (
                   <div className="cp-note" style={{ fontFamily: font }}>
@@ -442,14 +443,16 @@ function CompassDial({ lang, loc }) {
                   {L.t(on ? "compassWait" : sensorSays ? "pradTryAgain" : "pradNeedsCompass", lang)}
                 </button>
               </React.Fragment>
-            ) : (
+            )}
+            {(
               <div className="cp-prad">
                 <div className="cp-prad-top">
-                  <span className="cp-prad-n">{laps}<span>/{target}</span></span>
+                  {/* the tally is also a button: a tap adds a round by hand, for when the compass cannot see the walk (user, 30 Dec 2026) */}
+                  <button type="button" className="cp-prad-n" onClick={() => { const r = pradRef.current; r.done += 1; r.total += 360; setLaps(r.done); try { navigator.vibrate && navigator.vibrate(30); } catch (e) {} }}>{laps}<span>/{target}</span><small>{L.t("pradTap", lang)}</small></button>
                   <div className="cp-prad-acts">
-                    <button type="button" className={"cp-prad-go" + (prad ? " on" : "")} onClick={pradToggle}>
+                    {hd != null && <button type="button" className={"cp-prad-go" + (prad ? " on" : "")} onClick={pradToggle}>
                       {prad ? L.t("pradStop", lang) : L.t("pradStart", lang)}
-                    </button>
+                    </button>}
                     <button type="button" className="cp-prad-rs" onClick={pradReset}>{L.t("pradReset", lang)}</button>
                   </div>
                 </div>

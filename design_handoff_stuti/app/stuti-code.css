@@ -885,3 +885,9 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .vara-photo { width: 28px !important; height: 28px !important; margin: 0 !important; }
 /* the same 18px between the sandhyā card and search as between search and the pañcāṅga card (user, 30 Dec 2026) */
 .sky + .home-search { margin-top: 4px !important; margin-bottom: 8px !important; }
+/* the pradakṣiṇā tally: big, and a button (user, 30 Dec 2026) */
+button.cp-prad-n { all: unset; cursor: pointer; display: inline-block; font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--ink, #2b2017); }
+button.cp-prad-n > span { font-size: 1rem; font-weight: 500; opacity: 0.6; }
+button.cp-prad-n > small { display: block; font-size: 0.7rem; font-weight: 400; opacity: 0.6; margin-top: 4px; }
+button.cp-prad-n:active { transform: scale(0.96); }
+.tpl-card-prad { font-weight: 700; }

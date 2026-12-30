@@ -244,6 +244,7 @@ export const STUTI_L = (function () {
     tplNotRight:    { roman: "Not its name? Pin it", deva: "नाम ठीक नहीं? स्वयं रखें", telugu: "పేరు సరికాదా? మీరే గుర్తుంచండి" },
     tplAt:          { roman: "You are here",      deva: "आप यहाँ हैं",      telugu: "మీరు ఇక్కడ ఉన్నారు" },
     tplAll:         { roman: "All of this deity\u2019s stotras", deva: "इस देवता के सब स्तोत्र", telugu: "ఈ దేవత స్తోత్రాలన్నీ" },
+    pradTap:        { roman: "tap to add a round", deva: "एक फेरा जोड़ने के लिए छुएँ", telugu: "ఒక ప్రదక్షిణ కలపడానికి తాకండి" },
     tplCount:       { roman: "Count pradak\u1e63i\u1e47\u0101", deva: "प्रदक्षिणा गिनें", telugu: "ప్రదక్షిణ లెక్కించు" },
     tirthaNone:     { roman: "No tīrtha of that name here", deva: "इस नाम का तीर्थ यहाँ नहीं", telugu: "ఆ పేరుతో తీర్థం లేదు" },
     /* the standing directions of the daily rites: the question the compass
