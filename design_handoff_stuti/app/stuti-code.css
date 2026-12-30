@@ -682,3 +682,11 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows .rhb-row-k, .cal-detail-grid .pdrow-k { grid-column: 2; }
 .rhb-rows .rhb-row-v, .cal-detail-grid .pdrow-v { grid-column: 2; }
 .rhb-row-g .year-glyph, .pdrow-g .year-glyph { font-size: 0.6875rem !important; padding: 0 !important; background: none !important; font-weight: 800; }
+/* sunrise rises once and stays up; sunset sinks once and stays half below the line (user, 30 Dec 2026) */
+@keyframes hzRiseOnce { from { transform: translateY(7px); } to { transform: translateY(-5px); } }
+@keyframes hzSetOnce { from { transform: translateY(-2px); opacity: 1; } to { transform: translateY(3.5px); opacity: 0.8; } }
+@keyframes hzRaysOnce { from { opacity: 0; } to { opacity: 1; } }
+.hz-sunrise { animation: hzRiseOnce 7s cubic-bezier(.25,.6,.3,1) 0.4s both; }
+.hz-sunrise .hz-rays { animation: hzRaysOnce 2s ease-out 5.5s both; }
+.hz-sunset { animation: hzSetOnce 7s cubic-bezier(.45,0,.6,.5) 0.4s both; }
+.hz-sunset .hz-rays { opacity: 0.5; }
