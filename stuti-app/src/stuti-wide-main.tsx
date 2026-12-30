@@ -193,7 +193,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
           </div>
         ) : (
           <React.Fragment>
-            {wordHit && (
+            {false && wordHit && (
               <div className="sr-sec">
                 <div className="eyebrow sr-cap">{L.t("srWord", lang)}</div>
                 <div className="sr-word">
