@@ -25,13 +25,13 @@ window.STUTI_PARVA_EXTRA = (function () {
     {
       id: "holi", deity: "vishnu", brief: true, days: 2, kala: "pradosha", kalaDay: 1,
       name: { roman: "Holikā Dahana · Holi", deva: "होलिका दहन · होली", tel: "హోళికా దహనం · హోళీ" },
-      rule: { roman: "Phālguna · Pūrṇimā, the fire at pradoṣa; colours the next morning", deva: "फाल्गुन पूर्णिमा, प्रदोष में होलिका; अगली भोर रंग", tel: "ఫాల్గుణ పౌర్ణమి, ప్రదోష వేళ హోళిక; మరుసటి ఉదయం రంగులు" },
+      rule: { roman: "Phālguna · Pūrṇimā, the fire at pradoṣa; colours the next morning", deva: "फाल्गुन पूर्णिमा, प्रदोष में होलिका; अगली भोर रंग", tel: "ఫాల్గుణ పౌర్ణమి నాడు ప్రదోషవేళ హోళిక దహనం, మరుసటి ఉదయం రంగులు" },
       find: L(MASA.phalguna, 14, "pradosha"),
       dayLines: [
         { roman: "Holikā Dahana at pradoṣa", deva: "प्रदोष में होलिका दहन", tel: "ప్రదోష వేళ హోళికా దహనం" },
         { roman: "Dhuleṇḍī · the colours", deva: "धुलेंडी · रंग", tel: "రంగుల హోళీ" },
       ],
-      tagline: { roman: "Prahlāda kept, Holikā burnt — the year's last full moon, and the winter with it.", tel: "ప్రహ్లాదుడు నిలిచాడు, హోళిక కాలింది — సంవత్సరపు చివరి పౌర్ణమి, దానితో శీతాకాలం." },
+      tagline: { roman: "Prahlāda kept, Holikā burnt — the year's last full moon, and the winter with it.", tel: "ప్రహ్లాదుడు నిలిచాడు, హోళిక కాలిపోయింది. ఇది ఏడాదిలో చివరి పౌర్ణమి, దీనితో చలికాలం వెళ్ళిపోతుంది." },
       stotras: [{ deity: "vishnu", m: "nrsimha" }, { deity: "vishnu", m: "narayana" }],
     },
     {
@@ -39,28 +39,28 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Kārtika Pūrṇimā · Kārtika Dīpam", deva: "कार्तिक पूर्णिमा · त्रिपुरारि पूर्णिमा", tel: "కార్తిక పౌర్ణమి · జ్వాలా తోరణం" },
       rule: { roman: "Kārtika · Pūrṇimā", deva: "कार्तिक पूर्णिमा", tel: "కార్తిక పౌర్ణమి" },
       find: L(MASA.kartika, 14, "pradosha"),
-      tagline: { roman: "Tripurāri Pūrṇimā — 365 wicks in one lamp, the jvālā tōraṇam at the temple gate, Śiva's victory over the three cities.", tel: "త్రిపురారి పౌర్ణమి — ఒక దీపంలో 365 వత్తులు, గుడి గుమ్మంలో జ్వాలా తోరణం." },
+      tagline: { roman: "Tripurāri Pūrṇimā — 365 wicks in one lamp, the jvālā tōraṇam at the temple gate, Śiva's victory over the three cities.", tel: "త్రిపురారి పౌర్ణమి. ఒకే దీపంలో 365 వత్తులు వెలిగిస్తారు. గుడి ముందు జ్వాలాతోరణం జరుగుతుంది." },
       stotras: [{ deity: "shiva", m: "lingastakam" }, { deity: "shiva", m: "bilvastakam" }, { deity: "shiva", m: "rudram" }],
     },
     Object.assign({
       id: "kartika-somavaram", deity: "shiva", brief: true, kind: "vratam",
       name: { roman: "Kārtika Somavāram", deva: "कार्तिक सोमवार", tel: "కార్తిక సోమవారం" },
       rule: { roman: "Every Monday of Kārtika", deva: "कार्तिक के प्रत्येक सोमवार", tel: "కార్తిక మాసంలోని ప్రతి సోమవారం" },
-      tagline: { roman: "A fast to Śiva through the day, broken after the evening lamp and the Rudrābhiṣeka.", tel: "పగలంతా శివునికి ఉపవాసం, సాయంత్రం దీపం, రుద్రాభిషేకం తర్వాత విరమణ." },
+      tagline: { roman: "A fast to Śiva through the day, broken after the evening lamp and the Rudrābhiṣeka.", tel: "పగలంతా శివుడి కోసం ఉపవాసం ఉంటారు. సాయంత్రం దీపం పెట్టి, రుద్రాభిషేకం అయ్యాక ఉపవాసం విరమిస్తారు." },
       stotras: [{ deity: "shiva", m: "rudram" }, { deity: "shiva", m: "siva pancaksara" }],
     }, weeklyIn(MASA.kartika, 1)),
     Object.assign({
       id: "shravana-shukravaram", deity: "devi", brief: true, kind: "vratam",
       name: { roman: "Śrāvaṇa Śukravāram", deva: "श्रावण शुक्रवार", tel: "శ్రావణ శుక్రవారం" },
       rule: { roman: "Every Friday of Śrāvaṇa", deva: "श्रावण के प्रत्येक शुक्रवार", tel: "శ్రావణ మాసంలోని ప్రతి శుక్రవారం" },
-      tagline: { roman: "Lakṣmī's own Fridays — the sumaṅgalis invited, tāmbūlam given; the Varalakṣmī Friday is the greatest of them.", tel: "లక్ష్మీదేవి శుక్రవారాలు — ముత్తైదువుల ఆహ్వానం, తాంబూలం; వరలక్ష్మీ శుక్రవారం వీటిలో పెద్దది." },
+      tagline: { roman: "Lakṣmī's own Fridays — the sumaṅgalis invited, tāmbūlam given; the Varalakṣmī Friday is the greatest of them.", tel: "లక్ష్మీదేవికి శుక్రవారాలు. ముత్తైదువులను పిలిచి తాంబూలం ఇస్తారు. వీటిలో వరలక్ష్మీ శుక్రవారం పెద్ద పండుగ." },
       stotras: [{ deity: "devi", m: "mahalaksmi" }, { deity: "devi", m: "laksmi astottara" }],
     }, weeklyIn(MASA.shravana, 5)),
     Object.assign({
       id: "bonalu", deity: "devi", brief: true,
       name: { roman: "Bonālu", deva: "बोनालु", tel: "బోనాలు" },
       rule: { roman: "Every Sunday of Āṣāḍha — Telangana", deva: "आषाढ के प्रत्येक रविवार — तेलंगाणा", tel: "ఆషాఢ మాసంలోని ప్రతి ఆదివారం — తెలంగాణ" },
-      tagline: { roman: "Cooked rice carried to the Mother in a decorated pot — Golconda first, then Ujjaini Mahākāḻi, then Lāl Darwāzā.", tel: "అలంకరించిన కుండలో అమ్మవారికి బోనం — గోల్కొండ, ఉజ్జయిని మహంకాళి, లాల్ దర్వాజా వరుసగా." },
+      tagline: { roman: "Cooked rice carried to the Mother in a decorated pot — Golconda first, then Ujjaini Mahākāḻi, then Lāl Darwāzā.", tel: "అలంకరించిన కుండలో అమ్మవారికి బోనం తీసుకెళ్తారు. గోల్కొండ, ఉజ్జయిని మహంకాళి, లాల్ దర్వాజా, ఈ వరుసలో జరుగుతాయి." },
       stotras: [{ deity: "devi", m: "mahisasuramardini" }, { deity: "devi", m: "durga" }],
     }, weeklyIn(MASA.ashadha, 0)),
     {
@@ -68,7 +68,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Ananta Caturdaśī", deva: "अनन्त चतुर्दशी", tel: "అనంత చతుర్దశి" },
       rule: { roman: "Bhādrapada · Śukla Caturdaśī", deva: "भाद्रपद शुक्ल चतुर्दशी", tel: "భాద్రపద శుక్ల చతుర్దశి" },
       find: L(MASA.bhadrapada, 13),
-      tagline: { roman: "The fourteen-knotted thread to Ananta Padmanābha; the day the Gaṇeśa of eleven days goes to the water.", tel: "అనంత పద్మనాభునికి పద్నాలుగు ముడుల తోరం; పదకొండు రోజుల గణపతి నిమజ్జనం." },
+      tagline: { roman: "The fourteen-knotted thread to Ananta Padmanābha; the day the Gaṇeśa of eleven days goes to the water.", tel: "అనంత పద్మనాభుడికి పద్నాలుగు ముడుల తోరం కడతారు. పదకొండు రోజుల గణపతి నిమజ్జనం కూడా ఈ రోజే." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }, { deity: "vishnu", m: "narayana" }],
     },
     {
@@ -76,7 +76,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Mahālaya Amāvāsyā", deva: "महालय अमावस्या", tel: "మహాలయ అమావాస్య" },
       rule: { roman: "Bhādrapada · Amāvāsyā — the last day of Pitṛ Pakṣa", deva: "भाद्रपद अमावस्या — पितृपक्ष का अन्त", tel: "భాద్రపద అమావాస్య — పితృపక్షం చివరి రోజు" },
       find: L(MASA.bhadrapada, 29, "aparahna"), kala: "aparahna",
-      tagline: { roman: "Tarpaṇa for every ancestor whose tithi is not known; the fortnight of the fathers closes, and Navarātri opens tomorrow.", tel: "తిథి తెలియని పితరులందరికీ తర్పణం; పితృపక్షం ముగుస్తుంది, రేపు నవరాత్రి." },
+      tagline: { roman: "Tarpaṇa for every ancestor whose tithi is not known; the fortnight of the fathers closes, and Navarātri opens tomorrow.", tel: "తిథి తెలియని పితరులందరికీ ఈ రోజు తర్పణం విడుస్తారు. పితృపక్షం ఈ రోజుతో ముగుస్తుంది, రేపటి నుంచి నవరాత్రి." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -84,7 +84,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Polāla Amāvāsyā", deva: "पोलाल अमावस्या", tel: "పోలాల అమావాస్య" },
       rule: { roman: "Śrāvaṇa · Amāvāsyā", deva: "श्रावण अमावस्या", tel: "శ్రావణ అమావాస్య" },
       find: L(MASA.shravana, 29),
-      tagline: { roman: "Mothers keep it for their children — the pōla plant worshipped, the story of Pōlāmma told, the threads tied.", tel: "పిల్లల కోసం తల్లులు చేసే నోము — పోలేరమ్మ కథ, తోరం, పోలాల పూజ." },
+      tagline: { roman: "Mothers keep it for their children — the pōla plant worshipped, the story of Pōlāmma told, the threads tied.", tel: "పిల్లల కోసం తల్లులు చేసే నోము. పోలేరమ్మ కథ చదివి, తోరం కట్టి, పోలాల పూజ చేస్తారు." },
       stotras: [{ deity: "devi", m: "lalita sahasra" }],
     },
     {
@@ -92,7 +92,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Aṭla Taddi", deva: "अट्ल तद्दि", tel: "అట్ల తద్ది" },
       rule: { roman: "Āśvayuja · Kṛṣṇa Tṛtīyā", deva: "आश्विन कृष्ण तृतीया", tel: "ఆశ్వయుజ బహుళ తదియ" },
       find: L(MASA.ashvina, 17, "moonrise"), kala: "moonrise",
-      tagline: { roman: "The Telugu Karvā Cauth — a day's fast to Gaurī, eleven aṭlu offered at moonrise, the swings and the gorintāku the night before.", tel: "గౌరీదేవికి పగలంతా ఉపవాసం, చంద్రోదయాన పదకొండు అట్లు; ముందు రాత్రి ఉయ్యాలలు, గోరింటాకు." },
+      tagline: { roman: "The Telugu Karvā Cauth — a day's fast to Gaurī, eleven aṭlu offered at moonrise, the swings and the gorintāku the night before.", tel: "గౌరీదేవి కోసం పగలంతా ఉపవాసం ఉండి, చంద్రుడు ఉదయించాక పదకొండు అట్లు నివేదిస్తారు. ముందు రాత్రి ఉయ్యాలలు ఊగుతారు, గోరింటాకు పెట్టుకుంటారు." },
       stotras: [{ deity: "devi", m: "gauri" }, { deity: "devi", m: "lalita sahasra" }],
     },
     {
@@ -110,7 +110,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       rule: { roman: "Kārtika · Śukla Dvādaśī", deva: "कार्तिक शुक्ल द्वादशी", tel: "కార్తిక శుద్ధ ద్వాదశి" },
       find: L(MASA.kartika, 11, "pradosha"),
       kala: "pradosha",
-      tagline: { roman: "Viṣṇu wakes from the four months' sleep; Tulasī is married to him at dusk, and the wedding season opens.", tel: "చాతుర్మాస్య నిద్ర నుండి విష్ణువు మేల్కొంటాడు; సాయంత్రం తులసీ కల్యాణం, పెళ్ళిళ్ళ కాలం ఆరంభం." },
+      tagline: { roman: "Viṣṇu wakes from the four months' sleep; Tulasī is married to him at dusk, and the wedding season opens.", tel: "చాతుర్మాస్య నిద్ర నుండి విష్ణువు మేల్కొనే రోజు. సాయంత్రం తులసి కల్యాణం చేస్తారు. పెళ్ళిళ్ళ కాలం మొదలవుతుంది." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -118,7 +118,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Subrahmaṇya Ṣaṣṭhī", deva: "सुब्रह्मण्य षष्ठी", tel: "సుబ్రహ్మణ్య షష్ఠి" },
       rule: { roman: "Mārgaśīrṣa · Śukla Ṣaṣṭhī", deva: "मार्गशीर्ष शुक्ल षष्ठी", tel: "మార్గశిర శుద్ధ షష్ఠి" },
       find: L(MASA.margashirsha, 5),
-      tagline: { roman: "The Telugu Ṣaṣṭhī — Mopidevi and Skandagiri fill; the serpent pits are fed milk and eggs.", tel: "తెలుగువారి షష్ఠి — మోపిదేవి, స్కందగిరి నిండుతాయి; పుట్టలో పాలు." },
+      tagline: { roman: "The Telugu Ṣaṣṭhī — Mopidevi and Skandagiri fill; the serpent pits are fed milk and eggs.", tel: "తెలుగువాళ్ళ షష్ఠి. మోపిదేవి, స్కందగిరి భక్తులతో నిండిపోతాయి. పుట్టలో పాలు పోస్తారు." },
       stotras: [{ deity: "subrahmanya", m: "subrahmanya bhujanga" }, { deity: "subrahmanya", m: "subrahmanya astottara" }],
     },
     {
@@ -139,7 +139,7 @@ window.STUTI_PARVA_EXTRA = (function () {
           return e ? (lunar ? lunar.viddha ? lunar.viddha(e, 10) : e : e) : null;
         } catch (err) { return lunar ? lunar(y, MASA.margashirsha, 10, "viddha") : null; }
       },
-      tagline: { roman: "The northern door opens at Tirupati and Śrīraṅgam before dawn; the day the Gītā was spoken.", tel: "తిరుపతి, శ్రీరంగంలో తెల్లవారకముందే ఉత్తర ద్వార దర్శనం; గీత చెప్పబడిన రోజు." },
+      tagline: { roman: "The northern door opens at Tirupati and Śrīraṅgam before dawn; the day the Gītā was spoken.", tel: "తిరుపతిలో, శ్రీరంగంలో తెల్లవారకముందే ఉత్తర ద్వార దర్శనం చేసుకుంటారు. గీత చెప్పిన రోజు కూడా ఇదే." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }, { deity: "vishnu", m: "venkatesvara" }, { deity: "vishnu", m: "bhagavad gita" }],
     },
     {
@@ -148,7 +148,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Bhīṣma Ekādaśī", deva: "भीष्म एकादशी", tel: "భీష్మ ఏకాదశి" },
       rule: { roman: "Māgha · Śukla Ekādaśī", deva: "माघ शुक्ल एकादशी", tel: "మాఘ శుద్ధ ఏకాదశి" },
       find: L(MASA.magha, 10, "viddha"),
-      tagline: { roman: "The day Bhīṣma spoke the thousand names on the bed of arrows — the Viṣṇu Sahasranāma's own day.", tel: "అంపశయ్యపై భీష్ముడు సహస్రనామం చెప్పిన రోజు — విష్ణు సహస్రనామం పుట్టినరోజు." },
+      tagline: { roman: "The day Bhīṣma spoke the thousand names on the bed of arrows — the Viṣṇu Sahasranāma's own day.", tel: "అంపశయ్య మీద ఉన్న భీష్ముడు సహస్రనామం చెప్పిన రోజు. విష్ణు సహస్రనామం పుట్టినరోజు ఇదే." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -156,7 +156,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Nirjalā Ekādaśī", deva: "निर्जला एकादशी", tel: "నిర్జల ఏకాదశి" },
       rule: { roman: "Jyeṣṭha · Śukla Ekādaśī", deva: "ज्येष्ठ शुक्ल एकादशी", tel: "జ్యేష్ఠ శుద్ధ ఏకాదశి" },
       find: L(MASA.jyeshtha, 10, "viddha"),
-      tagline: { roman: "Bhīma's Ekādaśī — one waterless fast in the hottest month, said to stand for all twenty-four.", tel: "భీముని ఏకాదశి — ఎండాకాలంలో ఒక నిర్జల ఉపవాసం, ఇరవై నాలుగింటికి సమానమని." },
+      tagline: { roman: "Bhīma's Ekādaśī — one waterless fast in the hottest month, said to stand for all twenty-four.", tel: "భీముని ఏకాదశి. ఎండాకాలంలో ఈ ఒక్క నిర్జల ఉపవాసం ఇరవై నాలుగు ఏకాదశులతో సమానం అంటారు." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -164,7 +164,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Gaṅgā Daśaharā", deva: "गङ्गा दशहरा", tel: "గంగా దశహర" },
       rule: { roman: "Jyeṣṭha · Śukla Daśamī", deva: "ज्येष्ठ शुक्ल दशमी", tel: "జ్యేష్ఠ శుద్ధ దశమి" },
       find: L(MASA.jyeshtha, 9),
-      tagline: { roman: "Gaṅgā came down to earth — a bath in any river, ten of everything offered.", tel: "గంగ భూమికి దిగిన రోజు — ఏ నదిలోనైనా స్నానం, పదేసి సమర్పణ." },
+      tagline: { roman: "Gaṅgā came down to earth — a bath in any river, ten of everything offered.", tel: "గంగ భూమికి దిగి వచ్చిన రోజు. ఏ నదిలోనైనా స్నానం చేసి, ఒక్కొక్కటి పదేసి సమర్పిస్తారు." },
       stotras: [{ deity: "devi", m: "sri suktam" }],
     },
     {
@@ -172,16 +172,16 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Ratha Yātrā", deva: "रथ यात्रा", tel: "రథ యాత్ర" },
       rule: { roman: "Āṣāḍha · Śukla Dvitīyā", deva: "आषाढ शुक्ल द्वितीया", tel: "ఆషాఢ శుద్ధ విదియ" },
       find: L(MASA.ashadha, 1),
-      tagline: { roman: "Jagannātha leaves his temple for his aunt's house at Purī; the one day the Lord comes out to the street.", tel: "పూరీలో జగన్నాథుడు గుడి విడిచి పిన్ని ఇంటికి; స్వామి వీధికి వచ్చే ఒకే రోజు." },
+      tagline: { roman: "Jagannātha leaves his temple for his aunt's house at Purī; the one day the Lord comes out to the street.", tel: "పూరీలో జగన్నాథుడు గుడి విడిచి పిన్ని ఇంటికి వెళ్తాడు. స్వామి వీధిలోకి వచ్చే ఒకే ఒక్క రోజు ఇది." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
       id: "dhanurmasa", deity: "vishnu", brief: true, quiet: true,
       name: { roman: "Dhanurmāsa", deva: "धनुर्मास", tel: "ధనుర్మాసం" },
-      rule: { roman: "The sun in Dhanu — mid-December to Makara Saṅkrānti", deva: "सूर्य धनु राशि में — मध्य दिसम्बर से मकर सङ्क्रान्ति", tel: "సూర్యుడు ధనుస్సులో — డిసెంబరు మధ్య నుండి మకర సంక్రాంతి వరకు" },
+      rule: { roman: "The sun in Dhanu — mid-December to Makara Saṅkrānti", deva: "सूर्य धनु राशि में — मध्य दिसम्बर से मकर सङ्क्रान्ति", tel: "సూర్యుడు ధనూరాశిలో ఉండే కాలం, డిసెంబరు మధ్య నుండి మకర సంక్రాంతి వరకు" },
       find: (y) => { try { return P().sankrantiDay(y - 1, 8) || P().sankrantiDay(y, 8); } catch (e) { return null; } },
       days: 30, wholeSolarMonth: true,
-      tagline: { roman: "The month of the dawn pūjā — Tiruppāvai one verse a day, the temple doors open before the stars go.", tel: "ఉషఃకాల పూజల మాసం — రోజుకో తిరుప్పావై పాశురం, నక్షత్రాలు ఉండగానే గుడి తలుపులు." },
+      tagline: { roman: "The month of the dawn pūjā — Tiruppāvai one verse a day, the temple doors open before the stars go.", tel: "తెల్లవారుజాము పూజల నెల. రోజుకొక తిరుప్పావై పాశురం పాడతారు. నక్షత్రాలు ఉండగానే గుడి తలుపులు తెరుస్తారు." },
       stotras: [{ deity: "vishnu", m: "venkatesvara suprabhata" }, { deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -190,7 +190,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       rule: { roman: "Bhādrapada · Kṛṣṇa Pratipadā to Amāvāsyā", deva: "भाद्रपद कृष्ण प्रतिपदा से अमावस्या", tel: "భాద్రపద బహుళ పాడ్యమి నుండి అమావాస్య" },
       find: L(MASA.bhadrapada, 15),
       days: 15, until: (s) => (onOrAfter ? onOrAfter("mahalaya-amavasya", s) : null),
-      tagline: { roman: "The fortnight of the fathers — tarpaṇa daily, or at least on the ancestor's own tithi; the last day gathers every one left out.", tel: "పితరుల పక్షం — రోజూ తర్పణం, లేదా కనీసం పితరుని తిథి నాడు; చివరి రోజు మిగిలినవారందరికీ." },
+      tagline: { roman: "The fortnight of the fathers — tarpaṇa daily, or at least on the ancestor's own tithi; the last day gathers every one left out.", tel: "పితరుల పక్షం. రోజూ తర్పణం విడుస్తారు, కుదరకపోతే కనీసం పితరులు పోయిన తిథి నాడు. చివరి రోజు మిగిలినవాళ్ళందరికీ కలిపి విడుస్తారు." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -198,7 +198,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Śrāvaṇa Pūrṇimā · Upākarma · Rakṣā Bandhana", deva: "श्रावण पूर्णिमा · उपाकर्म · रक्षा बन्धन", tel: "శ్రావణ పౌర్ణమి · జంధ్యాల పౌర్ణమి · రాఖీ" },
       rule: { roman: "Śrāvaṇa · Pūrṇimā", deva: "श्रावण पूर्णिमा", tel: "శ్రావణ పౌర్ణమి" },
       find: L(MASA.shravana, 14),
-      tagline: { roman: "The sacred thread changed and the Veda begun again; the rakṣā tied at the wrist.", tel: "జంధ్యం మార్చి వేదాధ్యయనం మళ్ళీ మొదలు; రాఖీ కట్టే రోజు." },
+      tagline: { roman: "The sacred thread changed and the Veda begun again; the rakṣā tied at the wrist.", tel: "జంధ్యం మార్చుకుని వేదాధ్యయనం మళ్ళీ మొదలుపెడతారు. రాఖీ కట్టే రోజు కూడా ఇదే." },
       stotras: [{ deity: "guru", m: "guru" }, { deity: "surya", m: "gayatri" }],
     },
     {
@@ -207,7 +207,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       rule: { roman: "Āśvayuja · Śukla Daśamī", deva: "आश्विन शुक्ल दशमी", tel: "ఆశ్వయుజ శుద్ధ దశమి" },
       find: L(MASA.ashvina, 9, "aparahna"),
       kala: "aparahna",
-      tagline: { roman: "The tenth day: śamī pūjā at dusk, the akṣarābhyāsa, anything begun today succeeds — the one day no muhūrta is asked for.", tel: "పదోరోజు: సాయంత్రం శమీ పూజ, అక్షరాభ్యాసం; ముహూర్తం చూడనవసరం లేని ఒకే రోజు." },
+      tagline: { roman: "The tenth day: śamī pūjā at dusk, the akṣarābhyāsa, anything begun today succeeds — the one day no muhūrta is asked for.", tel: "పదో రోజు. సాయంత్రం శమీ పూజ, పిల్లలకు అక్షరాభ్యాసం చేస్తారు. ముహూర్తం చూడనక్కర్లేని ఒకే ఒక్క రోజు ఇది." },
       stotras: [{ deity: "devi", m: "mahisasuramardini" }, { deity: "devi", m: "durga" }],
     },
   ];

@@ -82,7 +82,7 @@ export const STUTI_KSHANA = (function () {
     seenHere:{ roman: "Above the horizon here", deva: "यहाँ क्षितिज के ऊपर", tel: "ఇక్కడ క్షితిజం పైన" },
     keptNext:{ roman: "The crossing falls after sunset, so the puṇyakāla is kept the next morning",
                deva: "सङ्क्रमण सूर्यास्त के बाद हो रहा है, इसलिए पुण्यकाल अगले दिन सुबह लिया जाता है।",
-               tel: "సంక్రమణం సూర్యాస్తమయం తరువాత వస్తోంది, అందుకే పుణ్యకాలం మరుసటి ఉదయం తీసుకోవాలి." },
+               tel: "సంక్రమణం సూర్యాస్తమయం తర్వాత వస్తోంది. అందుకే పుణ్యకాలం మరుసటి రోజు ఉదయం పాటిస్తారు." },
   };
   /* the two feeders name things in two vocabularies: the module's own strings
      carry `roman`, the eclipse module's NAME/TYPE tables carry `iast`. Either
@@ -169,7 +169,7 @@ export const STUTI_KSHANA = (function () {
       } : gr.visible ? null : {
         roman: "An eclipse below the horizon carries no vrata here. The day names it because it is a fact about the sky, not because anything falls due.",
         deva: "क्षितिज के नीचे का ग्रहण यहाँ कोई व्रत नहीं लाता। दिन इसका नाम लेता है क्योंकि यह आकाश की बात है, इसलिए नहीं कि कुछ करना है।",
-        tel: "క్షితిజం క్రింద జరిగే గ్రహణానికి ఇక్కడ ఏ వ్రతమూ లేదు. ఇది ఆకాశంలో జరిగే విషయం కాబట్టి రోజు దాని పేరు చెబుతుంది — చేయాల్సిన పని ఉంది కాబట్టి కాదు.",
+        tel: "ఈ గ్రహణం మనకు కనిపించదు, క్షితిజం కింద జరుగుతుంది. అందుకే దీనికి ఇక్కడ ఏ వ్రతమూ లేదు. ఆకాశంలో జరుగుతోంది కాబట్టి రోజు దాని పేరు చూపిస్తుంది, చేయాల్సిన పని ఉందని కాదు.",
       },
       sources: [SRC.geo, SRC.ds],
     };
@@ -266,7 +266,7 @@ export const STUTI_KSHANA = (function () {
       note: {
         roman: "How many ghaṭikās the puṇyakāla runs differs by saṅkrānti and by school. Stuti prints sixteen either side of the crossing, clipped to the day's light, and names the rule rather than hiding it.",
         deva: "पुण्यकाल कितनी घटिका का होता है, यह सङ्क्रान्ति और परम्परा के अनुसार बदलता रहता है। स्तुति सङ्क्रमण के दोनों ओर सोलह घटिका लेती है, उसे दिन के उजाले तक ही रखती है, और कौन सा नियम लिया है यह साफ़ बता देती है।",
-        tel: "పుణ్యకాలం ఎన్ని ఘటికలు అనేది సంక్రాంతిని, సంప్రదాయాన్ని బట్టి మారుతుంటుంది. స్తుతి సంక్రమణానికి ఇరువైపులా పదహారు ఘటికలు తీసుకుంటుంది, పగటి వెలుతురు వరకే పరిమితం చేస్తుంది, ఏ నియమం తీసుకుందో స్పష్టంగా చెప్తుంది.",
+        tel: "పుణ్యకాలం ఎన్ని ఘటికలు అనేది ఏ సంక్రాంతి, ఏ సంప్రదాయం అనే దాన్ని బట్టి మారుతుంది. స్తుతి సంక్రమణానికి ముందు పదహారు, తర్వాత పదహారు ఘటికలు తీసుకుంటుంది. పగటి వెలుతురు ఉన్నంతవరకే లెక్కిస్తుంది. ఏ నియమం తీసుకున్నదో స్పష్టంగా చెబుతుంది.",
       },
       sources: [SRC.ds],
     };
