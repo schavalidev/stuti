@@ -545,4 +545,11 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-picker:has(.cal-wheels) { position: relative; z-index: 21; width: 286px; }
 .cal-picker:has(.cal-wheels) .cal-picker-close { display: inline-flex; top: 50%; right: 4px; transform: translateY(-50%); width: 28px; height: 28px; }
 .cal-picker:has(.cal-wheels) .cal-wheels { margin-right: 30px; }
+.tt-add-tile { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin: 0 0 10px auto; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--accent-ink); box-shadow: var(--shadow-sm); cursor: pointer; }
+.tt-add-tile:active { transform: scale(.96); }
+.tt-card .tt-head:not(:has(.eyebrow:not(:empty))) , .cal-mine .tt-card .tt-head { display: none; }
+.cal-mine .tt-card { padding-top: 6px; padding-bottom: 6px; }
+.tt-add-tile { flex-shrink: 0; width: 44px; height: 44px; margin: 0 16px 8px auto; }
+.cal-mine .cal-mytabs { margin-bottom: 4px; }
+.cal-mine .tt-add-tile + .tt-card { margin-top: 0; }
 /* @design:end */

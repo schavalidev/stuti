@@ -401,10 +401,12 @@ function MyTithisCard({ lang = "deva", onJump }) {
   const font = ttFont(lang);
   const rows = T.list().map((r) => { const v = T.asVrata(r); let d = null; try { d = V.nextDate(v); } catch (e) {} return { r, v, d, away: d ? V.daysAway(d) : null }; }).sort((a, b) => (a.d || 0) - (b.d || 0));
   return (
+    <React.Fragment>
+    {/* add sits outside the card as a small + tile (user, 30 Dec 2026) */}
+    <button className="tt-add-tile" onClick={() => setSheet({})} aria-label={ttT("add", lang)}><window.Icon name="plus" size={22} /></button>
     <section className="tt-card" data-private>
       <div className="tt-head">
         <div className="eyebrow" style={{ color: "var(--accent-ink)" }}>{ttT("cap", lang)}</div>
-        <button className="tt-add" onClick={() => setSheet({})}><window.Icon name="plus" size={15} />{ttT("add", lang)}</button>
       </div>
       {rows.length === 0 ? <p className="tt-empty">{ttT("empty", lang)}</p> : (
         <div className="tt-list">
@@ -430,6 +432,7 @@ function MyTithisCard({ lang = "deva", onJump }) {
       )}
       {sheet && <TithiSheet lang={lang} rec={sheet.rec} seedDate={sheet.seedDate} onClose={() => setSheet(null)} />}
     </section>
+    </React.Fragment>
   );
 }
 
