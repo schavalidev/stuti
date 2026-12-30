@@ -409,4 +409,11 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head-medal .gs-count::before { content: "– "; }
 /* a tap on a tab or the band must not select its text: the pink selection flashed like a flicker */
 .formbar, .formbar *, .gs-head-medal, .gs-head-medal * { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+/* the name in a pill shaped like the vrata search field (user, 30 Dec 2026) */
+.gs-head.gs-head-medal::before { content: ""; position: absolute; z-index: 0; left: 52px; right: 136px; top: 50%; height: 64px; transform: translateY(-50%);
+  border-radius: 999px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--gold) 12%, transparent); }
+.gs-head.gs-head-medal { padding-left: 76px; }
+.gs-head-medal .gs-name { font-size: clamp(26px, 7.4vw, 32px); }
+.gs-head-medal:has(.gs-wm-vrata:empty)::before { right: 18px; }
 /* @design:end */
