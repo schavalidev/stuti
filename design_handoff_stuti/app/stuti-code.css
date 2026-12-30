@@ -1272,13 +1272,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero .deity-hero-row::before, .view .vr-hero.hero-flip .deity-hero-row::before, .view .vr-hero.par-head .deity-hero-row::before, .view .deity-hero-row:has(.vr-medal)::before { border-radius: 999px !important; border-left: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line)) !important; border-right: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line)) !important; }
 .par-flat .gs-ti { display: flex; flex-direction: column; gap: 1px; }
 .par-flat .gs-gl { display: block; font-family: var(--font-ui); font-size: 0.8rem; line-height: 1.3; color: var(--ink-soft); }
-/* the two picture glyphs shrunk to sit with the flat icons (user, 31 Dec 2026, S141) */
-:is(.rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g) .vara-photo { width: 20px !important; height: 20px !important; }
-:is(.rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g) svg.nak-glyph { width: 16px !important; height: 16px !important; overflow: visible !important; filter: none !important; animation: none !important; }
-/* the star stays still; only the white light inside it swells and twinkles (user, 31 Dec 2026, S141) */
-.nak-glyph .nak-dot { transform-box: fill-box; transform-origin: center; filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 3px rgba(255,255,255,0.9)); animation: nakDot 2.2s ease-in-out infinite; }
-@keyframes nakDot { 0%, 100% { transform: scale(0.6); opacity: 0.75; } 50% { transform: scale(1.35); opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .nak-glyph .nak-dot { animation: none; } }
-/* the month glyph is still; the snowflake a little smaller (user, 31 Dec 2026, S141) */
-:is(.rhb-row, .pdrow)[data-k="limbMasa"] :is(.rhb-row-g, .pdrow-g), :is(.rhb-row, .pdrow)[data-k="limbMasa"] :is(.rhb-row-g, .pdrow-g) * { animation: none !important; }
-:is(.rhb-rows .rhb-row, .cal-detail-grid .pdrow)[data-k="limbRtu"] :is(.rhb-row-g, .pdrow-g) svg { width: 18px !important; height: 18px !important; }
+/* pañcāṅga cells: the label top-left, the value bottom-right (user, 31 Dec 2026) */
+.rhb-row, .cal-detail-grid .pdrow { display: grid !important; grid-template-columns: auto 1fr !important; grid-template-rows: auto auto !important; column-gap: 10px !important; align-items: start !important; }
+.rhb-row > .rhb-row-g, .cal-detail-grid .pdrow > :first-child:not(.pdrow-k):not(.pdrow-v) { grid-column: 1 !important; grid-row: 1 / span 2 !important; align-self: center !important; }
+.rhb-row > .rhb-row-k, .cal-detail-grid .pdrow > .pdrow-k { grid-column: 2 !important; grid-row: 1 !important; text-align: left !important; justify-self: start !important; }
+.rhb-row > .rhb-row-v, .cal-detail-grid .pdrow > .pdrow-v { grid-column: 2 !important; grid-row: 2 !important; text-align: right !important; justify-self: end !important; align-self: end !important; }
