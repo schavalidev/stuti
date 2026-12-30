@@ -421,7 +421,8 @@ function CalendarView({ go, lang = "deva" }) {
         <button className="icon-btn" onClick={() => step(1)} aria-label={window.STUTI_L.a("aNextMonth")}><Icon name="next" size={20} /></button>
       </div>
 
-      {pickerOpen && (
+      {pickerOpen && (<React.Fragment>
+        <div className="cal-picker-scrim" onClick={() => setPickerOpen(false)} />{/* a tap anywhere else closes it */}
         <div className="cal-picker">
           <button className="icon-btn cal-picker-close" onClick={() => setPickerOpen(false)} aria-label={window.STUTI_L.a("aClose")}><Icon name="close" size={16} /></button>
           {/* month and year each scroll on their own (user, 30 Dec 2026) */}
@@ -457,7 +458,7 @@ function CalendarView({ go, lang = "deva" }) {
             </div>
           </div>
         </div>
-      )}
+      </React.Fragment>)}
 
       <div className="cal-grid cal-wd-row">
         {CAL_WD[lang].map((w, i) => <div key={i} className="cal-wd" style={{ fontFamily: calFont(lang) }}>{w}</div>)}

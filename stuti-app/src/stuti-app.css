@@ -540,4 +540,9 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-wheels::before { left: 4px; right: 4px; height: 36px; border-radius: 999px; border: none; }
 .cal-wheel { height: 108px; padding: 36px 0; }
 .cal-wheel-opt { height: 36px; font-size: 0.95rem; padding: 0 8px; }
+/* closing: the ✕ beside the wheels, or a tap anywhere outside */
+.cal-picker-scrim { position: fixed; inset: 0; z-index: 20; }
+.cal-picker:has(.cal-wheels) { position: relative; z-index: 21; width: 286px; }
+.cal-picker:has(.cal-wheels) .cal-picker-close { display: inline-flex; top: 50%; right: 4px; transform: translateY(-50%); width: 28px; height: 28px; }
+.cal-picker:has(.cal-wheels) .cal-wheels { margin-right: 30px; }
 /* @design:end */
