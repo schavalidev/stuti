@@ -1548,12 +1548,12 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
         {flow && !learnOpen && !namaluOpen && (
           <div className="rd-view rd-pace" role="tablist" aria-label={STUTI_L.t("paceLbl", lang)}>
             <button className={"rd-view-btn" + (!drift ? " on" : "")} role="tab" aria-selected={!drift} onClick={() => setPace(false)}
-              style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : lang === "deva" ? { fontFamily: "var(--font-deva)" } : null}>
-              <span>{STUTI_L.t("pacePointer", lang)}</span>
+              aria-label={STUTI_L.t("pacePointer", lang)}>
+              <Icon name="pace-point" size={18} />
             </button>
             <button className={"rd-view-btn" + (drift ? " on" : "")} role="tab" aria-selected={drift} onClick={() => setPace(true)}
-              style={lang === "telugu" ? { fontFamily: "var(--font-telugu)" } : lang === "deva" ? { fontFamily: "var(--font-deva)" } : null}>
-              <span>{STUTI_L.t("drift", lang)}</span>
+              aria-label={STUTI_L.t("drift", lang)}>
+              <Icon name="pace-scroll" size={18} />
             </button>
           </div>
         )}

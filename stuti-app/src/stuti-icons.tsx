@@ -61,6 +61,8 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
     case "repeat": return <svg {...p}><path d="M17 3l3 3-3 3" /><path d="M20 6H8a4 4 0 0 0-4 4v1" /><path d="M7 21l-3-3 3-3" /><path d="M4 18h12a4 4 0 0 0 4-4v-1" /></svg>;
     case "speed":  return <svg {...p}><path d="M12 14l4-4" /><path d="M5.5 18.5a9 9 0 1 1 13 0" /></svg>;
     case "text":   return <svg {...p}><path d="M5 6h14M5 6V5M9 6v13M7 19h4" /><path d="M14 11h6M17 11v8M15.5 19h3" /></svg>;
+    case "pace-point": return <svg {...p}><circle cx="4.5" cy="12" r="2.2" fill="currentColor" /><path d="M10 12h10" /><path d="M10 6h10M10 18h10" opacity=".4" /></svg>;
+    case "pace-scroll": return <svg {...p}><path d="M7 6l5 5 5-5" /><path d="M7 13l5 5 5-5" /></svg>;
     case "check":  return <svg {...p}><path d="M5 12.5l4.5 4.5L19 7" /></svg>;
     case "lock":   return <svg {...p}><rect x="4.5" y="10.5" width="15" height="10" rx="2.4" /><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" /></svg>;
     case "mail":   return <svg {...p}><rect x="3" y="5.5" width="18" height="13" rx="2.4" /><path d="M4 7l8 6 8-6" /></svg>;
