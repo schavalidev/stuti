@@ -53,6 +53,33 @@ const LENS_FROM_LABEL = { "Deity": "deity", "Type": "type" };
 const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
 /* a search result: the chapter's own name large, the rest of the title (work,
    kāṇḍa, chapter number, gloss) kept small beneath it (user, 30 Dec 2026) */
+/* a Rāmāyaṇa sarga's small line names its kāṇḍa, so the six first sargas can be
+   told apart (user, 30 Dec 2026) */
+const SR_KANDA = {
+  balakanda: ["Bālakāṇḍa", "बालकाण्ड", "బాలకాండ"],
+  ayodhyakanda: ["Ayodhyākāṇḍa", "अयोध्याकाण्ड", "అయోధ్యాకాండ"],
+  aranyakanda: ["Araṇyakāṇḍa", "अरण्यकाण्ड", "అరణ్యకాండ"],
+  kishkindhakanda: ["Kiṣkindhākāṇḍa", "किष्किन्धाकाण्ड", "కిష్కింధాకాండ"],
+  sundarakanda: ["Sundarakāṇḍa", "सुन्दरकाण्ड", "సుందరకాండ"],
+  yuddhakanda: ["Yuddhakāṇḍa", "युद्धकाण्ड", "యుద్ధకాండ"],
+  uttarakanda: ["Uttarakāṇḍa", "उत्तरकाण्ड", "ఉత్తరకాండ"],
+};
+function srRest(rest, h, lang) {
+  /* Tulasīdāsa's Sundarakāṇḍa names its work, so it is not taken for Vālmīki's */
+  if (/^rama\/sundarkand\//.test((h && (h.corpus || h.id)) || "")) {
+    const w = lang === "telugu" ? "రామచరితమానస్" : lang === "deva" ? "रामचरितमानस" : "Rāmacaritamānasa";
+    return rest && rest.indexOf(w) === -1 ? w + " · " + rest : (rest || w);
+  }
+  const m = /^rama\/valmiki_([a-z]+)\//.exec((h && (h.corpus || h.id)) || "");
+  const k = m && SR_KANDA[m[1]];
+  if (!k) return rest;
+  /* Vālmīki's kāṇḍas name the poet, as the Mānasa rows name theirs (user, 30 Dec 2026) */
+  const name = (lang === "telugu" ? "వాల్మీకి " + k[2] : lang === "deva" ? "वाल्मीकि " + k[1] : "Vālmīki " + k[0]);
+  if (!rest) return name;
+  if (rest.indexOf(name) !== -1 || /k[aā]ṇḍa|కాండ|काण्ड/i.test(rest)) return rest;
+  return name + " · " + rest;
+}
+
 function srSplit(t) {
   const full = String(t || "");
   let best = full;
@@ -301,7 +328,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
                         <button className="hymn-card-main search-result" onClick={() => openHymn(h)}>
                           {d && <Seal d={d} size={40} />}
                           <div className="search-result-body">
-                            <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[0]}</div>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[1] && <div className="hymn-card-sr-rest" style={{ fontFamily: font }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[1]}</div>}{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
+                            <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[0]}</div>{srRest(srSplit(titleParts(L.hymnTitle(h, lang))[0])[1], h, lang) && <div className="hymn-card-sr-rest" style={{ fontFamily: font }}>{srRest(srSplit(titleParts(L.hymnTitle(h, lang))[0])[1], h, lang)}</div>}{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
                             <div className="hymn-card-meta">
                               {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
                               <span>{STUTI_LIB.typeLabel(h.type, lang)}</span>
