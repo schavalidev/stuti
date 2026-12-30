@@ -407,4 +407,6 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head-medal > .gs-rom { max-width: none; }
 .gs-head-medal .gs-count { display: inline; margin: 0; font-size: 1rem; }
 .gs-head-medal .gs-count::before { content: "– "; }
+/* a tap on a tab or the band must not select its text: the pink selection flashed like a flicker */
+.formbar, .formbar *, .gs-head-medal, .gs-head-medal * { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 /* @design:end */
