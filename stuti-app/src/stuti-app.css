@@ -1214,6 +1214,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero:has(> .hero-back-l) { background: #f5f0e8; border-top: 10px solid #ede3d5; border-bottom: 10px solid #ede3d5; margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px; padding-bottom: 8px; }
 .view .vr-hero:has(> .hero-back-l) > .hero-back-l { left: 16px; }
 .view .vr-hero:has(> .hero-back-l) .deity-hero-row { background: transparent !important; border: 0 !important; }
+/* pārāyaṇa band as on the deity page: cream pill on a deeper beige band (user, 31 Dec 2026) */
+.view .vr-hero:has(.hero-back) { background: #f5f0e8; border-top: 10px solid #ede3d5; border-bottom: 10px solid #ede3d5; margin-left: -16px; margin-right: -16px; padding: 6px 16px 8px !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-row::before { background: #fffdf8 !important; box-shadow: none !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
