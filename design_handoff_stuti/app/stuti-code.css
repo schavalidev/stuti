@@ -526,9 +526,9 @@
 @keyframes sySet  { 0%,100% { transform: translateY(-1px); } 50% { transform: translateY(2px); } }
 @keyframes syTurn { to { transform: rotate(360deg); } }
 @keyframes rhbSway { 0%,100% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(-6deg) scale(1.08); } }
-.sy-row-pratah .sy-glyph { animation: syRise 4.5s ease-in-out infinite; }
-.sy-row-madhyahnika .sy-glyph { animation: syTurn 24s linear infinite; transform-origin: 50% 50%; }
-.sy-row-sayam .sy-glyph { animation: sySet 4.5s ease-in-out infinite; }
+
+
+
 .sy-row.now .sy-glyph { filter: drop-shadow(0 0 4px var(--sy-c)); }
 .rhb-rows .rhb-row-g svg { animation: rhbSway 5s ease-in-out infinite; transform-origin: 50% 60%; }
 .rhb-rows > .rhb-row:nth-child(2) .rhb-row-g svg { animation-delay: -0.6s; }
@@ -754,3 +754,6 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .pdrow[data-k="kala-varjyam"] .pdrow-g svg { animation: none !important; }
 .pdrow[data-k="kala-varjyam"] { --rhb-c: #A8635A; }
 @media (prefers-reduced-motion: reduce) { .varjyam-glass, .varjyam-top, .varjyam-bot { animation: none !important; } }
+.sy-glyph { display: inline-grid; place-items: center; }
+.pdrow[data-k="sy-pratah"] { --rhb-c: #E0893A; } .pdrow[data-k="sy-madhyahnika"] { --rhb-c: #E39A1E; } .pdrow[data-k="sy-sayam"] { --rhb-c: #A8487A; }
+.sy-row-pratah .sy-glyph { color: #E0893A; } .sy-row-sayam .sy-glyph { color: #A8487A; }

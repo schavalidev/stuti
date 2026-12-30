@@ -28,14 +28,9 @@ function syDur(mins, lang, L) {
 
 /* a small sun for each juncture: rising, overhead, setting (user, 30 Dec 2026) */
 function SyGlyph({ id }) {
-  const rays = <g><path d="M12 4v2.2M5.6 7.6l1.5 1.5M18.4 7.6l-1.5 1.5M3 13.5h2.2M18.8 13.5H21" /></g>;
-  return (
-    <svg className="sy-glyph" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" aria-hidden="true">
-      {id === "madhyahnika"
-        ? <g><circle cx="12" cy="12" r="4" /><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4" /></g>
-        : <g>{rays}<path d="M7 16.5a5 5 0 0 1 10 0" /><path d="M2.5 16.5h19" />{id === "sayam" && <path d="M6 19.5h12M8.5 22h7" />}</g>}
-    </svg>
-  );
+  /* the same glyphs as the pañcāṅga ledger: the sun rising, at noon, setting */
+  const n = id === "pratah" ? "sunrise" : id === "sayam" ? "sunset" : "abhijit";
+  return <span className="sy-glyph">{React.createElement(window.Icon, { name: n, size: 26 })}</span>;
 }
 
 function SandhyaCard({ lang = "deva", planOnly }) {
