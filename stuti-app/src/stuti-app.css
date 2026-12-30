@@ -1199,6 +1199,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.hero-flip .vr-medal { margin-left: 4px; margin-right: 0 !important; }
 .view .vr-hero.hero-flip .vr-medal { right: auto !important; left: 16px !important; }
 .view .vr-hero.hero-flip:has(.vr-medal) .deity-hero-text { padding-left: 96px; }
+/* nomu title centred in its pill (user, 31 Dec 2026) */
+.view .vr-hero.hero-flip .deity-hero-text { flex: 1 1 auto !important; text-align: center; padding-left: 0 !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
