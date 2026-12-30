@@ -1192,6 +1192,13 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* tabbed nomu and vrata pages read as one page: no strips behind band or tabs (user, 31 Dec 2026) */
 .lens-pad:has(.vr-tabbar) .vr-hero .deity-hero-row { background: transparent !important; border-top: 0 !important; border-bottom: 0 !important; }
 .lens-pad .vr-tabbar { background: transparent !important; }
+/* flipped band: deity medallion at the right end, pill opening to the left (user, 31 Dec 2026) */
+.view .vr-hero.hero-flip .deity-hero-row { flex-direction: row-reverse; }
+.view .vr-hero.hero-flip .deity-hero-row::before { left: 6px !important; right: 70px !important; border-radius: 999px 0 0 999px !important; border-left: 1.5px solid oklab(0.592415 0.0325384 0.102217 / 0.595882) !important; border-right: 0 !important; }
+.view .vr-hero.hero-flip .deity-hero-text { padding-left: 14px; }
+.view .vr-hero.hero-flip .vr-medal { margin-left: 4px; margin-right: 0 !important; }
+.view .vr-hero.hero-flip .vr-medal { right: auto !important; left: 16px !important; }
+.view .vr-hero.hero-flip:has(.vr-medal) .deity-hero-text { padding-left: 96px; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
