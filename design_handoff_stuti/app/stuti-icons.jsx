@@ -289,8 +289,10 @@ function VaraGlyph({ idx = 0, size = 18 }) {
   return (
     <svg className={"vara-glyph vara-" + idx} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
       {idx === 0 && <g className="vara-rays" stroke={c} strokeWidth="1.6" strokeLinecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></g>}
-      <circle cx="12" cy="12" r={idx === 0 ? 4.6 : 6} fill={c} stroke="rgba(60,40,20,0.35)" strokeWidth="0.8" />
-      {idx !== 0 && <path className="vara-band" d="M6.4 10.4c3.6 1.2 7.6 1.2 11.2 0" stroke="rgba(255,255,255,0.45)" strokeWidth="1.1" fill="none" />}
+      {/* a lit globe, not a seamed ball (user, 30 Dec 2026): light from the upper left, shade on the far side */}
+      <defs><radialGradient id={"vg" + idx} cx="0.36" cy="0.32" r="0.75"><stop offset="0" stopColor="#fff" stopOpacity="0.55" /><stop offset="0.45" stopColor="#fff" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.38" /></radialGradient></defs>
+      <circle cx="12" cy="12" r={idx === 0 ? 4.6 : 6} fill={c} stroke="rgba(60,40,20,0.3)" strokeWidth="0.6" />
+      {idx !== 0 && <circle cx="12" cy="12" r="6" fill={"url(#vg" + idx + ")"} />}
       {idx === 6 && <ellipse cx="12" cy="12" rx="10.4" ry="3" fill="none" stroke="#C9A85A" strokeWidth="1.3" transform="rotate(-18 12 12)" />}
     </svg>
   );
