@@ -200,7 +200,6 @@ window.STOTRA_INDEX = {
         ["Gaṅgā Sahasranāma Stotram", "गङ्गासहस्रनामस्तोत्रम्", "గంగా సహస్రనామ స్తోత్రం", ""],
         ["Yamunāṣṭakam", "यमुनाष्टकम्", "యమునాష్టకం", "Vallabhācārya"],
         ["Narmadāṣṭakam", "नर्मदाष्टकम्", "నర్మదాష్టకం", "Ādi Śaṅkarācārya"],
-        ["Nadī Stuti Sūktam", "नदीस्तुतिसूक्तम्", "నదీ స్తుతి సూక్తం", "Ṛgveda 10.75 · Sindhukṣit"],
       ] },
 
     { id: "navagraha", name: "Navagrahas", deva: "नवग्रहाः", tel: "నవగ్రహాలు", seed: "ॐ",
