@@ -569,10 +569,10 @@ function CalendarView({ go, lang = "deva" }) {
 
       {lens === "tithis" && (
         <React.Fragment>
-          <div className="cal-mytabs" role="tablist">
-            <button role="tab" aria-selected={myTab === "day"} className={"cal-mytab" + (myTab === "day" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("day")}>{sel.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "long" })}</button>
-            <button role="tab" aria-selected={myTab === "mine"} className={"cal-mytab" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{window.ttT("cap", lang)}</button>
-          </div>
+          <div className="cal-mytabs fsel fsel-printed" role="tablist"><div className="fsel-track"><div className="fsel-inner">
+            <button role="tab" aria-selected={myTab === "day"} className={"fsel-item" + (myTab === "day" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("day")}>{sel.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "long" })}</button>
+            <button role="tab" aria-selected={myTab === "mine"} className={"fsel-item" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{window.ttT("cap", lang)}</button>
+          </div></div></div>
           {myTab === "day" && <section className="cal-detail">
             <div className="cal-detail-head">
               <div className="cal-detail-headbody">

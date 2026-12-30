@@ -489,9 +489,7 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 /* the month back at full size (user, 30 Dec 2026); the side list would only repeat the మా తిథులు card below */
 .cal-mine-side { display: none; }
 /* మా తిథులు: the day and the family's list as two tabs, in the shelf tab style */
-.cal-mytabs { display: flex; gap: 22px; margin: 14px 0 10px; padding: 0 12px; border-bottom: 1px solid var(--line); }
-.cal-mytab { background: none; border: none; padding: 8px 0 9px; font-size: 1rem; color: var(--ink-soft, var(--ink)); border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.cal-mytab.on { color: var(--accent-ink); font-weight: 700; border-bottom-color: var(--gold); }
+.cal-mytabs { margin: 14px 0 10px; }
 .cal-mine .tt-card .tt-head .eyebrow { display: none; }
 .cal-mine .tt-card .tt-head { justify-content: flex-end; }
 /* @design:end */
