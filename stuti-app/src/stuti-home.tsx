@@ -207,7 +207,8 @@ function usePanchangaVM(lang, sk, deity) {
     { key: "limbSamvatsara", main: samvP.main, sub: samvP.sub, script: true },
     { key: "limbAyana", main: ayanaP.main, sub: isUttar ? "northward" : "southward", script: true },
     { key: "limbRtu", main: rituP.main, sub: pa.ritu.en, script: true },
-    { key: "limbMasa", main: masaP.main, sub: masaP.sub, script: true },
+    /* a month-long span running today (Dhanurmāsa) is named under the māsa (user, 30 Dec 2026) */
+    { key: "limbMasa", main: masaP.main, sub: (() => { try { const T2 = L === "telugu" ? "tel" : L === "roman" ? "roman" : "deva"; const sp = (STUTI_VRATA.upcoming(80) || []).filter((u) => u.away === 0 && (u.v.wholeSolarMonth || (u.v.days || 0) >= 25)).map((u) => u.v.name[T2] || u.v.name.roman); return sp.length ? sp.join(" · ") : (L === "roman" ? masaP.sub : null); } catch (e) { return L === "roman" ? masaP.sub : null; } })(), script: true },
     { key: "limbVara", main: varaP.main, sub: (() => { try { return (GRAHA_N[L] || GRAHA_N.roman)[(now).getDay()] + " · " + (now).toLocaleDateString(L === "telugu" ? "te-IN" : L === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
     { key: "limbNakshatra", main: nakP.main, sub: nakP.sub, till: until(pa.nakEndMin), script: true },
   ];
@@ -580,7 +581,7 @@ function RoutineVrata({ go, lang }) {
   const isVow = (v) => !!(v.floating || v.optional || v.everyMonth || (STUTI_PROV && STUTI_PROV.isType && STUTI_PROV.isType(v, "diksha")));
   const dueByKeep = (v) => { try { const k = K && K.find && K.find("vrata", v.id); return !!(k && K.dueToday(k)); } catch (e) { return false; } };
   let hits = [];
-  try { hits = (V.upcoming(80) || []).filter((u) => u.away === 0 && !V.isParva(u.v) && (isVow(u.v) ? dueByKeep(u.v) : true)); } catch (e) {}
+  try { hits = (V.upcoming(80) || []).filter((u) => u.away === 0 && !V.isParva(u.v) && !(u.v.wholeSolarMonth || (u.v.days || 0) >= 25) && (isVow(u.v) ? dueByKeep(u.v) : true)); } catch (e) {}
   if (!hits.length) return null;
   const lead = L === "telugu" ? "ఇవాళ" : L === "deva" ? "आज" : "Today";
   return (
@@ -760,7 +761,7 @@ function HomeA({ go, lang, overlayEl }) {
                   ? it.vals.map((v, i) => (typeof v === "object" && v !== null
                       ? <div key={i}>{v.main}{v.till && <small>{v.till}</small>}</div>
                       : <div key={i}>{v}</div>))
-                  : <React.Fragment>{it.main}{it.sub && (L === "roman" || it.key === "limbVara") && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
+                  : <React.Fragment>{it.main}{it.sub && (L === "roman" || it.key === "limbVara" || it.key === "limbMasa") && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
               </span>
             </Tag>
             );
@@ -786,7 +787,7 @@ function HomeA({ go, lang, overlayEl }) {
                     ? it.vals.map((v, i) => (typeof v === "object" && v !== null
                         ? <div key={i}>{v.main}{v.till && <small>{v.till}</small>}</div>
                         : <div key={i}>{v}</div>))
-                    : <React.Fragment>{it.main}{it.sub && (L === "roman" || it.key === "limbVara") && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
+                    : <React.Fragment>{it.main}{it.sub && (L === "roman" || it.key === "limbVara" || it.key === "limbMasa") && <small>{it.sub}</small>}{it.till && <small>{it.till}</small>}</React.Fragment>}
                 </span>
               </Tag>
               );
