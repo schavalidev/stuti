@@ -583,15 +583,16 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         <div className="gs-ix">
           {groups.map(g => {
             const s = section(g.type);
-            const shut = folded.has(g.type);
+            const one = genre !== "all";   /* a single genre tab already names it: no heading, never folded (user, 30 Dec 2026) */
+            const shut = !one && folded.has(g.type);
             if (shut) n += g.rows.length;
             return (
               <React.Fragment key={g.type}>
-                <button className={"gs-sec gs-sec-btn" + (shut ? " shut" : "")} onClick={() => toggleFold(g.type)} aria-expanded={!shut}>
+                {!one && <button className={"gs-sec gs-sec-btn" + (shut ? " shut" : "")} onClick={() => toggleFold(g.type)} aria-expanded={!shut}>
                   <span className="gs-sec-caret" aria-hidden="true" />
                   <span className="gs-sec-name">{s.name}</span>
                   <span className="gs-sec-n">{g.rows.length}</span>
-                </button>
+                </button>}
                 {shut ? null : g.rows.map(entry)}
               </React.Fragment>
             );
