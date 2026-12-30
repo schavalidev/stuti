@@ -118,7 +118,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
               {/* source and count under the title (user, 31 Dec 2026) */}
-              <div className="deity-hero-epithet par-one">{[parP(p.source, lang), parP(p.span, lang)].filter(Boolean).join(" · ")}</div>
+              <div className="deity-hero-epithet par-one">{/* wraps only between whole phrases (user rule, 31 Dec 2026) */[parP(p.source, lang), parP(p.span, lang)].filter(Boolean).join(" · ").split(" · ").map((x, i) => <React.Fragment key={i}>{i > 0 && " · "}<span className="par-bit">{x}</span></React.Fragment>)}</div>
             </div>
           </div>
           {/* no tagline under a pārāyaṇa's title: it said nothing the page does not (user, 30 Dec 2026) */}

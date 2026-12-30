@@ -1246,6 +1246,10 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.par-head .deity-hero-epithet { text-align: left !important; }
 /* source and count on one line, left (user, 31 Dec 2026) */
 .view .vr-hero.par-head .par-one { white-space: nowrap !important; overflow: hidden; text-overflow: ellipsis; text-align: left !important; font-size: 12px !important; }
+/* the line wraps, but only between whole phrases (user rule, 31 Dec 2026) */
+.view .vr-hero.par-head .par-one { white-space: normal !important; overflow: visible; text-overflow: clip; }
+.par-one .par-bit { white-space: nowrap; }
+.view .vr-hero.par-head .deity-hero-text { padding-right: 44px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
