@@ -592,3 +592,12 @@
    nakṣatra's closing hour) sits below the value, in a smaller, plain face */
 .pdrow-sub { display: block; margin-top: 3px; font-size: 0.8125rem; font-weight: 400; color: var(--ink-soft); font-family: var(--font-ui); }
 .cal-detail-grid .pdrow-v .sub { font-size: 0.8125rem; font-weight: 400; color: var(--ink-soft); }
+/* the home ledger, compacted (user, 30 Dec 2026) */
+.rhb-rows { margin-top: 10px; }
+.rhb-rows .rhb-row, .rhb-rows .rhb-row-btn { gap: 4px; padding-top: 10px; padding-bottom: 10px; }
+.rhb-rows .rhb-row-k { font-size: 0.8438rem; gap: 7px; }
+.rhb-rows .rhb-row-v, .rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-v { font-size: 1.25rem; line-height: 1.2; }
+.rhb-rows .rhb-row-v small { font-size: 0.75rem; margin-top: 1px; }
+.cal-detail-grid .pdrow { padding-top: 10px; padding-bottom: 10px; gap: 4px; }
+.cal-detail-grid .pdrow-k { font-size: 0.8438rem; }
+.cal-detail-grid .pdrow-v { font-size: 1.2rem; }
