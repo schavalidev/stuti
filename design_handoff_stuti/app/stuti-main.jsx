@@ -19,6 +19,27 @@ const LENS_FROM_LABEL = { "Deity": "deity", "Type": "type" };
    through to the home rather than erroring. */
 /* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
 const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
+/* a search result: the chapter's own name large, the rest of the title (work,
+   kāṇḍa, chapter number, gloss) kept small beneath it (user, 30 Dec 2026) */
+function srSplit(t) {
+  const full = String(t || "");
+  let best = full;
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
+    best = tail;
+  }
+  const c = best.indexOf(",");
+  const name = c > 0 ? best.slice(0, c) : best;
+  if (name === full) return [full, ""];
+  const at = full.lastIndexOf(best);
+  const before = full.slice(0, at).replace(/\s*[—–:·]\s*$/, "");
+  const gloss = c > 0 ? best.slice(c + 1).trim() : "";
+  return [name, [before, gloss].filter(Boolean).join(" · ")];
+}
+
 function hashView() { return window.STUTI_ROUTE.view(); }
 /* brand wordmark + auspicious mark, per reading script */
 const BRAND_SCRIPT = { deva: "स्तुति", telugu: "స్తుతి" };
@@ -247,7 +268,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
                         <button className="hymn-card-main search-result" onClick={() => openHymn(h)}>
                           {d && <Seal d={d} size={40} />}
                           <div className="search-result-body">
-                            <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{titleParts(L.hymnTitle(h, lang))[0]}</div>{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
+                            <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[0]}</div>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[1] && <div className="hymn-card-sr-rest" style={{ fontFamily: font }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[1]}</div>}{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
                             <div className="hymn-card-meta">
                               {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
                               <span>{window.STUTI_LIB.typeLabel(h.type, lang)}</span>
