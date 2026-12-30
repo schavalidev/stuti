@@ -128,7 +128,9 @@ function orderFor(id: string, lang: string): Item[] {
     if (c) out.push({ h: c, no: "" });
     ["hanuman/29", "hanuman/30", "rama/24", "rama/27"].forEach((k) => add(k, ""));
   } else if (id === "valmiki-ramayana-parayana") {
-    /* no division into days is printed (S114): kāṇḍa by kāṇḍa */
+    /* no division into days is printed (S114): kāṇḍa by kāṇḍa, after the
+       print's own pāṭhavidhi (vol. 1 pp. 25–30, S130) */
+    add("rama/valmiki/00", "");
     KANDAS.forEach((k) => {
       const ids = corpusIds(m, "rama/valmiki_" + k.key + "/").filter((c) => /\/\d+$/.test(c));
       if (!ids.length) return;
@@ -224,6 +226,7 @@ function ParayanaTexts({ p, go, lang }: { p: any; go: any; lang: string }) {
 /* the Vidhānam pill: only where a real vidhi is in the library */
 const VIDHI: Record<string, { corpus?: string; id?: string }> = {
   "manasa-sundarkand": { corpus: "rama/sundarkand/00_parayana_vidhi" },
+  "valmiki-ramayana-parayana": { corpus: "rama/valmiki/00" },
   "devi-mahatmyam": { corpus: "devi/durga/38" },
   "gurucaritam-saptaha": { corpus: "dattatreya/dvisahasri_gurucaritra/00" },
   "vishnu-sahasranama-parayana": { id: "vishnu-visnu-sahasranama-stotram" },
