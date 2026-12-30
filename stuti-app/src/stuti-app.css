@@ -467,4 +467,7 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .jc-rows .jc-foot { margin-top: auto; }
 .jc-name .jc-nm { display: block; }
 .gs-head-medal .gs-rom .gs-count { margin-left: 6px; }
+/* the calendar button first, the search beside it (user, 30 Dec 2026) */
+.gs-deity-head .jc-head { order: -1; }
+.gs-deity-head .jc-rows, .gs-deity-head .jc-strip, .gs-deity-head .gj-rows { order: 2; }
 /* @design:end */
