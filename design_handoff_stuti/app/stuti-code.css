@@ -1131,3 +1131,5 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .nomu-cd.late { border-color: #a8452f; color: #a8452f; }
 /* the p.s. under the nomu band */
 .nomu-cd-ps { font-size: 12.5px; color: var(--ink-2, #6b5a48); padding: 2px 6px 10px; }
+/* the deity title pill as a stack of cards, each a shade deeper, peeking below and to the right (user, 31 Dec 2026) */
+.gs-head.gs-head-medal::before { box-shadow: 5px 5px 0 -1px #f3e3c6, 5px 5px 0 0 rgba(160,110,50,0.35), 10px 10px 0 -2px #e9cfa3, 10px 10px 0 -1px rgba(160,110,50,0.35), 15px 15px 0 -3px #ddb882 !important; }
