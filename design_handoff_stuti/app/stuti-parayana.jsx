@@ -94,6 +94,8 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
           </div>
           {/* no tagline under a pārāyaṇa's title: it said nothing the page does not (user, 30 Dec 2026) */}
         </header>
+        {/* source and count on one line above the tabs (user, 30 Dec 2026) */}
+        <div className="par-meta-line">{[parP(p.source, lang), parP(p.span, lang)].filter(Boolean).join(" · ")}</div>
         {window.VidhiJump && <window.VidhiJump hymnId={p.vidhiText} deity={p.deity} go={go} lang={lang} />}
 
         <div className="lensbar pr-tabs">

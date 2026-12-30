@@ -116,12 +116,12 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
             <Seal d={d} size={104} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
-              {/* source and count on one line (user, 30 Dec 2026) */}
-              <div className="deity-hero-epithet">{[parP(p.source, lang), parP(p.span, lang)].filter(Boolean).join(" · ")}</div>
             </div>
           </div>
           {/* no tagline under a pārāyaṇa's title: it said nothing the page does not (user, 30 Dec 2026) */}
         </header>
+        {/* source and count on one line above the tabs (user, 30 Dec 2026) */}
+        <div className="par-meta-line">{[parP(p.source, lang), parP(p.span, lang)].filter(Boolean).join(" · ")}</div>
         <ParayanaVidhi p={p} go={go} lang={lang} />
 
         <div className="lensbar pr-tabs">
