@@ -992,7 +992,7 @@ window.STUTI_L = (function () {
     parayanaSchedule:  { roman: "Division", deva: "दिन-विभाजन", telugu: "విభజన" },
     parayanaWhen:      { roman: "Tithi", deva: "तिथि", telugu: "తిథి" },
     parayanaText:      { roman: "Pārāyaṇa", deva: "पारायण", telugu: "పారాయణం" },
-    parayanaNiyama:    { roman: "What holds it together", deva: "नियम", telugu: "నియమాలు" },
+    parayanaNiyama:    { roman: "Niyama", deva: "नियम", telugu: "నియమం" },
     parayanaWhat: { roman: "This is a schedule, not a text — how many days a long work takes, how much to read each day, and which rules to keep from the first day to the last. The texts are on the deities' pages.",
                     deva: "यहाँ पाठ नहीं, पढ़ने का क्रम दिया है: बड़ा ग्रंथ कितने दिनों में पूरा करें, रोज़ कितना पढ़ें, और पहले दिन से आख़िरी दिन तक कौन-से नियम रखें। पाठ देवताओं के पन्नों पर हैं।",
                     telugu: "ఇక్కడ ఉన్నది పాఠం కాదు, పారాయణ క్రమం. పెద్ద గ్రంథాన్ని ఎన్ని రోజుల్లో చదువుతారు, రోజుకు ఎంత చదువుతారు, మొదటి రోజు నుంచి చివరి రోజు దాకా ఏ నియమాలు పాటిస్తారు, ఇవన్నీ ఇక్కడ ఉంటాయి. పాఠాలు మాత్రం ఆయా దేవతల పేజీల్లో ఉన్నాయి." },
