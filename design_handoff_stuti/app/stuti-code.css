@@ -801,4 +801,13 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .cal-detail-grid [data-k="moonrise"] .pdrow-v, .cal-detail-grid [data-k="moonset"] .pdrow-v, .cal-detail-grid [data-k="limbYoga"] .pdrow-v, .cal-detail-grid [data-k="limbKarana"] .pdrow-v { font-size: 1rem !important; line-height: 1.2 !important; }
 .cal-detail-grid [data-k="moonrise"] .pdrow-v small, .cal-detail-grid [data-k="moonrise"] .pdrow-v > div + div, .cal-detail-grid [data-k="limbYoga"] .pdrow-sub, .cal-detail-grid [data-k="limbKarana"] .pdrow-sub { font-size: 0.625rem !important; line-height: 1.25; }
 .cal-detail-grid [data-k="limbKarana"] .pdrow-v > div + div { margin-top: 1px !important; }
-.cal-detail-grid [data-k="kala-abhijit"] .pdrow-v { font-size: 0.8125rem !important; }
+.cal-detail-grid .pdrow[data-k="kala-abhijit"] .pdrow-v { font-size: 0.8125rem !important; }
+/* the register's count leads each line in a fixed slot */
+.rg-lhead .rg-lcount { order: -1; flex: none; width: 28px; height: 28px; display: inline-grid; place-items: center; margin: 0 12px 0 0; }
+.rg-lhead .rg-lcount.is-empty { background: none; }
+.rg-lhead .rg-lname { flex: 1; }
+/* the calendar's karaṇas: name and its closing hour on one line each, so the row
+   is no taller than the yoga beside it */
+.cal-detail-grid [data-k="limbKarana"] .kar-line { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.cal-detail-grid [data-k="limbKarana"] .kar-line .pdrow-sub { margin: 0 !important; }
+.cal-detail-grid [data-k="limbKarana"] .pdrow-v > div + div { margin-top: 0 !important; }

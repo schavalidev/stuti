@@ -296,8 +296,9 @@ function PitruRegisterView({ go, lang = "deva", backView, embed = false }) {
         return (
           <section className={"tt-card rg-card rg-lcard" + (isOpen(ln.id) ? "" : " is-folded")} key={ln.id}>
             <button className="rg-lhead" onClick={() => toggle(ln.id)} aria-expanded={isOpen(ln.id)}>
+              {/* the count leads, in a fixed slot, so every name starts on one line */}
+              <span className={"rg-lcount" + (n > 0 ? "" : " is-empty")}>{n > 0 ? n : ""}</span>
               <h2 className="rg-lname" style={{ fontFamily: font }}>{rgPick(ln.name, lang)}</h2>
-              {n > 0 && <span className="rg-lcount">{n}</span>}
               <window.Icon name="chev" size={16} />
             </button>
             {isOpen(ln.id) && <>

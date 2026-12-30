@@ -323,7 +323,7 @@ function CalendarView({ go, lang = "deva" }) {
     /* one line per karaṇa — the row grid right-aligns, and a single long
        string wraps ragged. Durmuhūrta already stacks its windows this way. */
     { k: "limbKarana", vals: karanas.length
-        ? karanas.map((x) => <React.Fragment>{x.name}<small className="pdrow-sub">{till(x.end).trim()}</small></React.Fragment>)
+        ? karanas.map((x) => <span className="kar-line">{x.name}<small className="pdrow-sub">{till(x.end).trim()}</small></span>)
         : [localName(pa.karana, KD[pa.karana])], script: true },
     { k: "sunrise", v: P.fmtTime(pa.sunrise) },
     { k: "sunset", v: P.fmtTime(pa.sunset) },
