@@ -289,17 +289,17 @@ function CalendarView({ go, lang = "deva" }) {
        karaṇa, which are the technical half a saṅkalpa rarely names.
        the śaka year rides with the saṁvatsara name — the two together are
        what a saṅkalpa actually says, and the number is the checkable half */
-    { k: "limbSamvatsara", v: samvP.main + (samv[2] ? " · " + L.t("shakaShort", lang) + " " + samv[2] : ""), script: true },
+    { k: "limbSamvatsara", v: samvP.main, sub: samv[2] ? L.t("shakaShort", lang) + " " + samv[2] : "", script: true },
     { k: "limbAyana", v: pick(pa.ayana).main, script: true },
-    { k: "limbRtu", v: pick(pa.ritu).main + (lang === "roman" ? " · " + pa.ritu.en : ""), script: true },
+    { k: "limbRtu", v: pick(pa.ritu).main, sub: lang === "roman" ? pa.ritu.en : "", script: true },
     /* an intercalary month, and the rarer swallowed one, are the two facts
        about a māsa that change what a household does with it */
     { k: "limbMasa", v: pick(window.masaShown(pa)).main
         + (pa.masaAdhika ? " (" + L.t("adhikaMark", lang) + ")" : "")
         + (pa.masaKshaya && pa.masaKshayaName ? " · " + pick(pa.masaKshayaName).main + " (" + L.t("kshayaMark", lang) + ")" : ""), script: true },
     { k: "limbVara", v: pick({ iast: vara.iast, deva: vara.deva, tel: vara.tel }).main, script: true },
-    { k: "limbNakshatra", v: pick(pa.nak).main + span(pa.nakStartMin, pa.nakEndMin), script: true },
-    { k: "limbYoga", v: localName(pa.yoga, YD[pa.yoga]) + span(pa.yogaStartMin, pa.yogaEndMin), script: true },
+    { k: "limbNakshatra", v: pick(pa.nak).main, sub: span(pa.nakStartMin, pa.nakEndMin).trim(), script: true },
+    { k: "limbYoga", v: localName(pa.yoga, YD[pa.yoga]), sub: span(pa.yogaStartMin, pa.yogaEndMin).trim(), script: true },
     /* one line per karaṇa — the row grid right-aligns, and a single long
        string wraps ragged. Durmuhūrta already stacks its windows this way. */
     { k: "limbKarana", vals: karanas.length
@@ -535,7 +535,7 @@ function CalendarView({ go, lang = "deva" }) {
                 {r.now && <span className="pdrow-now">{L.t("nowTag", lang)}</span>}
               </span>
               <span className={"pdrow-v" + (r.muted ? " muted" : "")} style={r.script ? { fontFamily: calFont(lang) } : undefined}>
-                {r.vals ? r.vals.map((v, i) => <div key={i} className={r.dim && i ? "sub" : undefined}>{v}</div>) : r.v}
+                {r.vals ? r.vals.map((v, i) => <div key={i} className={r.dim && i ? "sub" : undefined}>{v}</div>) : r.v}{r.sub && <small className="pdrow-sub">{r.sub}</small>}
               </span>
             </div>
           ))}

@@ -588,3 +588,7 @@
 .pdrow[data-k="limbYoga"] .pdrow-k svg { animation: rhbPulse 3.2s ease-in-out infinite; }
 .pdrow[data-k="limbKarana"] .pdrow-k svg { animation: rhbSpin 12s linear infinite; transform-origin: 50% 50%; }
 @media (prefers-reduced-motion: reduce) { .pdrow-k svg { animation: none !important; } }
+/* the small print under a limb (the śaka year, the season in English, a
+   nakṣatra's closing hour) sits below the value, in a smaller, plain face */
+.pdrow-sub { display: block; margin-top: 3px; font-size: 0.8125rem; font-weight: 400; color: var(--ink-soft); font-family: var(--font-ui); }
+.cal-detail-grid .pdrow-v .sub { font-size: 0.8125rem; font-weight: 400; color: var(--ink-soft); }
