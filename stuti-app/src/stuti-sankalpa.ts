@@ -123,7 +123,7 @@ export const STUTI_SANKALPA = (function () {
     const karmaObj = (S.KARMAS || []).find((k) => k.id === sk.karma) || (S.KARMAS || [])[0];
     const deity = o.deity;
     out.push(deity
-      ? seg(`श्री ${deity.deva}-प्रीत्यर्थं ${karmaObj.deva} करिष्ये॥`, `śrī ${deity.name}-prītyarthaṃ ${karmaObj.iast} kariṣye.`)
+      ? seg(`श्रीपरमेश्वर-प्रीत्यर्थं ${karmaObj.deva} करिष्ये॥`, `śrī-parameśvara-prītyarthaṃ ${karmaObj.iast} kariṣye.`) /* generic, whatever the deity (user, 30 Dec 2026) */
       : seg(`इष्टकाम्यार्थसिद्ध्यर्थं ${karmaObj.deva} करिष्ये॥`, `iṣṭa-kāmyārtha-siddhyarthaṃ ${karmaObj.iast} kariṣye.`));
     return out;
   }
