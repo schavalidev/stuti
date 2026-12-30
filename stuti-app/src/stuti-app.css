@@ -1357,6 +1357,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .rhb-row > .rhb-row-g, .cal-detail-grid .pdrow > :first-child:not(.pdrow-k):not(.pdrow-v) { grid-column: 1 !important; grid-row: 1 / span 2 !important; align-self: center !important; }
 .rhb-row > .rhb-row-k, .cal-detail-grid .pdrow > .pdrow-k { grid-column: 2 !important; grid-row: 1 !important; text-align: left !important; justify-self: start !important; }
 .rhb-row > .rhb-row-v, .cal-detail-grid .pdrow > .pdrow-v { grid-column: 2 !important; grid-row: 2 !important; text-align: right !important; justify-self: end !important; align-self: end !important; }
+/* the saṅkalpa sheet, closed, could peek above the tab bar on a scrolled Today page: hide it fully until opened (S122) */
+.rhb-sheet:not(.on) { visibility: hidden; transition: transform var(--med) var(--ease-out), visibility 0s linear var(--med); }
+.rhb-sheet.on { visibility: visible; transition: transform var(--med) var(--ease-out), visibility 0s; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
