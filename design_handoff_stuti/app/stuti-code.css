@@ -667,4 +667,9 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows .year-glyph, .cal-detail-grid .year-glyph { font-size: 0.9375rem; padding: 1px 7px; border-radius: 6px; line-height: 1.35; }
 .month-glyph { background: color-mix(in oklab, #6C7FB0 14%, transparent); }
 .month-glyph .year-num { color: #5E6FA0; }
-.month-glyph::after { animation-delay: 2s; }
+.month-glyph::after { content: ""; left: auto; right: auto; width: 100%; inset: 0; border-radius: inherit;
+  background: radial-gradient(circle at var(--mx-phase, 120%) 50%, transparent 0 55%, rgba(40,50,90,0.28) 75%);
+  animation: monthPhase 7s ease-in-out infinite; }
+/* the month tag waxes and wanes like the moon: a soft shadow crosses it and withdraws */
+@property --mx-phase { syntax: "<percentage>"; inherits: false; initial-value: 120%; }
+@keyframes monthPhase { 0% { --mx-phase: 160%; } 50% { --mx-phase: -60%; } 100% { --mx-phase: 160%; } }
