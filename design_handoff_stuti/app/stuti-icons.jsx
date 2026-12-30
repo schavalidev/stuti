@@ -315,6 +315,31 @@ function YearGlyph({ year, month, date, lang }) {
     </span>
   );
 }
+/* the yoga is the sun's and moon's longitudes added: the two circle a common
+   centre, green on a good yoga, brick on one of the nine to avoid (user, 30 Dec 2026) */
+const YOGA_BAD = ["Viṣkambha", "Atigaṇḍa", "Śūla", "Gaṇḍa", "Vyāghāta", "Vajra", "Vyatīpāta", "Parigha", "Vaidhṛti"];
+function YogaGlyph({ name }) {
+  const bad = YOGA_BAD.indexOf(name) !== -1;
+  return (
+    <svg className={"yoga-glyph" + (bad ? " is-bad" : "")} width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
+      <circle cx="12" cy="12" r="7.5" fill="none" stroke={bad ? "#A8635A" : "#4E9A62"} strokeWidth="1" strokeDasharray="1.5 2" opacity="0.7" />
+      <g className="yoga-orbit"><circle cx="12" cy="4.5" r="3" fill="#F0B429" /><circle cx="12" cy="19.5" r="2.5" fill="#C9D2E6" stroke="#8C98B8" strokeWidth="0.6" /></g>
+    </svg>
+  );
+}
+/* the karaṇa is half a tithi: a disc split down the middle, one half lit and
+   turning over to the other; Viṣṭi (Bhadrā) is drawn in brick */
+function KaranaGlyph({ name }) {
+  const bad = name === "Viṣṭi";
+  const c = bad ? "#A8635A" : "#5F9298";
+  return (
+    <svg className={"karana-glyph" + (bad ? " is-bad" : "")} width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="7.5" fill="none" stroke={c} strokeWidth="1.3" />
+      <g className="karana-half"><path d="M12 4.5a7.5 7.5 0 0 0 0 15z" fill={c} /></g>
+      <path d="M12 4v16" stroke={c} strokeWidth="1" />
+    </svg>
+  );
+}
 function DeityTile({ d, lang, i = 0, kept = false, onClick, children }) {
   const L = window.STUTI_L;
   return (
@@ -410,4 +435,4 @@ function DeityLink({ d, go, lang }) {
   );
 }
 
-Object.assign(window, { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph });
+Object.assign(window, { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph, YogaGlyph, KaranaGlyph });

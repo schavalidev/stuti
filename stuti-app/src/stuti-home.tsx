@@ -7,7 +7,7 @@ import { STUTI_DESA } from "./stuti-desa";
 import { STUTI_EPHEM } from "./stuti-ephemeris";
 import { SankalpaSheet, useFlyleaf } from "./stuti-flyleaf";
 import { STUTI_L } from "./stuti-i18n";
-import { FavButton, Icon, Seal, deityStyle, useFavs, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph } from "./stuti-icons";
+import { FavButton, Icon, Seal, deityStyle, useFavs, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph, YogaGlyph, KaranaGlyph } from "./stuti-icons";
 import { STUTI_KEEP } from "./stuti-keep-core";
 import { STUTI_KSHANA } from "./stuti-kshana-core";
 import { KshanaCard } from "./stuti-kshana";
@@ -737,7 +737,7 @@ function HomeA({ go, lang, overlayEl }) {
             const Tag = tappable ? "button" : "div";
             return (
             <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-              <span className="rhb-row-g">{it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{t(it.key)}</span>
+              <span className="rhb-row-g">{it.key === "yoga" ? <YogaGlyph name={vm.pa.yoga} /> : it.key === "karana" ? <KaranaGlyph name={vm.pa.karana} /> : it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{t(it.key)}</span>
               <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                 {it.vals
                   ? it.vals.map((v, i) => (typeof v === "object" && v !== null
@@ -762,7 +762,7 @@ function HomeA({ go, lang, overlayEl }) {
               const Tag = tappable ? "button" : "div";
               return (
               <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-                <span className="rhb-row-g">{it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{t(it.key)}</span>
+                <span className="rhb-row-g">{it.key === "yoga" ? <YogaGlyph name={vm.pa.yoga} /> : it.key === "karana" ? <KaranaGlyph name={vm.pa.karana} /> : it.key === "limbSamvatsara" ? <YearGlyph year={new Date(vm.pa.date || Date.now()).getFullYear()} /> : it.key === "limbVara" ? <VaraGlyph idx={vm.pa.varaIdx} /> : it.key === "limbNakshatra" ? <NakGlyph idx={vm.pa.nakIdx} /> : it.key === "limbMasa" ? <YearGlyph month date={vm.pa.date} lang={L} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}</span><span className="rhb-row-k">{t(it.key)}</span>
                 <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                   {it.vals
                     ? it.vals.map((v, i) => (typeof v === "object" && v !== null

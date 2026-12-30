@@ -773,6 +773,19 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 /* label and value sit together beside the glyph, however tall the neighbour cell */
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { align-content: center; grid-template-rows: min-content min-content; }
 .cal-detail-grid .pdrow-v > div + div { margin-top: 2px; }
+/* yoga: sun and moon circle their common centre; karaṇa: the lit half turns over */
+@keyframes karanaTurn { 0%,40% { transform: scaleX(1); } 50% { transform: scaleX(0); } 60%,90% { transform: scaleX(-1); } 100% { transform: scaleX(1); } }
+.rhb-row[data-k="yoga"] .rhb-row-g svg, .pdrow[data-k="limbYoga"] .pdrow-g svg, .rhb-row[data-k="karana"] .rhb-row-g svg, .pdrow[data-k="limbKarana"] .pdrow-g svg { animation: none !important; }
+.yoga-orbit { transform-box: view-box; transform-origin: 12px 12px; animation: rhbSpin 9s linear infinite; }
+.karana-half { transform-box: view-box; transform-origin: 12px 12px; animation: karanaTurn 6s ease-in-out infinite; }
+.rhb-row[data-k="yoga"], .pdrow[data-k="limbYoga"] { --rhb-c: #4E9A62; }
+@media (prefers-reduced-motion: reduce) { .yoga-orbit, .karana-half { animation: none !important; } }
+/* the small notes ("until 12:37 pm") smaller still, and the lines closer (user, 30 Dec 2026) */
+.rhb-rows .rhb-row-v small, .pdrow-sub, .cal-detail-grid .pdrow-v .sub { font-size: 0.6875rem !important; line-height: 1.2; margin-top: 0 !important; }
+.rhb-rows .rhb-row-v, .cal-detail-grid .pdrow-v { line-height: 1.1 !important; }
+.rhb-rows .rhb-row-k, .cal-detail-grid .pdrow-k { line-height: 1.15; }
+.rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { row-gap: 1px !important; }
+.cal-detail-grid .pdrow-v > div + div { margin-top: 3px; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
