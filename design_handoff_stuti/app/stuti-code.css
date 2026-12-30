@@ -904,3 +904,6 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .tt-kind-tab.is-janma.on { color: #e91e63 !important; border-bottom-color: #e91e63 !important; }
 .tt-kind-tab.is-shraddha.on { color: #1e88e5 !important; border-bottom-color: #1e88e5 !important; }
 .tt-kind-tab.is-other.on { color: #2e9d4f !important; border-bottom-color: #2e9d4f !important; }
+/* the vow's text box had no style of its own and fell back to the browser's small default (user, 30 Dec 2026) */
+.mk-text { display: block; width: 100%; box-sizing: border-box; min-height: 88px; padding: 12px 14px; font: inherit; font-size: 1rem; line-height: 1.45; color: var(--ink); background: var(--surface, #fffdf7); border: 1px solid var(--line); border-radius: 12px; resize: vertical; }
+.mk-text:focus { outline: none; border-color: var(--accent, #b57d2e); }
