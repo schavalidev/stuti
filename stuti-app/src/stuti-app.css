@@ -489,6 +489,9 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-mine-item.on .cal-mine-n { font-weight: 700; }
 /* the month back at full size (user, 30 Dec 2026); the side list would only repeat the మా తిథులు card below */
 .cal-mine-side { display: none; }
+.cal-mine-side.cal-mine-month { margin: 0 12px; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 4px 16px; box-shadow: var(--shadow-sm); }
+.cal-mine-month .cal-mine-item:last-child { border-bottom: none; }
+.cal-mine-month .cal-mine-none { padding: 12px 0; }
 /* మా తిథులు: the day and the family's list as two tabs, in the shelf tab style */
 .cal-mytabs { margin: 14px 0 10px; }
 .cal-mine .tt-card .tt-head .eyebrow { display: none; }
