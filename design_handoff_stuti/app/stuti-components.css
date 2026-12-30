@@ -4575,14 +4575,13 @@ button.set-row:active{transform:scale(.99)}
 .jc{margin:8px 0 4px}
 .jc-strip{display:flex;flex-wrap:wrap;gap:10px;padding:2px 0}
 /* a date plate in the app's own tile: card ground, hairline and soft shadow,
-   the figures in two split leaves, the month in the deity's ink */
+   each figure on its own leaf, the month in the deity's ink */
 .jc-item{border-radius:12px;color:var(--ink);transition:transform 120ms var(--ease-out)}
 .jc-item:active{transform:scale(.97)}
 .jc-cal{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:104px;padding:7px 10px 6px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);font-variant-numeric:tabular-nums}
 .jc-year{font-size:.75rem;letter-spacing:.2em;margin-right:-.2em;color:var(--ink-soft);line-height:1.3}
 .jc-day{display:flex;gap:3px}
 .jc-digit{position:relative;display:grid;place-items:center;width:30px;height:40px;border-radius:6px;background:var(--accent-soft);color:var(--accent-ink);font-family:var(--font-display);font-size:1.75rem;font-weight:700;line-height:1}
-.jc-digit::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--surface);opacity:.8}
 .jc-month{font-size:1.0625rem;font-weight:700;color:var(--accent-ink);line-height:1.4}
 .jc-item.on .jc-cal{border-color:var(--accent-ink);box-shadow:0 0 0 1px var(--accent-ink),var(--shadow-sm)}
 .jc .gj-rows{padding:0}
