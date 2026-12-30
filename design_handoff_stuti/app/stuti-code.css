@@ -339,3 +339,9 @@
 /* the medallion sits over the pill's right end, as in the vrata mock (user, 30 Dec 2026) */
 .gs-head.gs-head-medal::before { right: 64px; }
 .gs-head-medal .gs-wm-vrata { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
+/* name left in the pill; the medallion framed as the shelf tile is (user, 30 Dec 2026) */
+.gs-head.gs-head-medal { justify-content: flex-start; }
+.gs-head-medal .gs-wm-vrata.gs-wm-tile { border-radius: 12px; overflow: visible; background: #F7EADC; opacity: 1;
+  box-shadow: var(--shadow-sm), 0 0 0 1.5px color-mix(in oklab, var(--accent) 40%, transparent); display: grid; place-items: center; }
+.gs-head-medal .gs-wm-tile .niche-img--circle { width: 78%; height: 78%; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 0 0 1.5px #F7EADC, 0 0 0 3px color-mix(in oklab, var(--accent) 55%, transparent); }
