@@ -37,8 +37,8 @@ const CAL_WD = {
 };
 
 /* a coloured glyph for each limb of the day, as on the home card (user, 30 Dec 2026) */
-const CAL_ICON = { limbSamvatsara: "samvat", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", limbYoga: "lotus", limbKarana: "clock", sunrise: "sunrise", sunset: "sunset", moonrise: "moonrise", moonset: "moonset", rahu: "rahu", yama: "yama", gulika: "gulika", brahma: "brahma", abhijit: "abhijit" };
-function calIcon(k) { return CAL_ICON[k] || (/^sy-/.test(k) ? "diya" : /rahu|yama|gulika|dur|varjyam/.test(k) ? "warn" : /abhijit|amrit|brahma/.test(k) ? "spark" : "clock"); }
+const CAL_ICON = { limbSamvatsara: "samvat", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", limbYoga: "lotus", limbKarana: "clock", sunrise: "sunrise", sunset: "sunset", moonrise: "moonrise", moonset: "moonset", rahu: "rahu", yama: "yama", gulika: "gulika", brahma: "brahma", abhijit: "abhijit", varjyam: "varjyam" };
+function calIcon(k) { return CAL_ICON[k] || CAL_ICON[k.replace(/^kala-/, "")] || (/^sy-/.test(k) ? "diya" : /rahu|yama|gulika|dur|varjyam/.test(k) ? "warn" : /abhijit|amrit|brahma/.test(k) ? "spark" : "clock"); }
 
 function calFont(s) {
   return s === "telugu" ? "var(--font-telugu)" : s === "roman" ? "var(--font-display)" : "var(--font-deva)";

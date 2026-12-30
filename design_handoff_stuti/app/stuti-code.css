@@ -548,7 +548,7 @@
 .rhb-row[data-k="limbNakshatra"], .pdrow[data-k="limbNakshatra"] { --rhb-c: #8C6FA8; }
 .rhb-row[data-k="sunrise"], .pdrow[data-k="sunrise"] { --rhb-c: #E0893A; }
 .rhb-row[data-k="sunset"], .pdrow[data-k="sunset"] { --rhb-c: #A8487A; }
-.rhb-row[data-k="rahuKala"], .rhb-row[data-k="durmuhurta"], .pdrow[data-k="durmuhurta"] { --rhb-c: #A8635A; }
+.rhb-row[data-k="rahuKala"], .rhb-row[data-k="durmuhurta"], .pdrow[data-k="kala-durmuhurta"] { --rhb-c: #A8635A; }
 .rhb-row[data-k="yoga"], .rhb-row[data-k="karana"], .pdrow[data-k="karana"] { --rhb-c: #5F9298; }
 /* each ledger glyph moves in its own way, plainly enough to be seen (user, 30 Dec 2026) */
 @keyframes rhbBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
@@ -718,9 +718,9 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 @keyframes durPulse { 0%,100% { transform: scale(1); opacity: .85; } 50% { transform: scale(1.14); opacity: 1; } }
 .rahu-shadow { animation: rahuCross 6s ease-in-out infinite; }
 .rahu-corona { transform-box: view-box; transform-origin: 12px 12px; animation: rhbSpin 20s linear infinite; opacity: .6; }
-.rhb-row[data-k="rahuKala"] .rhb-row-g svg, .pdrow[data-k="rahu"] .pdrow-g svg { animation: none !important; }
-.rhb-row[data-k="durmuhurta"] .rhb-row-g svg, .pdrow[data-k="durmuhurta"] .pdrow-g svg { animation: durPulse 1.8s ease-in-out infinite !important; transform-origin: 50% 50%; }
-@media (prefers-reduced-motion: reduce) { .rahu-shadow, .rahu-corona, .rhb-row[data-k="durmuhurta"] svg, .pdrow[data-k="durmuhurta"] svg { animation: none !important; } }
+.rhb-row[data-k="rahuKala"] .rhb-row-g svg, .pdrow[data-k="kala-rahu"] .pdrow-g svg { animation: none !important; }
+.rhb-row[data-k="durmuhurta"] .rhb-row-g svg, .pdrow[data-k="kala-durmuhurta"] .pdrow-g svg { animation: durPulse 1.8s ease-in-out infinite !important; transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: reduce) { .rahu-shadow, .rahu-corona, .rhb-row[data-k="durmuhurta"] svg, .pdrow[data-k="kala-durmuhurta"] svg { animation: none !important; } }
 /* one glyph size in both ledgers, home and calendar alike */
 .rhb-rows .rhb-row-g svg, .cal-detail-grid .pdrow-g svg { width: 24px !important; height: 24px !important; margin: 0 !important; }
 .rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g { width: 38px; height: 38px; }
@@ -729,9 +729,9 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 @keyframes yamaSwing { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
 .yama-staff { transform-box: view-box; transform-origin: 12px 3px; animation: yamaSwing 3.2s ease-in-out infinite; }
 .gulika-ring { transform-box: view-box; transform-origin: 12px 12px; animation: rhbSpin 8s linear infinite; }
-.pdrow[data-k="yama"] .pdrow-g svg, .pdrow[data-k="gulika"] .pdrow-g svg { animation: none !important; }
-.pdrow[data-k="yama"] { --rhb-c: #7A4A8C; }
-.pdrow[data-k="gulika"] { --rhb-c: #4A4F6A; }
+.pdrow[data-k="kala-yama"] .pdrow-g svg, .pdrow[data-k="kala-gulika"] .pdrow-g svg { animation: none !important; }
+.pdrow[data-k="kala-yama"] { --rhb-c: #7A4A8C; }
+.pdrow[data-k="kala-gulika"] { --rhb-c: #4A4F6A; }
 @media (prefers-reduced-motion: reduce) { .yama-staff, .gulika-ring { animation: none !important; } }
 /* Brahma muhūrta: the star fades as dawn rises; Abhijit: the noon sun's rays breathe */
 @keyframes brahmaStar { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.8); } }
@@ -740,7 +740,17 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .brahma-star { transform-box: fill-box; transform-origin: 50% 50%; animation: brahmaStar 4s ease-in-out infinite; }
 .brahma-dawn { animation: brahmaDawn 4s ease-in-out infinite; }
 .abhijit-rays { transform-box: view-box; transform-origin: 12px 8.5px; animation: abhijitRays 3.6s ease-in-out infinite; }
-.pdrow[data-k="brahma"] .pdrow-g svg, .pdrow[data-k="abhijit"] .pdrow-g svg { animation: none !important; }
-.pdrow[data-k="brahma"] { --rhb-c: #C98A6A; }
-.pdrow[data-k="abhijit"] { --rhb-c: #E39A1E; }
+.pdrow[data-k="kala-brahma"] .pdrow-g svg, .pdrow[data-k="kala-abhijit"] .pdrow-g svg { animation: none !important; }
+.pdrow[data-k="kala-brahma"] { --rhb-c: #C98A6A; }
+.pdrow[data-k="kala-abhijit"] { --rhb-c: #E39A1E; }
 @media (prefers-reduced-motion: reduce) { .brahma-star, .brahma-dawn, .abhijit-rays { animation: none !important; } }
+/* Varjyam: the sand runs down, then the glass turns over */
+@keyframes varjyamTurn { 0%,80% { transform: rotate(0); } 100% { transform: rotate(180deg); } }
+@keyframes varjyamTop { 0% { transform: scaleY(1); } 80%,100% { transform: scaleY(0); } }
+@keyframes varjyamBot { 0% { transform: scaleY(0); } 80%,100% { transform: scaleY(1); } }
+.varjyam-glass { transform-box: view-box; transform-origin: 12px 12px; animation: varjyamTurn 5s ease-in-out infinite; }
+.varjyam-top { transform-box: fill-box; transform-origin: 50% 100%; animation: varjyamTop 5s linear infinite; }
+.varjyam-bot { transform-box: fill-box; transform-origin: 50% 100%; animation: varjyamBot 5s linear infinite; }
+.pdrow[data-k="kala-varjyam"] .pdrow-g svg { animation: none !important; }
+.pdrow[data-k="kala-varjyam"] { --rhb-c: #A8635A; }
+@media (prefers-reduced-motion: reduce) { .varjyam-glass, .varjyam-top, .varjyam-bot { animation: none !important; } }
