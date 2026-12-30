@@ -1222,3 +1222,6 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .par-row { flex-wrap: wrap; }
 .par-pick { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 8px; }
 .par-pick button { border: 1px solid #c9ad84; background: #fffdf8; color: #7a5a2e; border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+/* counter sits inside the pill, clear of its edge (user, 31 Dec 2026) */
+.view .vr-hero.par-head .par-cd { flex: 0 0 56px !important; width: 56px !important; height: 56px !important; margin: 0 0 0 18px !important; border-width: 1px; }
+.view .vr-hero.par-head:has(.par-cd) .deity-hero-text { padding-left: 8px !important; }
