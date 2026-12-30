@@ -330,7 +330,7 @@ window.STUTI = (function () {
     ] },
     vishnu: { fallback: "narayana", named: [
       ["krishna",       /krsna|madhura|govinda|mukunda|karnamrta|gita|achyuta/],
-      ["rama",          /rama/],
+      ["rama",          /(^|[^a-z])(sri|sita|siva|bala|kodanda|pattabhi)?(rama(?!pat)|raghava|raghunatha|raghuvira)/],
       ["narasimha",     /nrsimha|narasimha|nrisimha/],
       ["venkateshvara", /venkatesvara|venkat/],
       ["vitthala",      /panduranga|vitthala/],
