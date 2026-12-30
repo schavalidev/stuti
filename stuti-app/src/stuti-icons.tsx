@@ -288,10 +288,10 @@ function ayanaIcon(iast) { return /^Utt/.test(iast || "") ? "ayana-up" : "ayana-
 /* the weekday's own graha (user, 30 Dec 2026): Sun, Moon, Mars, Mercury,
    Jupiter, Venus, Saturn — each in its colour, turning slowly; Saturn wears his ring */
 const VARA_C = ["#E0893A", "#B9C4D8", "#C2493A", "#4E9A62", "#D9A83A", "#E8E2F2", "#3F5A8C"];
-/* the weekday's graha as a photograph (user, 30 Dec 2026); NASA images, public domain */
-const VARA_PHOTO = ["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn"];
+/* the weekday's graha as its navagraha sticker (user, 30 Dec 2026) */
+const VARA_PHOTO = ["surya", "chandra", "mangala", "budha", "guru", "shukra", "shani"];
 function VaraGlyph({ idx = 0, size = 18 }) {
-  return <img className={"vara-photo vara-" + idx} src={"emblems/graha-" + (VARA_PHOTO[idx] || "sun") + ".jpg"} alt="" aria-hidden="true" width={size + 6} height={size + 6} />;
+  return <img className={"vara-photo vara-" + idx} src={"emblems/graha-" + (VARA_PHOTO[idx] || "surya") + ".png"} alt="" aria-hidden="true" width={size + 6} height={size + 6} />;
 }
 function VaraGlyphDrawn({ idx = 0, size = 18 }) {
   const c = VARA_C[idx] || VARA_C[0];

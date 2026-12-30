@@ -839,7 +839,8 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .cal-legend { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 0.78rem; color: var(--ink-2, #6b6258); margin: 8px 0 4px; }
 .cal-legend-i { display: inline-flex; align-items: center; gap: 6px; }
 .cal-legend .cal-dot { position: static; margin: 0; width: 13px !important; height: 13px !important; border-radius: 50%; opacity: 1; }
-.vara-photo { border-radius: 50%; object-fit: contain; background: #000; display: block; animation: varaTurn 40s linear infinite; }
+.vara-photo { object-fit: contain; display: block; width: 30px; height: 30px; }
 .vara-photo.vara-6 { object-fit: contain; }
 @keyframes varaTurn { to { transform: rotate(360deg); } }
-.vara-photo.vara-6 { animation: none; }
+.jc-rows > * { position: relative; }
+.jc-pic { position: absolute; right: 8px; bottom: 6px; width: 62px; height: 62px; object-fit: contain; pointer-events: none; }
