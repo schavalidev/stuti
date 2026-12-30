@@ -88,7 +88,7 @@ function NomuLens({ go, lang, onOpen }) {
    udyāpana at its sentences; ticks kept per nomu (user, 31 Dec 2026) */
 function nomItems(txt, by) {
   if (!txt) return [];
-  const parts = by === "comma" ? txt.split(/\s*[,،]\s*/) : txt.split(/(?<=[.!?।])\s+(?=\S)/);
+  const parts = by === "comma" ? txt.split(/\s*[,،]\s*/) : by === "both" ? txt.split(/\s*[,،]\s*|(?<=[.!?।])\s+(?=\S)/) : txt.split(/(?<=[.!?।])\s+(?=\S)/);
   return parts.map((x) => x.replace(/^\s+|\s+$/g, "").replace(/[.。]$/, "")).filter(Boolean);
 }
 function NomuChecklist({ id, items }) {
@@ -183,7 +183,7 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
         {n.udyapana && nt === "udyapana" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("udyapana", lang)}</div>
-            <NomuChecklist id={n.id + "-udyapana"} items={nomItems(nomP(n.udyapana, lang), "sentence")} />
+            <NomuChecklist id={n.id + "-udyapana"} items={nomItems(nomP(n.udyapana, lang), "both")} />
           </div>
         )}
 
