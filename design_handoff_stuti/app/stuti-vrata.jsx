@@ -592,7 +592,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
       <div className="lens-pad">
         <header className="vr-hero">
           {/* back at the page's left, before the medallion; the band as it was (user, 31 Dec 2026) */}
-          <button className="icon-btn hero-back-l" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
+          <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : window.STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
             <Seal d={d} size={56} />
             <div className="deity-hero-text">
