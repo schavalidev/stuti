@@ -416,7 +416,7 @@ function MyTithisCard({ lang = "deva", onJump }) {
             <button key={r.id} className="tt-row" onClick={() => setSheet({ rec: r })}>
               {/* the same calendar leaf as the tarpaṇa days (user, 30 Dec 2026) */}
               {/* an ābdikam has a small piṇḍa glyph beside its calendar leaf (user, 30 Dec 2026) */}
-              {d && <span className="cal-leaf" aria-hidden="true">
+              {d && <span className={"cal-leaf is-" + r.kind} aria-hidden="true">
                 <span className="cal-leaf-m" style={{ fontFamily: font }}>{d.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span>
                 <span className="cal-leaf-d">{d.getDate()}</span>
               </span>}
