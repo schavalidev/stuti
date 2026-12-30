@@ -138,7 +138,7 @@ window.STUTI_BACKLOG_EXTRA = (function () {
     R("magha-snana", MG, 0, "vishnu", "seasonal", "Māgha Snāna", "माघ स्नान", "మాఘ స్నానం", { days: 30, wholeMonth: true, quiet: true,
       rule: { roman: "Every dawn of Māgha", deva: "माघ के प्रत्येक प्रातः", tel: "మాఘమాసంలో ప్రతి వేకువ" },
       find: (y) => (monthStart ? monthStart(y, MG) : null) }),
-    R("bhishmashtami", MG, 7, "vishnu", "parva", "Bhīṣmāṣṭamī", "भीष्माष्टमी", "భీష్మాష్టమి", { kala: "madhyahna" }),
+    /* Bhīṣmāṣṭamī is kept as the Bhīṣma Tarpaṇam record, which names it; a second row listed the day twice (user, 30 Dec 2026) */
     R("madhva-navami", MG, 8, "guru", "jayanti", "Madhva Navamī", "मध्व नवमी", "మధ్వ నవమి"),
     R("varaha-dvadashi", MG, 11, "vishnu", "jayanti", "Varāha Dvādaśī", "वराह द्वादशी", "వరాహ ద్వాదశి"),
     KE("vijaya-ekadashi", PH, "Vijayā Ekādaśī", "विजया एकादशी", "విజయా ఏకాదశి"),
