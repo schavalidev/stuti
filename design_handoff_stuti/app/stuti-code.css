@@ -774,6 +774,8 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { row-gap: 3px !important; }
 /* uniform cells: every row the same height, every label on the same line,
    every glyph at the same place; a note simply hangs below its value */
-.rhb-rows, .cal-detail-grid { grid-auto-rows: 1fr; }
+.rhb-rows { grid-auto-rows: 1fr; }
 .rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { align-content: start !important; padding-top: 12px !important; padding-bottom: 12px !important; }
 .rhb-rows .rhb-row-g, .cal-detail-grid .pdrow-g { align-self: start !important; margin-top: 2px; }
+.cal-detail-grid { grid-auto-rows: auto !important; }
+.cal-detail-grid .pdrow:not(.pdrow-sec) { min-height: 0 !important; }

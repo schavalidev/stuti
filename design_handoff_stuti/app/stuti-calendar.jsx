@@ -297,7 +297,7 @@ function CalendarView({ go, lang = "deva" }) {
     { k: "limbMasa", v: pick(window.masaShown(pa)).main
         + (pa.masaAdhika ? " (" + L.t("adhikaMark", lang) + ")" : "")
         + (pa.masaKshaya && pa.masaKshayaName ? " · " + pick(pa.masaKshayaName).main + " (" + L.t("kshayaMark", lang) + ")" : ""), script: true },
-    { k: "limbVara", v: pick({ iast: vara.iast, deva: vara.deva, tel: vara.tel }).main, script: true },
+    { k: "limbVara", v: pick({ iast: vara.iast, deva: vara.deva, tel: vara.tel }).main, sub: (() => { try { return (sel).toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
     { k: "limbNakshatra", v: pick(pa.nak).main, sub: span(pa.nakStartMin, pa.nakEndMin).trim(), script: true },
     { k: "limbYoga", v: localName(pa.yoga, YD[pa.yoga]), sub: span(pa.yogaStartMin, pa.yogaEndMin).trim(), script: true },
     /* one line per karaṇa — the row grid right-aligns, and a single long

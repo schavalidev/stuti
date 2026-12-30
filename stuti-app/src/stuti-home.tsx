@@ -206,7 +206,7 @@ function usePanchangaVM(lang, sk, deity) {
     { key: "limbAyana", main: ayanaP.main, sub: isUttar ? "northward" : "southward", script: true },
     { key: "limbRtu", main: rituP.main, sub: pa.ritu.en, script: true },
     { key: "limbMasa", main: masaP.main, sub: masaP.sub, script: true },
-    { key: "limbVara", main: varaP.main, sub: varaP.sub, script: true },
+    { key: "limbVara", main: varaP.main, sub: (() => { try { return (now).toLocaleDateString(L === "telugu" ? "te-IN" : L === "deva" ? "hi-IN" : "en-GB", { weekday: "long" }); } catch (e) { return ""; } })(), script: true },
     { key: "limbNakshatra", main: nakP.main, sub: nakP.sub, till: until(pa.nakEndMin), script: true },
   ];
   const sun = [
