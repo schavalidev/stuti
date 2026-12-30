@@ -3,6 +3,8 @@
    A rite names its text by hymn id as `vidhiText`. Until the text is in the
    library the pill stands, marked as coming, and does not answer a press. */
 function VidhiJump({ hymnId, deity, go, lang, label }) {
+  /* the pill is retired everywhere (user, 30 Dec 2026); the rite's text is reached from its own card */
+  return null;
   const L = window.STUTI_L, S = window.STUTI;
   const hymn = hymnId && S && S.hymnById ? S.hymnById(hymnId) : null;
   const ready = !!(hymn && hymn.verses && hymn.verses.length);
