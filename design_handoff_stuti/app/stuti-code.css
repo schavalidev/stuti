@@ -309,7 +309,7 @@
 .gs-head-medal:has(.gs-wm-vrata:empty) { padding-right: 24px; }
 .gs-head-medal { box-sizing: border-box; min-height: 148px; margin-top: 0; padding-left: 60px; }
 /* the back arrow sits in the band, left of the name, not in a strip of its own above it */
-.deity-index:has(.gs-head-medal) > .gs-back, .deity-index > .icon-btn.gs-back:has(+ .gs-head-medal) { position: absolute; top: 40px; left: 10px; z-index: 20; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink-soft, currentColor); }
+.deity-index:has(.gs-head-medal) > .gs-back, .deity-index > .icon-btn.gs-back:has(+ .gs-head-medal) { position: absolute; top: 56px; left: 10px; z-index: 20; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); color: var(--ink-soft, currentColor); }
 /* the band's medallion is the shelf tile's painting, cropped to a disc (user, 30 Dec 2026) */
 .gs-head-medal .gs-wm-tile { overflow: hidden; border-radius: 50%; }
 .gs-head-medal .gs-wm-tile .niche-img { width: 100%; height: 100%; object-fit: cover; }
