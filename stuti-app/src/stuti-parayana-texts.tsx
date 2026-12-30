@@ -29,6 +29,7 @@ const pad = (n: number) => (n < 10 ? "0" + n : String(n));
 const range = (a: number, b: number) => { const o: number[] = []; for (let i = a; i <= b; i++) o.push(i); return o; };
 
 const LBL: Record<string, T3> = {
+  soon: { roman: "Coming soon.", deva: "जल्द आ रहा है।", tel: "త్వరలో వస్తుంది." },
   inOrder: { roman: "The text, in order", deva: "पाठ, क्रम से", tel: "పాఠం, క్రమంగా" },
   day: { roman: "Day {n}", deva: "दिन {n}", tel: "{n}వ రోజు" },
   purvanga: { roman: "Before the reading", deva: "पाठ से पूर्व", tel: "పారాయణకు ముందు" },
@@ -219,6 +220,8 @@ function TextRows({ items, go, lang }: { items: Item[]; go: any; lang: string })
 function ParayanaTexts({ p, go, lang }: { p: any; go: any; lang: string }) {
   const tick = useCatalogueTick();
   const items = React.useMemo(() => orderFor(p.id, lang), [p.id, lang, tick]);
+  /* a pārāyaṇa whose text is still being written into the corpus (user, 30 Dec 2026) */
+  if (p.soon) return (<div className="vr-sect"><p className="vr-para">{lbl("soon", lang)}</p></div>);
   if (!items.some((it) => !("head" in it))) return null;
   return (
     <div className="vr-sect">

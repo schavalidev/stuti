@@ -74,7 +74,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
   if (!p) return null;
   const d = S.deityById[p.deity];
   const font = parFont(lang);
-  const has = { text: !!window.ParayanaTexts, why: !!p.gist, days: !!p.schedules, when: !!p.when, niyama: true };
+  const has = { text: !!window.ParayanaTexts, why: false /* ప్రాశస్త్యం removed (user, 30 Dec 2026) */, days: !!p.schedules, when: !!p.when, niyama: true };
   const tabs = arr.ordered.filter((t) => has[t.id]).sort((x, y) => (x.id === "text" ? -1 : y.id === "text" ? 1 : 0)); /* the text itself is always the first tab (user, 30 Dec 2026) */
   const cur = (tabs.find((t) => t.id === sec) || tabs[0]).id;
 

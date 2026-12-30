@@ -159,6 +159,14 @@ export const STUTI_PARAYANA = (function () {
       when: { roman: "Fridays, Pūrṇimā, Navarātri, and the Śrāvaṇa month.", deva: "शुक्रवार, पूर्णिमा, नवरात्रि, और श्रावण का महीना।", tel: "శుక్రవారాలు, పౌర్ణమి, నవరాత్రులు, శ్రావణ మాసం మంచి రోజులు." },
     },
     {
+      id: "mukapancasati-parayana", deity: "devi", soon: true,
+      name: { roman: "Mūka Pañcaśatī", deva: "मूकपञ्चशती", tel: "మూక పంచశతి" },
+      source: { roman: "Mūka Kavi", deva: "मूक कवि", tel: "మూక కవి" },
+      span: { roman: "500 ślokas · five śatakas", deva: "५०० श्लोक · पाँच शतक", tel: "500 శ్లోకాలు · ఐదు శతకాలు" },
+      tagline: { roman: "Five hundred verses to Kāmākṣī of Kāñcī.", deva: "काञ्ची की कामाक्षी की पाँच सौ श्लोकों में स्तुति।", tel: "కంచి కామాక్షిపై ఐదు వందల శ్లోకాలు." },
+      gist: [],
+    },
+    {
       id: "saundaryalahari-parayana", deity: "devi",
       name: { roman: "Saundaryalaharī", deva: "सौन्दर्यलहरी", tel: "సౌందర్యలహరి" },
       source: { roman: "Ādi Śaṅkarācārya", deva: "आदि शङ्कराचार्य", tel: "ఆది శంకరాచార్యులు" },
