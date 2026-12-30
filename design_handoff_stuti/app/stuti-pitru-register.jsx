@@ -263,7 +263,11 @@ function PitruRegisterView({ go, lang = "deva", backView, embed = false }) {
   const entryFor = (e) => {
     const c = P.clause(e);
     const txt = !c ? "" : lang === "telugu" ? window.STUTI_TRANSLIT.convert(c.deva, "telugu") : lang === "roman" ? c.iast : c.deva;
-    return txt || (e.nr || e.nd || "");
+    if (txt) return txt;
+    /* no clause yet (a gotra still to be written): the name alone, but in the reader's script, not as typed (user, 30 Dec 2026) */
+    const d = e.nd || (P.devaOf ? P.devaOf(e.nr || "") : "");
+    if (d && lang !== "roman") return lang === "telugu" ? STUTI_TRANSLIT.convert(d, "telugu") : d;
+    return e.nr || e.nd || "";
   };
   return (
     /* embed: shown in place on the pitṛ calendar, without its own page head (user, 30 Dec 2026) */

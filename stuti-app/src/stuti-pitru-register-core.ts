@@ -185,6 +185,7 @@ export const STUTI_PITRU = (function () {
      s-es, the aspirates, and doubled vowels. */
   function gFold(x) {
     let s = (x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+    s = s.replace(/o[wu]/g, "au");   /* Gowthama, Goutama → Gautama */
     s = s.replace(/w/g, "v").replace(/sh/g, "s").replace(/[śṣ]/g, "s").replace(/ri/g, "r");
     s = s.replace(/([kgcjtdpb])h/g, "$1").replace(/(.)\1+/g, "$1");
     return s.replace(/[^a-z]/g, "");
@@ -195,8 +196,12 @@ export const STUTI_PITRU = (function () {
     const list = (STUTI_SK && STUTI_SK.GOTRAS) || (SK_CONST && SK_CONST.GOTRAS) || [];
     let hit = list.find((x) => gFold(x[0]) === gFold(g));
     if (!hit && (isDev(g) || isTel(g))) hit = list.find((x) => x[1] === devaOf(g));
+    /* "Gowthamasa", "Harithasa": the spoken genitive ending; match without it (user, 30 Dec 2026) */
+    if (!hit && /sa$/i.test(g)) { const b = g.replace(/sa$/i, ""); hit = list.find((x) => gFold(x[0]) === gFold(b)); }
     if (hit) return { iast: hit[0], deva: hit[1] };
-    return { iast: isDev(g) || isTel(g) ? "" : g, deva: devaOf(g) };
+    /* a gotra not on the list, typed in Roman, is spelt into the script so the line still reads */
+    const rd = isDev(g) || isTel(g) ? devaOf(g) : (TR() && TR().romanToDeva ? TR().romanToDeva(g) : "");
+    return { iast: isDev(g) || isTel(g) ? "" : g, deva: rd };
   }
 
   /* ---- the clause, declined ----
