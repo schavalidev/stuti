@@ -95,9 +95,18 @@ function rowTitle(h: any, lang: string) {
   if (d && lang === "telugu") return d[0];
   if (d && lang === "deva") return d[1];
   const t = String(STUTI_L.hymnTitle(h, lang) || "");
-  const i = t.lastIndexOf(" — ");
-  /* a tail that is only a description ("the order of worship…") is no title */
-  return i > 0 && !/^[a-z]/.test(t.slice(i + 3)) ? t.slice(i + 3) : t;
+  /* compact: the row already carries its number and sits under its book, so only the
+     chapter's own name is shown — the last part after " — ", " – ", ": " or " · ",
+     unless that part is only a number or a description (user, 30 Dec 2026) */
+  let best = t;
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail) || /^(?:దోహా|दोहा|Dohā)/.test(tail)) continue;
+    best = tail;
+  }
+  return best;
 }
 
 function orderFor(id: string, lang: string): Item[] {
