@@ -737,7 +737,7 @@ function HomeA({ go, lang, overlayEl }) {
             const Tag = tappable ? "button" : "div";
             return (
             <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-              <span className="rhb-row-k"><Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />{t(it.key)}</span>
+              <span className="rhb-row-k">{it.key === "limbMasa" ? <MoonPhase phase={vm.pa.phase} size={18} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}{t(it.key)}</span>
               <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                 {it.vals
                   ? it.vals.map((v, i) => (typeof v === "object" && v !== null
@@ -762,7 +762,7 @@ function HomeA({ go, lang, overlayEl }) {
               const Tag = tappable ? "button" : "div";
               return (
               <Tag className={"rhb-row" + (it.caution ? " caution" : "") + (tappable ? " rhb-row-btn" : "")} data-k={it.key} key={it.key} onClick={tappable ? () => (it.open ? openKsh(it.open) : explainRow(it)) : undefined}>
-                <span className="rhb-row-k"><Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />{t(it.key)}</span>
+                <span className="rhb-row-k">{it.key === "limbMasa" ? <MoonPhase phase={vm.pa.phase} size={18} /> : <Icon name={it.key === "limbAyana" ? ayanaIcon(vm.pa.ayana.iast) : it.key === "limbRtu" ? rtuIcon(vm.pa.ritu.iast) : (RHB_ICON[it.key] || "clock")} size={17} />}{t(it.key)}</span>
                 <span className="rhb-row-v" style={it.script ? { fontFamily: sFont(L) } : undefined}>
                   {it.vals
                     ? it.vals.map((v, i) => (typeof v === "object" && v !== null

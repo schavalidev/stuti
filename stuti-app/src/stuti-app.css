@@ -696,6 +696,8 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .ayana-sun.ayana-down { animation: ayanaDown 3.6s ease-in-out infinite; }
 .ayana-sun.ayana-up { animation: ayanaDown 3.6s ease-in-out infinite reverse; }
 @media (prefers-reduced-motion: reduce) { .ayana-sun { animation: none !important; } }
+/* the month's glyph is tonight's moon itself, in its true phase; it does not rock */
+.rhb-row[data-k="limbMasa"] .moonp, .pdrow[data-k="limbMasa"] .moonp { animation: none !important; filter: drop-shadow(0 0 2px rgba(108,127,176,0.45)); }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
