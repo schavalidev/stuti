@@ -284,3 +284,8 @@
   --accent-ink:color-mix(in oklab,var(--pig-indigo,#283A66) 78%,var(--ink));
 }
 [data-theme="night"] .view.lens-olive, [data-theme="night"] .lens-pad.lens-olive { --accent-ink:var(--ink) }
+
+/* the deity page's head borrows the vrata tab's: the medallion sits right of the search */
+.gs-deity-head { position: relative; margin: 4px 0 6px; }
+.gs-deity-head .gs-wm-vrata .emblem-img, .gs-deity-head .gs-wm-vrata img { width: 88%; height: 88%; object-fit: contain; }
+.gs-deity-head .vr-find-side { margin: 0; }

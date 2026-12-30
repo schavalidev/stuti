@@ -363,3 +363,10 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .view.reader .reader-verse-stage .line-off{opacity:1}
 .view.reader .reader-verse-stage .w-next{opacity:1}
 .view.reader .reader-verse-stage .w-now{background:none;box-shadow:none;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+
+/* @design:begin — from here to the matching end is also carried by the design prototype (tools/mirror-to-design.mjs) */
+/* the deity page's head borrows the vrata tab's: the medallion sits right of the search */
+.gs-deity-head { position: relative; margin: 4px 0 6px; }
+.gs-deity-head .gs-wm-vrata .emblem-img, .gs-deity-head .gs-wm-vrata img { width: 88%; height: 88%; object-fit: contain; }
+.gs-deity-head .vr-find-side { margin: 0; }
+/* @design:end */
