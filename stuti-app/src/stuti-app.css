@@ -341,3 +341,17 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .view.reader .flow { padding: 8px 0 34px; background: transparent; border-radius: 0; box-shadow: none; }
 .view.reader .flow .flow-v { padding-left: 8px; padding-right: 8px; }
 .view.reader .flow .flow-v.fl-v-on { margin: 0; padding: 15px 8px 16px; border-radius: 10px; box-shadow: none; background: color-mix(in oklab, var(--accent-soft) 55%, transparent); }
+
+/* @design:begin — from here to the matching end is also carried by the design prototype (tools/mirror-to-design.mjs) */
+/* Sādhana is one colour: every tab and what sits under it in indigo, with
+   japa alone keeping its yellow (user, 30 Dec 2026). The olive of nomulu and
+   the vermilion and moss of the other tabs are retired here. */
+.nitya-bar .lens-pill[data-lens]:not([data-lens="japa"]),
+.lens-pad[data-lens]:not([data-lens="japa"]),
+.lens-pad.lens-olive[data-lens="nomu"] { --lens-pig:var(--pig-indigo,var(--accent)) }
+[data-theme] .view.lens-olive, [data-theme] .lens-pad.lens-olive {
+  --accent:var(--pig-indigo,#283A66);
+  --accent-ink:color-mix(in oklab,var(--pig-indigo,#283A66) 78%,var(--ink));
+}
+[data-theme="night"] .view.lens-olive, [data-theme="night"] .lens-pad.lens-olive { --accent-ink:var(--ink) }
+/* @design:end */

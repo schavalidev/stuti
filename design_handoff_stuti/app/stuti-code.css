@@ -272,3 +272,15 @@
 .reciter-play { width: 50px; height: 50px; box-shadow: var(--shadow-sm), 0 0 0 4px color-mix(in oklab, var(--accent) 16%, transparent); }
 .reciter-step { width: 40px; height: 40px; }
 .reciter-aux { min-width: 52px; padding: 2px; line-height: 1.15; }
+
+/* Sādhana is one colour: every tab and what sits under it in indigo, with
+   japa alone keeping its yellow (user, 30 Dec 2026). The olive of nomulu and
+   the vermilion and moss of the other tabs are retired here. */
+.nitya-bar .lens-pill[data-lens]:not([data-lens="japa"]),
+.lens-pad[data-lens]:not([data-lens="japa"]),
+.lens-pad.lens-olive[data-lens="nomu"] { --lens-pig:var(--pig-indigo,var(--accent)) }
+[data-theme] .view.lens-olive, [data-theme] .lens-pad.lens-olive {
+  --accent:var(--pig-indigo,#283A66);
+  --accent-ink:color-mix(in oklab,var(--pig-indigo,#283A66) 78%,var(--ink));
+}
+[data-theme="night"] .view.lens-olive, [data-theme="night"] .lens-pad.lens-olive { --accent-ink:var(--ink) }
