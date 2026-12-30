@@ -45,6 +45,22 @@ export function useIsAdmin(signedInId: string | null) {
   return ok;
 }
 
+/* A correction report quotes the held paragraph ("paragraph: …") and lists the
+   words the reader marked ("words: a | b"); show those words marked inside
+   the paragraph so the wrong place is seen at a glance. */
+function Body({ text }: { text: string }) {
+  const wm = text.match(/(?:^|[\n·] ?)words: ([^\n·]+)/);
+  if (!wm) return <>{text}</>;
+  const marks = new Set(wm[1].split(" | ").map(x => x.trim()).filter(Boolean));
+  return <>{text.split("\n").map((line, li) => {
+    const pm = line.match(/^paragraph: (.*)$/);
+    const out = pm
+      ? <>{"paragraph: "}{pm[1].split(" ").map((tok, i) => <React.Fragment key={i}>{i ? " " : ""}{marks.has(tok) ? <mark className="fbi-mark">{tok}</mark> : tok}</React.Fragment>)}</>
+      : line;
+    return <React.Fragment key={li}>{li ? "\n" : ""}{out}</React.Fragment>;
+  })}</>;
+}
+
 export function FeedbackInbox({ lang }: { lang: string }) {
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<Status>("new");
@@ -104,7 +120,7 @@ export function FeedbackInbox({ lang }: { lang: string }) {
                 <b>{it.subject || it.kind}</b>
                 <span>{when(it.created_at)}{it.platform ? " · " + it.platform : ""}{it.build ? " · " + it.build : ""}{it.user_id ? " · " + w("signed", lang) : ""}</span>
               </div>
-              <div className="fbi-body">{it.body}</div>
+              <div className="fbi-body"><Body text={it.body} /></div>
               <div className="fbi-acts">
                 {it.status !== "seen" && <button className="dana-later" onClick={() => mark(it.id, "seen")}>{w("mkSeen", lang)}</button>}
                 {it.status !== "done" && <button className="dana-later" onClick={() => mark(it.id, "done")}>{w("mkDone", lang)}</button>}
