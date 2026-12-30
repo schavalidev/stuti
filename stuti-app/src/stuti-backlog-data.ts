@@ -135,7 +135,7 @@ export const STUTI_BACKLOG_EXTRA = (function () {
       rule: { roman: "The two days after Makara Saṅkrānti", deva: "मकर सङ्क्रान्ति के बाद के दो दिन", tel: "మకర సంక్రాంతి తరువాతి రెండు రోజులు" },
       find: (y) => { try { const d = P().sankrantiDay(y, 9); if (!d) return null; const b = new Date(d); b.setDate(b.getDate() + 1); return b; } catch (e) { return null; } } }),
     R("shakambhari-purnima", PU, 14, "devi", "parva", "Pauṣa Pūrṇimā · Śākambharī Jayantī", "पौष पूर्णिमा · शाकम्भरी जयन्ती", "పుష్య పౌర్ణమి · శాకంభరీ జయంతి"),
-    R("sakata-caturthi", PU, 18, "ganesha", "vratam", "Sakaṭa Caturthī", "सकट चौथ", "సకట చతుర్థి", { kala: "moonrise" }),
+    /* Sakaṭa Caturthī removed (user, 30 Dec 2026): a North Indian name for the Saṅkaṭahara Caturthī the pañcāṅga already marks every month */
     /* Māgha */
     R("magha-snana", MG, 0, "vishnu", "seasonal", "Māgha Snāna", "माघ स्नान", "మాఘ స్నానం", { days: 30, wholeMonth: true, quiet: true,
       rule: { roman: "Every dawn of Māgha", deva: "माघ के प्रत्येक प्रातः", tel: "మాఘమాసంలో ప్రతి వేకువ" },
