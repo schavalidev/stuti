@@ -924,7 +924,8 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .vara-photo.vara-6 { object-fit: contain; }
 @keyframes varaTurn { to { transform: rotate(360deg); } }
 .jc-rows > * { position: relative; }
-.jc-pic { position: absolute; right: 8px; bottom: 6px; width: 62px; height: 62px; object-fit: contain; pointer-events: none; }
+.jc-pic { position: absolute; right: 6px; top: 6px; bottom: 6px; height: calc(100% - 12px); width: 34%; object-fit: contain; object-position: right center; pointer-events: none; }
+.jc-rows > *:has(.jc-pic) { padding-right: 36% !important; }
 .daily-row-graha { width: 38px; height: 38px; object-fit: contain; flex: none; margin-right: 4px; }
 /* @design:end */
 
