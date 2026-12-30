@@ -560,6 +560,8 @@ export const STUTI_L = (function () {
     tithiNudges:   { roman: "Also on the days the pañcāṅga marks", deva: "पञ्चाङ्ग के विशेष दिनों पर भी", telugu: "పంచాంగ విశేష దినాల్లో కూడా" },
     plusTithiDays: { roman: "and pañcāṅga days", deva: "और पञ्चाङ्ग के विशेष दिन", telugu: "పంచాంగ విశేష దినాల్లోనూ" },
     tarpanaNudges: { roman: "Tarpaṇa days", deva: "तर्पण के दिन", telugu: "తర్పణ దినాలు" },
+    dipaNudges:    { roman: "Kārtika lamp", deva: "कार्तिक दीप", telugu: "కార్తిక దీపం" },
+    dipaNote:      { roman: "In Kārtika, a bell before sunrise and after sunset to light the lamp.", deva: "कार्तिक मास में, सूर्योदय से पहले और सूर्यास्त के बाद दीप जलाने की घंटी।", telugu: "కార్తిక మాసంలో సూర్యోదయానికి ముందు, సూర్యాస్తమయం తర్వాత దీపం వెలిగించమని గుర్తు చేస్తుంది." },
     tarpanaNote:   { roman: "Pitṛ tarpaṇam every amāvāsyā, and the yama and bhīṣma days. The card appears either way — this is only the bell.",
                      deva: "प्रत्येक अमावस्या को पितृ तर्पणम्, और यम और भीष्म के दिन। कार्ड दोनों स्थितियों में दिखता है — यह केवल सूचना है।",
                      telugu: "ప్రతి అమావాస్య నాడు పితృ తర్పణం, అలాగే యమ, భీష్మ దినాలు. కార్డు ఎలాగైనా కనిపిస్తుంది — ఇది సూచన మాత్రమే." },

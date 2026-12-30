@@ -334,6 +334,32 @@ export const STUTI_CUES = (function () {
       } catch (e) {}
     }
 
+    /* Kārtika (Dāmodara māsa): a lamp before sunrise and after sunset, every
+       day of the month. Opt-in, like the tarpaṇa bell (user, 30 Dec 2026). */
+    if (r.dipa && SY && ctx.place) {
+      try {
+        const V = ctx.engines.vrata, v = V && V.byId && V.byId["kartika-dipa-damodara"];
+        if (v) {
+          for (let off = 0; off <= 1; off++) {
+            const day = new Date(now.getFullYear(), now.getMonth(), now.getDate() + off);
+            const inK = [day.getFullYear() - 1, day.getFullYear()].some((y) => {
+              let st = null; try { st = v.find(y); } catch (e) {}
+              if (!st) return false;
+              const s0 = new Date(st.getFullYear(), st.getMonth(), st.getDate());
+              const n = V.spanDays ? V.spanDays(v, s0) : (v.days || 30);
+              return day >= s0 && day < new Date(s0.getFullYear(), s0.getMonth(), s0.getDate() + n);
+            });
+            if (!inK) continue;
+            SY.kalas(day, ctx.place).forEach((k) => {
+              if (k.id !== "pratah" && k.id !== "sayam") return;
+              const at = SY.whenLocal(day, k.id === "pratah" ? k.hinge - 48 : k.hinge, ctx.place);
+              if (at > now && !inQuiet(at, q)) out.push(stamp({ id: "dipa-" + k.id + "-" + dayKey(day), kind: "dipa", at: at, ref: k.id }));
+            });
+          }
+        }
+      } catch (e) {}
+    }
+
     if (r.on) {
       const [h, m] = (r.time || "06:00").split(":").map(Number);
       for (let off = 0; off <= 1; off++) {

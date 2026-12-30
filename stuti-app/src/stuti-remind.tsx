@@ -316,6 +316,11 @@ function RemindSheet({ lang = "deva", onClose }) {
               <span className="rm-switch"><i /></span>
             </button>
             <p className="rm-note" style={{ margin: "8px 2px 0" }}>{L.t("tarpanaNote", lang)}</p>
+            <button className={"rm-toggle" + (r.dipa ? " on" : "")} onClick={() => set({ dipa: !r.dipa })} role="switch" aria-checked={!!r.dipa}>
+              <span>{L.t("dipaNudges", lang)}</span>
+              <span className="rm-switch"><i /></span>
+            </button>
+            <p className="rm-note" style={{ margin: "8px 2px 0" }}>{L.t("dipaNote", lang)}</p>
           </RemindGroup>
 
           <RemindGroup cap={L.t("remindSandhya", lang)} note={L.t("cueMirrorSandhya", lang)}>

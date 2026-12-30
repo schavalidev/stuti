@@ -193,6 +193,9 @@ export const STUTI_NUDGE = (function () {
           if (A && d) { const left = A.remaining(it.ref, d, lg); if (left.length) text = text + "\n" + left.slice(0, 3).join(" · "); }
         } catch (e) {}
       }
+    } else if (cue.kind === "dipa") {
+      const T = { roman: "Kārtika Dīpam", deva: "कार्तिक दीप", telugu: "కార్తిక దీపం" }, X = cue.ref === "pratah" ? { roman: "Light the lamp before sunrise.", deva: "सूर्योदय से पहले दीप जलाएँ।", telugu: "సూర్యోదయానికి ముందు దీపం వెలిగించండి." } : { roman: "Light the lamp after sunset.", deva: "सूर्यास्त के बाद दीप जलाएँ।", telugu: "సూర్యాస్తమయం తర్వాత దీపం వెలిగించండి." };
+      title = (lg === "telugu" ? T.telugu : lg === "deva" ? T.deva : T.roman); text = (lg === "telugu" ? X.telugu : lg === "deva" ? X.deva : X.roman);
     } else if (cue.kind === "tarpana") {
       /* the rite and its window in one line — what to do, and by when */
       const rt = cue.rite || {}, nm = rt.name || {};
