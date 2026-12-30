@@ -627,6 +627,11 @@ function CalendarView({ go, lang = "deva" }) {
             </div>
             {nextTarp && (
               <button className="cal-pit-nextrow" onClick={() => jumpTo(nextTarp.date)}>
+                {/* a calendar leaf: the month over the day (user, 30 Dec 2026) */}
+                <span className="cal-leaf" aria-hidden="true">
+                  <span className="cal-leaf-m" style={{ fontFamily: calFont(lang) }}>{nextTarp.date.toLocaleDateString(dateLocale, { month: "short" })}</span>
+                  <span className="cal-leaf-d">{nextTarp.date.getDate()}</span>
+                </span>
                 <span className="cal-pit-nextbody">
                   <span className="eyebrow">{piT("nextCap", lang)}</span>
                   <span className="cal-pit-nextname" style={{ fontFamily: calFont(lang) }}>{nameOf(nextTarp.name)}</span>
