@@ -278,6 +278,12 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
      only the Paurāṇika and Tāntrika sūktas stay under సాధారణ */
   const SK_FIX = { "pitr/04": "rigveda", "pitr/03": "madhyandina", "devi/lakshmi/06": "rigveda",
     "devi/durga/19": "taittiriya", "devi/durga/39": "rigveda", "devi/durga/42": "rigveda" };
+  /* every Ṛgveda sūkta names its place and śākhā alike (user, 30 Dec 2026) */
+  const SK_TITLE = {
+    "devi/lakshmi/06": { roman: "Śrī Sūktam (Ṛgveda Khila, Śākala)", deva: "श्री सूक्तम् (ऋग्वेद खिल, शाकल)", tel: "శ్రీ సూక్తం (ఋగ్వేద ఖిలం, శాకలం)" },
+    "veda/rigveda/01": { roman: "Agni Sūktam (Ṛgveda 1.1, Śākala)", deva: "अग्नि सूक्तम् (ऋग्वेद 1.1, शाकल)", tel: "అగ్ని సూక్తం (ఋగ్వేదం 1.1, శాకలం)" },
+    "pitr/04": { roman: "Pitṛ Sūktam (Ṛgveda 10.15, Śākala)", deva: "पितृ सूक्तम् (ऋग्वेद 10.15, शाकल)", tel: "పితృ సూక్తం (ఋగ్వేదం 10.15, శాకలం)" } };
+  const skTitle = (h) => { const t = typeKey === "Sūkta" && (SK_TITLE[h.corpus] || (/Pitṛ/.test(h.title || "") && /Ṛgved/.test(h.title || "") && SK_TITLE["pitr/04"])); return t ? (lang === "telugu" ? t.tel : lang === "deva" ? t.deva : t.roman) : L.hymnTitle(h, lang); };
   const skOf = (h) => (/Pitṛ/.test(h.title || "") && /Ṛgved/.test(h.title || "") ? "rigveda" : null) || SK_FIX[h.corpus] || h.sakha || SK_FIX[h.id] || null;
   const sakhas = SK_ORDER.filter((k) => hymns.some((h) => skOf(h) === k));
   const hasOther = hymns.some((h) => !skOf(h) || SK_ORDER.indexOf(skOf(h)) < 0);
@@ -319,7 +325,7 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
               <div className={"gs-en" + (h.catalog ? " soon" : "")}>
                 <button className="gs-main" onClick={() => go("reader", { deity: h.deity, hymn: h.id, from: "browse" })}>
                   <span className="gs-no" style={{ fontFamily: L.font(lang) }}>{i + 1}</span>
-                  <span className="gs-ti"><span className="gs-d" style={{ fontFamily: L.font(lang) }}>{L.hymnTitle(h, lang)}</span></span>
+                  <span className="gs-ti"><span className="gs-d" style={{ fontFamily: L.font(lang) }}>{skTitle(h)}</span></span>
                   <span className="gs-dl" />
                   {h.catalog && <span className="gs-vc">{L.t("soon", lang)}</span>}
                 </button>
