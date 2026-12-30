@@ -352,12 +352,8 @@ function YearGlyph({ year, month, date, lang }) {
     let n = "";
     try { n = new Date(d.getFullYear(), d.getMonth() + 1, 1).toLocaleDateString(loc, { month: "long" }); } catch (e) { n = String(((d.getMonth() + 1) % 12) + 1); }
     return (
-      <span className="mflip" aria-hidden="true">
-        <span className="mflip-ring" />
-        {/* a blank leaf, no month written on it (user, 30 Dec 2026) */}
-        <span className="mflip-pg mflip-next" />
-        <span className="mflip-pg mflip-cur" />
-      </span>
+      /* the calendar icon of the bottom bar (user, 30 Dec 2026) */
+      <span className="mflip mcal" aria-hidden="true"><Icon name="calendar" size={24} /></span>
     );
   }
   return (
