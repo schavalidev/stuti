@@ -9,6 +9,52 @@ const { useState: useStateLb, useEffect: useEffectLb } = React;
 /* pick a field from a {roman,deva,tel} triplet for the reading script */
 /* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
 const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
+/* a Rāmāyaṇa sarga's small line names its kāṇḍa, so the six first sargas can be
+   told apart (user, 30 Dec 2026) */
+const SR_KANDA = {
+  balakanda: ["Bālakāṇḍa", "बालकाण्ड", "బాలకాండ"],
+  ayodhyakanda: ["Ayodhyākāṇḍa", "अयोध्याकाण्ड", "అయోధ్యాకాండ"],
+  aranyakanda: ["Araṇyakāṇḍa", "अरण्यकाण्ड", "అరణ్యకాండ"],
+  kishkindhakanda: ["Kiṣkindhākāṇḍa", "किष्किन्धाकाण्ड", "కిష్కింధాకాండ"],
+  sundarakanda: ["Sundarakāṇḍa", "सुन्दरकाण्ड", "సుందరకాండ"],
+  yuddhakanda: ["Yuddhakāṇḍa", "युद्धकाण्ड", "యుద్ధకాండ"],
+  uttarakanda: ["Uttarakāṇḍa", "उत्तरकाण्ड", "ఉత్తరకాండ"],
+};
+function srRest(rest, h, lang) {
+  /* Tulasīdāsa's Sundarakāṇḍa names its work, so it is not taken for Vālmīki's */
+  if (/^rama\/sundarkand\//.test((h && (h.corpus || h.id)) || "")) {
+    const w = lang === "telugu" ? "రామచరితమానస్" : lang === "deva" ? "रामचरितमानस" : "Rāmacaritamānasa";
+    return rest && rest.indexOf(w) === -1 ? w + " · " + rest : (rest || w);
+  }
+  const m = /^rama\/valmiki_([a-z]+)\//.exec((h && (h.corpus || h.id)) || "");
+  const k = m && SR_KANDA[m[1]];
+  if (!k) return rest;
+  /* Vālmīki's kāṇḍas name the poet, as the Mānasa rows name theirs (user, 30 Dec 2026) */
+  const name = (lang === "telugu" ? "వాల్మీకి " + k[2] : lang === "deva" ? "वाल्मीकि " + k[1] : "Vālmīki " + k[0]);
+  if (!rest) return name;
+  if (rest.indexOf(name) !== -1 || /k[aā]ṇḍa|కాండ|काण्ड/i.test(rest)) return rest;
+  return name + " · " + rest;
+}
+
+function srSplit(t) {
+  const full = String(t || "");
+  let best = full;
+  for (const sep of [" — ", " – ", ": ", " · "]) {
+    const i = best.lastIndexOf(sep);
+    if (i <= 0) continue;
+    const tail = best.slice(i + sep.length).trim();
+    if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
+    best = tail;
+  }
+  const c = best.indexOf(",");
+  const name = c > 0 ? best.slice(0, c) : best;
+  if (name === full) return [full, ""];
+  const at = full.lastIndexOf(best);
+  const before = full.slice(0, at).replace(/\s*[—–:·]\s*$/, "");
+  const gloss = c > 0 ? best.slice(c + 1).trim() : "";
+  return [name, [before, gloss].filter(Boolean).join(" · ")];
+}
+
 function pick3(o, lang) {
   if (!o) return "";
   return lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman) : o.roman;
@@ -29,7 +75,7 @@ function HymnRow({ h, go, lang, showSeal = true, i = 0, from = "browse" }) {
       <button className="hymn-card-main search-result" onClick={open}>
         {showSeal && d && <Seal d={d} size={40} />}
         <div className="search-result-body">
-          <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{titleParts(L.hymnTitle(h, lang))[0]}</div>{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
+          <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[0]}</div>{srRest(srSplit(titleParts(L.hymnTitle(h, lang))[0])[1], h, lang) && <div className="hymn-card-sr-rest" style={{ fontFamily: font }}>{srRest(srSplit(titleParts(L.hymnTitle(h, lang))[0])[1], h, lang)}</div>}{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
           <div className="hymn-card-meta">
             {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
             <span>{window.STUTI_LIB.typeLabel(h.type, lang)}</span>
