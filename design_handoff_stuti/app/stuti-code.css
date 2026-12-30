@@ -711,6 +711,13 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 @keyframes diyaGlow { 0%,100% { opacity: .25; } 50% { opacity: .5; } }
 .diya-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: diyaFlicker 1.6s ease-in-out infinite; }
 .diya-glow { animation: diyaGlow 2.4s ease-in-out infinite; }
-.rhb-row[data-k="yoga"], .pdrow[data-k="limbYoga"] { --rhb-c: #E39A1E; }
 .rhb-row[data-k="moonrise"], .rhb-row[data-k="moonset"], .pdrow[data-k="moonrise"], .pdrow[data-k="moonset"] { --rhb-c: #6C7FB0; }
 @media (prefers-reduced-motion: reduce) { .diya-flame, .diya-glow { animation: none !important; } }
+/* Rāhu's shadow crosses the sun; durmuhūrta's warning pulses */
+@keyframes rahuCross { 0% { transform: translateX(-13px); } 45%,55% { transform: translateX(0); } 100% { transform: translateX(13px); } }
+@keyframes durPulse { 0%,100% { transform: scale(1); opacity: .85; } 50% { transform: scale(1.14); opacity: 1; } }
+.rahu-shadow { animation: rahuCross 6s ease-in-out infinite; }
+.rahu-corona { transform-box: view-box; transform-origin: 12px 12px; animation: rhbSpin 20s linear infinite; opacity: .6; }
+.rhb-row[data-k="rahuKala"] .rhb-row-g svg, .pdrow[data-k="rahu"] .pdrow-g svg { animation: none !important; }
+.rhb-row[data-k="durmuhurta"] .rhb-row-g svg, .pdrow[data-k="durmuhurta"] .pdrow-g svg { animation: durPulse 1.8s ease-in-out infinite !important; transform-origin: 50% 50%; }
+@media (prefers-reduced-motion: reduce) { .rahu-shadow, .rahu-corona, .rhb-row[data-k="durmuhurta"] svg, .pdrow[data-k="durmuhurta"] svg { animation: none !important; } }
