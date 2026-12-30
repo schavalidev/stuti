@@ -7,6 +7,8 @@
 const { useState: useStateLb, useEffect: useEffectLb } = React;
 
 /* pick a field from a {roman,deva,tel} triplet for the reading script */
+/* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
+const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
 function pick3(o, lang) {
   if (!o) return "";
   return lang === "telugu" ? (o.tel || o.roman) : lang === "deva" ? (o.deva || o.roman) : o.roman;
@@ -27,7 +29,7 @@ function HymnRow({ h, go, lang, showSeal = true, i = 0, from = "browse" }) {
       <button className="hymn-card-main search-result" onClick={open}>
         {showSeal && d && <Seal d={d} size={40} />}
         <div className="search-result-body">
-          <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{L.hymnTitle(h, lang)}</div>
+          <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{titleParts(L.hymnTitle(h, lang))[0]}</div>{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
           <div className="hymn-card-meta">
             {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
             <span>{window.STUTI_LIB.typeLabel(h.type, lang)}</span>

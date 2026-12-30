@@ -49,6 +49,8 @@ const LENS_FROM_LABEL = { "Deity": "deity", "Type": "type" };
    URL — Stuti.html#nitya, #library, #calendar — so a link from the website (or
    a link a reciter sends) opens the screen it means. Unknown hashes fall
    through to the home rather than erroring. */
+/* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
+const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
 function hashView() { return STUTI_ROUTE.view(); }
 /* brand wordmark + auspicious mark, per reading script */
 const BRAND_SCRIPT = { deva: "नित्यानुष्ठानम्", telugu: "నిత్యానుష్ఠానం" };
@@ -278,7 +280,7 @@ function SearchView({ go, lang = "deva", backView = "browse", weekday, voice = f
                         <button className="hymn-card-main search-result" onClick={() => openHymn(h)}>
                           {d && <Seal d={d} size={40} />}
                           <div className="search-result-body">
-                            <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{L.hymnTitle(h, lang)}</div>
+                            <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{titleParts(L.hymnTitle(h, lang))[0]}</div>{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
                             <div className="hymn-card-meta">
                               {d && <React.Fragment><span>{L.name(d, lang)}</span><span className="dot" /></React.Fragment>}
                               <span>{STUTI_LIB.typeLabel(h.type, lang)}</span>

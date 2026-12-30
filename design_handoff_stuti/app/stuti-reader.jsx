@@ -7,6 +7,8 @@
 const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = React;
 
 /* the title + font for the reader's chosen script */
+/* a title's trailing (śākhā, place) goes in small print beneath the name (user, 30 Dec 2026) */
+const titleParts = (t) => { const m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(String(t || "")); return m ? [m[1], m[2]] : [t, null]; };
 function hymnTitle(h, lang) {
   return lang === "telugu" ? (h.tel || h.title)
        : lang === "deva"   ? (h.deva || h.title)
@@ -434,7 +436,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
           <button className="gs-main" onClick={() => go("reader", { hymn: h.id, deity: deity.id, from: "deity", ret: backView })}>
             <span className="gs-no" style={{ fontFamily: indexFont }}>{no}</span>
             <span className="gs-ti">
-              <span className="gs-d" style={{ fontFamily: indexFont }}>{hymnTitle(h, lang)}</span>
+              <span className="gs-d" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[0]}</span>{titleParts(hymnTitle(h, lang))[1] && <span className="gs-sk" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[1]}</span>}
             </span>
             <span className="gs-dl" />
             {h.catalog && <span className="gs-vc">{L.t("soon", lang)}</span>}
