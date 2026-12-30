@@ -92,13 +92,13 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
               <div className="deity-hero-epithet">{parP(p.source, lang)}</div>
             </div>
-            {window.VidhiJump && <window.VidhiJump hymnId={p.vidhiText} deity={p.deity} go={go} lang={lang} />}
           </div>
           <p className="deity-hero-line">{parP(p.tagline, lang)}</p>
           <div className="vr-meta">
             <span>{parP(p.span, lang)}</span>
           </div>
         </header>
+        {window.VidhiJump && <window.VidhiJump hymnId={p.vidhiText} deity={p.deity} go={go} lang={lang} />}
 
         <div className="lensbar pr-tabs">
           <div className="lensbar-track">
