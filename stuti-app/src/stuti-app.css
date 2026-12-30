@@ -429,4 +429,6 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .hymn-list-plain .hymn-card:last-child { border-bottom: none; }
 .hymn-list-plain .hymn-card-main { padding-top: 10px; padding-bottom: 10px; }
 .hymn-list-plain .hymn-card-lead { font-size: 17px !important; }
+/* one colour for every deity's title in a list of texts; no deity is told apart by colour (user, 30 Dec 2026) */
+.hymn-card .hymn-card-lead { color: var(--ink) !important; }
 /* @design:end */
