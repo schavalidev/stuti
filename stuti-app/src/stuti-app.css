@@ -379,4 +379,10 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head-medal .gs-wm-vrata { top: 50%; transform: translateY(-50%); }
 .gs-head-medal .gs-rule { display: none; }
 .gs-head-medal .gs-name { margin: 0; line-height: 1.1; }
+/* a band across the page, as the vrata tab draws it: lighter paper between two
+   darker strips, edge to edge (user, 30 Dec 2026) */
+.gs-head-medal { background: var(--bg); margin-left: -18px; margin-right: -18px; padding-left: 24px; padding-right: 146px;
+  border-top: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); border-bottom: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); }
+.gs-head-medal .gs-wm-vrata { right: 18px; width: 104px; height: 104px; }
+.gs-head-medal { box-sizing: border-box; min-height: 148px; margin-top: 24px; }
 /* @design:end */
