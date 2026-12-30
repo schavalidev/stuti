@@ -895,6 +895,9 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .cal-mine-item .tt-pinda { width: 34px; height: 34px; }
 /* an ābdikam's leaf: the piṇḍas on a leaf behind the day (user, 30 Dec 2026) */
 .cal-leaf.is-pinda .cal-leaf-d { background: linear-gradient(rgba(255,250,240,.45), rgba(255,250,240,.45)), url("/emblems/abdikam-pinda.png") center 60% / 135% auto no-repeat; font-weight: 700; color: #3a2a1e; text-shadow: 0 0 4px #fffaf0, 0 0 2px #fffaf0; }
+.tt-who-pinda { position: relative; }
+.tt-who-img { position: absolute; left: 8px; bottom: 6px; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; mix-blend-mode: multiply; pointer-events: none; z-index: 1; }
+.tt-who-pinda input { padding-left: 56px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

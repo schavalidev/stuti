@@ -304,8 +304,10 @@ function TithiSheet({ lang = "deva", rec, seedDate, onClose }) {
               ))}
             </div>
             {kind === "shraddha" && <p className="fb-hint">{ttT("shraddhaNote", lang)}</p>}
-            <label className="acc-field" style={{ marginTop: 14 }}>
+            <label className={"acc-field" + (kind === "shraddha" ? " tt-who-pinda" : "")} style={{ marginTop: 14 }}>
               <span>{ttT("who", lang)}</span>
+              {/* an ābdikam's name box carries the piṇḍas on a leaf (user, 30 Dec 2026) */}
+              {kind === "shraddha" && <img className="tt-who-img" src="emblems/abdikam-pinda.png" alt="" aria-hidden="true" />}
               {/* one box per name (user, 30 Dec 2026): English letters are spelt into the script; Telugu or Hindi typed stands as written */}
               <input value={scriptKey && nmOwn[scriptKey] ? nm[scriptKey] : nm.roman}
                 style={{ fontFamily: scriptKey && nmOwn[scriptKey] ? NM_FONT[scriptKey] : "var(--font-ui)" }}
