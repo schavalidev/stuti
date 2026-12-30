@@ -25,9 +25,9 @@ function JanmaCals({ items, lang }) {
           <button key={x.id} type="button" className={"jc-item" + (open === x.id ? " on" : "")} aria-expanded={open === x.id} aria-label={x.name}
             onClick={() => setOpen(open === x.id ? null : x.id)}>
             <span className="jc-cal">
-              <span className="jc-day">{x.date ? String(x.date.getDate()) : "\u2014"}</span>
-              <span className="jc-month" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "short" }) : ""}</span>
               <span className="jc-year">{x.date ? String(x.date.getFullYear()) : ""}</span>
+              <span className="jc-day">{(x.date ? String(x.date.getDate()).padStart(2, "0") : "\u2014\u2014").split("").map((c, i) => <span key={i} className="jc-digit">{c}</span>)}</span>
+              <span className="jc-month" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "long" }) : ""}</span>
             </span>
           </button>
         ))}

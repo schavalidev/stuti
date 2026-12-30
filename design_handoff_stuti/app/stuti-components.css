@@ -4574,17 +4574,17 @@ button.set-row:active{transform:scale(.99)}
 /* janma dinams under the deity's title: a date leaf with its name beside it */
 .jc{margin:8px 0 4px}
 .jc-strip{display:flex;flex-wrap:wrap;gap:10px;padding:2px 0}
-/* a date as a modern digital plate: a large figure, month over year beside it,
-   on the deity's own colour with a soft glow and a sheen across the top */
-.jc-item{border-radius:16px;color:var(--surface);transition:transform 120ms var(--ease-out)}
+/* a date as a flip clock shows it: dark leaf, gold figures split at the hinge,
+   year above and month below, a hairline of the deity's colour underfoot */
+.jc-item{border-radius:14px;transition:transform 120ms var(--ease-out)}
 .jc-item:active{transform:scale(.96)}
-.jc-cal{position:relative;overflow:hidden;display:grid;grid-template-columns:auto auto;align-content:center;align-items:center;column-gap:8px;padding:8px 14px 8px 12px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--accent-ink));box-shadow:0 8px 18px -10px var(--accent-ink),inset 0 1px 0 rgba(255,255,255,.28);font-variant-numeric:tabular-nums;text-align:left}
-.jc-cal::before{content:"";position:absolute;left:0;right:0;top:0;height:50%;background:linear-gradient(rgba(255,255,255,.14),rgba(255,255,255,.04));border-bottom:1px solid rgba(0,0,0,.14);pointer-events:none}
-.jc-cal > span{position:relative}
-.jc-day{grid-row:1 / span 2;min-width:36px;text-align:center;font-family:var(--font-ui);font-size:2rem;font-weight:700;line-height:1.1;letter-spacing:-.02em}
-.jc-month{grid-column:2;grid-row:1;font-size:.875rem;font-weight:700;line-height:1.3}
-.jc-year{grid-column:2;grid-row:2;font-size:.75rem;letter-spacing:.14em;opacity:.8;line-height:1.3}
-.jc-item.on .jc-cal{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent),0 8px 18px -10px var(--accent-ink)}
+.jc-cal{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:86px;padding:7px 9px 8px;border-radius:14px;background:linear-gradient(160deg,#3A2D22,#1D1510);box-shadow:0 10px 20px -12px rgba(29,21,16,.8),inset 0 1px 0 rgba(255,255,255,.14),inset 0 -3px 0 var(--accent);font-variant-numeric:tabular-nums}
+.jc-year{font-size:.6875rem;letter-spacing:.32em;margin-right:-.32em;color:#F7EADC;opacity:.65;line-height:1.3}
+.jc-day{display:flex;gap:3px}
+.jc-digit{position:relative;display:grid;place-items:center;width:28px;height:40px;border-radius:6px;background:linear-gradient(#4A3A2C 0 50%,#35291F 50% 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 2px 3px rgba(0,0,0,.45);font-family:var(--font-ui);font-size:1.75rem;font-weight:700;line-height:1;color:var(--leaf-gold-2)}
+.jc-digit::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55)}
+.jc-month{font-size:.8125rem;font-weight:700;color:#F7EADC;line-height:1.35}
+.jc-item.on .jc-cal{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--leaf-gold-2),inset 0 -3px 0 var(--accent)}
 .jc .gj-rows{padding:0}
 .jc .gj-row{display:block}
 .gs-head-medal .gs-count{display:block;margin:4px 0 0}
