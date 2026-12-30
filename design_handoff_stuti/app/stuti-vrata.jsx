@@ -574,17 +574,14 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
 
   return (
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
-      <div className="topbar">
-        <button className="icon-btn" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
-        <div style={{ width: 50 }} />
-      </div>
       <div className="lens-pad">
         <header className="vr-hero">
           <div className="deity-hero-row">
-            <Seal d={d} size={56} />
+            {/* back beside the band, as on the pārāyaṇa page (user, 31 Dec 2026) */}
+            <button className="icon-btn hero-back" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
+            <Seal d={d} size={104} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
-              <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
             </div>
             {/* the day as a plain round medallion at the band's right end: month, day, year; the countdown under it (user, 30 Dec 2026) */}
             {date && (
@@ -598,6 +595,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
             )}
             {window.VidhiJump && !isEk && !isPur && window.vidhiReady && window.vidhiReady(v.vidhiText) && <window.VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
           </div>
+          <div className="par-meta-line">{vp3(vRule(v), lang)}</div>
           <p className="deity-hero-line">{vp3(v.tagline, lang)}</p>
           {window.KeepSpan && window.STUTI_KEEP.spanOf(v.id) && <window.KeepSpan vrataId={v.id} lang={lang} />}
           <div className="vr-meta">

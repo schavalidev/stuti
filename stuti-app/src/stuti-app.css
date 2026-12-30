@@ -1153,6 +1153,14 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .par-meta-line { text-align: left !important; padding-left: 6px !important; }
 /* the title pill as a contrasting card on the cream page (user, 31 Dec 2026) */
 .view .vr-hero:has(.hero-back) .deity-hero-row::before { background: #f3e6cf !important; box-shadow: 0 2px 8px rgba(90,60,25,0.14) !important; }
+/* vrata band, same as pārāyaṇa but full width for the date medallion (user, 31 Dec 2026) */
+.view .vr-hero:has(.hero-back):has(.vr-medal) .deity-hero-row { width: 100% !important; }
+.view .vr-hero:has(.hero-back):has(.vr-medal) .deity-hero-text { flex: 1 1 auto !important; min-width: 0; padding-right: 6px; }
+.view .vr-hero:has(.hero-back):has(.vr-medal) .deity-hero-name { white-space: normal; word-break: normal; }
+.view .vr-hero:has(.hero-back) .hero-back { position: static !important; flex: 0 0 30px !important; width: 30px !important; min-width: 30px !important; height: 30px !important; }
+.view .vr-hero:has(.hero-back):has(.vr-medal) .vr-medal { margin-right: 6px; }
+.view .vr-hero:has(.hero-back):has(.vr-medal) .vr-medal { margin-right: 10px !important; }
+.view .vr-hero:has(.hero-back):has(.vr-medal) .hero-back { margin-left: 4px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
