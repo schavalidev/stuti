@@ -1250,6 +1250,26 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.par-head .par-one { white-space: normal !important; overflow: visible; text-overflow: clip; }
 .par-one .par-bit { white-space: nowrap; }
 .view .vr-hero.par-head .deity-hero-text { padding-right: 44px !important; }
+/* app-wide rule: text wraps on narrow screens, never cut with an ellipsis or clamped (user, 31 Dec 2026) */
+.rd-follow-heard,
+.gs-head-medal .gs-name,
+.jc-foot,
+.rhb-rows .rhb-row-v,
+.rd-tb-gloss,
+.topbar-title,
+.masa-tile-greg,
+.limb-sub,
+.resume-title,
+.pstep-recite span,
+.vow-tithi-grid .vow-opt,
+.sel-value,
+.md-name,
+.set-field .set-dd-face .set-opt-name,
+.rd-find-t,
+.masa-detail-page .md-row-tx span,
+.rd-occ-name { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
+.reader-topbar-name,
+.thread-strip-note>span { display: block !important; -webkit-line-clamp: unset !important; overflow: visible !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
