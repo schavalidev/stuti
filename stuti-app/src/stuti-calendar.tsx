@@ -465,9 +465,9 @@ function CalendarView({ go, lang = "deva" }) {
                 const mid = w.scrollTop + w.clientHeight / 2; let best = null, bd = 1e9;
                 w.querySelectorAll(".cal-wheel-opt").forEach((o, k) => { const c = o.offsetTop + o.offsetHeight / 2, dd = Math.abs(c - mid); if (dd < bd) { bd = dd; best = k; } });
                 if (best == null) return;
-                setCursor((cu) => (cu.y === today.getFullYear() - 75 + best ? cu : { y: today.getFullYear() - 75 + best, m: cu.m })); }, 140); }}>
-              {Array.from({ length: 111 }).map((_, i) => {
-                const y = today.getFullYear() - 75 + i;
+                setCursor((cu) => (cu.y === 1926 + best ? cu : { y: 1926 + best, m: cu.m })); }, 140); }}>
+              {Array.from({ length: today.getFullYear() + 36 - 1926 }).map((_, i) => {
+                const y = 1926 + i;
                 return (
                   <button key={y} className={"cal-wheel-opt" + (y === cursor.y ? " on" : "")}
                     onClick={(e) => { const w = e.currentTarget.parentElement, el = e.currentTarget; w.scrollTo({ top: el.offsetTop - w.clientHeight / 2 + el.offsetHeight / 2, behavior: "smooth" }); setCursor({ y: y, m: cursor.m }); }}>
