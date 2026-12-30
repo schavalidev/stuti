@@ -1092,6 +1092,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-medal-disc { width: 76px !important; height: 76px !important; background: #f6ede3 !important; border: 1.5px solid #8a6446 !important; padding: 2px !important; }
 .vr-medal-m, .vr-medal-y { font-size: 0.8rem !important; font-weight: 500 !important; }
 .vr-medal-d { font-size: 2.15rem !important; }
+/* the pill's left end runs straight into the picture, no curve (user, 30 Dec 2026) */
+.view .deity-hero-row:has(.vr-medal)::before { border-radius: 0 999px 999px 0 !important; border-left: 0 !important; left: 70px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
