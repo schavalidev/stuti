@@ -135,7 +135,7 @@ function PlansView({ go, lang = "deva", embedded = false }) {
         <span style={{ width: 40 }} />
       </div>}
       <div className={embedded ? "" : "lens-pad"}>
-        {!embedded && <p className="plans-lede">{L.t("plansLede", lang)}</p>}
+        <p className="plans-lede">{L.t("plansLede", lang)}</p>
         <div className="ssel">
           <div className="ssel-field">
             <Icon name="search" size={16} />
