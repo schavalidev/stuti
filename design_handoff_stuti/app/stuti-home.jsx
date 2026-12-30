@@ -392,7 +392,7 @@ const ttAheadT = (k, lg) => (TA_T[k] || {})[lg === "telugu" ? "telugu" : lg === 
 const PARVA_HIDE_KEY = "stuti-parva-hidden";
 const parvaDayKey = (date) => date.toDateString();
 /* the glyph beside each pañcāṅga label (user, 30 Dec 2026) */
-const RHB_ICON = { limbSamvatsara: "locate", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sun", sunset: "sun", rahuKala: "clock", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" };
+const RHB_ICON = { limbSamvatsara: "locate", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", sunrise: "sunrise", sunset: "sunset", rahuKala: "clock", yoga: "lotus", karana: "clock", durmuhurta: "warn", grahana: "moon", sankranti: "sun", dayLength: "clock" };
 
 function parvaHidden() { try { return JSON.parse(localStorage.getItem(PARVA_HIDE_KEY) || "[]"); } catch (e) { return []; } }
 function parvaHide(id, date) { const k = id + "|" + parvaDayKey(date), cur = parvaHidden(); if (cur.indexOf(k) === -1) { cur.push(k); try { localStorage.setItem(PARVA_HIDE_KEY, JSON.stringify(cur)); } catch (e) {} } }

@@ -37,7 +37,7 @@ const CAL_WD = {
 };
 
 /* a coloured glyph for each limb of the day, as on the home card (user, 30 Dec 2026) */
-const CAL_ICON = { limbSamvatsara: "locate", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", limbYoga: "lotus", limbKarana: "clock", sunrise: "sun", sunset: "sun", moonrise: "moon", moonset: "moon" };
+const CAL_ICON = { limbSamvatsara: "locate", limbAyana: "sun", limbRtu: "flower", limbMasa: "moon", limbVara: "calendar", limbNakshatra: "spark", limbYoga: "lotus", limbKarana: "clock", sunrise: "sunrise", sunset: "sunset", moonrise: "moon", moonset: "moon" };
 function calIcon(k) { return CAL_ICON[k] || (/^sy-/.test(k) ? "diya" : /rahu|yama|gulika|dur|varjyam/.test(k) ? "warn" : /abhijit|amrit|brahma/.test(k) ? "spark" : "clock"); }
 
 function calFont(s) {

@@ -710,6 +710,19 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .nak-star { transform-box: view-box; animation: nakTwinkle 2.1s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .vara-glyph *, .nak-star { animation: none !important; } }
 .rhb-rows .rhb-row-k svg.nak-glyph, .cal-detail-grid .pdrow-k svg.nak-glyph { color: #F0B429; width: 22px; height: 22px; margin: -2px 0; }
+/* sunrise climbs out of the horizon and its rays open; sunset sinks below it
+   and dims (user, 30 Dec 2026) */
+@keyframes hzRise { 0% { transform: translateY(7px); } 55%,80% { transform: translateY(-2px); } 100% { transform: translateY(7px); } }
+@keyframes hzSet { 0% { transform: translateY(-2px); opacity: 1; } 55%,80% { transform: translateY(7px); opacity: 0.5; } 100% { transform: translateY(-2px); opacity: 1; } }
+@keyframes hzRays { 0%,40% { opacity: 0; } 60%,85% { opacity: 1; } 100% { opacity: 0; } }
+.rhb-row[data-k="sunrise"] .rhb-row-k svg, .pdrow[data-k="sunrise"] .pdrow-k svg,
+.rhb-row[data-k="sunset"] .rhb-row-k svg, .pdrow[data-k="sunset"] .pdrow-k svg { animation: none !important; }
+.hz-sun { transform-box: view-box; }
+.hz-sunrise { animation: hzRise 4.2s ease-in-out infinite; }
+.hz-sunrise .hz-rays { animation: hzRays 4.2s ease-in-out infinite; }
+.hz-sunset { animation: hzSet 4.2s ease-in-out infinite; }
+.hz-sunset .hz-rays { opacity: 0.6; }
+@media (prefers-reduced-motion: reduce) { .hz-sun, .hz-rays { animation: none !important; } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
