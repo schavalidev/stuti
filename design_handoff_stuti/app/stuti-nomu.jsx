@@ -84,6 +84,38 @@ function NomuLens({ go, lang, onOpen }) {
   );
 }
 
+/* vāyanam and udyāpana as a numbered checklist: vāyanam split at its commas,
+   udyāpana at its sentences; ticks kept per nomu (user, 31 Dec 2026) */
+function nomItems(txt, by) {
+  if (!txt) return [];
+  const parts = by === "comma" ? txt.split(/\s*[,،]\s*/) : txt.split(/(?<=[.!?।])\s+(?=\S)/);
+  return parts.map((x) => x.replace(/^\s+|\s+$/g, "").replace(/[.。]$/, "")).filter(Boolean);
+}
+function NomuChecklist({ id, items }) {
+  const key = "stuti-nomu-chk-" + id;
+  const [done, setDone] = React.useState(() => {
+    try { const a = JSON.parse(localStorage.getItem(key) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; }
+  });
+  React.useEffect(() => { try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {} }, [done, key]);
+  const toggle = (i) => setDone((d) => (d.indexOf(i) !== -1 ? d.filter((x) => x !== i) : d.concat([i])));
+  return (
+    <ol className="sam-list nomu-chk">
+      {items.map((it, i) => {
+        const on = done.indexOf(i) !== -1;
+        return (
+          <li key={i} className={"sam-item" + (on ? " on" : "")}>
+            <button onClick={() => toggle(i)} aria-pressed={on}>
+              <span className="nomu-chk-n">{i + 1}</span>
+              <span className="sam-box">{on && <Icon name="check" size={15} />}</span>
+              <span className="sam-text">{it}</span>
+            </button>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
 function NomuDetail({ nomuId, go, lang, onBack }) {
   const S = window.STUTI, L = window.STUTI_L, N = window.STUTI_NOMU;
   const n = N.get(nomuId);
@@ -143,14 +175,14 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
         {n.vayanam && nt === "vayanam" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("vayanam", lang)}</div>
-            <p className="vr-para">{nomP(n.vayanam, lang)}</p>
+            <NomuChecklist id={n.id + "-vayanam"} items={nomItems(nomP(n.vayanam, lang), "comma")} />
           </div>
         )}
 
         {n.udyapana && nt === "udyapana" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("udyapana", lang)}</div>
-            <p className="vr-para">{nomP(n.udyapana, lang)}</p>
+            <NomuChecklist id={n.id + "-udyapana"} items={nomItems(nomP(n.udyapana, lang), "sentence")} />
           </div>
         )}
 
