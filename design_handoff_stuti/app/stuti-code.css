@@ -733,3 +733,14 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .pdrow[data-k="yama"] { --rhb-c: #7A4A8C; }
 .pdrow[data-k="gulika"] { --rhb-c: #4A4F6A; }
 @media (prefers-reduced-motion: reduce) { .yama-staff, .gulika-ring { animation: none !important; } }
+/* Brahma muhūrta: the star fades as dawn rises; Abhijit: the noon sun's rays breathe */
+@keyframes brahmaStar { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.8); } }
+@keyframes brahmaDawn { 0%,100% { opacity: .25; } 50% { opacity: .8; } }
+@keyframes abhijitRays { 0%,100% { transform: scale(.85) rotate(0deg); opacity: .7; } 50% { transform: scale(1.12) rotate(22deg); opacity: 1; } }
+.brahma-star { transform-box: fill-box; transform-origin: 50% 50%; animation: brahmaStar 4s ease-in-out infinite; }
+.brahma-dawn { animation: brahmaDawn 4s ease-in-out infinite; }
+.abhijit-rays { transform-box: view-box; transform-origin: 12px 8.5px; animation: abhijitRays 3.6s ease-in-out infinite; }
+.pdrow[data-k="brahma"] .pdrow-g svg, .pdrow[data-k="abhijit"] .pdrow-g svg { animation: none !important; }
+.pdrow[data-k="brahma"] { --rhb-c: #C98A6A; }
+.pdrow[data-k="abhijit"] { --rhb-c: #E39A1E; }
+@media (prefers-reduced-motion: reduce) { .brahma-star, .brahma-dawn, .abhijit-rays { animation: none !important; } }
