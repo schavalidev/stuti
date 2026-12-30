@@ -1048,3 +1048,5 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .deity-hero-row .hero-back { order: 99; margin: 0 6px 0 auto !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-row { padding-left: 12px !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-row::before { left: 70px !important; }
+/* larger medallion; the bar's left end runs straight into it (user, 30 Dec 2026) */
+.view .vr-hero:has(.hero-back) .deity-hero-row::before { left: 80px !important; border-radius: 0 999px 999px 0 !important; border-left: 0 !important; }
