@@ -160,6 +160,12 @@ window.STUTI_PITRU = (function () {
       if (mf) return mf.gotra.trim();
     }
     if (s.ln === "matr" && s.id !== "matrbhagini") return doc.seeds.matr || "";
+    /* the wife's line takes her father's gotra: mother-in-law and brother-in-law alike (user, 30 Dec 2026) */
+    if (s.ln === "sva" && slotId !== "svasura") {
+      const sf = doc.entries.find((x) => x.slot === "svasura" && (x.gotra || "").trim());
+      if (sf) return sf.gotra.trim();
+    }
+    if (s.ln === "sva") return doc.seeds.sva || "";
     if (s.gt === "own") return ownGotra();
     if (s.gt === "line") return (doc.seeds[LINES.find((l) => l.id === s.ln).id] || "") || "";
     return "";
