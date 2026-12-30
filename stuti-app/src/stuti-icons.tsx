@@ -31,7 +31,8 @@ function Icon({ name, size = 24, stroke = 2, filled = false }) {
     strokeLinecap: "round", strokeLinejoin: "round",
   };
   const C = PIG_C;
-  switch (name) {
+  /* the lotus bud is retired everywhere; the hibiscus stands in (user, 30 Dec 2026) */
+  switch (name === "lotus" ? "flower" : name) {
     case "back":   return <svg {...p}><path d="M15 5l-7 7 7 7" /></svg>;
     case "arrow":  return <svg {...p}><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
     case "home":   return pig2(p,
