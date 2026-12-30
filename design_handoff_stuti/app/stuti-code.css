@@ -991,3 +991,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .deity-hero-row:has(.vr-medal) .deity-hero-text { padding-left: 14px !important; }
 /* the date disc without its rings (user, 30 Dec 2026) */
 .vr-medal-disc { border: 0 !important; box-shadow: 0 2px 8px rgba(60,40,20,0.14) !important; }
+/* one ring on the date disc, and lettering large and dark enough to read (user, 30 Dec 2026) */
+.vr-medal-disc { border: 1.5px solid #7a5235 !important; box-shadow: none !important; color: #5a3a22 !important; padding: 4px !important; }
+.vr-medal-m, .vr-medal-y { font-size: 0.84rem !important; font-weight: 500 !important; letter-spacing: 0 !important; max-width: 84px !important; }
+.vr-medal-d { font-size: 2.3rem !important; font-weight: 500 !important; }
