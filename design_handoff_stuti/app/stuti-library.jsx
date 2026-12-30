@@ -404,7 +404,7 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
 /* ---------------- The hub ---------------- */
 const LENSES = [
   { id: "deity",    key: "lensDeity",    icon: "grid" },
-  { id: "vrata",    key: "lensVrata",    icon: "md-kalash" },
+  { id: "vrata",    key: "lensVrata",    icon: "kalasha" },
   { id: "festival", key: "lensFestival", icon: "diya" },
   { id: "nomu",     key: "lensNomu",     icon: "vayanam" },
   { id: "parayana", key: "parayana",     icon: "book" },
