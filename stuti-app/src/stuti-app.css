@@ -770,6 +770,9 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .hz-sunrise .hz-rays { animation: hzRaysOnce 2s ease-out 5.5s both; }
 .hz-sunset { animation: hzSetOnce 7s cubic-bezier(.45,0,.6,.5) 0.4s both; }
 .hz-sunset .hz-rays { opacity: 0.5; }
+/* label and value sit together beside the glyph, however tall the neighbour cell */
+.rhb-rows .rhb-row, .rhb-rows .rhb-row-btn, .cal-detail-grid .pdrow:not(.pdrow-sec) { align-content: center; grid-template-rows: min-content min-content; }
+.cal-detail-grid .pdrow-v > div + div { margin-top: 2px; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
