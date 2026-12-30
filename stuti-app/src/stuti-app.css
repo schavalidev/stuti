@@ -1161,6 +1161,10 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero:has(.hero-back):has(.vr-medal) .vr-medal { margin-right: 6px; }
 .view .vr-hero:has(.hero-back):has(.vr-medal) .vr-medal { margin-right: 10px !important; }
 .view .vr-hero:has(.hero-back):has(.vr-medal) .hero-back { margin-left: 4px !important; }
+/* the vrata page's tab bar scrolls sideways when the sections outrun the width (user, 31 Dec 2026) */
+.vr-tabbar { overflow-x: auto; scrollbar-width: none; flex-wrap: nowrap; }
+.vr-tabbar::-webkit-scrollbar { display: none; }
+.vr-tabbar .ek-tab { flex: 0 0 auto; white-space: nowrap; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

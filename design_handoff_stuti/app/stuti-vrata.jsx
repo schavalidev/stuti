@@ -567,6 +567,21 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   const date = V.nextDate(v);
   const away = date ? V.daysAway(date) : null;
   const font = vFont(lang);
+  const vLbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
+  const vTabs = !v ? [] : [
+    ["katha", vLbl("Katha", "कथा", "కథ")],
+    v.samagri && ["samagri", L.t("samagri", lang)],
+    v.patri && ["patri", L.t("patri", lang)],
+    v.vidhi && ["vidhi", L.t("vidhi", lang)],
+    v.sankalpas && ["sankalpas", L.t("sankalpas", lang)],
+    v.recipients && ["recipients", L.t("recipients", lang)],
+    v.significance && ["significance", L.t("significance", lang)],
+    v.timeline && ["timeline", L.t("howTheDayRuns", lang)],
+    v.naivedya && ["naivedya", L.t("naivedya", lang)],
+    (v.dos || v.donts) && ["rules", vLbl("Niyama", "नियम", "నియమం")],
+  ].filter(Boolean);
+  const [vTab, setVTab] = React.useState("katha");
+  const vt = vTabs.some((x) => x[0] === vTab) ? vTab : (vTabs[0] ? vTabs[0][0] : "katha");
   const E = window.STUTI_EKADASHI;
   const isEk = !!(E && (v.id === "ekadashi" || E.byId(v.id) || v.asEkadashi));
   const Pu = window.STUTI_PURNIMA;
@@ -596,13 +611,8 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
             {window.VidhiJump && !isEk && !isPur && window.vidhiReady && window.vidhiReady(v.vidhiText) && <window.VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
           </div>
           <div className="par-meta-line">{vp3(vRule(v), lang)}</div>
-          <p className="deity-hero-line">{vp3(v.tagline, lang)}</p>
           {window.KeepSpan && window.STUTI_KEEP.spanOf(v.id) && <window.KeepSpan vrataId={v.id} lang={lang} />}
-          <div className="vr-meta">
-            <span>{vp3(v.duration, lang)}</span>
-            <span className="dot" />
-            <span>{vp3(v.who, lang)}</span>
-          </div>
+          {/* no tagline, time or who-performs lines: the page says it below (user, 31 Dec 2026) */}
         </header>
 
         {/* the two things a reciter opens the page for: the vidhānam of the day and,
@@ -635,16 +645,24 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
         </div>
         )}
 
-        {isEk && <EkadashiNamed v={v} lang={lang} font={font} />}
-        {isPur && <PurnimaNamed v={v} lang={lang} font={font} />}
-        {!isEk && !isPur && <ParvaStory key={"story-" + v.id} v={v} lang={lang} font={font} />}
-        <ParvaKriya key={"kriya-" + v.id} v={v} lang={lang} font={font} />
+        {/* every section of a vrata page is a tab (user, 31 Dec 2026) */}
+        {(() => { const T = vTabs; return T.length > 1 && (
+          <div className="ek-tabbar vr-tabbar" role="tablist">
+            {T.map(([id, t]) => (
+              <button key={id} type="button" role="tab" aria-selected={vt === id} className={"ek-tab display" + (vt === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setVTab(id)}>{t}</button>
+            ))}
+          </div>
+        ); })()}
+        {vt === "katha" && isEk && <EkadashiNamed v={v} lang={lang} font={font} />}
+        {vt === "katha" && isPur && <PurnimaNamed v={v} lang={lang} font={font} />}
+        {vt === "katha" && !isEk && !isPur && <ParvaStory key={"story-" + v.id} v={v} lang={lang} font={font} />}
+        {vt === "katha" && <ParvaKriya key={"kriya-" + v.id} v={v} lang={lang} font={font} />}
 
-        {v.brief && !isEk && !isPur && !(window.STUTI_PARVA_STORIES && window.STUTI_PARVA_STORIES.has(v.id)) && <div className="vr-brief">{L.t("vrataBrief", lang)}</div>}
+        {vt === "katha" && v.brief && !isEk && !isPur && !(window.STUTI_PARVA_STORIES && window.STUTI_PARVA_STORIES.has(v.id)) && <div className="vr-brief">{L.t("vrataBrief", lang)}</div>}
 
-        {v.samagri && <SamagriList vrataId={v.id} items={v.samagri} lang={lang} />}
+        {v.samagri && vt === "samagri" && <SamagriList vrataId={v.id} items={v.samagri} lang={lang} />}
 
-        {v.patri && (
+        {v.patri && vt === "patri" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("patri", lang)}</div>
             <div className="vr-patri-sub">{L.t("patriLeaves", lang)}</div>
@@ -677,7 +695,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
           </div>
         )}
 
-        {v.vidhi && (
+        {v.vidhi && vt === "vidhi" && (
           <div className="vr-sect" id={"vidhi-" + v.id}>
             <div className="eyebrow">{L.t("vidhi", lang)}</div>
             <ol className="vr-vidhi">
@@ -694,7 +712,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
           </div>
         )}
 
-        {v.sankalpas && (
+        {v.sankalpas && vt === "sankalpas" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("sankalpas", lang)}</div>
             <div className="vr-sank">
@@ -708,7 +726,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
           </div>
         )}
 
-        {v.recipients && (
+        {v.recipients && vt === "recipients" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("recipients", lang)}</div>
             {v.recipientsNote && <p className="vr-para">{vp3(v.recipientsNote, lang)}</p>}
@@ -726,14 +744,14 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
           </div>
         )}
 
-        {v.significance && (
+        {v.significance && vt === "significance" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("significance", lang)}</div>
             {v.significance.map((s, i) => <p key={i} className="vr-para">{vp3(s, lang)}</p>)}
           </div>
         )}
 
-        {v.timeline && (
+        {v.timeline && vt === "timeline" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("howTheDayRuns", lang)}</div>
             <ol className="vr-timeline">
@@ -748,7 +766,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
         )}
 
 
-        {v.naivedya && (
+        {v.naivedya && vt === "naivedya" && (
           <div className="vr-sect">
             <div className="eyebrow">{L.t("naivedya", lang)}</div>
             <div className="vr-naiv">
@@ -763,7 +781,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
         )}
 
 
-        {(v.dos || v.donts) && (
+        {(v.dos || v.donts) && vt === "rules" && (
           <div className="vr-sect vr-rules">
             {v.dos && (
               <div className="vr-rule vr-do">
