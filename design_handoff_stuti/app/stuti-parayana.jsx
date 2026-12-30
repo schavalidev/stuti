@@ -80,13 +80,11 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
 
   return (
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
-      <div className="topbar">
-        <button className="icon-btn" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
-        <div style={{ width: 50 }} />
-      </div>
       <div className="lens-pad">
         <header className="vr-hero">
           <div className="deity-hero-row">
+            {/* back sits beside the medallion, so the page has no empty bar on top (user, 30 Dec 2026) */}
+            <button className="icon-btn hero-back" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
             <Seal d={d} size={56} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
