@@ -545,6 +545,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
               <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
+              {date && <span className={"vr-away-chip" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>}
             </div>
             {/* the day as a plain round medallion at the band's right end: month, day, year; the countdown under it (user, 30 Dec 2026) */}
             {date && (
@@ -554,7 +555,6 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
                   <span className="vr-medal-d">{date.getDate()}</span>
                   <span className="vr-medal-y">{vDateStr(date, lang, { weekday: "long" })}</span>
                 </div>
-                <span className={"vr-when-away" + (away <= 10 ? " soon" : "")}>{vAwayLabel(away, lang)}</span>
               </div>
             )}
             {VidhiJump && !isEk && !isPur && vidhiReady && vidhiReady(v.vidhiText) && <VidhiJump hymnId={v.vidhiText} deity={v.deity} go={go} lang={lang} />}
