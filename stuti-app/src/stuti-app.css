@@ -579,6 +579,11 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .niche-pic .niche-img { mix-blend-mode: multiply; }
 .niche-pic { isolation: isolate; }
 [data-theme="night"] .niche-pic .niche-img { mix-blend-mode: multiply; }
+/* a shelf with no painting (Itara Devatalu) stands in the same ringed circle as
+   the portraits, its name inside (user, 30 Dec 2026) */
+.niche-pic .niche-word { width: 78%; height: auto; aspect-ratio: 1 / 1; border-radius: 50%; padding: 0 10%;
+  background: #FBF4EA; transform: translate(calc(-50% + var(--mx, 0) * -7px), calc(-56% + var(--my, 0) * -7px)) scale(var(--zoom, 1));
+  box-shadow: 0 0 0 1.5px var(--frame-c, #F7EADC), 0 0 0 3px color-mix(in oklab, var(--accent) 55%, transparent); font-size: 1.125rem; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
