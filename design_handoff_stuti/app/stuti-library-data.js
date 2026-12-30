@@ -62,7 +62,7 @@ window.STUTI_LIB = (function () {
      mahabharata/01_adi/006): those are read through Pārāyaṇa, and two
      thousand adhyāyas would bury Vyāsa's stotras. */
   const AUTHORS = [
-    { id: "shankara",   re: /śaṅkara|shankara/i,           roman: "Ādi Śaṅkarācārya",         deva: "आदि शङ्कराचार्य",        tel: "ఆది శంకరాచార్య" },
+    { id: "shankara",   re: /(?<!disciple of\s)ādi\s+śaṅkara|śaṅkara\s+bhagavat|(?<!svāmi\s)(?<!sarasvatī\s)śaṅkarācārya(?!\s+svām)/i, roman: "Ādi Śaṅkarācārya",         deva: "आदि शङ्कराचार्य",        tel: "ఆది శంకరాచార్య" },
     { id: "vyasa",      re: /vyāsa/i,                       roman: "Vedavyāsa",                deva: "वेदव्यास",               tel: "వేదవ్యాస" },
     { id: "valmiki",    re: /vālmīki/i,                     roman: "Vālmīki",                  deva: "वाल्मीकि",               tel: "వాల్మీకి" },
     { id: "tulasi",     re: /tuls[iī]|tulas[iī]/i,          roman: "Gosvāmī Tulasīdāsa",       deva: "गोस्वामी तुलसीदास",      tel: "గోస్వామి తులసీదాస" },
@@ -83,7 +83,8 @@ window.STUTI_LIB = (function () {
   function authorOf(h) {
     if (!h || !h.by || (h.corpus && h.corpus.split("/").length > 2)) return null;
     const by = String(h.by).slice(0, 160);
-    if (/^(traditional|anonymous|unattributed|no |not )/i.test(by) && !/attributed to/i.test(by)) return null;
+    if (/^(traditional|anonymous|unattributed|no |not )/i.test(by) && !/attribut|ascrib/i.test(by)) return null;
+    if (/^(anonymous|spoken within)/i.test(by)) return null;
     let best = null, at = 1e9;
     for (const a of AUTHORS) { const m = by.search(a.re); if (m !== -1 && m < at) { at = m; best = a; } }
     return best;
