@@ -228,8 +228,11 @@ function PitruDaysBody({ lang = "deva" }) {
                     <p className="pit-note">{piPick(g.note, lang)}</p>
                     <div className="pit-days">
                       {itemsOf(g).map((it, i) => (
-                        <span className="pit-day" key={i}>
-                          {piShort(it.date, lang)}
+                        <span className="pit-day pit-day-leaf" key={i}>
+                          <span className="cal-leaf" aria-hidden="true">
+                            <span className="cal-leaf-m" style={{ fontFamily: font }}>{it.date.toLocaleDateString(piLocale(lang), { month: "long" })}</span>
+                            <span className="cal-leaf-d">{it.date.getDate()}</span>
+                          </span>
                           {it.label ? <i style={{ fontFamily: font }}>{piPick(it.label, lang)}</i> : null}
                         </span>
                       ))}

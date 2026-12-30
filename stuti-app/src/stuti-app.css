@@ -499,4 +499,9 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-leaf-d { font-family: var(--font-display); font-weight: 700; font-size: 1.45rem; line-height: 1; padding: 6px 0 7px; color: var(--ink); }
 .pit-row { align-items: center; }
 .pit-row .cal-leaf { margin-right: 12px; width: 72px; }
+/* each day of a tarpaṇa group as a calendar leaf, the label under it */
+.pit-days:has(.pit-day-leaf) { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 10px; }
+.pit-day.pit-day-leaf { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: none; padding: 0; }
+.pit-day-leaf .cal-leaf { width: 72px; }
+.pit-day-leaf i { font-style: normal; font-size: 0.75rem; text-align: center; line-height: 1.2; }
 /* @design:end */
