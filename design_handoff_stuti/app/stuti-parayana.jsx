@@ -83,9 +83,9 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
       <div className="lens-pad">
         {/* laid out as the deity page header: back at left, pill, medallion at right (user, 31 Dec 2026) */}
         <header className="vr-hero hero-flip par-head">
+          {/* back as a word in the top-left corner, as on vrata pages (user, 31 Dec 2026) */}
+          <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : window.STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
-            {/* back sits beside the medallion, so the page has no empty bar on top (user, 30 Dec 2026) */}
-            <button className="icon-btn hero-back" onClick={onBack} aria-label={window.STUTI_L.a("aBack")}><Icon name="back" /></button>
             <Seal d={d} size={104} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{parP(p.name, lang)}</h1>
