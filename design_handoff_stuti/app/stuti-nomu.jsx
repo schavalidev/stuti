@@ -148,6 +148,16 @@ function NomuCountdown({ id, lang }) {
   );
 }
 
+/* the p.s. under the band of a taken-up nomu (user, 31 Dec 2026) */
+function NomuPS({ id, lang }) {
+  const [, bump] = React.useState(0);
+  React.useEffect(() => window.STUTI_KEEP.subscribe(() => bump((x) => x + 1)), []);
+  const rec = window.STUTI_KEEP.find("nomu", id);
+  if (!rec || rec.kept) return null;
+  const lb = (r, dv, t) => (lang === "telugu" ? t : lang === "deva" ? dv : r);
+  return <div className="nomu-cd-ps">{lb("P.S. Usually finished by Ratha Saptamī; Mahāśivarātri is the last day. Past it, take the nomu up again.", "पुनश्च: प्रायः रथ सप्तमी तक पूरा करते हैं; महाशिवरात्रि अंतिम दिन है। उसके बाद फिर से लेना होता है।", "గమనిక: సాధారణంగా రథసప్తమి లోపు పూర్తి చేస్తారు. మహాశివరాత్రి ఆఖరి రోజు. అది దాటితే నోము మళ్ళీ పట్టాలి.")}</div>;
+}
+
 function NomuDetail({ nomuId, go, lang, onBack }) {
   const S = window.STUTI, L = window.STUTI_L, N = window.STUTI_NOMU;
   const n = N.get(nomuId);
@@ -181,6 +191,7 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
             <NomuCountdown id={n.id} lang={lang} />
           </div>
         </header>
+        <NomuPS id={n.id} lang={lang} />
         {window.VidhiJump && <window.VidhiJump hymnId={n.vidhiText} deity={n.deity} go={go} lang={lang} />}
         {nTabs.length > 1 && (
           <div className="ek-tabbar vr-tabbar" role="tablist">
