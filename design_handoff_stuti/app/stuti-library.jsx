@@ -73,7 +73,7 @@ function HymnRow({ h, go, lang, showSeal = true, i = 0, from = "browse" }) {
     <div className={"hymn-card" + (h.catalog ? " hymn-card-soon" : "")}
       style={{ animationDelay: `${Math.min(i, 9) * 40}ms`, ...deityStyle(d) }}>
       <button className="hymn-card-main search-result" onClick={open}>
-        {showSeal && d && (/^rama\/(valmiki|sundarkand)/.test(h.corpus || h.id || "") ? <div className="seal seal--colour seal-rama" style={{ width: 40, height: 40 }}><img src="emblems/rama-sticker.png" alt="" draggable="false" /></div> : <Seal d={d} size={40} />)}
+        {showSeal && d && (/^(rama\/(valmiki|sundarkand)|bhagavadgita)/.test(h.corpus || h.id || "") ? <div className="seal seal--colour seal-rama" style={{ width: 40, height: 40 }}><img src={/^bhagavadgita/.test(h.corpus || h.id || "") ? "emblems/krishna-sticker.png" : "emblems/rama-sticker.png"} alt="" draggable="false" /></div> : <Seal d={d} size={40} />)}
         <div className="search-result-body">
           <div className="hymn-card-lead" style={{ fontFamily: font, fontSize: 20, color: "var(--accent-ink)", lineHeight: 1.2, fontStyle: "normal" }}>{srSplit(titleParts(L.hymnTitle(h, lang))[0])[0]}</div>{srRest(srSplit(titleParts(L.hymnTitle(h, lang))[0])[1], h, lang) && <div className="hymn-card-sr-rest" style={{ fontFamily: font }}>{srRest(srSplit(titleParts(L.hymnTitle(h, lang))[0])[1], h, lang)}</div>}{titleParts(L.hymnTitle(h, lang))[1] && <div className="hymn-card-sk" style={{ fontFamily: font }}>{titleParts(L.hymnTitle(h, lang))[1]}</div>}
           <div className="hymn-card-meta">

@@ -294,6 +294,8 @@ function grahaPic(h) {
   if (/^ayyappa\//.test(h.corpus || h.id || "") || h.deity === "ayyappa") return "emblems/ayyappa-sticker.png";
   /* a Rāmāyaṇa chapter, Vālmīki's or Tulasīdāsa's, carries Rāma's sticker (user, 30 Dec 2026) */
   if (/^rama\/(valmiki|sundarkand)/.test(h.corpus || h.id || "")) return "emblems/rama-sticker.png";
+  /* the Bhagavad Gītā carries Kṛṣṇa's sticker (user, 30 Dec 2026) */
+  if (/^bhagavadgita/.test(h.corpus || h.id || "")) return "emblems/krishna-sticker.png";
   const s = ((h.id || "") + " " + ((h.name && (h.name.roman || h.name.iast)) || h.title || "")).toLowerCase();
   if (!/kavac|stotra|stuti|ashtot|aṣṭot|nama|mantra|suprabhat|graha/.test(s) && h.deity !== "navagraha") return null;
   const k = GRAHA_KEYS.find(([, re]) => re.test(s));
