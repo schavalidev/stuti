@@ -1065,3 +1065,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero:has(.hero-back) .hero-back { margin-left: 18px !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-row::before { box-shadow: none !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-row { padding-right: 22px !important; }
+/* back button outside the pill, to its right; source line to the left (user, 30 Dec 2026) */
+.view .vr-hero:has(.hero-back) .deity-hero-row { padding-right: 0 !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-row::before { right: 44px !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-text { padding-right: 22px; }
+.view .vr-hero:has(.hero-back) .hero-back { margin-left: 14px !important; }
+.par-meta-line { text-align: left !important; padding-left: 6px !important; }
