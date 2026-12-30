@@ -130,16 +130,17 @@ function MasaLens({ lang, onOpen }) {
 
 /* a row pointing out of this page — vrata, nomu and pārāyaṇa detail
    already exist in their own lens, so a tap here just opens that */
-function MasaRefRow({ d, name, sub, lang, i, onClick, when }) {
+function MasaRefRow({ name, lang, i, onClick, when }) {
+  const font = maFont(lang);
   return (
-    <button className="vr-row" style={{ ...deityStyle(d), animationDelay: `${40 + i * 40}ms` }} onClick={onClick}>
-      <Seal d={d} size={40} />
-      <span className="vr-row-body">
-        <span className="vr-row-name display" style={{ fontFamily: maFont(lang) }}>{name}</span>
-        <span className="vr-row-rule">{sub}</span>
-      </span>
-      <span className="vr-row-when">{when ? <b>{when}</b> : <Icon name="chev" size={18} />}</span>
-    </button>
+    <div className="gs-en">
+      <button className="gs-main" onClick={onClick}>
+        <span className="gs-no" style={{ fontFamily: font }}>{String(i + 1)}</span>
+        <span className="gs-ti"><span className="gs-d" style={{ fontFamily: font }}>{name}</span></span>
+        <span className="gs-dl" />
+        {when && <span className="gs-vc">{when}</span>}
+      </button>
+    </div>
   );
 }
 
@@ -272,7 +273,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
         {cur === "parva" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaParvaHead", lang)}</div>
-            <div className="vr-list">
+            <div className="gs-ix">
               {parvas.map(({ v, d }, i) => (
                 <MasaRefRow key={v.id} d={S.deityById[v.deity]} name={maP(v.name, lang)} sub={maP(v.rule, lang)} lang={lang} i={i} when={maDateStr(d, lang)}
                   onClick={() => onOpen("vrata", v.id)} />
@@ -284,7 +285,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
         {cur === "nomu" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaNomuHead", lang)}</div>
-            <div className="vr-list">
+            <div className="gs-ix">
               {nomus.map((n, i) => (
                 <MasaRefRow key={n.id} d={S.deityById[n.deity]} name={maP(n.name, lang)} sub={maP(n.when, lang)} lang={lang} i={i}
                   onClick={() => onOpen("nomu", n.id)} />
@@ -296,7 +297,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
         {cur === "vrata" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaVrathaluHead", lang)}</div>
-            <div className="vr-list">
+            <div className="gs-ix">
               {vratas.map(({ v, d }, i) => (
                 <MasaRefRow key={v.id} d={S.deityById[v.deity]} name={maP(v.name, lang)} sub={maP(v.rule, lang)} lang={lang} i={i} when={maDateStr(d, lang)}
                   onClick={() => onOpen("vrata", v.id)} />
@@ -308,7 +309,7 @@ function MasaDetail({ masaId, go, lang, onBack, onOpen }) {
         {cur === "parayana" && (
           <div className="md-list">
             <div className="eyebrow">{L.t("masaParayana", lang)}</div>
-            <div className="vr-list">
+            <div className="gs-ix">
               {parayanas.map((p, i) => (
                 <MasaRefRow key={p.id} d={S.deityById[p.deity]} name={maP(p.name, lang)} sub={maP(p.source, lang)} lang={lang} i={i}
                   onClick={() => onOpen("parayana", p.id)} />
