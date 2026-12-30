@@ -1190,7 +1190,6 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .nomu-chk { padding: 0; margin: 0; }
 .nomu-chk .nomu-chk-n { flex: 0 0 22px; font-size: 13px; color: var(--ink-3, #8a7a66); text-align: right; margin-right: 8px; font-variant-numeric: tabular-nums; }
 /* tabbed nomu and vrata pages read as one page: no strips behind band or tabs (user, 31 Dec 2026) */
-.lens-pad:has(.vr-tabbar) .vr-hero .deity-hero-row { background: transparent !important; border-top: 0 !important; border-bottom: 0 !important; }
 .lens-pad .vr-tabbar { background: transparent !important; }
 /* flipped band: deity medallion at the right end, pill opening to the left (user, 31 Dec 2026) */
 .view .vr-hero.hero-flip .deity-hero-row { flex-direction: row-reverse; }
@@ -1211,8 +1210,10 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .nomu-cd.late { border-color: #a8452f; color: #a8452f; }
 /* the p.s. under the nomu band */
 .nomu-cd-ps { font-size: 12.5px; color: var(--ink-2, #6b5a48); padding: 2px 6px 10px; }
-/* the vrata and nomu title pill as a stack of cards, each a shade deeper, peeking below and to the right (user, 31 Dec 2026) */
-.view .vr-hero:has(> .hero-back-l) .deity-hero-row::before { box-shadow: 5px 5px 0 -1px #f3e3c6, 5px 5px 0 0 rgba(160,110,50,0.35), 10px 10px 0 -2px #e9cfa3, 10px 10px 0 -1px rgba(160,110,50,0.35), 15px 15px 0 -3px #ddb882 !important; }
+/* vrata and nomu bands as on the deity page: the cream pill on a deeper beige band with darker edges (user, 31 Dec 2026) */
+.view .vr-hero:has(> .hero-back-l) { background: #f5f0e8; border-top: 10px solid #ede3d5; border-bottom: 10px solid #ede3d5; margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px; padding-bottom: 8px; }
+.view .vr-hero:has(> .hero-back-l) > .hero-back-l { left: 16px; }
+.view .vr-hero:has(> .hero-back-l) .deity-hero-row { background: transparent !important; border: 0 !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
