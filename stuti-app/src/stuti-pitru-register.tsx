@@ -1,5 +1,7 @@
 import React from "react";
 import { HouseDate } from "./stuti-datepick";
+import { PlaceField, ttT } from "./stuti-tithis";
+import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
 import { GotraField } from "./stuti-flyleaf";
 import { STUTI_L } from "./stuti-i18n";
 import { Icon, Seal } from "./stuti-icons";
@@ -141,8 +143,21 @@ function RgEntry({ entry, slot, lang, onDone }) {
     const named = (e.nd || "").trim() || (e.nr || "").trim();
     if (!named) { if (e.id) P.remove(e.id); onDone(); return; }
     const id = e.id ? (P.patch(e.id, e), e.id) : P.add(e.slot, e).id;
-    if (e.death && e.death.y) { try { P.linkTithi(id, loc); } catch (err) {} }
+    if (e.death && e.death.y) { try { P.linkTithi(id, deathPlace() || loc); } catch (err) {} }
     onDone();
+  };
+  /* the place of death: it sets what the clock time meant and, with no time, the sunrise the tithi is read at (user, 30 Dec 2026) */
+  const LOCS = (AKSHARA_PANCHANGA && AKSHARA_PANCHANGA.locations) || [];
+  const placeId = (e.death && e.death.place) || (loc && loc.id) || (LOCS[0] && LOCS[0].id);
+  const coord = (e.death && e.death.coord) || null;
+  const setPlace = (pid, c) => setE((x) => Object.assign({}, x, { death: Object.assign({ y: null, m: 0, d: 1, tm: null }, x.death, { place: pid, coord: pid === "custom" ? c : null }) }));
+  const deathPlace = () => {
+    if (placeId === "custom" && coord) {
+      const near = AKSHARA_PANCHANGA.nearest ? AKSHARA_PANCHANGA.nearest(Number(coord.lat), Number(coord.lon)) : loc;
+      return { id: "custom", city: coord.city || "", region: coord.region || "", lat: Number(coord.lat), lon: Number(coord.lon),
+        tz: coord.tz != null ? coord.tz : near ? near.tz : 5.5, zone: coord.zone || (near ? near.zone : "Asia/Kolkata") };
+    }
+    return LOCS.find((c) => c.id === placeId) || null;
   };
   const dateVal = e.death && e.death.y != null ? `${e.death.y}-${String(e.death.m + 1).padStart(2, "0")}-${String(e.death.d).padStart(2, "0")}` : "";
   const timeVal = e.death && e.death.tm != null ? `${String(Math.floor(e.death.tm / 60)).padStart(2, "0")}:${String(e.death.tm % 60).padStart(2, "0")}` : "";
@@ -175,6 +190,12 @@ function RgEntry({ entry, slot, lang, onDone }) {
               setE((x) => Object.assign({}, x, { death: Object.assign({ y: null, m: 0, d: 1 }, x.death, { tm: p ? (+p[0] * 60 + +p[1]) : null }) }));
             }} />
         </div>
+      </div>
+      <div className="sk-field">
+        <label className="sk-label">{ttT("place", lang)}</label>
+        <PlaceField locs={LOCS} value={placeId} onChange={(pid) => setPlace(pid, coord)}
+          onPick={(p) => setPlace("custom", { lat: p.lat, lon: p.lon, city: p.city, region: p.region, tz: p.tz, zone: p.zone })}
+          customLabel={coord && coord.city ? coord.city + (coord.region ? " · " + coord.region : "") : null} lang={lang} />
       </div>
       {(() => {
         if (!preview) return null;

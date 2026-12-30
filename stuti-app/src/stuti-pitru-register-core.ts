@@ -260,7 +260,7 @@ export const STUTI_PITRU = (function () {
     const rule = T.fromDate(d, loc || null, e.death.tm != null ? e.death.tm : null);
     const s = slotById[e.slot];
     const nm = (e.nr || e.nd || "").trim() || (s ? s.rel.roman : "");
-    const rec = { kind: "shraddha", name: nm, masa: rule.masa, ti: rule.ti, from: e.death, time: e.death.tm, place: loc ? loc.id : null, note: s ? s.rel.roman : "" };
+    const rec = { kind: "shraddha", name: nm, masa: rule.masa, ti: rule.ti, from: e.death, time: e.death.tm, place: loc ? loc.id : null, coord: loc && loc.id === "custom" ? { lat: loc.lat, lon: loc.lon, city: loc.city, region: loc.region, tz: loc.tz, zone: loc.zone } : null, note: s ? s.rel.roman : "" };
     if (e.tithiId && T.byId(e.tithiId)) { T.patch(e.tithiId, rec); return e.tithiId; }
     const made = T.add(rec);
     patch(id, { tithiId: made.id });
