@@ -340,6 +340,7 @@ function SamagriList({ vrataId, items, lang }) {
    reads the pañcāṅga for the coming Ekādaśī, names it, tells it, and
    closes with the keeping shared by all twenty-six. */
 function EkadashiNamed({ v, lang, font }) {
+  const [ekTab, setEkTab] = React.useState("katha");
   const E = STUTI_EKADASHI, V = STUTI_VRATA;
   if (!E) return null;
   const named = E.byId(v.id);
@@ -360,6 +361,13 @@ function EkadashiNamed({ v, lang, font }) {
           {ek.differs && <div className="ek-flag">{lbl("Kept its own way", "अपने ढंग से रखी जाती है", "దీనికి సొంత నియమం ఉంది")}</div>}
         </div>
       )}
+      {/* two tabs on a flat bar, as the daily-recitation bar: the story with its introduction, and the keeping (user, 30 Dec 2026) */}
+      <div className="ek-tabbar" role="tablist">
+        {[["katha", lbl("Story", "कथा", "కథ")], ["niyama", ek.differs ? lbl("Its own keeping", "विशेष नियम", "ప్రత్యేక నియమం") : lbl("Keeping", "नियम", "నియమం")]].map(([id, t]) => (
+          <button key={id} type="button" role="tab" aria-selected={ekTab === id} className={"ek-tab display" + (ekTab === id ? " on" : "")} style={{ fontFamily: font }} onClick={() => setEkTab(id)}>{t}</button>
+        ))}
+      </div>
+      {ekTab === "katha" && (<React.Fragment>
       <div className="vr-sect">
         <div className="eyebrow">{lbl("Introduction", "आरंभिक संवाद", "పూర్వభాగం")}</div>
         <p className="vr-para">{g(ek.meaning)}</p>
@@ -369,6 +377,8 @@ function EkadashiNamed({ v, lang, font }) {
         <p className="vr-para">{g(ek.story)}</p>
         <div className="vr-source" style={{ marginTop: 12 }}>{g(ek.source)}</div>
       </div>
+      </React.Fragment>)}
+      {ekTab === "niyama" && (<React.Fragment>
       {ek.differs && ek.niyama && (
         <div className="vr-sect ek-differs">
           <div className="eyebrow">{lbl("How this one is kept", "इसका अपना नियम", "దీని ప్రత్యేక నియమం")}</div>
@@ -386,6 +396,7 @@ function EkadashiNamed({ v, lang, font }) {
           </div>
         ))}
       </div>
+      </React.Fragment>)}
     </React.Fragment>
   );
 }
