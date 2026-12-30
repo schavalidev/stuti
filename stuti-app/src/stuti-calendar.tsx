@@ -350,6 +350,15 @@ function CalendarView({ go, lang = "deva" }) {
           <LocationControl />
         </div>
       </div>
+      {/* the tabs sit at the top of the page (user, 30 Dec 2026) */}
+      <div className={"cal-lenses" + (arr.arranging ? " arranging" : "")} role="tablist">
+        {arr.ordered.map(({ id, label }) => (
+          <button key={id} role="tab" aria-selected={lens === id} data-lens={id} {...arr.pill(id)}
+            className={"cal-lens" + (lens === id ? " on" : "") + (arr.dragId === id ? " dragging" : "")}
+            style={{ fontFamily: calFont(lang) }} onClick={() => { if (!arr.arranging) setLens(id); }}>{label}</button>
+        ))}
+      </div>
+      {arr.note}
 
       {calSearchOpen && (
         <div className="cal-search">
@@ -487,16 +496,6 @@ function CalendarView({ go, lang = "deva" }) {
         ))}
       </div>
 
-      {/* the month is never tabbed away from: the tabs sit under it and change
-          what is being asked of it */}
-      <div className={"cal-lenses" + (arr.arranging ? " arranging" : "")} role="tablist">
-        {arr.ordered.map(({ id, label }) => (
-          <button key={id} role="tab" aria-selected={lens === id} data-lens={id} {...arr.pill(id)}
-            className={"cal-lens" + (lens === id ? " on" : "") + (arr.dragId === id ? " dragging" : "")}
-            style={{ fontFamily: calFont(lang) }} onClick={() => { if (!arr.arranging) setLens(id); }}>{label}</button>
-        ))}
-      </div>
-      {arr.note}
 
       {lens === "panchanga" && selFests.length > 0 && (
         <div className="cal-fest-card">
