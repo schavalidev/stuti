@@ -86,6 +86,7 @@ function CalendarView({ go, lang = "deva" }) {
   const [myTick, bumpMy] = React.useState(0);
   React.useEffect(() => STUTI_TITHIS ? STUTI_TITHIS.subscribe(() => bumpMy((n) => n + 1)) : undefined, []);
   const [tithiSheet, setTithiSheet] = React.useState(null);
+  const [myTab, setMyTab] = React.useState("day");   /* మా తిథులు: this day | my tithis, as tabs (user, 30 Dec 2026) */
   const monthFestMap = useCM(() => {
     const map = {};
     if (!V) return map;
@@ -587,7 +588,11 @@ function CalendarView({ go, lang = "deva" }) {
 
       {lens === "tithis" && (
         <React.Fragment>
-          <section className="cal-detail">
+          <div className="cal-mytabs" role="tablist">
+            <button role="tab" aria-selected={myTab === "day"} className={"cal-mytab" + (myTab === "day" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("day")}>{sel.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "long" })}</button>
+            <button role="tab" aria-selected={myTab === "mine"} className={"cal-mytab" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{ttT("cap", lang)}</button>
+          </div>
+          {myTab === "day" && <section className="cal-detail">
             <div className="cal-detail-head">
               <div className="cal-detail-headbody">
                 <div className="cal-detail-date">{selDateStr}</div>
@@ -606,8 +611,8 @@ function CalendarView({ go, lang = "deva" }) {
                 </button>
               </div>
             </div>
-          </section>
-          <MyTithisCard lang={lang} onJump={jumpTo} />
+          </section>}
+          {myTab === "mine" && <MyTithisCard lang={lang} onJump={(d) => { setMyTab("day"); jumpTo(d); }} />}
         </React.Fragment>
       )}
 
