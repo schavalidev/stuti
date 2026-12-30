@@ -163,6 +163,36 @@ def genre_of(title):
     return "Stotra"
 
 
+# ---- short titles for epic chapters (user, 30 Dec 2026) ----
+# A chapter is read on its book's shelf, so repeating the book's name in every
+# title is noise. The part and the chapter number stay; a chapter's own name
+# stays where it has one. Applied to the built title only; files keep theirs.
+EPIC_DASH = ("bhagavadgita/", "ashtavakragita/", "vishnu/bhagavata/", "vishnu/narayaniyam/",
+             "dattatreya/dvisahasri_gurucaritra/", "rama/sundarkand/")
+_SEP = re.compile(r"\s+[—–]\s+")
+def short_titles(rel, title, deva, tel):
+    num = lambda pat: (m.group(1) if (m := re.search(pat, title)) else None)
+    if rel.startswith("mahabharata/"):
+        n = num(r"Adhyāya (\d+)")
+        dv = re.match(r"^श्रीमहाभारते\s+(\S+?)णि\s", deva); tl = re.match(r"^శ్రీమహాభారతే\s+(\S+?)ణి\s", tel)
+        if n and dv and tl:
+            return _SEP.split(title, 1)[-1], f"{dv.group(1)} · {n}", f"{tl.group(1)} · {n}"
+    if rel.startswith("rama/valmiki_"):
+        n = num(r"Sarga (\d+)")
+        dv = re.search(r"(\S+काण्ड)े?\s", deva); tl = re.search(r"(\S+కాండ)ే?\s", tel)
+        if n and dv and tl:
+            dn = _SEP.split(deva, 1); tn = _SEP.split(tel, 1)
+            d = f"{dv.group(1)} · {n}" + (f" · {dn[1]}" if len(dn) > 1 else "")
+            t = f"{tl.group(1)} · {n}" + (f" · {tn[1]}" if len(tn) > 1 else "")
+            return _SEP.split(title, 1)[-1], d, t
+    if rel.startswith(EPIC_DASH):
+        parts = [_SEP.split(x, 1) for x in (title, deva, tel)]
+        # the two Bhāgavata māhātmyas number their chapters alike: they keep their book name
+        if all(len(x) == 2 for x in parts) and "माहात्म्य" not in deva:
+            return tuple(x[1] for x in parts)
+    return title, deva, tel
+
+
 def text_id(p):
     rel = p.relative_to(ROOT).with_suffix("")
     m = re.match(r"^(\d+)_", rel.name)
@@ -222,11 +252,13 @@ def build_one(p, text, id_override=None):
         v["n"] = u["unit"]["_n"]
         verses.append(v)
 
+    _t, _d, _l = short_titles(str(p.relative_to(ROOT)), fields.get("Title", p.stem),
+                              fields.get("Devanāgarī", ""), fields.get("Telugu", ""))
     doc = {
         "id": id_override or text_id(p),
-        "title": fields.get("Title", p.stem),
-        "deva": fields.get("Devanāgarī", ""),
-        "tel": fields.get("Telugu", ""),
+        "title": _t,
+        "deva": _d,
+        "tel": _l,
         "author": fields.get("Author", ""),
         "blurb": fields.get("Blurb", ""),
         "lang": lang, "type": typ,
