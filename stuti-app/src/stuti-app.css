@@ -444,4 +444,14 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .jc-tithi { color: var(--ink-soft, var(--ink-2, #5a4a3a)); }
 .jc-tithi + .jc-name { padding-left: 14px; border-left: 1.5px solid var(--line); }
 .jc-name { font-weight: 700; }
+/* two dated rows side by side (user, 30 Dec 2026) */
+.jc-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.jc-rows .jc-row { padding: 8px 10px 10px; }
+.jc-rows .jc-date { gap: 7px; padding-bottom: 6px; }
+.jc-rows .jc-y { font-size: 0.8rem; letter-spacing: 0.06em; }
+.jc-rows .jc-d { font-size: 1.4rem; }
+.jc-rows .jc-m { font-size: 0.9rem; }
+.jc-rows .jc-dia { width: 6px; height: 6px; }
+.jc-rows .jc-what { flex-direction: column; align-items: flex-start; gap: 2px; padding-top: 6px; font-size: 0.95rem; }
+.jc-rows .jc-tithi + .jc-name { padding-left: 0; border-left: none; }
 /* @design:end */
