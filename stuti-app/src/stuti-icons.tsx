@@ -265,6 +265,37 @@ function rtuIcon(iast) {
   return ({ "Vasanta": "flower", "Grīṣma": "sun", "Varṣā": "rain", "Śarad": "leaf", "Hemanta": "snow", "Śiśira": "snow" })[iast] || "flower";
 }
 function ayanaIcon(iast) { return /^Utt/.test(iast || "") ? "ayana-up" : "ayana-down"; }
+/* the weekday's own graha (user, 30 Dec 2026): Sun, Moon, Mars, Mercury,
+   Jupiter, Venus, Saturn — each in its colour, turning slowly; Saturn wears his ring */
+const VARA_C = ["#E0893A", "#B9C4D8", "#C2493A", "#4E9A62", "#D9A83A", "#E8E2F2", "#3F5A8C"];
+function VaraGlyph({ idx = 0, size = 18 }) {
+  const c = VARA_C[idx] || VARA_C[0];
+  return (
+    <svg className={"vara-glyph vara-" + idx} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+      {idx === 0 && <g className="vara-rays" stroke={c} strokeWidth="1.6" strokeLinecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></g>}
+      <circle cx="12" cy="12" r={idx === 0 ? 4.6 : 6} fill={c} stroke="rgba(60,40,20,0.35)" strokeWidth="0.8" />
+      {idx !== 0 && <path className="vara-band" d="M6.4 10.4c3.6 1.2 7.6 1.2 11.2 0" stroke="rgba(255,255,255,0.45)" strokeWidth="1.1" fill="none" />}
+      {idx === 6 && <ellipse cx="12" cy="12" rx="10.4" ry="3" fill="none" stroke="#C9A85A" strokeWidth="1.3" transform="rotate(-18 12 12)" />}
+    </svg>
+  );
+}
+/* the day's nakṣatra drawn as its own count of stars (Kṛttikā six, Hasta five,
+   Citrā one…), at most seven shown, each twinkling in turn */
+const NAK_STARS = [3, 3, 6, 5, 3, 1, 4, 3, 6, 5, 2, 2, 5, 1, 1, 4, 4, 3, 7, 2, 2, 3, 4, 7, 2, 2, 7];
+function NakGlyph({ idx = 0, size = 18 }) {
+  const n = NAK_STARS[idx] || 1;
+  const pts = n === 1 ? [[12, 12]] : Array.from({ length: n }, (_, i) => {
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / n, r = n <= 3 ? 6 : 7.5;
+    return [12 + r * Math.cos(a), 12 + r * Math.sin(a)];
+  });
+  const sr = n === 1 ? 4.2 : n <= 3 ? 2.8 : 2.1;
+  const star = (x, y, r) => `M${x} ${y - r}L${x + r * 0.3} ${y - r * 0.3}L${x + r} ${y}L${x + r * 0.3} ${y + r * 0.3}L${x} ${y + r}L${x - r * 0.3} ${y + r * 0.3}L${x - r} ${y}L${x - r * 0.3} ${y - r * 0.3}Z`;
+  return (
+    <svg className="nak-glyph" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ overflow: "visible" }}>
+      {pts.map(([x, y], i) => <path key={i} className="nak-star" d={star(x, y, sr)} fill="currentColor" style={{ animationDelay: (i * 0.35) + "s", transformOrigin: x + "px " + y + "px" }} />)}
+    </svg>
+  );
+}
 function DeityTile({ d, lang, i = 0, kept = false, onClick, children }) {
   const L = STUTI_L;
   return (
@@ -360,4 +391,4 @@ function DeityLink({ d, go, lang }) {
   );
 }
 
-export { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon };
+export { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph };

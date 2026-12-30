@@ -698,6 +698,17 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 @media (prefers-reduced-motion: reduce) { .ayana-sun { animation: none !important; } }
 /* the month's glyph is tonight's moon itself, in its true phase; it does not rock */
 .rhb-row[data-k="limbMasa"] .moonp, .pdrow[data-k="limbMasa"] .moonp { animation: none !important; filter: drop-shadow(0 0 2px rgba(108,127,176,0.45)); }
+/* the weekday's graha turns; the sun's rays breathe; the nakṣatra's stars twinkle in turn */
+@keyframes varaTurn { to { transform: rotate(360deg); } }
+@keyframes nakTwinkle { 0%,100% { transform: scale(0.7); opacity: 0.55; } 50% { transform: scale(1.2); opacity: 1; } }
+.rhb-row[data-k="limbVara"] .rhb-row-k svg, .pdrow[data-k="limbVara"] .pdrow-k svg,
+.rhb-row[data-k="limbNakshatra"] .rhb-row-k svg, .pdrow[data-k="limbNakshatra"] .pdrow-k svg { animation: none !important; }
+.vara-glyph { overflow: visible; }
+.vara-glyph .vara-band, .vara-glyph ellipse { transform-origin: 12px 12px; transform-box: view-box; animation: varaTurn 10s linear infinite; }
+.vara-glyph.vara-0 .vara-rays { transform-origin: 12px 12px; transform-box: view-box; animation: varaTurn 14s linear infinite; }
+.nak-glyph { color: #B08A3E; filter: drop-shadow(0 0 2px rgba(214,170,80,0.55)); }
+.nak-star { transform-box: view-box; animation: nakTwinkle 2.1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .vara-glyph *, .nak-star { animation: none !important; } }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
