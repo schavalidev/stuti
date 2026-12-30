@@ -763,3 +763,7 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 @media (prefers-reduced-motion: reduce) { .rhb-hero > svg:first-child, .cal-detail-head > svg:first-child { animation: none; } }
 .cal-sy { margin-top: 6px; }
 .cal-sy .sy-row-k { font-family: var(--font-deva-serif); }
+/* the month grid's full and new moons glow softly; search results' moons too */
+@keyframes calMoonGlow { 0%,100% { filter: drop-shadow(0 0 0 rgba(240,215,140,0)); } 50% { filter: drop-shadow(0 0 4px rgba(240,215,140,.95)); } }
+.cal-marks > svg, .cal-sr-day > svg:first-child { animation: calMoonGlow 3.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .cal-marks > svg, .cal-sr-day > svg:first-child { animation: none; } }
