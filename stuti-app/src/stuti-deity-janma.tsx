@@ -17,8 +17,7 @@ const DJ_LBL = {
 };
 const djFont = (lang) => lang === "telugu" ? "var(--font-telugu)" : lang === "roman" ? "var(--font-display)" : "var(--font-deva)";
 
-/* each day as a tear-off calendar: year on the band, then the date and month
-   the tithi next falls on. Tapping one opens what the tradition keeps. */
+/* each day as a date leaf (month over day) with its name and year beside it. Tapping one opens what the tradition keeps. */
 function JanmaCals({ items, lang }) {
   const [open, setOpen] = React.useState(null);
   const locale = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN";
@@ -32,11 +31,13 @@ function JanmaCals({ items, lang }) {
           <button key={x.id} type="button" className={"jc-item" + (open === x.id ? " on" : "")} aria-expanded={open === x.id}
             onClick={() => setOpen(open === x.id ? null : x.id)}>
             <span className="jc-cal">
-              <span className="jc-year">{x.date ? String(x.date.getFullYear()) : ""}</span>
+              <span className="jc-month" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "short" }) : ""}</span>
               <span className="jc-day">{x.date ? String(x.date.getDate()) : "\u2014"}</span>
-              <span className="jc-month" style={{ fontFamily: font }}>{x.date ? x.date.toLocaleDateString(locale, { month: "long" }) : ""}</span>
             </span>
-            <span className="jc-name" style={{ fontFamily: font }}>{x.name}</span>
+            <span className="jc-text">
+              <span className="jc-name" style={{ fontFamily: font }}>{x.name}</span>
+              <span className="jc-year">{x.date ? String(x.date.getFullYear()) : ""}</span>
+            </span>
           </button>
         ))}
       </div>
