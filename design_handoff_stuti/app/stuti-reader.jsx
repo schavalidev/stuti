@@ -692,7 +692,9 @@ function SizePicker({ dec, inc, atMin, atMax }) {
 }
 
 /* ---------------- The story behind the hymn — pūrva pīṭhikā, in full ---------------- */function StorySheet({ hymn, lang, onClose, onNext }) {
-  const L = window.STUTI_L, a = hymn.about;
+  const L = window.STUTI_L, raw = hymn.about;
+  /* a one-line English `about` is read as one paragraph, or .map crashes the app (S143) */
+  const a = typeof raw === "string" ? { te: [], en: [raw] } : { te: [], en: [], ...raw };
   const tel = (
     <>
       {a.te.map((p, i) => (
@@ -707,7 +709,7 @@ function SizePicker({ dec, inc, atMin, atMax }) {
   );
   const eng = <>{a.en.map((p, i) => <p key={i} className="st-p">{p}</p>)}</>;
   const hin = a.hi ? <>{a.hi.map((p, i) => <p key={i} className="st-p" style={{ fontFamily: "var(--font-deva)" }}>{p}</p>)}</> : null;
-  const teluguFirst = lang === "telugu";
+  const teluguFirst = lang === "telugu" && a.te.length > 0;
   /* the prose follows the reading script, and falls back to English rather
      than to a language the reader did not ask for */
   const prose = teluguFirst ? tel : lang === "deva" ? (hin || eng) : eng;
@@ -727,7 +729,7 @@ function SizePicker({ dec, inc, atMin, atMax }) {
             {teluguFirst ? a.headTel : lang === "deva" && a.headHi ? a.headHi : a.headRoman}
           </div>
           {prose}
-          <div className="st-note">{a.source}</div>
+          {/* a.source is apparatus: readers never see sources (30 Dec 2026 rule) */}
         </div>
       </div>
       {onNext && (
