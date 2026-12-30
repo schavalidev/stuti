@@ -7,6 +7,7 @@ import { KeepBell } from "./stuti-keep";
 import { STUTI_NOMU } from "./stuti-nomu-data";
 import { STUTI_PROV } from "./stuti-provenance";
 import { STUTI_TRANSLIT } from "./stuti-translit";
+import { STUTI_VRATA } from "./stuti-vrata-data";
 import { VidhiJump } from "./stuti-vidhi-jump";
 import { VoiceButton } from "./stuti-voice";
 
@@ -128,6 +129,38 @@ function NomuChecklist({ id, items }) {
   );
 }
 
+/* a taken-up nomu counts down to Mahāśivarātri of the year after it was
+   taken up: kept by then, or taken up again (user, 31 Dec 2026) */
+function NomuCountdown({ id, lang }) {
+  const [, bump] = React.useState(0);
+  React.useEffect(() => STUTI_KEEP.subscribe(() => bump((x) => x + 1)), []);
+  const rec = STUTI_KEEP.find("nomu", id);
+  const info = React.useMemo(() => {
+    if (!rec || rec.kept) return null;
+    const VV = STUTI_VRATA; const sv = VV && (VV.lookup ? VV.lookup("shivaratri") : VV.byId["shivaratri"]);
+    if (!sv) return null;
+    const st = rec.start ? new Date(rec.start + "T12:00:00") : new Date();
+    /* the first Mahāśivarātri that falls in a later calendar year than the taking-up */
+    let due; try { due = VV.nextDate(sv, st); while (due && due.getFullYear() <= st.getFullYear()) due = VV.nextDate(sv, new Date(due.getFullYear(), due.getMonth(), due.getDate() + 1)); } catch (e) { return null; }
+    if (!due) return null;
+    const t = new Date(); t.setHours(12, 0, 0, 0);
+    const n = Math.round((new Date(due).setHours(12, 0, 0, 0) - t.getTime()) / 86400000);
+    return { n, late: n < 0 };
+  }, [rec && rec.start, rec && rec.kept]);
+  if (!info) return null;
+  const lb = (r, dv, t) => (lang === "telugu" ? t : lang === "deva" ? dv : r);
+  if (info.late) return (
+    <div className="nomu-cd late"><span className="nomu-cd-t">{lb("take up", "फिर से", "మళ్ళీ")}</span><span className="nomu-cd-b">{lb("again", "लें", "పట్టాలి")}</span></div>
+  );
+  return (
+    <div className="nomu-cd" title={lb("Days left to complete, by Mahāśivarātri", "महाशिवरात्रि तक शेष दिन", "మహాశివరాత్రి లోపు పూర్తికి మిగిలిన రోజులు")}>
+      <span className="nomu-cd-t">{lb("in", "शेष", "ఇంకా")}</span>
+      <span className="nomu-cd-n">{info.n}</span>
+      <span className="nomu-cd-b">{lb("days", "दिन", "రోజులు")}</span>
+    </div>
+  );
+}
+
 function NomuDetail({ nomuId, go, lang, onBack }) {
   const S = STUTI, L = STUTI_L, N = STUTI_NOMU;
   const n = N.get(nomuId);
@@ -158,6 +191,7 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{nomP(n.name, lang)}</h1>
               <div className="deity-hero-epithet">{nomP(n.when, lang)}</div>
             </div>
+            <NomuCountdown id={n.id} lang={lang} />
           </div>
         </header>
         {VidhiJump && <VidhiJump hymnId={n.vidhiText} deity={n.deity} go={go} lang={lang} />}

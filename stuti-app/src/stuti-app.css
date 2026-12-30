@@ -1204,6 +1204,11 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* nomu pill hugs its title, beside the medallion (user, 31 Dec 2026) */
 .view .vr-hero.hero-flip .deity-hero-row { width: fit-content !important; max-width: 100%; margin-left: auto; }
 .view .vr-hero.hero-flip .deity-hero-text { flex: 0 1 auto !important; padding: 0 22px 0 30px !important; }
+/* the nomu countdown circle, at the pill's left end (user, 31 Dec 2026) */
+.nomu-cd { flex: 0 0 64px; width: 64px; height: 64px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #fffdf8; border: 1.5px solid #8a5a2b; color: #5a3a1c; margin-left: 10px; position: relative; z-index: 1; line-height: 1.05; }
+.nomu-cd-n { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.nomu-cd-t, .nomu-cd-b { font-size: 10.5px; }
+.nomu-cd.late { border-color: #a8452f; color: #a8452f; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
