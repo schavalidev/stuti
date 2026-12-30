@@ -294,3 +294,8 @@
 /* the view is a flex column: without this the head shrinks to nothing and the tabs ride over the search */
 .gs-deity-head { flex-shrink: 0; margin: 0 0 10px; }
 .gs-head-medal { flex-shrink: 0; }
+/* the vrata tab's band: title where the vrata search sits, centred on the medallion (user, 30 Dec 2026) */
+.gs-head-medal { justify-content: center; min-height: 116px; padding-top: 10px; padding-bottom: 10px; margin-top: 44px; }
+.gs-head-medal .gs-wm-vrata { top: 50%; transform: translateY(-50%); }
+.gs-head-medal .gs-rule { display: none; }
+.gs-head-medal .gs-name { margin: 0; line-height: 1.1; }
