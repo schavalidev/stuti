@@ -421,6 +421,13 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head-medal .gs-wm-vrata { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
 /* name left in the pill (user, 30 Dec 2026) */
 .gs-head.gs-head-medal { justify-content: flex-start; }
+/* long names wrapped and pushed the count under them with a stray dash: name on one line, count beneath it, no dash (user, 30 Dec 2026) */
+.gs-head.gs-head-medal { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; justify-content: center; row-gap: 2px; }
+.gs-head-medal .gs-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; font-size: clamp(22px, 6.4vw, 30px); position: relative; z-index: 1; }
+.gs-head-medal > .gs-rom { position: relative; z-index: 1; }
+.gs-head-medal .gs-count { font-size: 0.875rem; }
+.gs-head-medal .gs-count::before { content: none; }
+.gs-head.gs-head-medal::before { height: 78px; }
 /* the verse being read is lifted on white paper, not a darker beige (user, 30 Dec 2026) */
 .flow .flow-v.fl-v-on, .flow-lit .flow-v.fl-v-on, .flow-v.at { background: var(--surface); }
 /* an author's texts as a plain list, not a stack of cards (user, 30 Dec 2026) */
