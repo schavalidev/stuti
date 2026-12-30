@@ -559,7 +559,7 @@
 @keyframes rhbUp { 0%,100% { transform: translateY(3px); opacity: 0.7; } 50% { transform: translateY(-3px); opacity: 1; } }
 @keyframes rhbDown { 0%,100% { transform: translateY(-3px); opacity: 1; } 50% { transform: translateY(3px); opacity: 0.6; } }
 .rhb-rows .rhb-row[data-k="limbSamvatsara"] .rhb-row-k svg, .pdrow[data-k="limbSamvatsara"] .pdrow-k svg { animation: rhbBob 2.4s ease-in-out infinite; }
-.rhb-rows .rhb-row[data-k="limbAyana"] .rhb-row-k svg, .pdrow[data-k="limbAyana"] .pdrow-k svg { animation: rhbSpin 9s linear infinite; transform-origin: 50% 50%; }
+.rhb-rows .rhb-row[data-k="limbAyana"] .rhb-row-k svg, .pdrow[data-k="limbAyana"] .pdrow-k svg { animation: none; }
 .rhb-rows .rhb-row[data-k="limbRtu"] .rhb-row-k svg, .pdrow[data-k="limbRtu"] .pdrow-k svg { animation: rhbSpin 14s linear infinite; transform-origin: 50% 50%; }
 .rhb-rows .rhb-row[data-k="limbMasa"] .rhb-row-k svg, .pdrow[data-k="limbMasa"] .pdrow-k svg { animation: rhbRock 3.6s ease-in-out infinite; transform-origin: 50% 50%; }
 .rhb-rows .rhb-row[data-k="limbVara"] .rhb-row-k svg, .pdrow[data-k="limbVara"] .pdrow-k svg { animation: rhbPulse 2.8s ease-in-out infinite; }
@@ -610,3 +610,9 @@ html[data-rtu="hemanta"] .pdrow[data-k="limbRtu"] .pdrow-k svg, html[data-rtu="s
 html[data-rtu="varsa"] .rhb-row[data-k="limbRtu"], html[data-rtu="varsa"] .pdrow[data-k="limbRtu"] { --rhb-c: #5F8FA8; }
 html[data-rtu="grisma"] .rhb-row[data-k="limbRtu"], html[data-rtu="grisma"] .pdrow[data-k="limbRtu"] { --rhb-c: #D9822B; }
 html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow[data-k="limbRtu"] { --rhb-c: #B9773A; }
+/* the ayana sun travels the meridian: top to bottom in Dakṣiṇāyana, bottom to top in Uttarāyaṇa */
+@keyframes ayanaDown { 0% { transform: translateY(-7px); opacity: 0; } 15%,85% { opacity: 1; } 100% { transform: translateY(7px); opacity: 0; } }
+.ayana-sun { transform-box: view-box; }
+.ayana-sun.ayana-down { animation: ayanaDown 3.6s ease-in-out infinite; }
+.ayana-sun.ayana-up { animation: ayanaDown 3.6s ease-in-out infinite reverse; }
+@media (prefers-reduced-motion: reduce) { .ayana-sun { animation: none !important; } }

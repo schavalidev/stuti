@@ -531,7 +531,7 @@ function CalendarView({ go, lang = "deva" }) {
           ) : (
             <div className={"pdrow" + (r.tone ? " pdrow-" + r.tone : "") + (r.now ? " now" : "")} key={r.k} data-k={r.k}>
               <span className="pdrow-k" style={r.label ? { fontFamily: calFont(lang) } : undefined}>
-                <window.Icon name={r.k === "limbRtu" ? window.rtuIcon(pa.ritu.iast) : calIcon(r.k)} size={19} />{r.label || L.t(r.k, lang)}
+                <window.Icon name={r.k === "limbAyana" ? window.ayanaIcon(pa.ayana.iast) : r.k === "limbRtu" ? window.rtuIcon(pa.ritu.iast) : calIcon(r.k)} size={19} />{r.label || L.t(r.k, lang)}
                 {r.now && <span className="pdrow-now">{L.t("nowTag", lang)}</span>}
               </span>
               <span className={"pdrow-v" + (r.muted ? " muted" : "")} style={r.script ? { fontFamily: calFont(lang) } : undefined}>

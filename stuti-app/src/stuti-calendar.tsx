@@ -1,4 +1,4 @@
-import { Icon, rtuIcon } from "./stuti-icons";
+import { Icon, rtuIcon, ayanaIcon } from "./stuti-icons";
 import React from "react";
 import { useLensArrange } from "./stuti-library";
 import { STUTI_EPHEM } from "./stuti-ephemeris";
@@ -550,7 +550,7 @@ function CalendarView({ go, lang = "deva" }) {
           ) : (
             <div className={"pdrow" + (r.tone ? " pdrow-" + r.tone : "") + (r.now ? " now" : "")} key={r.k} data-k={r.k}>
               <span className="pdrow-k" style={r.label ? { fontFamily: calFont(lang) } : undefined}>
-                <Icon name={r.k === "limbRtu" ? rtuIcon(pa.ritu.iast) : calIcon(r.k)} size={19} />{r.label || L.t(r.k, lang)}
+                <Icon name={r.k === "limbAyana" ? ayanaIcon(pa.ayana.iast) : r.k === "limbRtu" ? rtuIcon(pa.ritu.iast) : calIcon(r.k)} size={19} />{r.label || L.t(r.k, lang)}
                 {r.now && <span className="pdrow-now">{L.t("nowTag", lang)}</span>}
               </span>
               <span className={"pdrow-v" + (r.muted ? " muted" : "")} style={r.script ? { fontFamily: calFont(lang) } : undefined}>
