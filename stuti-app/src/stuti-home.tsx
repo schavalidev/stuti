@@ -614,6 +614,23 @@ function AtTempleCard({ go, lang }) {
     TP.here().then((h) => { if (!h || !live) return; TP.look(h.lat, h.lon).then((r) => { if (live) setFound(r); }); });
     return () => { live = false; };
   }, [TP.count(), TP.mayNotice()]);
+  /* asked once, on home: may the app notice a temple when it opens? Until this
+     is answered yes, no position is ever taken (user, 30 Dec 2026) */
+  if (!TP.asked()) {
+    const q = lang === "telugu" ? ["మీరు గుడిలో ఉన్నప్పుడు యాప్ గుర్తించాలా?", "యాప్ తెరిచినప్పుడు మాత్రమే మీ స్థానం చూస్తుంది. అది ఫోన్ దాటి ఎక్కడికీ వెళ్ళదు.", "సరే", "వద్దు"]
+      : lang === "deva" ? ["क्या आप मंदिर में हों तो ऐप पहचाने?", "ऐप खुलने पर ही स्थान देखा जाएगा। वह फ़ोन से बाहर कहीं नहीं जाता।", "हाँ", "नहीं"]
+      : ["Notice when you are at a temple?", "The app looks at your location only when it opens. It never leaves your phone.", "Yes", "No"];
+    return (
+      <section className="tpl-card tpl-ask">
+        <h3 className="tpl-card-nm" style={{ fontFamily: L.font(lang) }}>{q[0]}</h3>
+        <div className="tpl-card-d" style={{ fontFamily: L.font(lang) }}>{q[1]}</div>
+        <div className="tpl-card-acts">
+          <button className="tpl-card-prad" style={{ fontFamily: L.font(lang) }} onClick={() => TP.setNotice(true)}>{q[2]}</button>
+          <button className="tpl-card-more" style={{ fontFamily: L.font(lang) }} onClick={() => TP.setNotice(false)}>{q[3]}</button>
+        </div>
+      </section>
+    );
+  }
   if (!found) return null;
   const pin = found;
   const d = pin.deity ? S.deityById[pin.deity] : null;
@@ -715,6 +732,8 @@ function HomeA({ go, lang, overlayEl }) {
       <SkyHeader lang={L} go={go} />
 
       <HomeSearchBar go={go} lang={L} />
+      {/* the temple card was exported but never placed; it shows only when it has something to say (user, 30 Dec 2026) */}
+      <AtTempleCard go={go} lang={L} />
 
       <HomePrepCard lang={L} />
 
