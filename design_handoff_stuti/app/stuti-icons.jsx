@@ -350,8 +350,9 @@ function YearGlyph({ year, month, date, lang }) {
     return (
       <span className="mflip" aria-hidden="true">
         <span className="mflip-ring" />
-        <span className="mflip-pg mflip-next">{n}</span>
-        <span className="mflip-pg mflip-cur">{m}</span>
+        {/* a blank leaf, no month written on it (user, 30 Dec 2026) */}
+        <span className="mflip-pg mflip-next" />
+        <span className="mflip-pg mflip-cur" />
       </span>
     );
   }
