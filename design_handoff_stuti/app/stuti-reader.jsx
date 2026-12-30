@@ -495,7 +495,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <header className="gs-head gs-head-nb">
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
         {deity.id !== "navagraha" && window.DeityJanmaTable && window.STUTI_DEITY_JANMA && window.STUTI_DEITY_JANMA.forDeity(deity.id, form).length > 0
-          ? <React.Fragment><div className="gs-rom"><span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div><window.DeityJanmaTable deity={deity.id} lang={lang} form={form} /></React.Fragment>
+          ? <window.DeityJanmaTable deity={deity.id} lang={lang} form={form} lead={<span className="gs-count">{L.hymnsCount(allHymns.length)}</span>} />
           : <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">{L.hymnsCount(allHymns.length)}</span></div>}
         <div className="gs-rule" />
       </header>

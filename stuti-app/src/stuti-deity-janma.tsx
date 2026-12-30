@@ -17,7 +17,7 @@ const DJ_LBL = {
 const djFont = (lang) => lang === "telugu" ? "var(--font-telugu)" : lang === "roman" ? "var(--font-display)" : "var(--font-deva)";
 
 /* each day as a date leaf (year, date, month) the name shows on a tap. Tapping one opens what the tradition keeps. */
-function JanmaCals({ items, lang }) {
+function JanmaCals({ items, lang, lead }) {
   const [open, setOpen] = React.useState(null);
   const [shown, setShown] = React.useState(false);
   const locale = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN";
@@ -26,8 +26,11 @@ function JanmaCals({ items, lang }) {
   const cur = list.find((x) => x.id === open);
   return (
     <div className="jc">
+      <div className="jc-head">
+        {lead}
       <button type="button" className={"jc-toggle" + (shown ? " on" : "")} aria-expanded={shown} aria-label={djPick(STUTI_DEITY_JANMA.T.cap, lang)}
-        onClick={() => { setShown(!shown); setOpen(null); }}><Icon name="calendar" size={20} /></button>
+        onClick={() => { setShown(!shown); setOpen(null); }}><Icon name="calendar" size={18} /></button>
+      </div>
       {shown && <div className="jc-strip">
         {list.map((x) => (
           <button key={x.id} type="button" className={"jc-item" + (open === x.id ? " on" : "")} aria-expanded={open === x.id} aria-label={x.name}
@@ -51,7 +54,7 @@ function JanmaCals({ items, lang }) {
   );
 }
 
-function DeityJanmaTable({ deity, lang = "deva", form = "all" }) {
+function DeityJanmaTable({ deity, lang = "deva", form = "all", lead }) {
   const G = STUTI_DEITY_JANMA, V = STUTI_VRATA;
   if (!G || !deity) return null;
   const rows = G.forDeity(deity, form);
@@ -73,6 +76,6 @@ function DeityJanmaTable({ deity, lang = "deva", form = "all" }) {
       </React.Fragment>
     ),
   }));
-  return <JanmaCals key={deity + form} items={items} lang={lang} />;
+  return <JanmaCals key={deity + form} items={items} lang={lang} lead={lead} />;
 }
 export { DeityJanmaTable, JanmaCals };

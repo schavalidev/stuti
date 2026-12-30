@@ -4572,7 +4572,7 @@ button.set-row:active{transform:scale(.99)}
 .pr-panel .eyebrow{display:none}
 
 /* janma dinams under the deity's title: a date leaf with its name beside it */
-.jc{margin:8px 0 4px}
+.jc{margin:6px 0 0}
 .jc-strip{display:flex;flex-wrap:wrap;gap:10px;padding:2px 0}
 /* a date plate in the app's own tile: card ground, hairline and soft shadow,
    each figure on its own leaf, the month in the deity's ink */
@@ -4584,7 +4584,9 @@ button.set-row:active{transform:scale(.99)}
 .jc-digit{position:relative;display:grid;place-items:center;width:30px;height:40px;border-radius:6px;background:var(--accent-soft);color:var(--accent-ink);font-family:var(--font-display);font-size:1.75rem;font-weight:700;line-height:1}
 .jc-month{font-size:1.0625rem;font-weight:700;color:var(--accent-ink);line-height:1.4}
 .jc-item.on .jc-cal{border-color:var(--accent-ink);box-shadow:0 0 0 1px var(--accent-ink),var(--shadow-sm)}
-.jc-toggle{display:grid;place-items:center;width:40px;height:40px;margin-bottom:8px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);color:var(--gold-deep)}
+.jc-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.jc-head .gs-count{margin:0;font-size:.875rem}
+.jc-toggle{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);color:var(--gold-deep)}
 .jc-toggle.on{border-color:var(--accent-ink);color:var(--accent-ink)}
 .jc .gj-rows{padding:0}
 .jc .gj-row{display:block}
