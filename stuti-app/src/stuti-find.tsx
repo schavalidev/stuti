@@ -2,7 +2,6 @@ import { Icon } from "./stuti-icons";
 import React from "react";
 import { STUTI_L } from "./stuti-i18n";
 import { STUTI_TRANSLIT } from "./stuti-translit";
-import { VoiceButton } from "./stuti-voice";
 
 /* Find my place — for the reciter who knows the text and looked away.
    Not a search: a re-sync. She types or says the phrase she is at, the lines
@@ -84,7 +83,6 @@ function FindStrip({ lines, hymn, lang, active, onPick, onClose }) {
         <input ref={inp} className="rd-find-inp" value={q} onChange={e => setQ(e.target.value)} placeholder={L.t("findPlace", lang)}
           style={font ? { fontFamily: font } : null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
           onKeyDown={e => { if (e.key === "Enter" && hits.length) onPick(hits[0].i); if (e.key === "Escape") onClose(); }} />
-        <VoiceButton lang={lang} size={17} onInterim={setQ} onResult={setQ} />
         {canHear && <button className={"rd-find-mic" + (hearing ? " on" : "")} onClick={listen} aria-pressed={hearing} aria-label={L.t("findSay", lang)}><Icon name="mic" size={18} /></button>}
         <button className="rd-find-x" onClick={onClose} aria-label={L.t("close", lang)}><Icon name="close" size={17} /></button>
       </div>
