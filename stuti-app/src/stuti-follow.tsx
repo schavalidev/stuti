@@ -550,8 +550,16 @@ export function FollowChip({ follow, lang }: { follow: ReturnType<typeof useFoll
 export function RecordChip({ follow, lang }: { follow: ReturnType<typeof useFollow>; lang: string }) {
   if (!follow.supported) return null;
   const on = follow.recOn;
+  /* the one mic in the reader (S142): recording also follows the text; a long
+     press shares the last session, as the title mic used to */
+  const held = React.useRef(false);
+  const timer = React.useRef<any>(null);
+  const down = () => { held.current = false; clearTimeout(timer.current); timer.current = setTimeout(() => { held.current = true; follow.share(); }, 650); };
+  const up = () => clearTimeout(timer.current);
+  const click = () => { if (held.current) { held.current = false; return; } if (on) follow.stop(); else follow.record(); };
   return (
-    <button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={on ? () => follow.stop() : follow.record}
+    <button type="button" className={"chip chip-record" + (on ? " chip-on" : "")} onClick={click}
+      onPointerDown={down} onPointerUp={up} onPointerCancel={up} onPointerLeave={up} onContextMenu={(e) => e.preventDefault()}
       aria-pressed={on} aria-label={t("recordTitle", lang)}>
       {on ? "■ " + t("stopRec", lang) : "●"}
     </button>
