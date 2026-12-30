@@ -1201,6 +1201,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.hero-flip:has(.vr-medal) .deity-hero-text { padding-left: 96px; }
 /* nomu title centred in its pill (user, 31 Dec 2026) */
 .view .vr-hero.hero-flip .deity-hero-text { flex: 1 1 auto !important; text-align: center; padding-left: 0 !important; }
+/* nomu pill hugs its title, beside the medallion (user, 31 Dec 2026) */
+.view .vr-hero.hero-flip .deity-hero-row { width: fit-content !important; max-width: 100%; margin-left: auto; }
+.view .vr-hero.hero-flip .deity-hero-text { flex: 0 1 auto !important; padding: 0 22px 0 30px !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
