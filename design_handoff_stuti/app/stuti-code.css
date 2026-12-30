@@ -1105,3 +1105,5 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .lens-pad:has(.vr-tabbar) .sam-block { background: transparent !important; border: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
 /* nomu kathā on the page, no card, as on vrata pages (user, 31 Dec 2026) */
 .lens-pad:has(.vr-tabbar) .nomu-katha-card { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+/* no cards on tabbed vrata and nomu pages (user, 31 Dec 2026) */
+.lens-pad:has(.vr-tabbar) .vr-caveat, .lens-pad:has(.vr-tabbar) .vr-brief { background: transparent !important; border: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
