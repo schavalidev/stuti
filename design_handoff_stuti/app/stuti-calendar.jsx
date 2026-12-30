@@ -561,7 +561,7 @@ function CalendarView({ go, lang = "deva" }) {
           <div className="cal-mytabs fsel fsel-printed" role="tablist"><div className="fsel-track"><div className="fsel-inner">
             <button role="tab" aria-selected={myTab === "day"} className={"fsel-item" + (myTab === "day" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("day")}>{sameDay(sel, today) ? window.STUTI_L.t("vrataToday", lang) : sel.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { day: "numeric", month: "long" })}</button>
             <button role="tab" aria-selected={myTab === "month"} className={"fsel-item" + (myTab === "month" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("month")}>{lang === "telugu" ? "ఈ నెల తిథులు" : lang === "deva" ? "इस मास की तिथियाँ" : "This month"}</button>
-            <button role="tab" aria-selected={myTab === "mine"} className={"fsel-item" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{window.ttT("cap", lang)}</button>
+            <button role="tab" aria-selected={myTab === "mine"} className={"fsel-item" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{lang === "telugu" ? "ముఖ్య తిథులు" : lang === "deva" ? "मुख्य तिथियाँ" : "Important tithis"}</button>
           </div></div></div>
           {myTab === "day" && <section className="cal-detail">
             <div className="cal-detail-head">
