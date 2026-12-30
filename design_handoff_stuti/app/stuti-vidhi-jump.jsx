@@ -9,7 +9,8 @@ function VidhiJump({ hymnId, deity, go, lang, label }) {
   const open = () => { if (ready && go) go("reader", { hymn: hymn.id, deity: deity || hymn.deity, from: "vrata" }); };
   /* a card under the hero, not a pill beside the title (user, 30 Dec 2026);
      it stands only when the text is in the library */
-  if (!ready) return null;
+  /* the Vidhānam card is removed everywhere (user, 30 Dec 2026) */
+  return null;
   return (
     <div className="vr-sect vr-open">
       <button className="vr-open-row" onClick={open}>

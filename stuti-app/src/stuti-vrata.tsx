@@ -566,11 +566,11 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
         {/* the two things a reciter opens the page for: the vidhānam of the day and,
            where the day carries one, its pārāyaṇa. Both stand at the top rather
            than under the reading; neither is written yet, so both say so. */}
-        {((!v.vidhi && !isEk && !isPur) || v.parayana) && (
+        {/* no Vidhānam placeholder (user, 30 Dec 2026) */ v.parayana && (
         <div className="vr-sect vr-open">
           {/* the placeholder only stands where no procedure has been keyed yet — a
              rite that carries its own vidhi says so ten steps further down */}
-          {!v.vidhi && !isEk && !isPur && (
+          {false && (
           <div className="vr-open-row is-soon" aria-disabled="true">
             <span className="vr-open-mark"><Icon name="diya" size={22} /></span>
             <span className="vr-row-body">
