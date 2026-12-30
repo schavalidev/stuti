@@ -1151,6 +1151,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero:has(.hero-back) .deity-hero-text { padding-right: 22px; }
 .view .vr-hero:has(.hero-back) .hero-back { margin-left: 14px !important; }
 .par-meta-line { text-align: left !important; padding-left: 6px !important; }
+/* the title pill as a contrasting card on the cream page (user, 31 Dec 2026) */
+.view .vr-hero:has(.hero-back) .deity-hero-row::before { background: #f3e6cf !important; box-shadow: 0 2px 8px rgba(90,60,25,0.14) !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
