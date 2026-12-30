@@ -1403,7 +1403,9 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
      word sheet; only a still hold of ~0.6 s opens the feedback sheet, with the
      held paragraph quoted so the report names the exact place. */
   const [fbQuote, setFbQuote] = useState("");
+  const [fbPlace, setFbPlace] = useState("");
   const holdFired = useRef(false);
+  const curVerseRef = useRef(0);
   useEffect(() => {
     const sc = scrollRef.current; if (!sc) return;
     let t = null, x0 = 0, y0 = 0;
@@ -1416,7 +1418,9 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
       t = setTimeout(() => {
         t = null; holdFired.current = true;
         const q = (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 400);
-        setPlaying(false); setFbQuote(q); setFbOpen(true);
+        const vEl = el.closest("[data-vi]");
+        const vi = vEl ? Number(vEl.getAttribute("data-vi")) : curVerseRef.current;
+        setPlaying(false); setFbQuote(q); setFbPlace("verse " + (vi + 1)); setFbOpen(true);
         try { navigator.vibrate && navigator.vibrate(15); } catch (err) {}
       }, 600);
     };
@@ -1521,6 +1525,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
   }, [ritualOn]);
   const activeVerse = curLine ? curLine.vi : -1;
   const curVerse = curLine ? curLine.vi : (lines[0] ? lines[0].vi : 0);
+  curVerseRef.current = curVerse;
   const progress = scrollOn ? scrollFrac : active < 0 ? 0 : (active + 1) / lines.length;
   const speaking = repeatOn && playing && phase === "speak";
   const masked = learnMode === "memorize" && !peek;
@@ -1929,7 +1934,7 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
       {regOpen && <RgSlotSheet slot={regOpen} lang={lang} onClose={() => setRegOpen(null)}
         onOpenAll={() => { setRegOpen(null); go("pitruRegister", { from: "reader" }); }} />}
       {limAsk && <LimitSheet lang={lang} onClose={() => setLimAsk(false)} />}
-      {fbOpen && <FeedbackSheet lang={lang} kind="text" about={fbQuote ? hymn.title + " — “" + fbQuote + "”" : hymn.title} onClose={() => { setFbOpen(false); setFbQuote(""); }} />}
+      {fbOpen && <FeedbackSheet lang={lang} kind="text" about={hymn.title} quote={fbQuote} place={fbPlace} onClose={() => { setFbOpen(false); setFbQuote(""); setFbPlace(""); }} />}
       {namesOpen && <OverlayPortal><NamesSheet hymn={hymn} lang={lang} onClose={() => setNamesOpen(false)} /></OverlayPortal>}
       {storyOpen && hymn.about && (
         <OverlayPortal>

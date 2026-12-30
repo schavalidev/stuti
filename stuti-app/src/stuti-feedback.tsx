@@ -33,7 +33,19 @@ const fbTo = () => { try { return STUTI_BUILD.SUPPORT; } catch (e) { return "fee
 /* `kind` opens the sheet on one of the three doors; `about` names the text the
    message is about, so a correction sent from the reader arrives saying which
    stotra without the reciter having to type it */
-function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about }) {
+/* The held paragraph, word by word: the reader marks the words that are wrong
+   and says whether the wording or the meaning is at fault. */
+const FB_SPOT = {
+  roman: { mark: "Tap the word that is wrong", wording: "The wording", meaning: "The meaning" },
+  deva: { mark: "जो शब्द अशुद्ध है, उसे छुएँ", wording: "पाठ", meaning: "अर्थ" },
+  telugu: { mark: "తప్పుగా ఉన్న పదాన్ని తాకండి", wording: "పాఠం", meaning: "అర్థం" },
+};
+function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about, quote = "", place = "" }) {
+  const S = FB_SPOT[lang] || FB_SPOT.roman;
+  const qWords = quote ? quote.split(" ") : [];
+  const [marked, setMarked] = useFbS([]);
+  const [what, setWhat] = useFbS("wording");
+  const toggleWord = (i) => setMarked(m => m.includes(i) ? m.filter(x => x !== i) : m.concat(i).sort((a, b) => a - b));
   const L = STUTI_L;
   const [kind, setKind] = useFbS(kind0 || "problem");
   const [text, setText] = useFbS("");
@@ -52,6 +64,9 @@ function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about }) {
     if (kind === "problem" && B && B.diagnostics) { try { return B.diagnostics(); } catch (e) {} }
     const out = [B && B.label ? B.label() : "Nityānuṣṭhānam"];
     if (about) out.push("text: " + about);
+    if (place) out.push("at: " + place);
+    if (quote) out.push("problem: " + what);
+    if (marked.length) out.push("words: " + marked.map(i => qWords[i]).join(" | "));
     out.push("script: " + lang);
     try {
       const LOC = STUTI_LOC, LOCS = AKSHARA_PANCHANGA.locations;
@@ -64,10 +79,11 @@ function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about }) {
   };
 
   const subject = "[Stuti] " + L.t("fbKind_" + kind, "roman");
-  const body = () => text.trim() + "\n\n—\n" + facts() + (reply.trim() ? "\nreply to: " + reply.trim() : "");
+  const body = () => text.trim() + (quote ? "\n\nparagraph: " + quote : "") + "\n\n—\n" + facts() + (reply.trim() ? "\nreply to: " + reply.trim() : "");
 
+  const ready = !!(text.trim() || marked.length);
   const send = async () => {
-    if (!text.trim() || sent === "sending") return;
+    if (!ready || sent === "sending") return;
     setSent("sending");
     if (await sendFeedback(kind, subject, body())) { setSent("server"); setText(""); count(); return; }
     const href = "mailto:" + fbTo() + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body());
@@ -101,6 +117,22 @@ function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about }) {
               ))}
             </div>
             <p className="fb-hint">{L.t("fbHint_" + kind, lang)}</p>
+            {quote && kind === "text" && (
+              <div className="fb-spot">
+                <div className="eyebrow">{S.mark}{place ? " · " + place : ""}</div>
+                <div className="fb-spot-words" style={script}>
+                  {qWords.map((w, i) => (
+                    <button key={i} type="button" className={"fb-word" + (marked.includes(i) ? " on" : "")}
+                      aria-pressed={marked.includes(i)} onClick={() => toggleWord(i)}>{w}</button>
+                  ))}
+                </div>
+                <div className="fb-kinds">
+                  {["wording", "meaning"].map(k => (
+                    <button key={k} className={"fb-kind" + (what === k ? " on" : "")} onClick={() => setWhat(k)} aria-pressed={what === k}>{S[k]}</button>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <label className="acc-field">
               <span>{L.t("fbYourWords", lang)}</span>
@@ -120,7 +152,7 @@ function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about }) {
             </div>
 
             <div className="dana-acts">
-              <button className="dana-cta" disabled={!text.trim()} onClick={send}>{L.t("fbSend", lang)}</button>
+              <button className="dana-cta" disabled={!ready} onClick={send}>{L.t("fbSend", lang)}</button>
               <button className="dana-later" onClick={copy}>{L.t("fbCopy", lang)}</button>
             </div>
             {sent && sent !== "sending" && <p className="fb-done">{sent === "server" ? (FB_SENT[lang] || FB_SENT.roman) : L.t(sent === "copied" ? "fbCopied" : sent === "mail" ? "fbHanded" : "fbFailed", lang)}</p>}
