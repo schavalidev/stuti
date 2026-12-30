@@ -142,7 +142,18 @@ function place(rows: Row[]) {
     if (!r || (h.verses && h.verses.length)) continue;
     h.corpus = r.id; h.corpusHash = r.hash; h.catalog = false; (byCorpusId[r.id] ||= []).push(h);
   }
+  dropUnlisted();
   return added;
+}
+
+/* kṛtis and dhyāna-ślokas are not offered anywhere: not on a shelf, not in
+   search, not in a genre list (user, 30 Dec 2026). Taken out of the one
+   catalogue array, in place, so every view that reads it agrees. */
+const UNLISTED = new Set(["Kṛti", "Dhyāna-śloka"]);
+function dropUnlisted() {
+  const hymns: any[] = (STUTI as any).hymns;
+  if (!hymns) return;
+  for (let i = hymns.length - 1; i >= 0; i--) if (UNLISTED.has(hymns[i].type)) hymns.splice(i, 1);
 }
 
 function fill(h: any, doc: Doc) {
@@ -306,6 +317,7 @@ export function useCorpusText(h: any) {
 }
 
 export function installCorpus() {
+  dropUnlisted();
   applyCachedIndex();
   refreshIndex();
 }

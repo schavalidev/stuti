@@ -390,12 +390,15 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
      so a reader who arrives with a title in mind need not scroll the genres */
   const [q, setQ] = useState("");
   useEffect(() => { setQ(""); }, [deity.id]);
-  const GENRE_TABS = [
-    { id: "Sahasranāma", iast: "Sahasranāma", deva: "सहस्रनाम", tel: "సహస్రనామ" },
-    { id: "Nāmāvali", iast: "Aṣṭottara", deva: "अष्टोत्तर", tel: "అష్టోత్తర" },
-    { id: "Aṣṭakam", iast: "Aṣṭakam", deva: "अष्टक", tel: "అష్టకం" },
-    { id: "Pañcaratna", iast: "Pañcaratna", deva: "पञ्चरत्न", tel: "పంచరత్నం" },
-  ].map(g => ({ ...g, count: allHymns.filter(h => (h.type || "Stotra") === g.id).length })).filter(g => g.count > 0);
+  /* every genre the shelf has a written text in, in the library's order;
+     the litanies are called Aṣṭottara here, as readers know them */
+  const GL = (STUTI_LIB && STUTI_LIB.TYPE_LABELS) || {};
+  const GORDER = (STUTI_LIB && STUTI_LIB.typeList) ? STUTI_LIB.typeList().map(t => t.type) : [];
+  const GENRE_TABS = [...new Set(allHymns.filter(h => !h.catalog).map(h => h.type || "Stotra"))]
+    .sort((a, b) => ((GORDER.indexOf(a) + 1) || 99) - ((GORDER.indexOf(b) + 1) || 99))
+    .map(t => t === "Nāmāvali" ? { id: t, iast: "Aṣṭottara", deva: "अष्टोत्तर", tel: "అష్టోత్తర" }
+      : { id: t, iast: t, deva: (GL[t] && GL[t].deva) || t, tel: (GL[t] && GL[t].tel) || t })
+    .map(g => ({ ...g, count: allHymns.filter(h => (h.type || "Stotra") === g.id).length }));
   const [genre, setGenre] = useState("all");
   useEffect(() => { setGenre("all"); }, [deity.id]);
   const byForm = genre === "all" ? allHymns : allHymns.filter(h => (h.type || "Stotra") === genre);
