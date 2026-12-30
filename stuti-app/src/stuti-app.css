@@ -1080,6 +1080,18 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-medal { right: 22px !important; }
 .vr-medal-disc { width: 80px !important; height: 80px !important; background: #f7efe4 !important; }
 .view .deity-hero-row:has(.vr-medal) .deity-hero-text { margin-right: 96px !important; }
+/* replicating the user's screenshot exactly: no band strips, a larger picture over the pill's left end,
+   the date disc inside the right end with one ring and larger lettering (user, 30 Dec 2026) */
+.view .deity-hero-row:has(.vr-medal) { background: transparent !important; border-top: 0 !important; border-bottom: 0 !important; min-height: 140px !important; padding: 10px 10px !important; }
+.view .deity-hero-row:has(.vr-medal) > :first-child { width: 120px !important; height: 120px !important; flex: 0 0 120px !important; box-shadow: 0 0 0 4px #fffdf8, 0 2px 10px rgba(0,0,0,0.12) !important; }
+.view .deity-hero-row:has(.vr-medal)::before { left: 84px !important; right: 6px !important; top: 22px !important; bottom: 22px !important; border-radius: 999px !important; }
+.view .deity-hero-row:has(.vr-medal) .deity-hero-text { padding-left: 20px !important; margin-right: 88px !important; }
+.view .deity-hero-row:has(.vr-medal) .deity-hero-name { font-size: 1.6rem !important; line-height: 1.25; }
+.view .deity-hero-row:has(.vr-medal) .deity-hero-epithet { font-size: 0.95rem !important; }
+.vr-medal { right: 18px !important; }
+.vr-medal-disc { width: 76px !important; height: 76px !important; background: #f6ede3 !important; border: 1.5px solid #8a6446 !important; padding: 2px !important; }
+.vr-medal-m, .vr-medal-y { font-size: 0.8rem !important; font-weight: 500 !important; }
+.vr-medal-d { font-size: 2.15rem !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
