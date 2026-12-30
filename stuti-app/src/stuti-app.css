@@ -1318,6 +1318,14 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .nv-sect .vows, .nv-sect .rm-card { border: 0 !important; box-shadow: none !important; background: transparent !important; padding-left: 0 !important; padding-right: 0 !important; margin: 0 !important; }
 .nv-sect .vows-title, .nv-sect .rm-title { display: none !important; }
 .nv-sect .vows-head { justify-content: flex-end; }
+/* Sādhana sections tightened: the dīkṣā add button rides in its heading band; no slack around the rows (user, 31 Dec 2026) */
+.nv-sect { position: relative; margin-bottom: 14px !important; }
+.nv-sect .daily-head { margin-bottom: 8px !important; }
+.nv-sect .vows-head { position: absolute; top: 6px; right: 0; margin: 0 !important; padding: 0 !important; }
+.nv-sect .vows-head .vows-add { padding: 6px 12px !important; font-size: 13px !important; }
+.nv-sect .vows > *:not(.vows-head) { margin-top: 0 !important; }
+.nv-sect .vows-empty { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+.nv-sect .rm-card { padding-top: 4px !important; padding-bottom: 4px !important; min-height: 0 !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
