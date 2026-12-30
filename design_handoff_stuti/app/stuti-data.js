@@ -203,7 +203,7 @@ window.STUTI = (function () {
        reciter needs at the water is a scroll to read from, not a card to read
        about. Its own genre, so it never sorts in among the stotras. */
     { id: "pitr-tarpana-vidhi", deity: "pitr", title: "Pitṛ Tarpaṇa Vidhiḥ", tel: "పితృ తర్పణ విధిః",
-      deva: "पितृ तर्पण विधिः", type: "Tarpaṇa", by: "Telugu paddhati · Rajasekharuni Vijay Śarma", blurb: "", verses: [] },
+      deva: "पितृ तर्पण विधिः", type: "Tarpaṇa", by: "", blurb: "", verses: [] },
     /* the same genre: the vratam's own order of service, read from while it is
        performed. It opens from the Gaṇeśa Caturthī page. */
     { id: "vinayaka-vrata-vidhi", deity: "ganesha", title: "Śrī Varasiddhi Vināyaka Vratam", tel: "శ్రీ వరసిద్ధి వినాయక వ్రతం",
