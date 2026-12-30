@@ -100,7 +100,7 @@ function rowTitle(h: any, lang: string) {
      chapter's own name is shown — the last part after " — ", " – ", ": " or " · ",
      unless that part is only a number or a description (user, 30 Dec 2026) */
   /* a Rāmāyaṇa sarga sits under its kāṇḍa already: "శ్రీమద్వాల్మీకీయరామాయణే బాలకాండే ప్రథమః సర్గః" shows only "ప్రథమః సర్గః" (user, 31 Dec 2026) */
-  let best = t.replace(/^(?:శ్రీమద్వాల్మీకీయ?\s*రామాయణ(?:ే|మునందు)|श्रीमद्वाल्मीकीय\s*रामायणे)\s+\S+\s+/, "");
+  let best = t.replace(/^(?:శ్రీమద్వాల్మీక(?:ీయ|ి)\s*రామాయణ(?:ే|మునందు)|श्रीमद्वाल्मीकीय\s*रामायणे)\s+\S+\s+/, "");
   for (const sep of [" — ", " – ", ": ", " · "]) {
     const i = best.lastIndexOf(sep);
     if (i <= 0) continue;
