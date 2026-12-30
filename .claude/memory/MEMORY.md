@@ -68,3 +68,6 @@
 - [Telugu spoken register](stuti-telugu-spoken-register.md) — book Telugu is fine, only Bible style (చూడుడు, ఏలయన) is changed; bin/tel_bible_sweep.py, S112.
 - [Mahābhārata build](stuti-mahabharata-build.md) — text 2,109 files (S117); en/tel meanings pass running via workflows, saved in bin/mahabharata/meanings/; read GLOSS_BRIEF.md first.
 - [Sangha community app](sangha-community-app.md) — community-app/ built S118 as a separate app that merges later; schema not yet on the server, nothing past sign-in walked.
+- [Corpus text reaches the reader](stuti-corpus-text-reaches-reader.md) — a new text only shows up where readers look if its Title and shelf match the app catalogue's existing tile; grep stotra-index-data.ts before titling.
+- [No bundled texts](stuti-no-bundled-texts.md) — S121, 29 Dec 2026: every text comes from the corpus; missing ones get added to the corpus, never to the app.
+- [Port pipeline broken](stuti-port-pipeline-broken.md) — run-all.sh fails midway (S123); hand-apply small UI edits to both design and src.
