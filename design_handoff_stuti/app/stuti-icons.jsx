@@ -343,10 +343,10 @@ function YearGlyph({ year, month, date, lang }) {
     const d = new Date(date || Date.now());
     const loc = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB";
     let m = "";
-    try { m = d.toLocaleDateString(loc, { month: "short" }); } catch (e) { m = String(d.getMonth() + 1); }
+    try { m = d.toLocaleDateString(loc, { month: "long" }); } catch (e) { m = String(d.getMonth() + 1); }
     /* a calendar leaf: this month's page flips up to show the next (user, 30 Dec 2026) */
     let n = "";
-    try { n = new Date(d.getFullYear(), d.getMonth() + 1, 1).toLocaleDateString(loc, { month: "short" }); } catch (e) { n = String(((d.getMonth() + 1) % 12) + 1); }
+    try { n = new Date(d.getFullYear(), d.getMonth() + 1, 1).toLocaleDateString(loc, { month: "long" }); } catch (e) { n = String(((d.getMonth() + 1) % 12) + 1); }
     return (
       <span className="mflip" aria-hidden="true">
         <span className="mflip-ring" />
