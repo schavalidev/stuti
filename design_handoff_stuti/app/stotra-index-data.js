@@ -225,7 +225,6 @@ window.STOTRA_INDEX = {
       epithet: "The other gods — Agni, Bhūmi, Dhanvantari, Kubera", hue: 96,
       list: [
         ["Agni Sūktam", "अग्निसूक्तम्", "అగ్ని సూక్తం", "Ṛgveda 1.1"],
-        ["Bhū Sūktam", "भूसूक्तम्", "భూ సూక్తం", ""],
         ["Manyu Sūktam", "मन्युसूक्तम्", "మన్యు సూక్తం", "Ṛgveda 10.83–84"],
         ["Dhanvantari Stotram", "धन्वन्तरिस्तोत्रम्", "ధన్వంతరి స్తోత్రం", ""],
         ["Kubera Aṣṭottara Śatanāmāvali", "कुबेराष्टोत्तरशतनामावलिः", "కుబేరాష్టోత్తరశతనామావళి", ""],
