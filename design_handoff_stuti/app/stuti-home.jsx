@@ -897,6 +897,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
         onDrop={(e) => { e.preventDefault(); reorderDrop(h.id, isWeek); }}
         onClick={() => go("reader", { deity: h.deity, hymn: h.id, from })} style={deityStyle(d)}>
         <span className="daily-row-handle" aria-hidden="true">⠿</span>
+        {grahaPic(h) && <img className="daily-row-graha" src={grahaPic(h)} alt="" aria-hidden="true" />}
         <div className="daily-row-body">
           <div className="daily-row-title display" style={{ fontFamily: L.font(lang) }}>{L.hymnTitle(h, lang)}</div>
           {custom && <div className="daily-row-sub">{lang === "telugu" ? "అనుకూలించినది" : lang === "deva" ? "अनुकूलित" : "Customised"}</div>}

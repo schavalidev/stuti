@@ -288,6 +288,16 @@ function ayanaIcon(iast) { return /^Utt/.test(iast || "") ? "ayana-up" : "ayana-
 /* the weekday's own graha (user, 30 Dec 2026): Sun, Moon, Mars, Mercury,
    Jupiter, Venus, Saturn — each in its colour, turning slowly; Saturn wears his ring */
 const VARA_C = ["#E0893A", "#B9C4D8", "#C2493A", "#4E9A62", "#D9A83A", "#E8E2F2", "#3F5A8C"];
+/* a graha's own text carries its navagraha sticker (user, 30 Dec 2026) */
+const GRAHA_KEYS = [["shukra", /shukra|sukra|śukra/], ["shani", /shani|sani|śani|saneshwar|shanaishchar/], ["guru", /brhaspati|brihaspati|bṛhaspati|guru-kavach|guru_kavach/],
+  ["budha", /budha/], ["chandra", /chandra|candra|soma-kavach/], ["mangala", /angaraka|aṅgāraka|mangala|maṅgala|kuja/], ["rahu", /rahu|rāhu/], ["ketu", /ketu/]];
+function grahaPic(h) {
+  if (!h) return null;
+  const s = ((h.id || "") + " " + ((h.name && (h.name.roman || h.name.iast)) || h.title || "")).toLowerCase();
+  if (!/kavac|stotra|stuti|ashtot|aṣṭot|nama|mantra|suprabhat|graha/.test(s) && h.deity !== "navagraha") return null;
+  const k = GRAHA_KEYS.find(([, re]) => re.test(s));
+  return k ? "emblems/graha-" + k[0] + ".png" : null;
+}
 /* the weekday's graha as its navagraha sticker (user, 30 Dec 2026) */
 const VARA_PHOTO = ["surya", "chandra", "mangala", "budha", "guru", "shukra", "shani"];
 function VaraGlyph({ idx = 0, size = 18 }) {
@@ -461,4 +471,4 @@ function DeityLink({ d, go, lang }) {
   );
 }
 
-export { Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph, YogaGlyph, KaranaGlyph };
+export { grahaPic, Icon, Flame, Seal, Emblem, Portrait, DeityTile, tileDown, tileTilt, tileRest, deityStyle, useFavs, FavButton, DeityLink, DEITY_PORTRAIT, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph, YogaGlyph, KaranaGlyph };

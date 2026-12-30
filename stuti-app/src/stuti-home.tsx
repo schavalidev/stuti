@@ -7,7 +7,7 @@ import { STUTI_DESA } from "./stuti-desa";
 import { STUTI_EPHEM } from "./stuti-ephemeris";
 import { SankalpaSheet, useFlyleaf } from "./stuti-flyleaf";
 import { STUTI_L } from "./stuti-i18n";
-import { FavButton, Icon, Seal, deityStyle, useFavs, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph, YogaGlyph, KaranaGlyph } from "./stuti-icons";
+import { grahaPic, FavButton, Icon, Seal, deityStyle, useFavs, rtuIcon, ayanaIcon, VaraGlyph, NakGlyph, YearGlyph, YogaGlyph, KaranaGlyph } from "./stuti-icons";
 import { STUTI_KEEP } from "./stuti-keep-core";
 import { STUTI_KSHANA } from "./stuti-kshana-core";
 import { KshanaCard } from "./stuti-kshana";
@@ -944,6 +944,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
         onDrop={(e) => { e.preventDefault(); reorderDrop(h.id, isWeek); }}
         onClick={() => go("reader", { deity: h.deity, hymn: h.id, from })} style={deityStyle(d)}>
         <span className="daily-row-handle" aria-hidden="true">⠿</span>
+        {grahaPic(h) && <img className="daily-row-graha" src={grahaPic(h)} alt="" aria-hidden="true" />}
         <div className="daily-row-body">
           <div className="daily-row-title display" style={{ fontFamily: L.font(lang) }}>{L.hymnTitle(h, lang)}</div>
           {custom && <div className="daily-row-sub">{lang === "telugu" ? "అనుకూలించినది" : lang === "deva" ? "अनुकूलित" : "Customised"}</div>}
