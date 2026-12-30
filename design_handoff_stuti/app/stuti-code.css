@@ -336,3 +336,6 @@
 .gs-head.gs-head-medal { padding-left: 76px; }
 .gs-head-medal .gs-name { font-size: clamp(26px, 7.4vw, 32px); }
 .gs-head-medal:has(.gs-wm-vrata:empty)::before { right: 18px; }
+/* the medallion sits over the pill's right end, as in the vrata mock (user, 30 Dec 2026) */
+.gs-head.gs-head-medal::before { right: 64px; }
+.gs-head-medal .gs-wm-vrata { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
