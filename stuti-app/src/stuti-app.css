@@ -991,6 +991,15 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .gs-ix.par-flat { background: var(--surface, #faf6ee); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: 4px 14px 8px; margin: 0 -14px; }
 /* detail pages on the light cream, not the gold-tinted beige (user, 30 Dec 2026) */
 [data-theme="day"] .view.libhub, [data-theme="day"] .view.practice-view, :root:not([data-theme="night"]) .view.libhub { background: var(--surface, #fffdf8) !important; }
+/* rite pages wear the deity page's band, flipped: medallion over the pill's left end (user, 30 Dec 2026) */
+.view .deity-hero-row { position: relative; align-items: center; min-height: 128px; margin-left: -18px; margin-right: -18px; padding: 0 18px 0 18px; background: var(--bg);
+  border-top: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); border-bottom: 10px solid color-mix(in oklab, var(--bg) 88%, var(--gold) 12%); box-sizing: border-box; }
+.view .deity-hero-row::before { content: ""; position: absolute; z-index: 0; left: 64px; right: 18px; top: 50%; height: 72px; transform: translateY(-50%);
+  border-radius: 999px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--gold) 12%, transparent); }
+.view .deity-hero-row > * { position: relative; z-index: 1; }
+.view .deity-hero-row > :first-child { width: 96px !important; height: 96px !important; flex: 0 0 96px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0,0,0,0.12); }
+.view .deity-hero-row .deity-hero-text { padding-left: 10px; padding-right: 22px; min-width: 0; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
