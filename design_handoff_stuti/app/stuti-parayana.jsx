@@ -160,10 +160,6 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
         )}
         </div>
 
-        <div className="vr-sect">
-          <div className="eyebrow">{L.t("toRecite", lang)}</div>
-          <window.DeityLink d={d} go={go} lang={lang} />
-        </div>
 
         <div style={{ height: 40 }} />
       </div>
