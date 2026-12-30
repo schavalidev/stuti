@@ -26,7 +26,7 @@ export const STUTI_TITHIS = (function () {
      at six the morning before is too late for all of it. So two warnings: a
      quiet notice a week out, and the day-before one everything else uses. */
   const KINDS = {
-    janma:    { deity: "surya",  rule: "sunrise",  notice: 3, tone: "warm",  label: { roman: "Janma tithi", deva: "जन्म तिथि", tel: "జన్మ తిథి" } },
+    janma:    { deity: "surya",  rule: "sunrise",  notice: 3, tone: "warm",  label: { roman: "Janma tithi", deva: "जन्म तिथि", tel: "పుట్టిన రోజు" } },
     shraddha: { deity: "vishnu", rule: "aparahna", notice: 7, tone: "grave", label: { roman: "Śrāddha · Ābdikam", deva: "श्राद्ध · आब्दिक", tel: "శ్రాద్ధం · ఆబ్దికం" } },
     other:    { deity: "guru",   rule: "sunrise",  notice: 0, tone: "plain", label: { roman: "Tithi", deva: "तिथि", tel: "తిథి" } },
   };
