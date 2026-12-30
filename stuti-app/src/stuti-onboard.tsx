@@ -193,7 +193,7 @@ function Onboarding({ lang, setLang, onDone }) {
                 {S.deities.filter((d) => !d.hidden && !d.notIshta).map((d) => (
                   <button key={d.id} className={"ob-deity" + (kept.indexOf(d.id) !== -1 ? " on" : "")}
                     style={deityStyle(d)} onClick={() => toggleKeep(d.id)} aria-pressed={kept.indexOf(d.id) !== -1}>
-                    <Seal d={d} size={54} />
+                    <Seal d={d} size={76} />
                     <span className="ob-deity-name" style={{ fontFamily: L.font(lang) }}>{L.name(d, lang)}</span>
                     {kept.indexOf(d.id) !== -1 && <span className="ob-deity-tick"><Icon name="check" size={13} /></span>}
                   </button>
