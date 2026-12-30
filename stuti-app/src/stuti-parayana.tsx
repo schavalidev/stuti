@@ -140,7 +140,7 @@ function ParayanaDetail({ parayanaId, go, lang, onBack }) {
         </div>
 
         <div className="pr-panel" role="tabpanel">
-        {cur === "text" && p.diksha && <div className="vr-caveat par-diksha">{parP(p.diksha, lang)}</div>}
+        {(cur === "text" || cur === "days" || cur === "niyama") && p.diksha && <div className="vr-caveat par-diksha">{parP(p.diksha, lang)}</div>}
         {cur === "text" && <ParayanaTexts p={p} go={go} lang={lang} />}
         {cur === "why" && p.gist && (
           <div className="vr-sect">
