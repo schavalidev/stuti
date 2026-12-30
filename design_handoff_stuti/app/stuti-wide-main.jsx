@@ -256,7 +256,7 @@ function BrowseView({ go, lang = "deva" }) {
       <div className="tile-grid browse-grid lib-deity-grid lib-deity-grid-3">
         {S.deities.filter((d) => !d.hidden).map((d, i) => (
           <DeityTile key={d.id} d={d} lang={lang} i={i} onClick={() => go("deity", { deity: d.id, from: "browse" })}>
-            <span className="niche-count">{L.hymnsCount(S.hymnsForDeity(d.id).length, lang)}</span>
+            <span className="niche-count">{L.hymnsCount(L.works(S.hymnsForDeity(d.id)), lang)}</span>
           </DeityTile>
         ))}
       </div>

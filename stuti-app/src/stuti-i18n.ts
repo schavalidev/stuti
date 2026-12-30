@@ -1399,6 +1399,7 @@ export const STUTI_L = (function () {
     epithet: (d, lang) => pick(D[d.id] && D[d.id].epithet, lang) || d.epithet,
     line: (d, lang) => pick(D[d.id] && D[d.id].line, lang) || d.line,
     font: (lang) => lang === "telugu" ? "var(--font-telugu)" : lang === "deva" ? "var(--font-deva)" : "var(--font-display)",
+    works: (list) => { const s = new Set(); for (const h of list || []) s.add(h.set || String(h.title || "").split(/ — | \d/)[0].trim()); return s.size; },  /* a chaptered work counts once (S129) */
     hymnsCount: (n) => { const l = uiLang(); return n + " " + (n === 1 ? pick(S.hymn, l) : pick(S.hymns, l)); },
     textsCount: (n) => { const l = uiLang(); return n + " " + (n === 1 ? pick(S.text, l) : pick(S.texts, l)); },
     versesCount: (n) => { const l = uiLang(); return n + " " + (n === 1 ? pick(S.verse, l) : pick(S.verses, l)); },

@@ -399,7 +399,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
     .sort((a, b) => ((GORDER.indexOf(a) + 1) || 99) - ((GORDER.indexOf(b) + 1) || 99))
     .map(t => t === "Nāmāvali" ? { id: t, iast: "Aṣṭottara", deva: "अष्टोत्तर", tel: "అష్టోత్తర" }
       : { id: t, iast: t, deva: (GL[t] && GL[t].deva) || t, tel: (GL[t] && GL[t].tel) || t })
-    .map(g => ({ ...g, count: allHymns.filter(h => (h.type || "Stotra") === g.id).length }));
+    .map(g => ({ ...g, count: L.works(allHymns.filter(h => (h.type || "Stotra") === g.id)) }));
   const [genre, setGenre] = useState("all");
   useEffect(() => { setGenre("all"); }, [deity.id]);
   const byForm = genre === "all" ? allHymns : allHymns.filter(h => (h.type || "Stotra") === genre);
@@ -547,7 +547,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       </button>
       <header className="gs-head gs-head-nb gs-head-medal">
         <div className="gs-wm gs-wm-nomu gs-wm-vrata gs-wm-tile"><Portrait d={deity} lang={lang} /></div>
-        <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}<span className="gs-name-count"> – {L.hymnsCount(worksOf(allHymns))}</span></h1>
+        <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}<span className="gs-name-count"> – {L.hymnsCount(L.works(allHymns))}</span></h1>
         {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0
           ? null
           : <div className="gs-rom">{L.epithet(deity, lang)}</div>}
@@ -591,7 +591,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
                 {!one && <button className={"gs-sec gs-sec-btn" + (shut ? " shut" : "")} onClick={() => toggleFold(g.type)} aria-expanded={!shut}>
                   <span className="gs-sec-caret" aria-hidden="true" />
                   <span className="gs-sec-name">{s.name}</span>
-                  <span className="gs-sec-n">{g.rows.length}</span>
+                  <span className="gs-sec-n">{L.works(g.rows)}</span>
                 </button>}
                 {shut ? null : g.rows.map(entry)}
               </React.Fragment>
@@ -1965,13 +1965,3 @@ function ReaderView({ hymn: rawHymn, deity, go, theme, toggleTheme, lang, setLan
 }
 
 export { DeityView, ReaderView, WordRun, RecMasked, hymnParts };
-
-/* A work read in chapters — the Rāmāyaṇa's sargas, the Bhāgavata's adhyāyas,
-   the Gītā's chapters — counts once on a shelf, not once per chapter (S129).
-   The corpus index names no work, so the title before " — " or a chapter
-   number is the work. */
-function worksOf(list) {
-  const seen = new Set();
-  for (const h of list || []) seen.add(h.set || String(h.title || "").split(/ — | \d/)[0].trim());
-  return seen.size;
-}

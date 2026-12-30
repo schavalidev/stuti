@@ -41,15 +41,17 @@ export const STUTI_LIB = (function () {
     "Tālam":        { deva: "ताळम्",           tel: "తాళం",              note: "Sung to a rhythmic cycle" },
     "Vidhi":        { deva: "विधि",            tel: "విధానం",            note: "The order of the rite" },
   };
+  /* a chaptered work counts once (S129); the same rule as STUTI_L.works */
+  const works = (list) => { const s = new Set(); for (const h of list || []) s.add(h.set || String(h.title || "").split(/ — | \d/)[0].trim()); return s.size; };
   function typeList() {
     const counts = {};
-    S.hymns.forEach((h) => { counts[h.type] = (counts[h.type] || 0) + 1; });
+    S.hymns.forEach((h) => { (counts[h.type] ||= []).push(h); });
     return Object.keys(counts)
       .sort((a, b) => {
         const ia = TYPE_ORDER.indexOf(a), ib = TYPE_ORDER.indexOf(b);
         return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || b.localeCompare(a);
       })
-      .map((t) => ({ type: t, count: counts[t], ...(TYPE_LABELS[t] || { deva: t, tel: t, note: "" }) }));
+      .map((t) => ({ type: t, count: works(counts[t]), ...(TYPE_LABELS[t] || { deva: t, tel: t, note: "" }) }));
   }
   const hymnsOfType = (t) => S.hymns.filter((h) => h.type === t);
   /* the other members of a recension set — the six Durgā stotras, the two
@@ -95,8 +97,8 @@ export const STUTI_LIB = (function () {
   const primaryAuthor = (by) => { const a = authorOf({ by }); return a ? a.roman : "Traditional"; };
   function authorList() {
     const counts = {};
-    S.hymns.forEach((h) => { const a = authorOf(h); if (a) counts[a.id] = (counts[a.id] || 0) + 1; });
-    return AUTHORS.filter((a) => counts[a.id]).map((a) => ({ ...a, author: a.id, count: counts[a.id] }))
+    S.hymns.forEach((h) => { const a = authorOf(h); if (a) (counts[a.id] ||= []).push(h); });
+    return AUTHORS.filter((a) => counts[a.id]).map((a) => ({ ...a, author: a.id, count: works(counts[a.id]) }))
       .sort((a, b) => b.count - a.count || a.roman.localeCompare(b.roman));
   }
   const hymnsByAuthor = (id) => S.hymns.filter((h) => { const a = authorOf(h); return a && a.id === id; });

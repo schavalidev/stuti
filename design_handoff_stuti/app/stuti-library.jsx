@@ -253,7 +253,7 @@ function AuthorDetail({ authorId, go, lang, onBack }) {
         <div style={{ width: 50 }} />
       </div>
       <div className="lens-pad">
-        <div className="lens-detail-head"><span className="eyebrow">{hymns.length} {L.t("hymns", lang)}</span></div>
+        <div className="lens-detail-head"><span className="eyebrow">{L.works(hymns)} {L.t("hymns", lang)}</span></div>
         <div className="hymn-list hymn-list-plain">
           {hymns.map((h, i) => <HymnRow key={h.id} h={h} go={go} lang={lang} i={i} />)}
         </div>
@@ -288,7 +288,7 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
       </div>
       <div className="lens-pad">
         <div className="lens-detail-head">
-          <span className="eyebrow">{hymns.length} {L.t("hymns", lang)}</span>
+          <span className="eyebrow">{L.works(hymns)} {L.t("hymns", lang)}</span>
           {label && label.note && <span className="lens-detail-note">· {label.note}</span>}
         </div>
         {cur && (
