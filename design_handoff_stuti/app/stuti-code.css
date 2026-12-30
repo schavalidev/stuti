@@ -655,3 +655,11 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
   background: color-mix(in oklab, #B5674F 14%, transparent); color: #B5674F; font-family: var(--font-ui); font-size: 0.75rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
 .year-flip { display: flex; flex-direction: column; animation: yearFlip 6s cubic-bezier(.6,0,.3,1) infinite; }
 @media (prefers-reduced-motion: reduce) { .year-flip { animation: none; transform: translateY(-50%); } }
+/* the year shows only itself; a soft light sweeps across it now and then */
+@keyframes yearShine { 0%,60% { background-position: 150% 0; } 100% { background-position: -50% 0; } }
+.year-glyph { position: relative; height: auto; }
+.year-num { display: inline-block; color: #B5674F; }
+.year-glyph { overflow: hidden; }
+.year-glyph::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255,240,215,0.85), transparent); animation: yearSweep 4s ease-in-out infinite; }
+@keyframes yearSweep { 0%,55% { left: -60%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .year-glyph::after { animation: none; display: none; } }

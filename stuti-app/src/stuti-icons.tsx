@@ -301,12 +301,12 @@ function NakGlyph({ idx = 0, size = 18 }) {
     </svg>
   );
 }
-/* the saṃvatsara's glyph is the Western year itself, last year's number
-   turning over into this one (user, 30 Dec 2026) */
+/* the saṃvatsara's glyph is the Western year itself, the current year alone,
+   a light passing across it (user, 30 Dec 2026) */
 function YearGlyph({ year }) {
   return (
     <span className="year-glyph" aria-hidden="true">
-      <span className="year-flip"><span>{year - 1}</span><span>{year}</span></span>
+      <span className="year-num">{year}</span>
     </span>
   );
 }
