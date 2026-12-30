@@ -1246,3 +1246,12 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .nv-sect .vows > *:not(.vows-head) { margin-top: 0 !important; }
 .nv-sect .vows-empty { margin: 0 !important; padding: 0 !important; max-width: none !important; }
 .nv-sect .rm-card { padding-top: 4px !important; padding-bottom: 4px !important; min-height: 0 !important; }
+/* Learn search results as a plain list, not cards (user, 31 Dec 2026) */
+.plans-inline .hymn-list { display: block !important; margin-top: 8px !important; }
+.plans-inline .plan-card { border: 0 !important; border-bottom: 1px solid var(--line, #eadfce) !important; border-radius: 0 !important; box-shadow: none !important; background: transparent !important; margin: 0 !important; padding: 0 !important; }
+.plans-inline .plan-card-main { padding: 7px 0 !important; gap: 10px !important; }
+.plans-inline .plan-card .seal { width: 30px !important; height: 30px !important; flex: 0 0 30px !important; }
+.plans-inline .plan-card .japa-entry-name { font-size: 1rem !important; line-height: 1.25 !important; }
+.plans-inline .plan-card .japa-entry-sub { font-size: 12px !important; }
+.plans-inline .plan-check { width: 20px !important; height: 20px !important; }
+.plans-inline .plan-badge { padding: 3px 9px !important; font-size: 10.5px !important; }
