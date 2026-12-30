@@ -6,6 +6,7 @@ import { PlanDay } from "./stuti-plan-sitting";
 import { STUTI_PLANS, STUTI_THREAD } from "./stuti-sadhana";
 import { STUTI_TRANSLIT } from "./stuti-translit";
 import { VoiceButton } from "./stuti-voice";
+import { corpusText, useCorpusText } from "./stuti-corpus";
 
 /* ============================================================
    STUTI — learn-by-heart plans
@@ -21,7 +22,9 @@ function planVerseText(v, lang) {
 }
 function planEligible() {
   const S = STUTI;
-  return S.hymns.filter(h => !h.catalog && h.verses && h.verses.length >= 4)
+  /* texts now live in the corpus and arrive only when opened (S121), so a corpus text
+     is eligible before its verses are here; its plan length is known once fetched (S122) */
+  return S.hymns.filter(h => !h.catalog && S.deityById[h.deity] && ((h.verses && h.verses.length >= 4) || (h.corpus && !(h.verses && h.verses.length))))
     .sort((a, b) => b.verses.length - a.verses.length);
 }
 
@@ -61,6 +64,8 @@ function PlanEntryCard({ go, lang = "deva", inline = false }) {
   const [, force] = useStateL(0);
   useEffectL(() => P.subscribe(() => force(x => x + 1)), []);
   const ids = P.active().filter(id => S.hymnById(id));
+  const [, got] = useStateL(0);
+  useEffectL(() => { ids.forEach((id) => { const h = S.hymnById(id); if (h && h.corpus && !(h.verses && h.verses.length)) corpusText(h).then((d) => { if (d) got((n) => n + 1); }); }); }, [ids.join(",")]);
   const [arm, setArm] = useStateL(null);
   useEffectL(() => { if (arm == null) return; const t = setTimeout(() => setArm(null), 3000); return () => clearTimeout(t); }, [arm]);
   if (ids.length === 0) {
@@ -80,14 +85,14 @@ function PlanEntryCard({ go, lang = "deva", inline = false }) {
     <React.Fragment>
       {ids.map(id => {
         const hymn = S.hymnById(id), d = S.deityById[hymn.deity];
-        const m = P.meta(hymn), day = P.currentDay(id, hymn), donePct = Math.round((P.get(id).done.length / m.days) * 100);
+        const m = P.meta(hymn), day = P.currentDay(id, hymn), donePct = m.days ? Math.round((P.get(id).done.length / m.days) * 100) : 0;
         return (
           <div key={id} className="japa-entry plan-entry" style={{ "--deity-hue": d.hue }}>
             <button className="plan-entry-main" onClick={() => go("plan", { plan: id })}>
               <span className="japa-entry-beads plan-ring-mini" style={{ "--pct": donePct }}><Icon name="book" size={20} /></span>
               <span className="japa-entry-body">
                 <span className="japa-entry-name" style={{ fontFamily: L.font(lang) }}>{L.hymnTitle(hymn, lang)}</span>
-                <span className="japa-entry-sub">{L.t("day", lang)} {day} / {m.days} · {L.t("learnByHeart", lang)}</span>
+                <span className="japa-entry-sub">{m.days ? <>{L.t("day", lang)} {day} / {m.days} · </> : null}{L.t("learnByHeart", lang)}</span>
               </span>
             </button>
             <button className={"plan-x" + (arm === id ? " arm" : "")}
@@ -140,7 +145,7 @@ function PlansView({ go, lang = "deva", embedded = false }) {
           </div>
         </div>
         <div className="hymn-list" style={{ marginTop: 14 }}>
-          {(embedded && !q.trim() ? [] : shown).map(h => {
+          {(embedded && !q.trim() ? [] : shown.slice(0, 60)).map(h => {
             const d = S.deityById[h.deity], m = P.meta(h), p = P.get(h.id);
             const SealC = Seal;
             const picked = sel.has(h.id);
@@ -155,8 +160,8 @@ function PlansView({ go, lang = "deva", embedded = false }) {
                   <span className="japa-entry-body">
                     <span className="japa-entry-name" style={{ fontFamily: L.font(lang) }}>{L.hymnTitle(h, lang)}</span>
                     <span className="japa-entry-sub">
-                      {p ? (p.finished ? L.t("planDone", lang) : L.t("day", lang) + " " + P.currentDay(h.id, h) + " / " + m.days)
-                         : m.days + " " + L.t("threadDays", lang) + " · " + L.versesCount(m.verses, lang)}
+                      {p ? (p.finished ? L.t("planDone", lang) : m.days ? L.t("day", lang) + " " + P.currentDay(h.id, h) + " / " + m.days : L.t("continueLabel", lang))
+                         : m.days ? m.days + " " + L.t("threadDays", lang) + " · " + L.versesCount(m.verses, lang) : L.name(d, lang)}
                     </span>
                   </span>
                   {!sel.size && <span className={"plan-badge" + (p && !p.finished ? " on" : "")}>{p ? (p.finished ? "॥" : L.t("continueLabel", lang)) : L.t("startPlan", lang)}</span>}
@@ -186,7 +191,9 @@ function PlanView({ hymnId, go, lang = "deva", backView = "daily" }) {
   const deity = hymn ? S.deityById[hymn.deity] : null;
   const [, force] = useStateL(0);
   useEffectL(() => P.subscribe(() => force(x => x + 1)), []);
+  useCorpusText(hymn);   /* fetch a corpus text before the days can be cut (S122) */
   if (!hymn || !deity) return null;
+  if (!(hymn.verses && hymn.verses.length)) return <div className="view scroll"><div className="lens-pad"><p className="vows-empty">{lang === "telugu" ? "పాఠం తెస్తున్నాం…" : lang === "deva" ? "पाठ आ रहा है…" : "Fetching the text…"}</p></div></div>;
   const plan = P.get(hymnId);
   if (!plan) { P.start(hymnId); return null; }
   const m = P.meta(hymn);
