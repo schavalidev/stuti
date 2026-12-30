@@ -56,7 +56,10 @@ const rdShortTitle = (t) => {
     if (!tail || /^[a-z]/.test(tail) || /^[\d\s.–-]+$/.test(tail)) continue;
     best = tail;
   }
-  return best.replace(/\s*,.*$/, "");
+  const c = best.indexOf(",");
+  if (c <= 0) return best;
+  /* the gloss after the comma sits smaller on the line below (user, 30 Dec 2026) */
+  return <span className="rd-tb-name">{best.slice(0, c)}<span className="rd-tb-gloss">{best.slice(c + 1).trim()}</span></span>;
 };
 const { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } = React;
 
