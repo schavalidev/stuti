@@ -564,7 +564,7 @@ export const STUTI_VRATA = (function () {
          the ephemeris answers directly, without scanning a solar month. */
       find: (y, m) => P().nextTithiFrom((typeof m === "number") ? new Date(y, m, 1) : new Date(), T.purnima, REF()),
       everyMonth: true,
-      duration: { roman: "Half a day · forenoon to evening", tel: "అర్ధ దినం · పూర్వాహ్ణం నుండి సాయంత్రం" },
+      duration: { roman: "Half a day · forenoon to evening", tel: "సగం రోజు · పూర్వాహ్ణం నుండి సాయంత్రం" },
       tagline: { roman: "The vow to Viṣṇu as truth itself — kept on a wish fulfilled, a new home, a marriage.",
                  tel: "సత్యస్వరూపుడైన విష్ణువుకు చేసే వ్రతం. కోరిక తీరినప్పుడు, గృహప్రవేశానికి, పెళ్ళికి చేస్తారు." },
       who: { roman: "Any householder, with the family present. No fast is required.", tel: "కుటుంబంతో కలిసి ఏ గృహస్థు అయినా చేయవచ్చు. ఉపవాసం అవసరం లేదు." },
