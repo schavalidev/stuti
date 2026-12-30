@@ -723,7 +723,7 @@ function HomeA({ go, lang, overlayEl }) {
           <div>
             <div className={"rhb-tithi" + (L === "roman" ? " roman" : "")} style={{ fontFamily: sFont(L), fontWeight: 400, fontSize: "1.625rem" }}>
               {vm.tithi.paksha && <span style={{ marginRight: "0.35em" }}>{vm.tithi.paksha} ·</span>}
-              {vm.tithi.main}{vm.tithi.later && ", " + vm.tithi.later}
+              {vm.tithi.main}
             </div>
             <div className="rhb-tithi-sub">{vm.tithi.laterAt || vm.tithi.ends}</div>
           </div>
