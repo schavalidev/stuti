@@ -293,6 +293,8 @@ const GRAHA_KEYS = [["shukra", /shukra|sukra|śukra/], ["shani", /shani|sani|śa
   ["budha", /budha/], ["chandra", /chandra|candra|soma-kavach/], ["mangala", /angaraka|aṅgāraka|mangala|maṅgala|kuja/], ["rahu", /rahu|rāhu/], ["ketu", /ketu/]];
 function grahaPic(h) {
   if (!h) return null;
+  /* an Ayyappa text carries his sticker (user, 30 Dec 2026) */
+  if (/^ayyappa\//.test(h.corpus || h.id || "") || h.deity === "ayyappa") return "emblems/ayyappa-sticker.png";
   const s = ((h.id || "") + " " + ((h.name && (h.name.roman || h.name.iast)) || h.title || "")).toLowerCase();
   if (!/kavac|stotra|stuti|ashtot|aṣṭot|nama|mantra|suprabhat|graha/.test(s) && h.deity !== "navagraha") return null;
   const k = GRAHA_KEYS.find(([, re]) => re.test(s));
