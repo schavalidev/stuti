@@ -32,6 +32,24 @@ const vRule = (v) => {
 };
 export { vRule };
 /* the month reckoning can change under a screen that is already open */
+/* An ekādaśī's month follows the reader's pañcāṅga (rule, 30 Dec 2026): the roster
+   names a dark-fortnight ekādaśī by the pūrṇimānta month; under amānta (Telugu)
+   that fortnight belongs to the month before, so its month is taken from the
+   previous month's bright-fortnight entry. */
+function ekWhen(ek) {
+  if (!ek || !ek.when || !ek.key || ek.key.paksha !== "krishna" || masaSys() !== "amanta") return ek && ek.when;
+  const prev = (STUTI_EKADASHI.LIST || []).find((e) => e.key && e.key.paksha === "shukla" && e.key.masa === (ek.key.masa + 11) % 12);
+  if (!prev || !prev.when) return ek.when;
+  const out = {};
+  const cut = { roman: " · ", deva: " ", tel: " " };
+  Object.keys(ek.when).forEach((k) => {
+    const sep = cut[k] || " ", a = ek.when[k], b = prev.when[k] || "";
+    const ia = a.indexOf(sep), ib = b.indexOf(sep);
+    out[k] = (ia > 0 && ib > 0) ? b.slice(0, ib) + a.slice(ia) : a;
+  });
+  return out;
+}
+
 function useMasaSys() {
   const [s, setS] = useStateV2(() => (masaSys ? masaSys() : "amanta"));
   useEffectV2(() => STUTI_PREFS.subscribe(() => setS(masaSys())), []);
@@ -335,7 +353,7 @@ function EkadashiNamed({ v, lang, font }) {
       <div className="vr-sect ek-named">
         <div className="eyebrow">{named ? lbl("The Ekādaśī", "एकादशी", "ఏకాదశి") : lbl("This fortnight’s Ekādaśī", "इस पक्ष की एकादशी", "ఈ పక్షపు ఏకాదశి")}</div>
         <h2 className="ek-name display" style={{ fontFamily: font }}>{g(ek.name)}</h2>
-        <div className="ek-when">{g(ek.when)}</div>
+        <div className="ek-when">{g(ekWhen(ek))}</div>
         {ek.also && <div className="ek-also">{lbl("Also", "अन्य नाम", "ఇతర పేర్లు")} · {g(ek.also)}</div>}
         {ek.differs && <div className="ek-flag">{lbl("Kept its own way", "अपने ढंग से रखी जाती है", "దీనికి సొంత నియమం ఉంది")}</div>}
       </div>
@@ -416,7 +434,7 @@ function PurnimaNamed({ v, lang, font }) {
       <div className="vr-sect ek-named">
         <div className="eyebrow">{lbl("The Pūrṇimā", "पूर्णिमा", "పౌర్ణమి")}</div>
         <h2 className="ek-name display" style={{ fontFamily: font }}>{g(pur.name)}</h2>
-        <div className="ek-when">{g(pur.when)}</div>
+        <div className="ek-when">{g(ekWhen(pur))}</div>
       </div>
       {g(pur.meaning) && (
         <div className="vr-sect">
