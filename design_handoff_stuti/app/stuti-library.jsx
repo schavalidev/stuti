@@ -254,7 +254,7 @@ function AuthorDetail({ authorId, go, lang, onBack }) {
       </div>
       <div className="lens-pad">
         <div className="lens-detail-head"><span className="eyebrow">{hymns.length} {L.t("hymns", lang)}</span></div>
-        <div className="hymn-list">
+        <div className="hymn-list hymn-list-plain">
           {hymns.map((h, i) => <HymnRow key={h.id} h={h} go={go} lang={lang} i={i} />)}
         </div>
         <div style={{ height: 40 }} />

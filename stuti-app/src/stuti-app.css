@@ -423,4 +423,10 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .gs-head.gs-head-medal { justify-content: flex-start; }
 /* the verse being read is lifted on white paper, not a darker beige (user, 30 Dec 2026) */
 .flow .flow-v.fl-v-on, .flow-lit .flow-v.fl-v-on, .flow-v.at { background: var(--surface); }
+/* an author's texts as a plain list, not a stack of cards (user, 30 Dec 2026) */
+.hymn-list-plain { display: flex; flex-direction: column; gap: 0; background: var(--surface); border-radius: 16px; border: 1px solid var(--line); overflow: hidden; }
+.hymn-list-plain .hymn-card { background: none; border: none; border-radius: 0; box-shadow: none; margin: 0; border-bottom: 1px solid var(--line-2); }
+.hymn-list-plain .hymn-card:last-child { border-bottom: none; }
+.hymn-list-plain .hymn-card-main { padding-top: 10px; padding-bottom: 10px; }
+.hymn-list-plain .hymn-card-lead { font-size: 17px !important; }
 /* @design:end */
