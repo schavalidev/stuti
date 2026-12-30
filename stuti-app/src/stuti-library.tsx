@@ -290,7 +290,9 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
   const shown = typeKey !== "Sūkta" ? all : all.filter((h, i) =>
     !(h.catalog && rank(h) < known.length && all.some((o) => !o.catalog && rank(o) === rank(h))) &&
     all.findIndex((o) => o.deity === h.deity && o.tel === h.tel) === i);
-  const hymns = shown.slice().sort((a, b) =>
+  /* the accented Veda copies stand; their plain twins on the Devī shelf are not listed again (user, 30 Dec 2026) */
+  const SK_DUP = { "devi/durga/19": 1, "devi/durga/39": 1, "devi/durga/42": 1 };
+  const hymns = shown.filter((h) => typeKey !== "Sūkta" || !SK_DUP[h.corpus]).slice().sort((a, b) =>
     (rank(a) - rank(b)) || ((a.sort == null ? 1e9 : a.sort) - (b.sort == null ? 1e9 : b.sort)) || ((a.catalog ? 1 : 0) - (b.catalog ? 1 : 0)));
   const label = LIB.TYPE_LABELS[typeKey];
   /* tabs by śākhā, where the texts carry one (user, 30 Dec 2026) */
