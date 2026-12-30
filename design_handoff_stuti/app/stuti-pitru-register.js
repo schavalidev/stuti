@@ -147,6 +147,13 @@ window.STUTI_PITRU = (function () {
   const ownGotra = () => { try { return (window.STUTI_FLYLEAF.get().gotra || "").trim(); } catch (e) { return ""; } };
   function gotraDefault(slotId) {
     const s = slotById[slotId]; if (!s) return "";
+    /* the father's line up to his brothers shares the father's gotra: a wife takes her husband's
+       (user, 30 Dec 2026). The father's sister married out, so she is still asked. */
+    if (s.ln === "pitr" && s.id !== "pitrbhagini" && slotId !== "pitr") {
+      const fa = doc.entries.find((x) => x.slot === "pitr" && (x.gotra || "").trim());
+      if (fa) return fa.gotra.trim();
+    }
+    if (s.ln === "pitr" && s.id !== "pitrbhagini") return ownGotra();
     if (s.gt === "own") return ownGotra();
     if (s.gt === "line") return (doc.seeds[LINES.find((l) => l.id === s.ln).id] || "") || "";
     return "";
