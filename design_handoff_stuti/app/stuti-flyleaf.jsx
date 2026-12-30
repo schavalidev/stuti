@@ -121,16 +121,7 @@ function FlyleafForm({ sk, lang, unknown }) {
           <button className={!male ? "on" : ""} onClick={() => sk.setGender("female")}>{t("female")}</button>
         </div>
       </div>
-      {male && (
-        <div className="sk-field">
-          <span className="sk-label">{t("varnaL")}</span>
-          <div className="sk-seg fl-varna">
-            {[["", t("varnaNone")], ["brahmana", "śarma"], ["kshatriya", "varma"], ["vaishya", "gupta"], ["other", "dāsa"]].map(([id, lab]) => (
-              <button key={id} className={(sk.varna || "") === id ? "on" : ""} onClick={() => sk.setVarna(id)}>{id ? t("varna_" + id) : lab}</button>
-            ))}
-          </div>
-        </div>
-      )}
+      {/* the varṇa choice is removed (user, 30 Dec 2026) */}
       {unknown !== false && !sk.gotra.trim() && (
         <button className="fl-unknown" onClick={() => sk.setGotra("Kāśyapa")}>{t("dontKnowGotra")}</button>
       )}
