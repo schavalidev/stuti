@@ -743,6 +743,11 @@ html[data-rtu="sarad"] .rhb-row[data-k="limbRtu"], html[data-rtu="sarad"] .pdrow
 .year-glyph::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255,240,215,0.85), transparent); animation: yearSweep 4s ease-in-out infinite; }
 @keyframes yearSweep { 0%,55% { left: -60%; } 100% { left: 130%; } }
 @media (prefers-reduced-motion: reduce) { .year-glyph::after { animation: none; display: none; } }
+/* the year and month tags, larger (user, 30 Dec 2026) */
+.rhb-rows .year-glyph, .cal-detail-grid .year-glyph { font-size: 0.9375rem; padding: 1px 7px; border-radius: 6px; line-height: 1.35; }
+.month-glyph { background: color-mix(in oklab, #6C7FB0 14%, transparent); }
+.month-glyph .year-num { color: #5E6FA0; }
+.month-glyph::after { animation-delay: 2s; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

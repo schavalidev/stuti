@@ -531,7 +531,7 @@ function CalendarView({ go, lang = "deva" }) {
           ) : (
             <div className={"pdrow" + (r.tone ? " pdrow-" + r.tone : "") + (r.now ? " now" : "")} key={r.k} data-k={r.k}>
               <span className="pdrow-k" style={r.label ? { fontFamily: calFont(lang) } : undefined}>
-                {r.k === "limbSamvatsara" ? <window.YearGlyph year={new Date(pa.date || Date.now()).getFullYear()} /> : r.k === "limbVara" ? <window.VaraGlyph idx={pa.varaIdx} /> : r.k === "limbNakshatra" ? <window.NakGlyph idx={pa.nakIdx} /> : r.k === "limbMasa" ? <MoonPhase phase={pa.phase} size={18} /> : <window.Icon name={r.k === "limbAyana" ? window.ayanaIcon(pa.ayana.iast) : r.k === "limbRtu" ? window.rtuIcon(pa.ritu.iast) : calIcon(r.k)} size={19} />}{r.label || L.t(r.k, lang)}
+                {r.k === "limbSamvatsara" ? <window.YearGlyph year={new Date(pa.date || Date.now()).getFullYear()} /> : r.k === "limbVara" ? <window.VaraGlyph idx={pa.varaIdx} /> : r.k === "limbNakshatra" ? <window.NakGlyph idx={pa.nakIdx} /> : r.k === "limbMasa" ? <window.YearGlyph month date={pa.date} lang={lang} /> : <window.Icon name={r.k === "limbAyana" ? window.ayanaIcon(pa.ayana.iast) : r.k === "limbRtu" ? window.rtuIcon(pa.ritu.iast) : calIcon(r.k)} size={19} />}{r.label || L.t(r.k, lang)}
                 {r.now && <span className="pdrow-now">{L.t("nowTag", lang)}</span>}
               </span>
               <span className={"pdrow-v" + (r.muted ? " muted" : "")} style={r.script ? { fontFamily: calFont(lang) } : undefined}>

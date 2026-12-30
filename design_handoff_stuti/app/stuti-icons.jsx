@@ -299,7 +299,16 @@ function NakGlyph({ idx = 0, size = 18 }) {
 }
 /* the saṃvatsara's glyph is the Western year itself, the current year alone,
    a light passing across it (user, 30 Dec 2026) */
-function YearGlyph({ year }) {
+function YearGlyph({ year, month, date, lang }) {
+  /* the month form shows the current Western month's short name, in the
+     reader's script, the same way */
+  if (month) {
+    const d = new Date(date || Date.now());
+    const loc = lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-GB";
+    let m = "";
+    try { m = d.toLocaleDateString(loc, { month: "short" }); } catch (e) { m = String(d.getMonth() + 1); }
+    return <span className="year-glyph month-glyph" aria-hidden="true"><span className="year-num">{m}</span></span>;
+  }
   return (
     <span className="year-glyph" aria-hidden="true">
       <span className="year-num">{year}</span>
