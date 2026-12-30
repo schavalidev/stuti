@@ -1218,6 +1218,12 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero:has(.hero-back) { background: #f5f0e8; border-top: 10px solid #ede3d5; border-bottom: 10px solid #ede3d5; margin-left: -16px; margin-right: -16px; padding: 6px 16px 8px !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-row::before { background: #fffdf8 !important; box-shadow: none !important; }
 .view .vr-hero:has(.hero-back) .deity-hero-name { font-size: 26px !important; }
+/* pārāyaṇa pill: room above and below, source and count each on its own line (user, 31 Dec 2026) */
+.view .vr-hero:has(.hero-back) .deity-hero-text { padding-top: 14px !important; padding-bottom: 14px !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-name { font-size: 26px !important; line-height: 1.25 !important; margin: 0 0 4px !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-epithet { font-size: 13px !important; line-height: 1.4 !important; white-space: nowrap; }
+.view .vr-hero:has(.hero-back) .deity-hero-row::before { top: 50% !important; bottom: auto !important; height: 98px !important; transform: translateY(-50%) !important; }
+.view .vr-hero:has(.hero-back) .deity-hero-text { padding-top: 0 !important; padding-bottom: 0 !important; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
