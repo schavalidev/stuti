@@ -1,4 +1,4 @@
-import { Emblem, FavButton, Flame, Icon, deityStyle, useFavs } from "./stuti-icons";
+import { Emblem, FavButton, Flame, Icon, Portrait, deityStyle, useFavs } from "./stuti-icons";
 import { STUTI_NAMES } from "./stuti-names";
 import { VerseAhead } from "./stuti-verse-ahead";
 import { MeaningGap } from "./stuti-meaning-gap";
@@ -546,7 +546,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         <Icon name="back" />
       </button>
       <header className="gs-head gs-head-nb gs-head-medal">
-        <div className="gs-wm gs-wm-nomu gs-wm-vrata"><Emblem d={deity} variant="ink" /></div>
+        <div className="gs-wm gs-wm-nomu gs-wm-vrata gs-wm-tile"><Portrait d={deity} lang={lang} /></div>
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
         {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0
           ? <DeityJanmaTable deity={deity.id} lang={lang} form="all" lead={<span className="gs-count">{L.hymnsCount(allHymns.length)}</span>} />

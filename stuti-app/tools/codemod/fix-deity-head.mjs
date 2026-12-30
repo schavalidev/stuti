@@ -30,7 +30,7 @@ const FROM = `      <div className={"gs-wm gs-wm-d-" + deity.id}><Emblem d={deit
 
 `;
 const TO = `      <header className="gs-head gs-head-nb gs-head-medal">
-        <div className="gs-wm gs-wm-nomu gs-wm-vrata"><Emblem d={deity} variant="ink" /></div>
+        <div className="gs-wm gs-wm-nomu gs-wm-vrata gs-wm-tile"><Portrait d={deity} lang={lang} /></div>
         <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}</h1>
         <div className="gs-rom">{L.epithet(deity, lang)}<span className="gs-count">· {L.hymnsCount(allHymns.length)}</span></div>
         <div className="gs-rule" />
@@ -60,5 +60,11 @@ let t = readFileSync(p, "utf8");
 if (!t.includes(TO)) {
   if (!t.includes(FROM)) throw new Error("fix-deity-head: anchor not found in stuti-reader.tsx");
   writeFileSync(p, t.replace(FROM, TO));
+}
+t = readFileSync(p, "utf8");
+if (!/import \{[^}]*\bPortrait\b[^}]*\} from "\.\/stuti-icons"/.test(t)) {
+  const re = /import \{ ([^}]*) \} from "\.\/stuti-icons";/;
+  if (!re.test(t)) throw new Error("fix-deity-head: stuti-icons import not found");
+  writeFileSync(p, t.replace(re, (m, names) => `import { ${names}, Portrait } from "./stuti-icons";`));
 }
 console.log("deity head applied");
