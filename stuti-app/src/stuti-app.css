@@ -1165,6 +1165,10 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-tabbar { overflow-x: auto; scrollbar-width: none; flex-wrap: nowrap; }
 .vr-tabbar::-webkit-scrollbar { display: none; }
 .vr-tabbar .ek-tab { flex: 0 0 auto; white-space: nowrap; }
+/* the tab names the section, so the section does not repeat it (user, 31 Dec 2026) */
+.lens-pad:has(.vr-tabbar) .vr-sect:not(.vr-rules) > .eyebrow:first-child,
+.lens-pad:has(.vr-tabbar) .sam-head > .eyebrow { display: none; }
+.lens-pad:has(.vr-tabbar) .sam-head { justify-content: flex-end; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
