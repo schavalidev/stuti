@@ -454,4 +454,9 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .jc-rows .jc-dia { width: 6px; height: 6px; }
 .jc-rows .jc-what { flex-direction: column; align-items: flex-start; gap: 2px; padding-top: 6px; font-size: 0.95rem; }
 .jc-rows .jc-tithi + .jc-name { padding-left: 0; border-left: none; }
+/* in each card: tithi | name side by side, a gold bar between, each wrapping to two lines (user, 30 Dec 2026) */
+.jc-rows .jc-what { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 10px; }
+.jc-rows .jc-tithi { flex: 1 1 0; min-width: 0; font-size: 0.9rem; line-height: 1.25; }
+.jc-rows .jc-name { flex: 1 1 0; min-width: 0; font-size: 1rem; line-height: 1.2; }
+.jc-rows .jc-tithi + .jc-name { padding-left: 10px; border-left: 2px solid var(--gold); }
 /* @design:end */
