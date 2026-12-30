@@ -115,6 +115,7 @@ function ParDiya({ id, lang }: { id: string; lang: string }) {
     <>
       <button type="button" className={"par-diya" + (r ? " lit" : "")} aria-pressed={!!r} aria-label={t[0]}
         onClick={(e) => { e.stopPropagation(); if (r) { if (window.confirm(t[1])) PAR_RUN.stop(id); } else if (needs) setAsk((v) => !v); else PAR_RUN.start(id); }}>
+        {r && <span className="par-flame" aria-hidden="true" />}
         <Icon name="diya" size={22} />
       </button>
       {ask && !r && (

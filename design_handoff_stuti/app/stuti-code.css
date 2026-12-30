@@ -1225,3 +1225,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* counter sits inside the pill, clear of its edge (user, 31 Dec 2026) */
 .view .vr-hero.par-head .par-cd { flex: 0 0 56px !important; width: 56px !important; height: 56px !important; margin: 0 0 0 18px !important; border-width: 1px; }
 .view .vr-hero.par-head:has(.par-cd) .deity-hero-text { padding-left: 8px !important; }
+/* a lit diya carries a flame (user, 31 Dec 2026) */
+.par-diya { position: relative; }
+.par-flame { position: absolute; left: 50%; top: 3px; width: 9px; height: 14px; margin-left: -4.5px; border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; background: radial-gradient(circle at 50% 70%, #fff6c2 0 22%, #ffc23d 45%, #f07a1a 80%); box-shadow: 0 0 8px 3px rgba(255,170,60,.55); animation: par-flick 1.6s ease-in-out infinite alternate; transform-origin: 50% 100%; }
+@keyframes par-flick { from { transform: scale(1, 1) rotate(-2deg); } to { transform: scale(.92, 1.08) rotate(2deg); } }
+@media (prefers-reduced-motion: reduce) { .par-flame { animation: none; } }
+.par-diya.lit svg { margin-top: 10px; }
