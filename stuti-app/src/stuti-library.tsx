@@ -305,8 +305,13 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
   const SK_TITLE = {
     "devi/lakshmi/06": { roman: "Śrī Sūktam (Ṛgveda Khila, Śākala)", deva: "श्री सूक्तम् (ऋग्वेद खिल, शाकल)", tel: "శ్రీ సూక్తం (ఋగ్వేద ఖిలం, శాకలం)" },
     "veda/rigveda/01": { roman: "Agni Sūktam (Ṛgveda 1.1, Śākala)", deva: "अग्नि सूक्तम् (ऋग्वेद 1.1, शाकल)", tel: "అగ్ని సూక్తం (ఋగ్వేదం 1.1, శాకలం)" },
-    "pitr/04": { roman: "Pitṛ Sūktam (Ṛgveda 10.15, Śākala)", deva: "पितृ सूक्तम् (ऋग्वेद 10.15, शाकल)", tel: "పితృ సూక్తం (ఋగ్వేదం 10.15, శాకలం)" } };
-  const skTitle = (h) => { const t = typeKey === "Sūkta" && (SK_TITLE[h.corpus] || (/Pitṛ/.test(h.title || "") && /Ṛgved/.test(h.title || "") && SK_TITLE["pitr/04"])); return t ? (lang === "telugu" ? t.tel : lang === "deva" ? t.deva : t.roman) : L.hymnTitle(h, lang); };
+    "pitr/04": { roman: "Pitṛ Sūktam (Ṛgveda 10.15, Śākala)", deva: "पितृ सूक्तम् (ऋग्वेद 10.15, शाकल)", tel: "పితృ సూక్తం (ఋగ్వేదం 10.15, శాకలం)"  },
+    "veda/madhyandina/01": { roman: "Puruṣa Sūktam (Mādhyandina)", deva: "पुरुष सूक्तम् (माध्यन्दिन)", tel: "పురుష సూక్తం (మాధ్యందినం)" },
+    "veda/madhyandina/02": { roman: "Puruṣa Sūktam — Uttara-bhāga (Mādhyandina)", deva: "पुरुष सूक्तम् — उत्तरभाग (माध्यन्दिन)", tel: "పురుష సూక్తం — ఉత్తరభాగం (మాధ్యందినం)" },
+    "pitr/03": { roman: "Pitṛ Sūktam (Śukla Yajurveda, Mādhyandina)", deva: "पितृ सूक्तम् (शुक्ल यजुर्वेद, माध्यन्दिन)", tel: "పితృ సూక్తం (శుక్ల యజుర్వేదం, మాధ్యందినం)" } };
+  /* the name on one line, its śākhā and place in small print beneath (user, 30 Dec 2026) */
+  const skSplit = (t) => { const m = typeKey === "Sūkta" && /^(.*?)\s*\(([^()]*)\)\s*$/.exec(t || ""); return m ? [m[1], m[2]] : [t, null]; };
+  const skTitle = (h) => { const t = typeKey === "Sūkta" && ((/Pitṛ/.test(h.title || "") && /Ṛgved/.test(h.title || "") && SK_TITLE["pitr/04"]) || SK_TITLE[h.corpus]); return t ? (lang === "telugu" ? t.tel : lang === "deva" ? t.deva : t.roman) : L.hymnTitle(h, lang); };
   const skOf = (h) => (/Pitṛ/.test(h.title || "") && /Ṛgved/.test(h.title || "") ? "rigveda" : null) || SK_FIX[h.corpus] || h.sakha || SK_FIX[h.id] || null;
   const sakhas = SK_ORDER.filter((k) => hymns.some((h) => skOf(h) === k));
   const hasOther = hymns.some((h) => !skOf(h) || SK_ORDER.indexOf(skOf(h)) < 0);
@@ -348,7 +353,7 @@ function TypeDetail({ typeKey, go, lang, onBack }) {
               <div className={"gs-en" + (h.catalog ? " soon" : "")}>
                 <button className="gs-main" onClick={() => go("reader", { deity: h.deity, hymn: h.id, from: "browse" })}>
                   <span className="gs-no" style={{ fontFamily: L.font(lang) }}>{i + 1}</span>
-                  <span className="gs-ti"><span className="gs-d" style={{ fontFamily: L.font(lang) }}>{skTitle(h)}</span></span>
+                  <span className="gs-ti"><span className="gs-d" style={{ fontFamily: L.font(lang) }}>{skSplit(skTitle(h))[0]}</span>{skSplit(skTitle(h))[1] && <span className="gs-sk" style={{ fontFamily: L.font(lang) }}>{skSplit(skTitle(h))[1]}</span>}</span>
                   <span className="gs-dl" />
                   {h.catalog && <span className="gs-vc">{L.t("soon", lang)}</span>}
                 </button>
