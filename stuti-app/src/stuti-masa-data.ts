@@ -246,6 +246,8 @@ export const STUTI_MASA = (function () {
      list rather than guessed onto one. everyMonth vratas (Ekādaśī, Pradoṣa)
      need no entry here — they qualify for every month at read time. ---------- */
   const VRATA_MASA = {
+    /* Vaikuṇṭha (Mukkoṭi) Ekādaśī is Mārgaśīrṣa's own: Mokṣadā, the bright ekādaśī of this month (user, 30 Dec 2026) */
+    "vaikuntha-ekadashi": [M.margashirsha],
     "ganesha-chaturthi": M.bhadrapada, "varalakshmi": M.shravana, "satyanarayana": "any",
     "navaratri": M.ashvina, "mangala-gauri": M.shravana, "naga-panchami": M.shravana,
     "shitala-saptami": M.shravana, "shravana-ravivaram": M.shravana, "shravana-somavaram": M.shravana,
