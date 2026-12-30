@@ -606,7 +606,7 @@ function CalendarView({ go, lang = "deva" }) {
             <div className="cal-mine-side cal-mine-month">
           {(() => { const out = []; for (let d = 1; d <= new Date(cursor.y, cursor.m + 1, 0).getDate(); d++) { const dt = new Date(cursor.y, cursor.m, d); ((V && monthFestMap[V.dayKey(dt)]) || []).filter((f) => f.personal).forEach((f) => out.push({ d, dt, f })); } return out.length ? out.map(({ d, dt, f }) => (
             <button key={f.id + d} className={"cal-mine-item" + (sameDay(dt, sel) ? " on" : "")} onClick={() => { setSel(new Date(dt)); setMyTab("day"); }}>
-              <span className="cal-mine-d">{d}</span>
+              <span className="cal-leaf" aria-hidden="true"><span className="cal-leaf-m" style={{ fontFamily: calFont(lang) }}>{dt.toLocaleDateString(lang === "telugu" ? "te-IN" : lang === "deva" ? "hi-IN" : "en-IN", { month: "long" })}</span><span className="cal-leaf-d">{d}</span></span>
               <span className="cal-mine-n" style={{ fontFamily: calFont(lang) }}>{nameOf(f.name)}</span>
             </button>
           )) : <span className="cal-mine-none" style={{ fontFamily: calFont(lang) }}>{ttT("empty", lang)}</span>; })()}
