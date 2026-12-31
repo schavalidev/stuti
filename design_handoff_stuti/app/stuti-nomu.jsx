@@ -193,7 +193,7 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
           {/* back as a word, top-left, as on vrata pages (user, 31 Dec 2026) */}
           <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : window.STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
-            <NomuSeal size={78} />
+            <NomuSeal size={100} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{nomP(n.name, lang)}</h1>
               <div className="deity-hero-epithet">{nomP(n.when, lang)}</div>
