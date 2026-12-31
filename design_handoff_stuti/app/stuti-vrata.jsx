@@ -557,6 +557,19 @@ function ParvaKriya({ v, lang, font }) {
   );
 }
 
+/* The pārāyaṇa named on a day is a text in the corpus, not a promise: the row
+   finds it by name and opens it, and only says "soon" where nothing answers
+   to that name (user, 31 Dec 2026) */
+function parayanaHymn(p) {
+  const S = window.STUTI;
+  if (!p || !S || !S.hymns) return null;
+  const fold = (s) => (window.STUTI_TRANSLIT ? window.STUTI_TRANSLIT.fold(String(s)) : String(s).toLowerCase());
+  const want = fold(String((p.name && p.name.roman) || "").split("·")[0]).replace(/[^a-z0-9]+/g, " ").trim();
+  if (!want) return null;
+  const hit = S.hymns.filter((h) => !h.catalog).find((h) => fold(h.title).replace(/[^a-z0-9]+/g, " ").indexOf(want) !== -1);
+  return hit || null;
+}
+
 /* A parva's medallion is the hārati plate its own shelf carries, not a deity
    seal: the day belongs to the whole house (user, 31 Dec 2026) */
 function ParvaSeal({ size = 118 }) {
@@ -644,16 +657,22 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
             <span className="vr-open-soon">{L.t("comingSoon", lang)}</span>
           </div>
           )}
-          {v.parayana && (
-            <div className="vr-open-row is-soon" aria-disabled="true">
-              <span className="vr-open-mark"><Icon name="book" size={22} /></span>
-              <span className="vr-row-body">
-                <span className="vr-row-name display" style={{ fontFamily: font }}>{vp3(v.parayana.name, lang)}</span>
-                <span className="vr-row-rule">{vp3(v.parayana.sub, lang)}</span>
-              </span>
-              <span className="vr-open-soon">{L.t("comingSoon", lang)}</span>
-            </div>
-          )}
+          {v.parayana && (() => {
+            const ph = parayanaHymn(v.parayana);
+            const body = (
+              <React.Fragment>
+                <span className="vr-open-mark"><Icon name="book" size={22} /></span>
+                <span className="vr-row-body">
+                  <span className="vr-row-name display" style={{ fontFamily: font }}>{vp3(v.parayana.name, lang)}</span>
+                  <span className="vr-row-rule">{vp3(v.parayana.sub, lang)}</span>
+                </span>
+                {!ph && <span className="vr-open-soon">{L.t("comingSoon", lang)}</span>}
+              </React.Fragment>
+            );
+            return ph
+              ? <button type="button" className="vr-open-row" onClick={() => go && go("reader", { hymn: ph.id, deity: v.deity || ph.deity, from: "browse" })}>{body}</button>
+              : <div className="vr-open-row is-soon" aria-disabled="true">{body}</div>;
+          })()}
         </div>
         )}
 

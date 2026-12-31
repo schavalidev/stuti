@@ -1578,3 +1578,6 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .vr-medal-m { border-bottom: 1px solid currentColor; padding-bottom: 3px; width: 100%; }
 .vr-medal-y { border-top: 1px solid currentColor; padding-top: 3px; width: 100%; }
 .vr-medal-m, .vr-medal-y { max-width: none !important; }
+/* each rule is as long as its own word, not the column (user, 31 Dec 2026, S151) */
+.vr-medal-disc { min-width: 0 !important; }
+.vr-medal-m, .vr-medal-y { width: auto !important; }
