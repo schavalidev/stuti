@@ -107,7 +107,10 @@ function PlansView({ go, lang = "deva" }) {
   const [sel, setSel] = useStateL(() => new Set());
   const fold = window.STUTI_TRANSLIT.fold;
   const shown = q.trim()
-    ? list.filter(h => fold(L.hymnTitle(h, lang) + " " + L.name(S.deityById[h.deity], lang)).includes(fold(q.trim())))
+    /* every script at once, as the main search does: a reciter typing roman
+       into a Telugu interface was matched against the Telugu title alone and
+       found nothing (S159) */
+    ? list.filter(h => { const d = S.deityById[h.deity]; return fold([h.title, h.deva, h.tel, d && d.name, d && d.deva, d && d.tel, d && d.epithet].filter(Boolean).join(" ")).includes(fold(q.trim())); })
     : list;
   const toggle = (id) => setSel(s => { const n = new Set(s); n.has(id) ? n.delete(id) : n.add(id); return n; });
   const startSelected = () => { const ids = [...sel]; ids.forEach(id => P.start(id)); setSel(new Set()); if (ids.length === 1) go("plan", { plan: ids[0] }); };
