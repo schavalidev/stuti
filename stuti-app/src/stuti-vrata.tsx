@@ -174,13 +174,34 @@ function VrataRow({ entry, lang, onOpen, no }) {
    from HERE, and no upacchāyā, because an eclipse nobody here can see brings
    no observance with it. They are rows and not entries — there is no vidhi
    page behind a grahaṇa — so the hours are printed on the row itself. */
+/* The name on this list is the grahaṇa, not the tarpaṇam: the tarpaṇa
+   calendar's own name ends in Tarpaṇam because that is what the day is FOR
+   there, while here the day itself is the entry and the rite is named after
+   it. The type words keep their attributive form — ఖగ్రాస, not ఖగ్రాసం. */
+const GR_NAME = {
+  type: { total: { roman: "Khagrāsa", deva: "खग्रास", tel: "ఖగ్రాస" },
+          annular: { roman: "Valayākāra", deva: "वलयाकार", tel: "వలయాకార" },
+          partial: { roman: "Khaṇḍa", deva: "खण्ड", tel: "ఖండ" } },
+  kind: { solar: { roman: "Sūrya Grahaṇam", deva: "सूर्य ग्रहण", tel: "సూర్య గ్రహణం" },
+          lunar: { roman: "Candra Grahaṇam", deva: "चन्द्र ग्रहण", tel: "చంద్ర గ్రహణం" } },
+  tarpana: { roman: "Grahaṇa Tarpaṇam", deva: "ग्रहण तर्पणम्", tel: "గ్రహణ తర్పణం" },
+};
+const grName = (gr) => {
+  const k = GR_NAME.kind[gr && gr.kind], t = GR_NAME.type[gr && gr.type];
+  if (!k) return { roman: "Grahaṇam", deva: "ग्रहण", tel: "గ్రహణం" };
+  const j = (f) => [t ? t[f] : "", k[f]].filter(Boolean).join(" ");
+  return { roman: j("roman"), deva: j("deva"), tel: j("tel") };
+};
 function GrahanaRow({ entry, lang, no }) {
   const gr = entry.grahana, font = vFont(lang), P = AKSHARA_PANCHANGA;
   const soon = entry.away <= 10;
-  const span = gr && gr.seenFromMin != null && gr.seenToMin != null
+  const hours = gr && gr.seenFromMin != null && gr.seenToMin != null
     ? P.fmtTime(gr.seenFromMin) + " – " + P.fmtTime(gr.seenToMin) : null;
+  /* the hours first, because they are what the day asks of a household, and
+     the rite beside them, so the tarpaṇam is not hidden a screen away */
+  const span = [hours, vp3(GR_NAME.tarpana, lang)].filter(Boolean).join(" · ");
   return (
-    <div className="gs-en gs-en-day">
+    <div className="gs-en">
       <div className="gs-main">
         <span className="gs-no" style={{ fontFamily: font }}>{String(no)}</span>
         <span className="gs-ti">
@@ -254,7 +275,7 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
     return days.map((g) => ({
       grahana: g.gr, date: g.date, start: g.date, days: 1,
       away: Math.round((new Date(g.date.getFullYear(), g.date.getMonth(), g.date.getDate()) - t0) / 86400000),
-      v: { id: "grahana|" + g.date.toDateString(), kind: "grahana", name: STUTI_TARPANA.grahanaName(g.gr) },
+      v: { id: "grahana|" + g.date.toDateString(), kind: "grahana", name: grName(g.gr) },
     }));
   }, [only]);
   const pool = grahanas.length ? poolBase.concat(grahanas).sort((a, b) => (a.date || 0) - (b.date || 0)) : poolBase;
