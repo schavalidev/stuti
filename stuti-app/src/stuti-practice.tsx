@@ -7,12 +7,11 @@ import { STUTI_L } from "./stuti-i18n";
 import { JapaView } from "./stuti-japa";
 import { NomuTracker } from "./stuti-keep";
 import { ParayanaRuns } from "./stuti-parayana";
-import { JapaTracker, LearnTracker, LedgerLens, ReciteTracker } from "./stuti-ledger";
+import { LedgerLens } from "./stuti-ledger";
 import { STUTI_LIB } from "./stuti-library-data";
 import { pick3, useLensArrange, useLensSwipe } from "./stuti-library";
 import { MokkuTracker } from "./stuti-mokku";
 import { PlanEntryCard, PlansView } from "./stuti-plans";
-import { RemindCard } from "./stuti-remind";
 import { STUTI_THREAD } from "./stuti-sadhana";
 import { TodayBand } from "./stuti-today";
 import { VowsCard } from "./stuti-vows";
@@ -215,19 +214,17 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
       <div className={"lens-pad" + (lens === "nomu" ? " lens-olive" : "")} data-lens={lens}>
         {lens === "patha" ? (
           <React.Fragment>
-            <ReciteTracker lang={lang} />
             <DailyCard go={go} lang={lang} />
+            <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("vows", lang)}</div></div></div><VowsCard go={go} lang={lang} /></section>
             <ParayanaRuns go={go} lang={lang} />
           </React.Fragment>
         ) : lens === "learn" ? (
           <React.Fragment>
-            <LearnTracker lang={lang} />
             <PlanEntryCard go={go} lang={lang} inline={true} />
             <PlansView go={go} lang={lang} embedded={true} />
           </React.Fragment>
         ) : lens === "japa" ? (
           <React.Fragment>
-            <JapaTracker lang={lang} />
             <JapaView go={go} lang={lang} embedded={true} />
           </React.Fragment>
         ) : lens === "ledger" ? (
@@ -239,8 +236,7 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : (
           <React.Fragment>
             <TodayBand go={go} lang={lang} />
-            {/* notifications and dīkṣā as sections, headed like Nitya pārāyaṇam (user, 31 Dec 2026) */}
-            {openRemind && <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("remindTitle", lang)}</div></div></div><RemindCard lang={lang} onOpen={openRemind} /></section>}
+            {/* dīkṣā as a section, headed like Nitya pārāyaṇam (user, 31 Dec 2026) */}
             <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("vows", lang)}</div></div></div><VowsCard go={go} lang={lang} /></section>
             <ParayanaRuns go={go} lang={lang} />
             <WatchCard go={go} lang={lang} />

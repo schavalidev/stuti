@@ -196,17 +196,14 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
       <div className={"lens-pad" + (lens === "nomu" ? " lens-olive" : "")} data-lens={lens}>
         {lens === "patha" ? (
           <React.Fragment>
-            <window.ReciteTracker lang={lang} />
             <window.DailyCard go={go} lang={lang} />
           </React.Fragment>
         ) : lens === "learn" ? (
           <React.Fragment>
-            <window.LearnTracker lang={lang} />
             <window.PlanEntryCard go={go} lang={lang} />
           </React.Fragment>
         ) : lens === "japa" ? (
           <React.Fragment>
-            <window.JapaTracker lang={lang} />
             <window.JapaView go={go} lang={lang} embedded={true} />
           </React.Fragment>
         ) : lens === "ledger" ? (
@@ -218,7 +215,6 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : (
           <React.Fragment>
             <window.TodayBand go={go} lang={lang} />
-            {openRemind && <window.RemindCard lang={lang} onOpen={openRemind} />}
             <window.VowsCard go={go} lang={lang} />
             <window.WatchCard go={go} lang={lang} />
             {showPractices && (
