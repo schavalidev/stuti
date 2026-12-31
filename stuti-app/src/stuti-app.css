@@ -1380,6 +1380,9 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .tp-grahana { --tp: #4b4f57; }
 .tp-yama { --tp: #4a3a5c; }
 .tp-special { --tp: #9a4f6a; }
+
+/* first-run setup: keep the brand clear of the phone's status bar (S122) */
+.ob-top { padding-top: calc(16px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* .ob-wrap is inset:0 over the frame, so it covers the frame's own inset */
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
