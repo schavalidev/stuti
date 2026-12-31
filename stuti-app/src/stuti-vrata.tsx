@@ -172,6 +172,11 @@ const vIsVratam = (v) => (STUTI_PROV ? STUTI_PROV.isType(v, "vratam", "cycle", "
 /* a vow bound to no month: begun on any week, kept every fortnight, or on any
    favourable day. It has no place in a list ordered by date. */
 const vIsVow = (v) => !!(v.floating || v.optional || v.everyMonth || (STUTI_PROV && STUTI_PROV.isType(v, "diksha")));
+/* the vows that come round every month — the ekādaśīs of both fortnights, the
+   pradoṣa, the pūrṇimā vows — fill a dated list with the same four names over
+   and over, so they keep a tab of their own (user, 31 Dec 2026) */
+const vIsEkadashi = (v) => /ekadashi/i.test(v.id) || !!v.asEkadashi;
+const vIsMonthly = (v) => !!v.everyMonth || vIsEkadashi(v);
 const vVowGroup = (v) => (v.optional && !v.floating ? "vrataGrpAny" : v.everyMonth ? "vrataGrpFortnight" : STUTI_PROV && STUTI_PROV.isType(v, "diksha") ? "vrataGrpDiksha" : "vrataGrpCycle");
 
 /* one row on the vow tab: name and rule, no date; a dīkṣā with a fixed span adds it */
@@ -203,12 +208,13 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
   const [q, setQ0] = useStateV2(() => vrataLensQ[only] || "");
   const setQ = (val) => { const v = typeof val === "function" ? val(vrataLensQ[only] || "") : val; vrataLensQ[only] = v; setQ0(v); };
   const [tab, setTab] = useStateV2("year");
-  const arr = useLensArrange({ lenses: [{ id: "year", key: "vrataTabYear" }, { id: "vow", key: "vrataTabVow" }], storageKey: "stuti-vrata-tab-order", lang });
+  const arr = useLensArrange({ lenses: [{ id: "year", key: "vrataTabYear" }, { id: "month", key: "vrataTabMonth" }, { id: "vow", key: "vrataTabVow" }], storageKey: "stuti-vrata-tab-order", lang });
   const now = new Date();
   const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v)));
   /* the vows bound to no month sit on their own tab; the dated list is annual */
-  const vows = only === "vratam" ? pool.filter((x) => vIsVow(x.v)) : [];
-  const all = only === "vratam" ? pool.filter((x) => !vIsVow(x.v)) : pool;
+  const monthly = only === "vratam" ? pool.filter((x) => vIsMonthly(x.v)) : [];
+  const vows = only === "vratam" ? pool.filter((x) => vIsVow(x.v) && !vIsMonthly(x.v)) : [];
+  const all = only === "vratam" ? pool.filter((x) => !vIsVow(x.v) && !vIsMonthly(x.v)) : pool;
   /* the list is a calendar until someone types: then it is a name lookup,
      flat and date-ordered, because "when is Varalakṣmī" is the only
      question a search on this lens is ever asked. */
@@ -263,6 +269,19 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
           <div className="gs-sec">{hits.length ? L.t("vrataFound", lang).replace("{n}", hits.length) : L.t(none, lang)}</div>
           {hits.map((x) => (vIsVow(x.v) && only === "vratam" ? <VowRow key={x.v.id} v={x.v} entry={x} lang={lang} onOpen={onOpen} no={++n} /> : <VrataRow key={x.v.id} entry={x} lang={lang} onOpen={onOpen} no={++n} />))}
         </div>
+      ) : tab === "month" && only === "vratam" ? (
+      <div className="gs-ix">
+        {[["vrataGrpEveryMonth", (x) => x.v.everyMonth], ["vrataGrpEkadashiYear", (x) => !x.v.everyMonth]].map(([g, test]) => {
+          const rows = monthly.filter(test);
+          if (!rows.length) return null;
+          return (
+            <React.Fragment key={g}>
+              <div className="gs-sec">{L.t(g, lang)}</div>
+              {rows.map((x) => (vIsVow(x.v) ? <VowRow key={x.v.id} v={x.v} entry={x} lang={lang} onOpen={onOpen} no={++n} /> : <VrataRow key={x.v.id} entry={x} lang={lang} onOpen={onOpen} no={++n} />))}
+            </React.Fragment>
+          );
+        })}
+      </div>
       ) : tab === "vow" && only === "vratam" ? (
       <div className="gs-ix">
         {["vrataGrpCycle", "vrataGrpDiksha", "vrataGrpFortnight", "vrataGrpAny"].map((g) => {
