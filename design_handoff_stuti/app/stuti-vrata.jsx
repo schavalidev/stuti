@@ -811,8 +811,9 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
         )}
 
         {v.source && <div className="vr-source">{vp3(v.source, lang)}</div>}
-        {v.prov && window.STUTI_PROV && !isEk && <div className="vr-source vr-prov">{window.STUTI_PROV.typeName(v, lang)} · {window.STUTI_PROV.line(v, lang)}</div>}
-        {v.brief && !v.source && !isEk && <div className="vr-caveat">{L.t("vrataNote", lang)}</div>}
+        {/* a festival page closes on one short P.S., as a nomu page does (user, 31 Dec 2026) */}
+        {v.prov && window.STUTI_PROV && !isEk && !isParva && <div className="vr-source vr-prov">{window.STUTI_PROV.typeName(v, lang)} · {window.STUTI_PROV.line(v, lang)}</div>}
+        {!isEk && (isParva ? <div className="nomu-cd-ps">{L.t("vrataNote", lang)}</div> : (v.brief && !v.source && <div className="vr-caveat">{L.t("vrataNote", lang)}</div>))}
         <div style={{ height: 40 }} />
       </div>
     </div>
