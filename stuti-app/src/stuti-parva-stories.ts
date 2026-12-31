@@ -60,6 +60,7 @@ export const STUTI_PARVA_STORIES = (function () {
     "nagula-cavithi": 7,
     "subrahmanya-shashti": 8,
     "mitra-saptami": 8,
+    "bhogi": 9,
     "makara-sankranti": 9,
     "kurma-dvadashi": 9,
     "sakata-caturthi": 9,
