@@ -930,6 +930,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
       <div className="daily-head">
         <div>
           <div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("dailyRecitation", lang)}</div>
+          <div className="daily-sub">{L.t("tapFlowerAdd", lang).split("__")[0]}<Icon name="diya" size={15} filled className="inline-flower-icon" />{L.t("tapFlowerAdd", lang).split("__")[1]}</div>
         </div>
         {queue.length > 0 && (
           <button className="daily-begin" onClick={() => { const h = queue[0]; window.STUTI_NITYA_Q = queue.length > 1 ? { ids: queue.map(x => x.id), idx: 0, from } : null; go("reader", { deity: h.deity, hymn: h.id, from }); }}>
@@ -943,7 +944,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
       <div className="daily-list">
         <button className="daily-add-row" onClick={() => go("search", { from: "daily" })}>
           <Icon name="search" size={18} />
-          <span>{L.t("tapFlowerAdd", lang).split("__")[0]}<Icon name="diya" size={18} filled className="inline-flower-icon" />{L.t("tapFlowerAdd", lang).split("__")[1]}</span>
+          <span>{L.t("findHymn", lang)}</span>
         </button>
         {items.map(h => row(h, false))}
       </div>
