@@ -482,7 +482,7 @@ window.STUTI_VRATA = (function () {
       name: { roman: "Varalakṣmī Vratam", deva: "वरलक्ष्मी व्रतम्", tel: "వరలక్ష్మీ వ్రతం" },
       rule: { roman: "Śrāvaṇa · the Friday before Pūrṇimā", deva: "श्रावण, पूर्णिमा से पूर्व शुक्रवार", tel: "శ్రావణ పౌర్ణమికి ముందు శుక్రవారం" },
       find: (y) => { const p = lunar(y, MASA.shravana, T.purnima); return p ? fridayBefore(p) : null; },
-      duration: { roman: "Forenoon, before noon", tel: "మధ్యాహ్నానికి ముందు, పూర్వాహ్ణం" },
+      duration: { roman: "Forenoon, before noon", tel: "ఉదయం పూట, మధ్యాహ్నానికి ముందు" },
       tagline: { roman: "Lakṣmī who grants boons — kept by married women for the well-being of the household.",
                  tel: "కోరిన వరాలిచ్చే లక్ష్మి. ఇంటి క్షేమం కోసం ముత్తైదువులు చేసే వ్రతం." },
       who: { roman: "Kept by sumaṅgalis; widely observed across Andhra, Telangana, Karnataka and Tamil Nadu.",
@@ -511,7 +511,7 @@ window.STUTI_VRATA = (function () {
       ],
       vidhi: [
         { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "Take the vow naming the household and its well-being, seated before the pīṭha.", tel: "పీఠం ముందు కూర్చుని ఇంటిని, దాని క్షేమాన్ని పేర్కొంటూ సంకల్పం చెప్పాలి." } },
-        { step: { roman: "Gaṇeśa pūjā", tel: "గణేశ పూజ" }, detail: { roman: "Worship Gaṇeśa first with turmeric, so the rite runs without obstruction.", tel: "ముందుగా పసుపు గణపతిని పూజించాలి, విఘ్నం లేకుండా." } },
+        { step: { roman: "Gaṇeśa pūjā", tel: "గణేశ పూజ" }, detail: { roman: "Worship Gaṇeśa first with turmeric, so the rite runs without obstruction.", tel: "విఘ్నం రాకుండా ముందుగా పసుపు గణపతిని పూజించాలి." } },
         { step: { roman: "Kalaśa sthāpana", tel: "కలశ స్థాపన" }, detail: { roman: "Fill the kalaśa, set mango leaves and coconut, fix the face, and dress it as the goddess.", tel: "కలశం నింపి, మామిడాకులు, కొబ్బరికాయ ఉంచి, ముఖవట అమర్చి అమ్మవారిలా అలంకరించాలి." } },
         { step: { roman: "Āvāhana & ṣoḍaśopacāra", tel: "ఆవాహన, షోడశోపచారం" }, detail: { roman: "Invoke Varalakṣmī and offer the sixteen services, with the aṣṭottara throughout.", tel: "వరలక్ష్మిని ఆవాహన చేసి, అష్టోత్తరంతో పదహారు ఉపచారాలు సమర్పించాలి." } },
         { step: { roman: "Toraṃ pūjā & binding", tel: "తోరపూజ, ధారణ" }, detail: { roman: "Worship the toraṃ at the kalaśa, then tie it on the right wrist of each woman keeping the vrata.", tel: "తోరాన్ని కలశం వద్ద పూజించి, వ్రతం చేసే ప్రతి స్త్రీ కుడి మణికట్టుకు కట్టాలి." } },
@@ -565,7 +565,7 @@ window.STUTI_VRATA = (function () {
       samagri: [
         { roman: "Image of Satyanārāyaṇa and a kalaśa", tel: "సత్యనారాయణ పటం, కలశం" },
         { roman: "Banana stalks and leaves to frame the maṇḍapa", tel: "మండపానికి అరటి బోదెలు, ఆకులు" },
-        { roman: "Sapāda (1¼) measure of rava, sugar, ghee, banana and milk", tel: "సపాద (ఒకటిన్నర పావు) కొలత — రవ్వ, పంచదార, నెయ్యి, అరటిపండ్లు, పాలు" },
+        { roman: "Sapāda (1¼) measure of rava, sugar, ghee, banana and milk", tel: "సపాద (ఒకటింబావు) కొలత — రవ్వ, పంచదార, నెయ్యి, అరటిపండ్లు, పాలు" },
         { roman: "Tulasī leaves — essential, and never omitted for Viṣṇu", tel: "తులసి దళాలు — విష్ణువుకు తప్పనిసరి" },
         { roman: "Pañcāmṛta: milk, curd, ghee, honey, sugar", tel: "పంచామృతం: పాలు, పెరుగు, నెయ్యి, తేనె, పంచదార" },
         { roman: "Betel leaves and nuts, coconut, fruit, flowers", tel: "తమలపాకులు, వక్కలు, కొబ్బరికాయ, పండ్లు, పూలు" },
@@ -695,7 +695,7 @@ window.STUTI_VRATA = (function () {
       significance: [
         { roman: "Kept on the Tuesdays of Śrāvaṇa for the husband's long life and the household's harmony, for five years from marriage.", tel: "పెళ్ళయినప్పటి నుండి ఐదేళ్ళు, శ్రావణ మంగళవారాల్లో చేస్తారు. భర్త ఆయుష్షు కోసం, ఇంట్లో సఖ్యత కోసం." },
         { roman: "Gaurī is worshipped in her unmarried form — the one who won Śiva by austerity, not by fortune.", tel: "గౌరిని కన్యగా పూజిస్తారు. ఆమె శివుణ్ణి అదృష్టంతో కాదు, తపస్సుతో పొందింది." },
-        { roman: "In the fifth year the vrata is concluded with udyāpana and passed to another new bride.", tel: "ఐదో ఏడాది ఉద్యాపన చేసి ముగిస్తారు. తరువాత మరో కొత్త పెళ్ళికూతురికి అందిస్తారు." },
+        { roman: "In the fifth year the vrata is concluded with udyāpana and passed to another new bride.", tel: "ఐదో ఏడాది వ్రతాన్ని ముగించే చివరి పూజ, ఉద్యాపన చేస్తారు. తరువాత మరో కొత్త పెళ్ళికూతురికి అందిస్తారు." },
       ],
       timeline: [
         { t: { roman: "Monday evening", tel: "సోమవారం సాయంత్రం" }, d: { roman: "Gather flowers and the sixteen items; prepare the turmeric Gaurī.", tel: "పూలు, పదహారేసి వస్తువులు సిద్ధం చేసుకోవాలి. పసుపుతో గౌరిని చేయాలి." } },
@@ -713,7 +713,7 @@ window.STUTI_VRATA = (function () {
         { roman: "Tāmbūlam trays for the invited sumaṅgalis", tel: "పిలిచిన ముత్తైదువులకు తాంబూలం పళ్ళెములు" },
       ],
       vidhi: [
-        { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "Take the vow naming the husband and the five-year term.", tel: "భర్త పేరు, ఐదేళ్ళ కాలం పేర్కొంటూ సంకల్పం." } },
+        { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "Take the vow naming the husband and the five-year term.", tel: "భర్త పేరు, ఐదేళ్ళ కాలం చెబుతూ సంకల్పం చెప్పుకోవాలి." } },
         { step: { roman: "Gaṇeśa & Gaurī sthāpana", tel: "గణేశ, గౌరీ స్థాపన" }, detail: { roman: "Worship the turmeric Gaṇapati, then install Gaurī on rice on a wooden pīṭha.", tel: "పసుపు గణపతిని పూజించి, చెక్క పీఠంపై బియ్యంపై గౌరిని ప్రతిష్ఠించాలి." } },
         { step: { roman: "Ṣoḍaśopacāra", tel: "షోడశోపచారం" }, detail: { roman: "The sixteen services, and sixteen of each offering — the number governs this vrata.", tel: "పదహారు ఉపచారాలు చేయాలి, ప్రతి సమర్పణా పదహారు చొప్పున ఉండాలి. ఈ వ్రతానికి ఆ సంఖ్యే ప్రమాణం." } },
         { step: { roman: "Dīpa", tel: "దీపం" }, detail: { roman: "Light the rice-flour lamp before the goddess. The wick count is a family matter and differs by sampradāya: some rise through the five years — five the first year, ten the second, and so on to twenty-five in the last; others light five every year, and others sixteen throughout. Ask your purohita, or keep the count your mother and grandmother kept.", tel: "అమ్మవారి ముందు బియ్యప్పిండి దీపం వెలిగించాలి. వత్తుల సంఖ్య సంప్రదాయాన్ని అనుసరించి మారుతుంది. కొందరు ఐదేళ్ళలో పెంచుతారు. మొదటి ఏడు ఐదు, రెండో ఏడు పది, అలా చివరి ఏడు ఇరవై ఐదు వత్తులు పెడతారు. కొందరు ప్రతి ఏడూ ఐదే పెడతారు. కొందరు అన్ని ఏళ్ళూ పదహారు పెడతారు. మీ పురోహితుని అడగండి, లేదా అమ్మ, అమ్మమ్మ ఏ సంఖ్య పాటించారో అదే పాటించండి." } },
@@ -730,7 +730,7 @@ window.STUTI_VRATA = (function () {
       dos: [
         { roman: "Keep the sixteen count exactly in the offerings — leaves, fruit, tāmbūlam. The lamp's wicks are the one number that follows the family rather than the rule.", tel: "తమలపాకులు, పండ్లు, తాంబూలం పదహారు చొప్పునే సమర్పించాలి. దీపం వత్తుల లెక్క మాత్రం నియమం కాదు, అది కుటుంబ ఆచారం." },
         { roman: "Keep it on every Tuesday of Śrāvaṇa, not just one.", tel: "శ్రావణంలో ప్రతి మంగళవారం చేయాలి. ఒక్క రోజు చేస్తే సరిపోదు." },
-        { roman: "Conclude with udyāpana in the fifth year.", tel: "ఐదో ఏడాది ఉద్యాపనతో ముగించాలి." },
+        { roman: "Conclude with udyāpana in the fifth year.", tel: "ఐదో ఏడాది ఉద్యాపన పూజతో వ్రతాన్ని ముగించాలి." },
       ],
       donts: [
         { roman: "Do not keep it after the five years without the udyāpana done first.", tel: "ఉద్యాపన చేయకుండా ఐదేళ్ళ తరువాత కూడా కొనసాగించకూడదు." },
@@ -766,7 +766,7 @@ window.STUTI_VRATA = (function () {
         { t: { roman: "The day before", tel: "ముందు రోజు" }, d: { roman: "Clean the wall where the nāgas will be drawn, and gather the samagri. Those who keep it as a vrata take a single meal on the caturthī.", tel: "నాగులను గీసే గోడను శుభ్రం చేసి, సామగ్రి సిద్ధం చేయాలి. వ్రతంగా చేసేవారు చతుర్థి నాడు ఒంటిపూట భోజనం చేస్తారు." } },
         { t: { roman: "Morning", tel: "ఉదయం" }, d: { roman: "Bathe, then draw the five-hooded nāgas on the wall with sandal paste mixed with turmeric.", tel: "స్నానం చేసి, పసుపు కలిపిన చందనంతో గోడపై అయిదు పడగల నాగులను గీయాలి." } },
         { t: { roman: "Forenoon", tel: "పూర్వాహ్ణం" }, d: { roman: "Do the pūrvāṅga and the Gaṇapati pūjā first, then the services to the nāgas and to their wives.", tel: "ముందు పూర్వాంగం, గణపతి పూజ చేయాలి. తరువాత నాగులకు, వారి భార్యలకు ఉపచారాలు చేయాలి." } },
-        { t: { roman: "At the close", tel: "ముగింపులో" }, d: { roman: "Recite the nāga names, offer the milk and the godhuma nūka, say the prayer, and give the vāyana.", tel: "నాగ నామాలు చెప్పి, పాలు, గోధుమనూక నివేదించి, ప్రార్థన చేసి, వాయనం ఇవ్వాలి." } },
+        { t: { roman: "At the close", tel: "ముగింపులో" }, d: { roman: "Recite the nāga names, offer the milk and the godhuma nūka, say the prayer, and give the vāyana.", tel: "నాగ నామాలు చెప్పి, పాలు, గోధుమనూక నివేదించి, ప్రార్థన చేసి, పూజలో పెట్టినవి వాయనంగా ఇతరులకు ఇవ్వాలి." } },
       ],
       samagri: [
         { roman: "Turmeric mixed with sandal paste, to draw the nāgas", tel: "నాగులను గీయడానికి పసుపు కలిపిన చందనం" },
@@ -817,7 +817,7 @@ window.STUTI_VRATA = (function () {
       who: { roman: "Kept for health; said to cool the body's three tāpas (afflictions).", tel: "ఆరోగ్యం కోసం చేస్తారు. మూడు రకాల తాపాలనూ అమ్మవారు చల్లారుస్తుందని నమ్మకం." },
       significance: [
         { roman: "Śītalā is worshipped against fever and against the diseases that break out on the skin. Her name means the cool one.", tel: "జ్వరం, చర్మంపై కలిగే వ్యాధుల నివారణకు శీతలాదేవిని పూజిస్తారు. ఆమె పేరుకే అర్థం చల్లనిది." },
-        { roman: "The fruit stated for the vrata is that the woman who keeps it shall never be widowed and never be parted from her husband; after that, children, grandchildren, wealth and grain.", tel: "ఈ వ్రతం చేసిన స్త్రీకి వైధవ్యం రాదని, భర్తతో ఎడబాటు కలుగదని, ఆ తరువాత సంతానం, మనుమలు, ధనధాన్యాలు కలుగుతాయని ఫలశ్రుతి." },
+        { roman: "The fruit stated for the vrata is that the woman who keeps it shall never be widowed and never be parted from her husband; after that, children, grandchildren, wealth and grain.", tel: "ఈ వ్రతం చేసిన స్త్రీకి వైధవ్యం రాదని, భర్తతో ఎడబాటు కలుగదని, ఆ తరువాత సంతానం, మనుమలు, ధనధాన్యాలు కలుగుతాయని ఈ వ్రత ఫలం చెబుతుంది." },
         { roman: "Nothing in this rite is heated and nothing is new. The food offered is curd and rice with five kinds of cooked grain and ghee.", tel: "ఈ పూజలో ఏదీ వేడి చేయరు, ఏదీ కొత్తది కాదు. నివేదన పెరుగన్నం, అయిదు రకాల పక్వాన్నాలు, నెయ్యి." },
         { roman: "Seven girls, called the seven gaurīs, are worshipped and fed.", tel: "సప్త గౌరులు అని పిలిచే ఏడుగురు కన్యలను పూజించి భోజనం పెడతారు." },
       ],
@@ -846,7 +846,7 @@ window.STUTI_VRATA = (function () {
       ],
       naivedya: [
         { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
-        { item: { roman: "Dosakāya (yellow cucumber)", tel: "దోసకాయ" }, note: { roman: "The cooling fruit of her naivedya.", tel: "ఇది శీతల నైవేద్యంలో భాగం." } },
+        { item: { roman: "Dosakāya (yellow cucumber)", tel: "దోసకాయ" }, note: { roman: "The cooling fruit of her naivedya.", tel: "ఇది చల్లబరిచే కాయ. అమ్మవారి నైవేద్యంలో దీన్ని పెడతారు." } },
         { item: { roman: "Dadhyodanam (curd rice)", tel: "దధ్యోదనం" }, note: { roman: "Offered cool, never heated.", tel: "చల్లగానే సమర్పించాలి, వేడి చేయరాదు." } },
       ],
       stotras: [{ deity: "devi", m: "shitala" }],
@@ -884,7 +884,7 @@ window.STUTI_VRATA = (function () {
         { roman: "This Sunday worship belongs to a Sūrya vrata kept on the Sundays of a whole year, with a different name of the sun worshipped in each month. In Śrāvaṇa the name is Gabhasti.", tel: "ఈ ఆదివారం పూజ, ఏడాది పొడుగునా ఆదివారాల్లో చేసే సూర్య వ్రతంలో భాగం. నెలకో పేరుతో సూర్యుణ్ణి పూజిస్తారు. శ్రావణంలో ఆ పేరు గభస్తి." },
         { roman: "Twelve names are worshipped on the twelve petals of the lotus drawn for him — Mitra, Viṣṇu, Varuṇa, Sūrya, Bhānu, Tapana, Indra, Ravi, Gabhasti, Hiraṇyaretas and Dinakṛt among them — with Sahasrakiraṇa and Saṁjñā in the centre.", tel: "సూర్యుని కోసం గీసిన పద్మం పన్నెండు రేకులపై పన్నెండు నామాలను పూజిస్తారు. మిత్ర, విష్ణు, వరుణ, సూర్య, భాను, తపన, ఇంద్ర, రవి, గభస్తి, హిరణ్యరేతస్, దినకృత్ వారిలో ఉన్నారు. పద్మం మధ్యలో సంజ్ఞాసహిత సహస్రకిరణుణ్ణి పూజిస్తారు." },
         { roman: "The limbs are worshipped by name, from the feet upward, each with one of Sūrya's names.", tel: "పాదాల నుండి పైకి, సూర్యుని ఒక్కొక్క నామంతో అంగాలను పూజిస్తారు." },
-        { roman: "The fruit stated is relief from disease, skin disease first among them, and the gaining of what one asks for, whatever one's station.", tel: "ఈ వ్రతం వ్యాధులను నివారిస్తుంది, అందులో చర్మ వ్యాధి మొదటిది. ఎవరి స్థితిలో వారు కోరినది పొందుతారని ఫలశ్రుతి చెబుతుంది." },
+        { roman: "The fruit stated is relief from disease, skin disease first among them, and the gaining of what one asks for, whatever one's station.", tel: "ఈ వ్రతం వ్యాధులను నివారిస్తుంది, అందులో చర్మ వ్యాధి మొదటిది. ఎవరి స్థితిలో వారు కోరినది పొందుతారని ఈ వ్రత ఫలం చెబుతుంది." },
       ],
       timeline: [
         { t: { roman: "Before dawn", tel: "సూర్యోదయానికి ముందు" }, d: { roman: "Rise and bathe in clean water, and offer water to the gods and to the forefathers.", tel: "లేచి నిర్మల జలంలో స్నానం చేసి, దేవతలకు, పితృదేవతలకు తర్పణం ఇవ్వాలి." } },
@@ -909,10 +909,10 @@ window.STUTI_VRATA = (function () {
       naivedya: [
         { item: { roman: "Saktu pūrikā", tel: "సక్తు పూరికలు" }, note: { roman: "Barley-meal cakes — the offering named for Śrāvaṇa.", tel: "సక్తు పిండితో పూరికలు చేయాలి. శ్రావణానికి చెప్పిన నివేదన ఇదే." } },
         { item: { roman: "Ripe coconut and paṭikabellam", tel: "ముదిరిన కొబ్బరికాయ, పటికబెల్లం" }, note: { roman: "What Telugu households offer on this day.", tel: "ఈ రోజు తెలుగు ఇళ్లలో వీటిని సమర్పిస్తారు." } },
-        { item: { roman: "Pāyasam with ghee", tel: "నేతితో పాయసం" }, note: { roman: "The offering of this vrata in any month.", tel: "ఏ నెలలోనైనా ఈ వ్రతానికి ఇదే నివేదన చెప్పారు." } },
+        { item: { roman: "Pāyasam with ghee", tel: "నేతితో పాయసం" }, note: { roman: "The offering of this vrata in any month.", tel: "ఏ నెలలోనైనా ఈ వ్రతానికి ఇదే నివేదన అని చెబుతారు." } },
       ],
       dos: [
-        { roman: "Keep the day's worship in red — red sandal, red flowers, red cloth.", tel: "ఈ రోజు పూజంతా ఎరుపుతోనే. ఎర్రచందనం, ఎర్రని పువ్వులు, ఎర్రని బట్ట." },
+        { roman: "Keep the day's worship in red — red sandal, red flowers, red cloth.", tel: "ఈ రోజు పూజలో అంతా ఎరుపే వాడాలి. ఎర్రచందనం, ఎర్రని పువ్వులు, ఎర్రని బట్ట వాడాలి." },
         { roman: "Give the arghya with water mixed with red sandal; in Śrāvaṇa the arghya is given with a cucumber.", tel: "ఎర్రచందనం కలిపిన నీళ్ళతో అర్ఘ్యం ఇవ్వాలి. శ్రావణంలో దోసకాయతో అర్ఘ్యం ఇస్తారు." },
         { roman: "Feed a brāhmaṇa, with a fee, before you eat.", tel: "భోజనానికి ముందు దక్షిణతో బ్రాహ్మణునికి భోజనం పెట్టాలి." },
       ],
@@ -945,7 +945,7 @@ window.STUTI_VRATA = (function () {
         { roman: "Even one who could not keep every Monday vrata across the twelve months may keep only Śrāvaṇa's for Śiva's pleasure, and it is said to carry the merit of all of them.", tel: "పన్నెండు నెలలలో వచ్చే సోమవార వ్రతములన్నీ చేయలేకపోయినా, ఈ మాసంలో వచ్చే సోమవార వ్రతాలను శివప్రీతిగా ఆచరించడంవలన అన్ని నెలలలో చేసిన ఫలితం పొందవచ్చు." },
       ],
       timeline: [
-        { t: { roman: "Before the pūjā", tel: "పూజకు ముందు" }, d: { roman: "Bathe well and put on clean white clothes. The vow is taken for the well-being of the household, for long life, health and prosperity, and for the pleasure of Umā and Maheśvara.", tel: "చక్కగా స్నానం చేసి శుభ్రమైన తెల్లని వస్త్రాలు ధరించాలి. ఇంటివారి క్షేమం, స్థైర్యం, ఆయురారోగ్యాలు, ఐశ్వర్య వృద్ధి కోసం, ఉమామహేశ్వరుల ప్రీతి కోసం సంకల్పం." } },
+        { t: { roman: "Before the pūjā", tel: "పూజకు ముందు" }, d: { roman: "Bathe well and put on clean white clothes. The vow is taken for the well-being of the household, for long life, health and prosperity, and for the pleasure of Umā and Maheśvara.", tel: "చక్కగా స్నానం చేసి శుభ్రమైన తెల్లని వస్త్రాలు ధరించాలి. ఇంటివారి క్షేమం, స్థైర్యం, ఆయురారోగ్యాలు, ఐశ్వర్య వృద్ధి కోసం, ఉమామహేశ్వరుల ప్రీతి కోసం సంకల్పం చెప్పుకోవాలి." } },
         { t: { roman: "Forenoon", tel: "పూర్వాహ్ణం" }, d: { roman: "Meditate on Śiva with the verse beginning \"rajatagirinibham\", then offer the sixteen services with the mantra oṁ namaḥ śivāya.", tel: "'ధ్యాయేన్నిత్యం మహేశం రజతగిరినిభం' అనే శ్లోకంతో ధ్యానించి, 'ఓం నమః శివాయ' మంత్రంతో పదహారు ఉపచారాలు సమర్పించాలి." } },
         { t: { roman: "Through the day", tel: "పగలంతా" }, d: { roman: "Keep the vrata through the day. Recite Śiva's stotras, and read or hear his stories.", tel: "పగలంతా వ్రత నియమం పాటించాలి. శివ స్తోత్రాలు చదివి, ఆయన కథలను చదవాలి లేదా వినాలి." } },
         { t: { roman: "Evening", tel: "సాయంత్రం" }, d: { roman: "Take the single meal, after the worship is done.", tel: "పూజ పూర్తయిన తరువాత ఒంటిపూట భోజనం చేయాలి." } },
@@ -967,7 +967,7 @@ window.STUTI_VRATA = (function () {
       naivedya: [
         { item: { roman: "Milk and pañcāmṛta", tel: "పాలు, పంచామృతం" }, note: { roman: "The pañcāmṛta bath is among the services; the milk is offered first.", tel: "పంచామృత స్నానం ఉపచారాలలో ఒకటి. పాలు ముందుగా సమర్పిస్తారు." } },
         { item: { roman: "Pāyasam", tel: "పాయసం" }, note: { roman: "Rice in milk — the usual offering of a Śiva pūjā in Telugu households.", tel: "పాలలో బియ్యం వండి సమర్పిస్తారు. తెలుగు ఇళ్లలో శివ పూజకు ఇది సాధారణ నివేదన." } },
-        { item: { roman: "Whatever grains the household wishes", tel: "ఇంటివారు కోరిన ధాన్యాలు" }, note: { roman: "The food is left to the worshipper: whatever is desired is prepared.", tel: "నివేదన ఏది అన్నది పూజ చేసేవారికే వదిలారు. కోరినవి ఏవైతే ఉన్నాయో అవే సిద్ధం చేయాలి." } },
+        { item: { roman: "Whatever grains the household wishes", tel: "ఇంటివారు కోరిన ధాన్యాలు" }, note: { roman: "The food is left to the worshipper: whatever is desired is prepared.", tel: "ఏ నివేదన పెట్టాలన్నది పూజ చేసేవారి ఇష్టం. వారు కోరినవే సిద్ధం చేయాలి." } },
       ],
       dos: [
         { roman: "Take the vow on the first Monday of Śrāvaṇa; Śrāvaṇa is the first of the months in which it is taken up.", tel: "శ్రావణంలో మొదటి సోమవారం నాడు సంకల్పం చెప్పుకోవాలి. మొదలుపెట్టదగిన నెలల్లో శ్రావణమే మొదటిది." },
@@ -977,7 +977,7 @@ window.STUTI_VRATA = (function () {
       ],
       donts: [
         { roman: "Do not break the course once begun; a broken vrata loses all its fruit.", tel: "మొదలుపెట్టిన వ్రతాన్ని మధ్యలో ఆపకూడదు. మధ్యలో ఆపితే ఫలమంతా పోతుంది." },
-        { roman: "Do not keep it in anger or ill will; it is kept free of anger, pride, hatred and backbiting.", tel: "కోపం, అహంకారం, ద్వేషం, చాడీలు లేకుండా చేయాలి." },
+        { roman: "Do not keep it in anger or ill will; it is kept free of anger, pride, hatred and backbiting.", tel: "వ్రతాన్ని కోపం, అహంకారం, ద్వేషం, చాడీలు లేకుండా చేయాలి." },
       ],
       source: { roman: "A common Śrāvaṇa household practice for Śiva; some keep the nakta vrata strictly, others simply take grain only in the evening — follow your family's line.", tel: "ఇది శివునికి శ్రావణంలో పాటించే సాధారణ గృహాచారం. కొందరు నక్తవ్రతం కచ్చితంగా పాటిస్తారు, కొందరు సాయంత్రం వరకు మాత్రమే ధాన్యం తీసుకుంటారు. మీ కుటుంబ ఆచారాన్నే పాటించండి." },
     },
@@ -1014,7 +1014,7 @@ window.STUTI_VRATA = (function () {
         { roman: "Soaked chana and jaggery for the offering", tel: "సమర్పణకు నానబెట్టిన శనగలు, బెల్లం" },
       ],
       vidhi: [
-        { step: { roman: "Saṅkalpa & fast", tel: "సంకల్పం, ఉపవాసం" }, detail: { roman: "At dawn, vow the fast for the husband's long life.", tel: "తెల్లవారుజామున భర్త దీర్ఘాయువు కోసం ఉపవాస సంకల్పం." } },
+        { step: { roman: "Saṅkalpa & fast", tel: "సంకల్పం, ఉపవాసం" }, detail: { roman: "At dawn, vow the fast for the husband's long life.", tel: "తెల్లవారుజామున భర్త దీర్ఘాయువు కోసం ఉపవాస సంకల్పం చెప్పుకోవాలి." } },
         { step: { roman: "At the banyan", tel: "మర్రిచెట్టు వద్ద" }, detail: { roman: "Water the root, apply turmeric and kumkum to the trunk, and offer flowers.", tel: "వేరుకు నీరు పోసి, మొద్దుకు పసుపు కుంకుమ పెట్టి, పూలు సమర్పించాలి." } },
         { step: { roman: "Sūtra veṣṭana", tel: "సూత్ర వేష్టనం" }, detail: { roman: "Circumambulate the tree winding the thread — seven, or a hundred and eight, turns.", tel: "దారం చుడుతూ చెట్టుకు ప్రదక్షిణ చేయాలి. ఏడు చుట్లు, లేదా నూట ఎనిమిది చుట్లు చుట్టాలి." } },
         { step: { roman: "Vījana", tel: "వీజనం" }, detail: { roman: "Fan the tree with the hand fan, as Sāvitrī fanned her husband.", tel: "సావిత్రి భర్తకు విసిరినట్లు చెట్టుకు విసనకర్రతో విసరాలి." } },
@@ -1328,7 +1328,7 @@ window.STUTI_VRATA = (function () {
       name: { roman: "Śrāvaṇa Pūrṇimā · Hayagrīva Jayantī", deva: "श्रावण पूर्णिमा · हयग्रीव जयन्ती", tel: "శ్రావణ పౌర్ణమి · హయగ్రీవ జయంతి" },
       rule: { roman: "Śrāvaṇa · Pūrṇimā", deva: "श्रावण पूर्णिमा", tel: "శ్రావణ పౌర్ణమి" },
       find: (y) => lunar(y, MASA.shravana, T.purnima),
-      duration: { roman: "Forenoon — the same day as the upākarma", tel: "పూర్వాహ్ణం — ఉపాకర్మ దినమే" },
+      duration: { roman: "Forenoon — the same day as the upākarma", tel: "పూర్వాహ్ణం — జందెం మార్చుకునే ఉపాకర్మ రోజే" },
       who: { roman: "Students and teachers; Śrīvaiṣṇavas keep it with the upākarma.", tel: "విద్యార్థులు, ఉపాధ్యాయులు చేస్తారు. శ్రీవైష్ణవులు ఉపాకర్మతో కలిపి చేస్తారు." },
       tagline: { roman: "The horse-necked one who returned the Vedas — asked for learning, on the day the thread is changed.", tel: "వేదాలను తిరిగి తెచ్చిన హయగ్రీవుడు. జందెం మార్చుకునే రోజున చదువు కోసం వేడుకుంటారు." },
       stotras: [{ deity: "vishnu", m: "sahasranama" }, { deity: "devi", m: "sarasvati" }],

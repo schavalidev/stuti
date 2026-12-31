@@ -238,16 +238,14 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
 
         {n.how && nt === "vidhi" && (
           <div className="vr-sect" id={"vidhi-" + n.id}>
-            {bothVK
-              ? <div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: font }}>{L.t("vidhi", lang)}</div></div></div>
-              : <div className="eyebrow">{L.t("vidhi", lang)}</div>}
+            <div className={"eyebrow" + (bothVK ? " vr-strip" : "")}>{L.t("vidhi", lang)}</div>
             <p className="vr-para">{nomP(n.how, lang)}</p>
           </div>
         )}
 
         {bothVK && nt === "vidhi" && (
           <div className="vr-sect">
-            <div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: font }}>{L.t("katha", lang)}</div></div></div>
+            <div className="eyebrow vr-strip">{L.t("katha", lang)}</div>
             <div className="nomu-katha-card">
               <p className="vr-para">{nomP(n.katha, lang)}</p>
             </div>

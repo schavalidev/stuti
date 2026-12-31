@@ -1541,3 +1541,17 @@ button.cp-prad-n:active { transform: scale(0.96); }
    seal to 90, so the nomu page sets its own (user, 31 Dec 2026, S151) */
 .view .vr-hero.par-head.nomu-head .nomu-seal { width: 118px !important; height: 118px !important; flex: 0 0 118px !important; }
 .view .vr-hero.par-head.nomu-head .deity-hero-row::before { right: 58px !important; }
+
+/* one heading strip, on every lens page that shows a section heading: the same
+   band the Sādhana tab uses, so a nomu, a vrata and a pārāyaṇa read alike
+   (user, 31 Dec 2026, S151) */
+.lens-pad .vr-sect > .eyebrow, .lens-pad .sam-head > .eyebrow {
+  font-family: var(--font-display) !important; font-size: clamp(17.9px, 5.9vw, 23px) !important; line-height: 1.1 !important;
+  letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; font-weight: 400 !important;
+  padding: 12px 16px !important; margin: 0 calc(-1 * var(--bleed, 18px)) 14px !important;
+  background: var(--surface-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+/* a tab whose label already names the section keeps its heading hidden, as before */
+.lens-pad:has(.vr-tabbar) .vr-sect:not(.vr-rules) > .eyebrow:first-child:not(.vr-strip),
+.lens-pad:has(.vr-tabbar) .sam-head > .eyebrow:not(.vr-strip) { display: none; }
+.lens-pad .vr-sect > .eyebrow.vr-strip { display: block !important; }

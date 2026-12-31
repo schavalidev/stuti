@@ -75,3 +75,4 @@
 - [No lotus-bud glyph](stuti-no-lotus-bud-glyph.md) — never use the pink lotus bud anywhere; the hibiscus stands in.
 - [Wrap at phrases](stuti-wrap-at-phrases.md) — text wraps on narrow screens, never "…", breaking only between whole phrases (S122 rule).
 - [Saptaśatī needs initiation](stuti-saptashati-initiation.md) — whole Durgā Saptaśatī only with initiation; chapters 1, 4, 5, 11 open to all.
+- [No term explains a term](stuti-no-term-explains-term.md) — a word the reader doesn't know explains nothing; name the thing plainly first.

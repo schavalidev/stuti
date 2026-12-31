@@ -16,6 +16,8 @@
 - Corpus: `stotras/bin/build_corpus.py` gates on `reader_view.py --audit`; never pass `--no-audit` for a real publish. App bundled data (`stuti-app/src/*-data.ts`, `stuti-text-*.ts`, i18n): grep reader-visible strings for Press/GRETIL/stotranidhi/vignanam/edition/printed/consulted before shipping.
 - The one exception is `public/legal/attributions.html`, where a licence requires attribution.
 
+- **A term the reader does not know is not an explanation (rule, 31 Dec 2026).** A line may be correct and still say nothing. "ఉత్తరాయణం దేవయానం" sets two Sanskrit words side by side with no verb: a reader who does not already know దేవయానం learns nothing from it. Never explain a term with another term, and never leave a noun-equals-noun line standing. Name the thing in plain Telugu first, and keep the Sanskrit word only where it is the thing being taught, with its sense beside it. "ఉత్తరాయణం దేవతల దారి. ఈ ఆరు నెలలూ దేవతల కాలం." Half a sentence, a word that needs a glossary, or a line that only a scholar can unpack is a bug.
+
 ## Design preferences
 - **No italics, ever.** Always use regular (upright) font. This applies to IAST/transliteration, glosses, captions, notes — everything. Do not use `font-style: italic` or `fontStyle: "italic"`.
 
