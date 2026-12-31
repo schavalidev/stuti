@@ -66,9 +66,6 @@ function DanaSheet({ lang = "deva", onClose }) {
                   <div className="dana-lamp-name display" style={script}>{(given && given.name) || L.t("danaLampNoName", lang)}</div>
                   <div className="dana-lamp-note">{L.t("danaPreviewNote", lang)}</div>
                 </div>
-                <div className="dana-acts">
-                  <button className="dana-later" onClick={() => { D.clear(); setStep("ask"); }}>{L.t("danaPutOut", lang)}</button>
-                </div>
               </React.Fragment>
             ) : step === "soon" && rzpId ? (
               <React.Fragment>
