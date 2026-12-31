@@ -1536,3 +1536,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* no card corner beside the medallion: the band's plate now ends under the
    circle, so the medallion caps the right end (user, 31 Dec 2026, S151) */
 .view .vr-hero.par-head.nomu-head .deity-hero-row::before { right: 44px !important; border-top-right-radius: 0 !important; border-bottom-right-radius: 0 !important; border-right: 0 !important; }
+
+/* the nomu medallion is larger than a deity seal: the band's own rule pins every
+   seal to 90, so the nomu page sets its own (user, 31 Dec 2026, S151) */
+.view .vr-hero.par-head.nomu-head .nomu-seal { width: 118px !important; height: 118px !important; flex: 0 0 118px !important; }
+.view .vr-hero.par-head.nomu-head .deity-hero-row::before { right: 58px !important; }

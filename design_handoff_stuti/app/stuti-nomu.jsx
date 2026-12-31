@@ -177,8 +177,11 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
   const font = nomFont(lang);
   const nLbl = (r, dv, t) => (lang === "telugu" ? t : lang === "deva" ? dv : r);
   /* every section is a tab, with short names (user, 31 Dec 2026) */
+  /* vidhānam and kathā are one tab: the way of keeping it comes first and the
+     story under it, each under its own strip (user, 31 Dec 2026) */
+  const bothVK = !!(n.how && n.katha);
   const nTabs = [
-    n.katha && ["katha", nLbl("Katha", "कथा", "కథ")],
+    !bothVK && n.katha && ["katha", nLbl("Katha", "कथा", "కథ")],
     n.how && ["vidhi", nLbl("Vidhi", "विधि", "విధానం")],
     n.vayanam && ["vayanam", nLbl("Vāyanam", "वायन", "వాయనం")],
     n.udyapana && ["udyapana", nLbl("Udyāpana", "उद्यापन", "ఉద్యాపన")],
@@ -222,8 +225,19 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
 
         {n.how && nt === "vidhi" && (
           <div className="vr-sect" id={"vidhi-" + n.id}>
-            <div className="eyebrow">{L.t("vidhi", lang)}</div>
+            {bothVK
+              ? <div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: font }}>{L.t("vidhi", lang)}</div></div></div>
+              : <div className="eyebrow">{L.t("vidhi", lang)}</div>}
             <p className="vr-para">{nomP(n.how, lang)}</p>
+          </div>
+        )}
+
+        {bothVK && nt === "vidhi" && (
+          <div className="vr-sect">
+            <div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: font }}>{L.t("katha", lang)}</div></div></div>
+            <div className="nomu-katha-card">
+              <p className="vr-para">{nomP(n.katha, lang)}</p>
+            </div>
           </div>
         )}
 

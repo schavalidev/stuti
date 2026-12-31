@@ -14,3 +14,5 @@ App guidance text (not sourced texts) is written as a guide speaking to an elder
 **How to apply:** don't add filler sentences when rewriting; when unsure of a wording, ask the user. Related: [[stuti-telugu-spoken-register]], [[stuti-prose-register]].
 
 Ruling 30 Dec 2026 (S122): nomu and vrata kathās stay as printed (book Telugu); only the guidance around them (how, when, udyāpana) gets the spoken voice.
+
+Sweep 31 Dec 2026 (S147): the user raised this again, pointing at the Makara Saṅkrānti page. The data files (parva, saṅkrānti, māsa, vrata, nomu, pārāyaṇa, dīkṣā, library) had been written as translations of their own English `roman:` line, keeping English punctuation and shape. All ~750 prose strings were rewritten as whole spoken sentences, and the nomu guidance was unified to the modern forms (చేయాలి, కలుగుతుంది), book forms kept only inside `katha:`. **Never write a `tel:` string by translating the `roman:` one** — the English gives the meaning only.
