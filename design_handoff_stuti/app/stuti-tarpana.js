@@ -350,7 +350,7 @@ window.STUTI_TARPANA = (function () {
         }
       }
       if (id === "grahana-tarpanam" && pa.grahana) {
-        out.from = Pa.fmtTime(pa.grahana.startMin != null ? pa.grahana.startMin : 0);
+        out.from = Pa.fmtTime(pa.grahana.beginMin != null ? pa.grahana.beginMin : 0);
         out.to = Pa.fmtTime(pa.grahana.endMin != null ? pa.grahana.endMin : 0);
         out.visible = !!pa.grahana.visible;
       }
