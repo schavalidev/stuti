@@ -260,8 +260,8 @@ export const STUTI_TARPANA = (function () {
     "bhishma-tarpanam": {
       badge: "core", status: "review", decision: "udaya", performance: "madhyahna", offset: 0,
       trigger: { roman: "Māgha śukla aṣṭamī", deva: "माघ शुक्ल अष्टमी", tel: "మాఘ శుద్ధ అష్టమి" },
-      rule: { roman: "A named annual arghya, not a pitṛ rite: Bhīṣma died sonless, so it is offered in his own pravara by whoever offers it, and the traditions permit it even where the father is living. When aṣṭamī spans two civil days the nirṇaya differs by prayoga — some traditions separate the Bhīṣma śrāddha day from the snāna-and-tarpaṇa day — so Nityānuṣṭhānam names both candidates rather than choosing one.",
-              tel: "ఇది నామాంకిత వార్షిక అర్ఘ్యం, పితృ కర్మ కాదు: భీష్మునికి పుత్రుడు లేడు, కాబట్టి ఇచ్చినవారే ఆయన ప్రవరలో ఇస్తారు; తండ్రి జీవించి ఉన్నవారికీ సంప్రదాయాలు అనుమతిస్తాయి. అష్టమి రెండు రోజులకు వ్యాపించినప్పుడు నిర్ణయం ప్రయోగాన్ని బట్టి మారుతుంది — కొన్ని సంప్రదాయాలు భీష్మ శ్రాద్ధ దినాన్ని స్నాన-తర్పణ దినం నుండి వేరు చేస్తాయి — కాబట్టి నిత్యానుష్ఠానం రెండు రోజులనూ చెబుతుంది, ఒకటి ఎంచుకోదు." },
+      rule: { roman: "Bhīṣma died sonless, so the giver recites his pravara and offers the tarpaṇa to him.",
+              tel: "భీష్మునికి పుత్రుడు లేడు, కాబట్టి ఆయన ప్రవర చదువుతూ ఆయనకి తర్పణం ఇస్తారు." },
       sources: [SRC.vyoma, SRC.kanchi],
     },
     "mahalaya": {

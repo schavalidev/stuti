@@ -1,15 +1,11 @@
 # The app’s explanatory notes — for review
 
-Every Telugu note longer than about 110 characters that the reader can meet on a screen, grouped by where it appears and ordered longest first, because length is the best single sign of the fault you named. 70 notes in all.
+Every Telugu note longer than about 110 characters that the reader can meet on a screen, grouped by where it appears and ordered longest first, because length is the best single sign of the fault you named. 69 notes in all.
 
 Mark any line **cut**, **shorten**, or **keep** and hand the file back; I will work through them.
 
 ## Tarpana — "Ee roju enduku?" sheet
 *The day-rule note under each tarpana occasion.*
-
-- **383 chars** · `stuti-tarpana.ts:263`
-
-  ఇది నామాంకిత వార్షిక అర్ఘ్యం, పితృ కర్మ కాదు: భీష్మునికి పుత్రుడు లేడు, కాబట్టి ఇచ్చినవారే ఆయన ప్రవరలో ఇస్తారు; తండ్రి జీవించి ఉన్నవారికీ సంప్రదాయాలు అనుమతిస్తాయి. అష్టమి రెండు రోజులకు వ్యాపించినప్పుడు నిర్ణయం ప్రయోగాన్ని బట్టి మారుతుంది — కొన్ని సంప్రదాయాలు భీష్మ శ్రాద్ధ దినాన్ని స్నాన-తర్పణ దినం నుండి వేరు చేస్తాయి — కాబట్టి నిత్యానుష్ఠానం రెండు రోజులనూ చెబుతుంది, ఒకటి ఎంచుకోదు.
 
 - **346 chars** · `stuti-tarpana.ts:256`
 
