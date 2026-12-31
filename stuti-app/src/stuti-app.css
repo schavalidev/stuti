@@ -1523,3 +1523,8 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* the practice band follows the same rule: the deity at the right (user, 31 Dec 2026, S147) */
 .view .practice-hero .deity-hero-row { flex-direction: row-reverse !important; padding-right: 4px !important; }
 .view .practice-hero .deity-hero-text { flex: 1 1 auto !important; min-width: 0 !important; }
+
+/* the nomu band reads across: the name begins at the left, the year it runs for
+   sits at the right, under the medallion (user, 31 Dec 2026, S151) */
+.view .vr-hero.par-head.nomu-head .deity-hero-text { text-align: left !important; }
+.view .vr-hero.par-head.nomu-head .deity-hero-epithet { width: auto !important; max-width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; text-align: right !important; }

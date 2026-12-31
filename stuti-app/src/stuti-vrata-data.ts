@@ -464,20 +464,20 @@ export const STUTI_VRATA = (function () {
         { roman: "Umāputrāya", tel: "ఉమాపుత్రాయ" },
         { roman: "Skandapriyāya", tel: "స్కందప్రియాయ" },
       ],
-      patriNote: { roman: "Each leaf, each flower and each pair of dūrvā is offered under a name of its own. Tulasī stands among the leaves: it is offered to Gaṇeśa on this day alone, and on no other.", tel: "ప్రతి పత్రం, ప్రతి పుష్పం, ప్రతి దూర్వాయుగ్మం ఒకొక్క నామంతో సమర్పిస్తారు. పత్రాలలో తులసి ఉంది — గణేశునికి ఈ ఒక్క రోజున మాత్రమే తులసి సమర్పిస్తారు, మరే రోజునా కాదు." },
+      patriNote: { roman: "Each leaf, each flower and each pair of dūrvā is offered under a name of its own. Tulasī stands among the leaves: it is offered to Gaṇeśa on this day alone, and on no other.", tel: "ప్రతి పత్రం, ప్రతి పుష్పం, ప్రతి దూర్వాయుగ్మం ఒకొక్క నామంతో సమర్పిస్తారు. పత్రాలలో తులసి కూడా ఉంది. గణేశునికి ఈ ఒక్క రోజున మాత్రమే తులసి సమర్పిస్తారు, మరే రోజునా సమర్పించరు." },
       vidhi: [
         { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "Seated facing east, state the year, māsa, pakṣa, tithi, your gotra and nāma, and the vow being kept.", tel: "తూర్పు ముఖంగా కూర్చుని సంవత్సరం, మాసం, పక్షం, తిథి, గోత్రనామాలు, చేయబోయే వ్రతం చెప్పుకోవాలి." } },
         { step: { roman: "Kalaśa & Prāṇa-pratiṣṭhā", tel: "కలశం, ప్రాణప్రతిష్ఠ" }, detail: { roman: "Establish the kalaśa, then invoke the living presence into the clay with the prāṇa-pratiṣṭhā mantra.", tel: "కలశ స్థాపన చేసి, ప్రాణప్రతిష్ఠ మంత్రంతో మట్టిలో చైతన్యాన్ని ఆవాహన చేయాలి." } },
-        { step: { roman: "Ṣoḍaśopacāra", tel: "షోడశోపచారం" }, detail: { roman: "The sixteen services — āvāhana through to namaskāra — offering water, cloth, sandal, akṣata, flowers.", tel: "పదహారు ఉపచారాలు — ఆవాహన మొదలు నమస్కారం వరకు — నీరు, వస్త్రం, గంధం, అక్షతలు, పుష్పాలు." } },
-        { step: { roman: "Patrī pūjā", tel: "పత్రీ పూజ" }, detail: { roman: "Offer the twenty-one leaves one by one with the twenty-one names; garika above all, which Gaṇeśa favours.", tel: "ఇరవై ఒక్క నామాలతో ఇరవై ఒక్క పత్రాలు ఒక్కొక్కటిగా సమర్పించాలి; అన్నిటికన్నా గరిక గణేశునికి ప్రియం." } },
+        { step: { roman: "Ṣoḍaśopacāra", tel: "షోడశోపచారం" }, detail: { roman: "The sixteen services — āvāhana through to namaskāra — offering water, cloth, sandal, akṣata, flowers.", tel: "ఆవాహన మొదలు నమస్కారం వరకు పదహారు ఉపచారాలు చేయాలి. నీరు, వస్త్రం, గంధం, అక్షతలు, పుష్పాలు సమర్పించాలి." } },
+        { step: { roman: "Patrī pūjā", tel: "పత్రీ పూజ" }, detail: { roman: "Offer the twenty-one leaves one by one with the twenty-one names; garika above all, which Gaṇeśa favours.", tel: "ఇరవై ఒక్క నామాలతో ఇరవై ఒక్క పత్రాలు ఒక్కొక్కటిగా సమర్పించాలి. అన్నిటికన్నా గరిక గణేశునికి ప్రియం." } },
         { step: { roman: "Naivedya", tel: "నైవేద్యం" }, detail: { roman: "Twenty-one modakas, offered with the right hand covered by the left.", tel: "ఇరవై ఒక్క మోదకాలు, కుడిచేతిని ఎడమచేతితో ఆనించి సమర్పించాలి." } },
         { step: { roman: "Kathā & Ārati", tel: "కథ, హారతి" }, detail: { roman: "Read the Syamantaka story, then the ārati; distribute prasāda to everyone present.", tel: "స్యమంతక కథ చదివి, హారతి ఇచ్చి, అందరికీ ప్రసాదం పంచాలి." } },
-        { step: { roman: "Udvāsana", tel: "ఉద్వాసన" }, detail: { roman: "On the closing day, ask leave formally before immersing — the guest is seen off, not discarded.", tel: "చివరి రోజు నిమజ్జనానికి ముందు ఉద్వాసన చెప్పాలి — అతిథిని సాగనంపడం, వదిలేయడం కాదు." } },
+        { step: { roman: "Udvāsana", tel: "ఉద్వాసన" }, detail: { roman: "On the closing day, ask leave formally before immersing — the guest is seen off, not discarded.", tel: "చివరి రోజు నిమజ్జనానికి ముందు ఉద్వాసన చెప్పాలి. ఇది అతిథిని సాగనంపడం, వదిలేయడం కాదు." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Modaka / undrāḷḷu", tel: "మోదకం / ఉండ్రాళ్ళు" }, note: { roman: "Twenty-one, steamed, with a jaggery-coconut filling.", tel: "ఇరవై ఒక్కటి, ఆవిరిపై, బెల్లం-కొబ్బరి పూరణంతో." } },
-        { item: { roman: "Fruit and jaggery", tel: "పండ్లు, బెల్లం" }, note: { roman: "Banana above all; no strong-smelling fruit.", tel: "ముఖ్యంగా అరటిపండు; ఘాటైన వాసన గల పండ్లు వద్దు." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Modaka / undrāḷḷu", tel: "మోదకం / ఉండ్రాళ్ళు" }, note: { roman: "Twenty-one, steamed, with a jaggery-coconut filling.", tel: "ఇరవై ఒక్కటి ఆవిరిపై ఉడికించాలి. లోపల బెల్లం, కొబ్బరి పూరణం పెట్టాలి." } },
+        { item: { roman: "Fruit and jaggery", tel: "పండ్లు, బెల్లం" }, note: { roman: "Banana above all; no strong-smelling fruit.", tel: "ముఖ్యంగా అరటిపండు సమర్పిస్తారు. ఘాటైన వాసన గల పండ్లు పెట్టకూడదు." } },
       ],
       stotras: [{ deity: "ganesha", m: "vakratu" }, { deity: "ganesha", m: "atharva" }, { deity: "ganesha", m: "pancaratn" }, { deity: "ganesha", m: "sahasranama" }],
       dos: [
@@ -490,7 +490,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not offer tulasī to Gaṇeśa — it is withheld from him alone.", tel: "గణేశునికి తులసి పెట్టకూడదు. ఈ నిషేధం ఆయనకు మాత్రమే." },
         { roman: "Do not leave the mūrti installed past the day you vowed.", tel: "సంకల్పించిన రోజుల కన్నా ఎక్కువ రోజులు విగ్రహాన్ని ఉంచకూడదు." },
       ],
-      source: { roman: "Following common Telugu and Marathi household practice; the patrī list and modaka count vary by family.", tel: "సాధారణ తెలుగు, మరాఠీ గృహాచారం ప్రకారం; పత్రి జాబితా, మోదకాల సంఖ్య కుటుంబాన్ని బట్టి మారుతాయి." },
+      source: { roman: "Following common Telugu and Marathi household practice; the patrī list and modaka count vary by family.", tel: "సాధారణ తెలుగు, మరాఠీ గృహాచారం ప్రకారం ఇక్కడ చెప్పాము. పత్రి జాబితా, మోదకాల సంఖ్య కుటుంబాన్ని బట్టి మారుతాయి." },
     },
 
     /* ---------------------------------------------------------- */
@@ -532,14 +532,14 @@ export const STUTI_VRATA = (function () {
         { step: { roman: "Kalaśa sthāpana", tel: "కలశ స్థాపన" }, detail: { roman: "Fill the kalaśa, set mango leaves and coconut, fix the face, and dress it as the goddess.", tel: "కలశం నింపి, మామిడాకులు, కొబ్బరికాయ ఉంచి, ముఖవట అమర్చి అమ్మవారిలా అలంకరించాలి." } },
         { step: { roman: "Āvāhana & ṣoḍaśopacāra", tel: "ఆవాహన, షోడశోపచారం" }, detail: { roman: "Invoke Varalakṣmī and offer the sixteen services, with the aṣṭottara throughout.", tel: "వరలక్ష్మిని ఆవాహన చేసి, అష్టోత్తరంతో పదహారు ఉపచారాలు సమర్పించాలి." } },
         { step: { roman: "Toraṃ pūjā & binding", tel: "తోరపూజ, ధారణ" }, detail: { roman: "Worship the toraṃ at the kalaśa, then tie it on the right wrist of each woman keeping the vrata.", tel: "తోరాన్ని కలశం వద్ద పూజించి, వ్రతం చేసే ప్రతి స్త్రీ కుడి మణికట్టుకు కట్టాలి." } },
-        { step: { roman: "Kathā", tel: "కథ" }, detail: { roman: "Read the story of Cārumatī of Kuṇḍinapura, to whom the goddess appeared in a dream.", tel: "కుండినపుర చారుమతి కథ చదవాలి — ఆమెకు అమ్మవారు స్వప్నంలో దర్శనమిచ్చారు." } },
+        { step: { roman: "Kathā", tel: "కథ" }, detail: { roman: "Read the story of Cārumatī of Kuṇḍinapura, to whom the goddess appeared in a dream.", tel: "కుండినపుర చారుమతి కథ చదవాలి. ఆమెకు అమ్మవారు స్వప్నంలో దర్శనమిచ్చారు." } },
         { step: { roman: "Ārati & tāmbūlam", tel: "హారతి, తాంబూలం" }, detail: { roman: "Conclude with ārati, then give tāmbūlam and kumkum to the sumaṅgalis before eating.", tel: "హారతితో ముగించి, భోజనానికి ముందు ముత్తైదువులకు తాంబూలం, కుంకుమ ఇవ్వాలి." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Pāyasam", tel: "పాయసం" }, note: { roman: "Rice or semiyā, in milk with jaggery.", tel: "బియ్యం లేదా సేమియా, పాలలో బెల్లంతో." } },
-        { item: { roman: "Pulihora and garelu", tel: "పులిహోర, గారెలు" }, note: { roman: "The standard pair for a Lakṣmī pūjā.", tel: "లక్ష్మీ పూజకు సాధారణ జంట." } },
-        { item: { roman: "Nine kinds of fruit", tel: "తొమ్మిది రకాల పండ్లు" }, note: { roman: "With jaggery and soaked moong.", tel: "బెల్లం, నానబెట్టిన పెసరపప్పుతో." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Pāyasam", tel: "పాయసం" }, note: { roman: "Rice or semiyā, in milk with jaggery.", tel: "బియ్యం లేదా సేమియాను పాలలో బెల్లం వేసి వండాలి." } },
+        { item: { roman: "Pulihora and garelu", tel: "పులిహోర, గారెలు" }, note: { roman: "The standard pair for a Lakṣmī pūjā.", tel: "లక్ష్మీ పూజలో ఈ రెండూ కలిపే సమర్పిస్తారు." } },
+        { item: { roman: "Nine kinds of fruit", tel: "తొమ్మిది రకాల పండ్లు" }, note: { roman: "With jaggery and soaked moong.", tel: "బెల్లం, నానబెట్టిన పెసరపప్పు కలిపి చేయాలి." } },
       ],
       stotras: [{ deity: "devi", m: "kanakadhara" }, { deity: "devi", m: "sri suktam" }, { deity: "devi", m: "mahalaksmi" }, { deity: "devi", m: "laksmi astottara" }],
       dos: [
@@ -552,7 +552,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not use a cracked or chipped kalaśa.", tel: "పగిలిన కలశం గానీ, బీటలు వారిన కలశం గానీ వాడకూడదు." },
         { roman: "Do not dismantle the kalaśa the same day — keep it at least till the next morning.", tel: "కలశాన్ని అదే రోజు తీసేయకూడదు. కనీసం మర్నాడు ఉదయం వరకు ఉంచాలి." },
       ],
-      source: { roman: "Follows Telugu smārta household practice; Tamil and Kannada families differ in the toraṃ and the kathā read.", tel: "తెలుగు స్మార్త గృహాచారం ప్రకారం; తమిళ, కన్నడ కుటుంబాలలో తోరం, కథ భిన్నంగా ఉంటాయి." },
+      source: { roman: "Follows Telugu smārta household practice; Tamil and Kannada families differ in the toraṃ and the kathā read.", tel: "తెలుగు స్మార్త గృహాచారం ప్రకారం ఇక్కడ చెప్పాము. తమిళ, కన్నడ కుటుంబాలలో తోరం, కథ భిన్నంగా ఉంటాయి." },
     },
 
     /* ---------------------------------------------------------- */
@@ -592,16 +592,16 @@ export const STUTI_VRATA = (function () {
       vidhi: [
         { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "State the day, the deity, and the wish or the thanksgiving for which the vrata is kept.", tel: "రోజు, దేవత, ఏ కోరిక లేదా కృతజ్ఞత కోసం వ్రతమో చెప్పుకోవాలి." } },
         { step: { roman: "Gaṇeśa & Navagraha", tel: "గణేశ, నవగ్రహ పూజ" }, detail: { roman: "Worship Gaṇeśa first, then the nine grahas, for an unobstructed rite.", tel: "ముందు గణేశుని, తరువాత నవగ్రహాలను పూజించాలి." } },
-        { step: { roman: "Āvāhana & ṣoḍaśopacāra", tel: "ఆవాహన, షోడశోపచారం" }, detail: { roman: "Invoke Satyanārāyaṇa on the kalaśa; offer the sixteen services, tulasī with each.", tel: "కలశంపై సత్యనారాయణుని ఆవాహన; ప్రతి ఉపచారంతో తులసితో పదహారు సేవలు." } },
-        { step: { roman: "Kathā śravaṇa", tel: "కథా శ్రవణం" }, detail: { roman: "Read the five chapters aloud; all present should listen from beginning to end.", tel: "ఐదు అధ్యాయాలు చదవాలి; అందరూ మొదటి నుండి చివరి వరకు వినాలి." } },
+        { step: { roman: "Āvāhana & ṣoḍaśopacāra", tel: "ఆవాహన, షోడశోపచారం" }, detail: { roman: "Invoke Satyanārāyaṇa on the kalaśa; offer the sixteen services, tulasī with each.", tel: "కలశంపై సత్యనారాయణుణ్ణి ఆవాహన చేయాలి. ప్రతి ఉపచారంలోనూ తులసి ఉంచి పదహారు సేవలు సమర్పించాలి." } },
+        { step: { roman: "Kathā śravaṇa", tel: "కథా శ్రవణం" }, detail: { roman: "Read the five chapters aloud; all present should listen from beginning to end.", tel: "ఐదు అధ్యాయాలు చదవాలి. అందరూ మొదటి నుండి చివరి వరకు వినాలి." } },
         { step: { roman: "Sapāda naivedya", tel: "సపాద నైవేద్యం" }, detail: { roman: "Offer the one-and-a-quarter measure of the rava-jaggery prasāda.", tel: "రవ్వ-బెల్లం ప్రసాదాన్ని సపాద కొలతలో సమర్పించాలి." } },
         { step: { roman: "Ārati & prasāda", tel: "హారతి, ప్రసాదం" }, detail: { roman: "Conclude with ārati; distribute prasāda to everyone, including those passing by.", tel: "హారతితో ముగించి, వచ్చినవారందరికీ ప్రసాదం పంచాలి." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Sapāda-bhakṣya", tel: "సపాద భక్ష్యం" }, note: { roman: "Rava, sugar, ghee, banana and milk, each in the one-and-a-quarter measure.", tel: "రవ్వ, పంచదార, నెయ్యి, అరటిపండు, పాలు — ప్రతిదీ సపాద కొలతలో." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Sapāda-bhakṣya", tel: "సపాద భక్ష్యం" }, note: { roman: "Rava, sugar, ghee, banana and milk, each in the one-and-a-quarter measure.", tel: "రవ్వ, పంచదార, నెయ్యి, అరటిపండు, పాలు ప్రతిదీ సపాద కొలతలో తీసుకోవాలి." } },
         { item: { roman: "Pañcāmṛta", tel: "పంచామృతం" }, note: { roman: "With tulasī set on top before offering.", tel: "సమర్పించే ముందు పైన తులసి ఉంచాలి." } },
-        { item: { roman: "Fruit and betel", tel: "పండ్లు, తాంబూలం" }, note: { roman: "Banana especially — it is in the sapāda list.", tel: "ముఖ్యంగా అరటిపండు — సపాద జాబితాలో ఉంది." } },
+        { item: { roman: "Fruit and betel", tel: "పండ్లు, తాంబూలం" }, note: { roman: "Banana especially — it is in the sapāda list.", tel: "ముఖ్యంగా అరటిపండు సమర్పిస్తారు. సపాద జాబితాలో అది ఉంది." } },
       ],
       stotras: [{ deity: "vishnu", m: "sahasranama" }, { deity: "vishnu", m: "madhurastakam" }, { deity: "vishnu", m: "astottara" }],
       dos: [
@@ -614,7 +614,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not refuse or discard the prasāda; the kathā turns on exactly that.", tel: "ప్రసాదాన్ని వద్దనకూడదు, పారేయకూడదు. కథ అంతా దాని గురించే." },
         { roman: "Do not promise the vrata and then postpone it indefinitely.", tel: "వ్రతం చేస్తానని మొక్కుకుని, ఎప్పటికీ వాయిదా వేయకూడదు." },
       ],
-      source: { roman: "Skanda Purāṇa, Revā Khaṇḍa; the sapāda measure and the evening hour follow common household practice.", tel: "స్కాంద పురాణం, రేవా ఖండం; సపాద కొలత, సాయంత్ర సమయం సాధారణ గృహాచారం." },
+      source: { roman: "Skanda Purāṇa, Revā Khaṇḍa; the sapāda measure and the evening hour follow common household practice.", tel: "కథ స్కాంద పురాణంలోని రేవా ఖండంలోది. సపాద కొలత, సాయంత్ర సమయం సాధారణ గృహాచారం." },
     },
 
     /* ---------------------------------------------------------- */
@@ -643,7 +643,7 @@ export const STUTI_VRATA = (function () {
       ],
       duration: { roman: "Nine nights, ten days with Vijayadaśamī", tel: "తొమ్మిది రాత్రులు, విజయదశమితో పది రోజులు" },
       tagline: { roman: "Nine nights to the Mother — Durgā, Lakṣmī and Sarasvatī, three nights each.",
-                 tel: "అమ్మవారికి తొమ్మిది రాత్రులు. మూడేసి రాత్రులు దుర్గకు, లక్ష్మికి, సరస్వతికి." },
+                 tel: "అమ్మవారికి తొమ్మిది రాత్రులు చేస్తారు. మూడేసి రాత్రులు దుర్గకు, లక్ష్మికి, సరస్వతికి ఇస్తారు." },
       who: { roman: "The household together; the golu/bommala koluvu is arranged by the women.", tel: "కుటుంబమంతా చేస్తారు. బొమ్మల కొలువు ఆడవాళ్ళు పెడతారు." },
       significance: [
         { roman: "The nine nights divide in three: Durgā to destroy what obstructs, Lakṣmī to establish what sustains, Sarasvatī to reveal what liberates.", tel: "తొమ్మిది రాత్రులు మూడు భాగాలు. అడ్డంకులు తొలగించే దుర్గ, పోషించే లక్ష్మి, జ్ఞానమిచ్చే సరస్వతి." },
@@ -669,17 +669,17 @@ export const STUTI_VRATA = (function () {
       vidhi: [
         { step: { roman: "Ghaṭasthāpana", tel: "ఘటస్థాపన" }, detail: { roman: "On Pratipadā morning, establish the kalaśa over the sown grain and light the akhaṇḍa dīpa.", tel: "పాడ్యమి ఉదయం, చల్లిన ధాన్యంపై కలశం స్థాపించి అఖండ దీపం వెలిగించాలి." } },
         { step: { roman: "Daily alaṅkāra", tel: "నిత్య అలంకారం" }, detail: { roman: "Dress the goddess in the day's form, offer that day's naivedya, and recite her name.", tel: "ఆ రోజు రూపంలో అమ్మవారిని అలంకరించి, ఆ నైవేద్యం సమర్పించి, నామం పఠించాలి." } },
-        { step: { roman: "Pāṭha", tel: "పారాయణం" }, detail: { roman: "Devī Māhātmyam or Lalitā Sahasranāma daily; many read one chapter of the Saptaśatī a night.", tel: "ప్రతిరోజు దేవీ మాహాత్మ్యం లేదా లలితా సహస్రనామం; కొందరు రోజుకు ఒక సప్తశతి అధ్యాయం." } },
-        { step: { roman: "Kumārī pūjā", tel: "కుమారీ పూజ" }, detail: { roman: "Worship young girls as the goddess — commonly on Aṣṭamī, in some families each day.", tel: "బాలికలను అమ్మవారిగా పూజించాలి — సాధారణంగా అష్టమి నాడు, కొన్ని ఇళ్ళలో ప్రతిరోజు." } },
+        { step: { roman: "Pāṭha", tel: "పారాయణం" }, detail: { roman: "Devī Māhātmyam or Lalitā Sahasranāma daily; many read one chapter of the Saptaśatī a night.", tel: "ప్రతిరోజూ దేవీ మాహాత్మ్యం లేదా లలితా సహస్రనామం చదవాలి. కొందరు రోజుకు ఒక సప్తశతి అధ్యాయం చదువుతారు." } },
+        { step: { roman: "Kumārī pūjā", tel: "కుమారీ పూజ" }, detail: { roman: "Worship young girls as the goddess — commonly on Aṣṭamī, in some families each day.", tel: "బాలికలను అమ్మవారిగా పూజించాలి. సాధారణంగా అష్టమి నాడు చేస్తారు, కొన్ని ఇళ్ళలో ప్రతిరోజూ చేస్తారు." } },
         { step: { roman: "Āyudha pūjā", tel: "ఆయుధ పూజ" }, detail: { roman: "On Navamī, lay out tools, instruments and books; clean them, garland them, let them rest.", tel: "నవమి నాడు పనిముట్లు, వాద్యాలు, పుస్తకాలు శుభ్రం చేసి, పూలదండలు వేసి, విశ్రాంతినివ్వాలి." } },
-        { step: { roman: "Sarasvatī pūjā", tel: "సరస్వతీ పూజ" }, detail: { roman: "Books and instruments are laid before the goddess on Mūla nakṣatra and worshipped; they are taken up again on Vijayadaśamī with the akṣarābhyāsa.", tel: "మూల నక్షత్రం నాడు పుస్తకాలను, వాద్యాలను అమ్మవారి ముందు ఉంచి పూజిస్తారు; విజయదశమి నాడు అక్షరాభ్యాసంతో వాటిని తిరిగి చేతబడతారు." } },
-        { step: { roman: "Vijayadaśamī", tel: "విజయదశమి" }, detail: { roman: "Sarasvatī pūjā and akṣarābhyāsa in the morning; śamī pūjā and the crossing at dusk.", tel: "ఉదయం సరస్వతీ పూజ, అక్షరాభ్యాసం; సాయంత్రం శమీ పూజ, సీమోల్లంఘనం." } },
+        { step: { roman: "Sarasvatī pūjā", tel: "సరస్వతీ పూజ" }, detail: { roman: "Books and instruments are laid before the goddess on Mūla nakṣatra and worshipped; they are taken up again on Vijayadaśamī with the akṣarābhyāsa.", tel: "మూల నక్షత్రం నాడు పుస్తకాలను, వాద్యాలను అమ్మవారి ముందు ఉంచి పూజిస్తారు. విజయదశమి నాడు అక్షరాభ్యాసంతో వాటిని తిరిగి చేతబడతారు." } },
+        { step: { roman: "Vijayadaśamī", tel: "విజయదశమి" }, detail: { roman: "Sarasvatī pūjā and akṣarābhyāsa in the morning; śamī pūjā and the crossing at dusk.", tel: "ఉదయం సరస్వతీ పూజ, అక్షరాభ్యాసం చేయాలి. సాయంత్రం శమీ పూజ, సీమోల్లంఘనం చేయాలి." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "A different offering each day", tel: "ప్రతిరోజు వేరే నైవేద్యం" }, note: { roman: "Commonly pulihora, dadhyodanam, payasam, kesari, vada, chalimidi in turn.", tel: "సాధారణంగా పులిహోర, దద్ధ్యోదనం, పాయసం, కేసరి, గారె, చలిమిడి వరుసగా." } },
-        { item: { roman: "Kadalī and jaggery", tel: "అరటిపండు, బెల్లం" }, note: { roman: "Offered every day without fail.", tel: "ప్రతిరోజు తప్పకుండా సమర్పణ." } },
-        { item: { roman: "Sundal or guggillu", tel: "సుండల్ / గుగ్గిళ్ళు" }, note: { roman: "Soaked pulses, given to the sumaṅgalis with tāmbūlam.", tel: "నానబెట్టిన పప్పు ధాన్యాలు, ముత్తైదువులకు తాంబూలంతో." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "A different offering each day", tel: "ప్రతిరోజు వేరే నైవేద్యం" }, note: { roman: "Commonly pulihora, dadhyodanam, payasam, kesari, vada, chalimidi in turn.", tel: "సాధారణంగా పులిహోర, దద్ధ్యోదనం, పాయసం, కేసరి, గారె, చలిమిడి వరుసగా సమర్పిస్తారు." } },
+        { item: { roman: "Kadalī and jaggery", tel: "అరటిపండు, బెల్లం" }, note: { roman: "Offered every day without fail.", tel: "ప్రతిరోజూ తప్పకుండా సమర్పించాలి." } },
+        { item: { roman: "Sundal or guggillu", tel: "సుండల్ / గుగ్గిళ్ళు" }, note: { roman: "Soaked pulses, given to the sumaṅgalis with tāmbūlam.", tel: "నానబెట్టిన పప్పు ధాన్యాలు ముత్తైదువులకు తాంబూలంతో కలిపి ఇవ్వాలి." } },
       ],
       stotras: [{ deity: "devi", m: "mahisasuramardini" }, { deity: "devi", m: "lalita sahasra" }, { deity: "devi", m: "argala" }, { deity: "devi", m: "sarasvati" }],
       dos: [
@@ -692,7 +692,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not begin the golu after Pratipadā, nor dismantle it before Daśamī.", tel: "పాడ్యమి దాటాక కొలువు పెట్టకూడదు. దశమి రాకముందు తీసేయకూడదు." },
         { roman: "Do not cut hair or nails, and avoid meat, through the nine days.", tel: "తొమ్మిది రోజులూ జుట్టు, గోళ్ళు కత్తిరించకూడదు. మాంసాహారం తినకూడదు." },
       ],
-      source: { roman: "The samagri and the keeping here are this house's practice. The alaṅkāra order differs sharply between families — keep your own.", tel: "ఇక్కడి సామగ్రి, ఆచారం ఈ ఇంటి సంప్రదాయం. అలంకార క్రమం కుటుంబాన్ని బట్టి చాలా భిన్నం — మీ ఆచారమే పాటించండి." },
+      source: { roman: "The samagri and the keeping here are this house's practice. The alaṅkāra order differs sharply between families — keep your own.", tel: "ఇక్కడి సామగ్రి, ఆచారం ఈ ఇంటి సంప్రదాయం. అలంకార క్రమం కుటుంబాన్ని బట్టి చాలా భిన్నంగా ఉంటుంది. మీ ఆచారమే పాటించండి." },
     },
 
     /* ---------------------------------------------------------- */
@@ -725,23 +725,23 @@ export const STUTI_VRATA = (function () {
         { roman: "Pañcāmṛta — milk, curd, ghee, honey, sugar", tel: "పంచామృతం — పాలు, పెరుగు, నెయ్యి, తేనె, పంచదార" },
         { roman: "Sixteen each of: betel leaves, nuts, fruit, wicks, bangles, blouse pieces", tel: "పదహారేసి: తమలపాకులు, వక్కలు, పండ్లు, వత్తులు, గాజులు, రవికె గుడ్డలు" },
         { roman: "Green bangles and a green sari, if kept traditionally", tel: "ఆకుపచ్చ గాజులు, ఆకుపచ్చ చీర — సంప్రదాయంగా" },
-        { roman: "Rice-flour lamp — the vrata's mark. The number of wicks follows your family's practice, not one rule; see the dīpa step.", tel: "బియ్యప్పిండి దీపం — వ్రత చిహ్నం. వత్తుల సంఖ్య మీ కుటుంబ ఆచారం ప్రకారం; ఒకే నియమం లేదు — దీప విధి చూడండి." },
+        { roman: "Rice-flour lamp — the vrata's mark. The number of wicks follows your family's practice, not one rule; see the dīpa step.", tel: "బియ్యప్పిండి దీపం — ఇదే వ్రత చిహ్నం. వత్తుల సంఖ్య మీ కుటుంబ ఆచారం ప్రకారం ఉంటుంది. ఒకే నియమం లేదు. దీప విధి చూడండి." },
         { roman: "Turmeric, kumkum, akṣata, flowers, sandal", tel: "పసుపు, కుంకుమ, అక్షతలు, పూలు, గంధం" },
         { roman: "Tāmbūlam trays for the invited sumaṅgalis", tel: "పిలిచిన ముత్తైదువులకు తాంబూలం పళ్ళెములు" },
       ],
       vidhi: [
         { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "Take the vow naming the husband and the five-year term.", tel: "భర్త పేరు, ఐదేళ్ళ కాలం పేర్కొంటూ సంకల్పం." } },
         { step: { roman: "Gaṇeśa & Gaurī sthāpana", tel: "గణేశ, గౌరీ స్థాపన" }, detail: { roman: "Worship the turmeric Gaṇapati, then install Gaurī on rice on a wooden pīṭha.", tel: "పసుపు గణపతిని పూజించి, చెక్క పీఠంపై బియ్యంపై గౌరిని ప్రతిష్ఠించాలి." } },
-        { step: { roman: "Ṣoḍaśopacāra", tel: "షోడశోపచారం" }, detail: { roman: "The sixteen services, and sixteen of each offering — the number governs this vrata.", tel: "పదహారు ఉపచారాలు, ప్రతి సమర్పణా పదహారు — ఈ వ్రతానికి ఆ సంఖ్యే ప్రమాణం." } },
-        { step: { roman: "Dīpa", tel: "దీపం" }, detail: { roman: "Light the rice-flour lamp before the goddess. The wick count is a family matter and differs by sampradāya: some rise through the five years — five the first year, ten the second, and so on to twenty-five in the last; others light five every year, and others sixteen throughout. Ask your purohita, or keep the count your mother and grandmother kept.", tel: "అమ్మవారి ముందు బియ్యప్పిండి దీపం వెలిగించాలి. వత్తుల సంఖ్య సంప్రదాయాన్ని అనుసరించి మారుతుంది: కొందరు ఐదేళ్ళలో పెంచుతారు — మొదటి ఏడు ఐదు, రెండో ఏడు పది, అలా చివరి ఏడు ఇరవై ఐదు; కొందరు ప్రతి ఏడూ ఐదే; కొందరు అన్ని ఏళ్ళూ పదహారు. మీ పురోహితుని అడగండి, లేదా అమ్మ, అమ్మమ్మ ఏ సంఖ్య పాటించారో అదే పాటించండి." } },
+        { step: { roman: "Ṣoḍaśopacāra", tel: "షోడశోపచారం" }, detail: { roman: "The sixteen services, and sixteen of each offering — the number governs this vrata.", tel: "పదహారు ఉపచారాలు చేయాలి, ప్రతి సమర్పణా పదహారు చొప్పున ఉండాలి. ఈ వ్రతానికి ఆ సంఖ్యే ప్రమాణం." } },
+        { step: { roman: "Dīpa", tel: "దీపం" }, detail: { roman: "Light the rice-flour lamp before the goddess. The wick count is a family matter and differs by sampradāya: some rise through the five years — five the first year, ten the second, and so on to twenty-five in the last; others light five every year, and others sixteen throughout. Ask your purohita, or keep the count your mother and grandmother kept.", tel: "అమ్మవారి ముందు బియ్యప్పిండి దీపం వెలిగించాలి. వత్తుల సంఖ్య సంప్రదాయాన్ని అనుసరించి మారుతుంది. కొందరు ఐదేళ్ళలో పెంచుతారు. మొదటి ఏడు ఐదు, రెండో ఏడు పది, అలా చివరి ఏడు ఇరవై ఐదు వత్తులు పెడతారు. కొందరు ప్రతి ఏడూ ఐదే పెడతారు. కొందరు అన్ని ఏళ్ళూ పదహారు పెడతారు. మీ పురోహితుని అడగండి, లేదా అమ్మ, అమ్మమ్మ ఏ సంఖ్య పాటించారో అదే పాటించండి." } },
         { step: { roman: "Kathā", tel: "కథ" }, detail: { roman: "Read the Maṅgaḷa Gaurī kathā of the merchant's son restored to life.", tel: "ప్రాణం తిరిగి పొందిన వర్తక పుత్రుని మంగళ గౌరీ కథ చదవాలి." } },
-        { step: { roman: "Tāmbūlam", tel: "తాంబూలం" }, detail: { roman: "Give sixteen tāmbūlams to sumaṅgalis; the vrata is not complete without them.", tel: "ముత్తైదువులకు పదహారు తాంబూలాలు ఇవ్వాలి; అవి లేకుండా వ్రతం పూర్తికాదు." } },
+        { step: { roman: "Tāmbūlam", tel: "తాంబూలం" }, detail: { roman: "Give sixteen tāmbūlams to sumaṅgalis; the vrata is not complete without them.", tel: "ముత్తైదువులకు పదహారు తాంబూలాలు ఇవ్వాలి. అవి లేకుండా వ్రతం పూర్తి కాదు." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Pūrṇam / chalimidi", tel: "పూర్ణం / చలిమిడి" }, note: { roman: "Jaggery and rice flour, sixteen pieces.", tel: "బెల్లం, బియ్యపు పిండి, పదహారు ముక్కలు." } },
-        { item: { roman: "Pulihora", tel: "పులిహోర" }, note: { roman: "Offered in a leaf, never a metal plate, in many families.", tel: "చాలా ఇళ్ళలో ఆకులో సమర్పణ, లోహపు పళ్ళెంలో కాదు." } },
-        { item: { roman: "Sixteen fruit", tel: "పదహారు పండ్లు" }, note: { roman: "Distributed with the tāmbūlam afterwards.", tel: "తరువాత తాంబూలంతో పంపిణీ." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Pūrṇam / chalimidi", tel: "పూర్ణం / చలిమిడి" }, note: { roman: "Jaggery and rice flour, sixteen pieces.", tel: "బెల్లం, బియ్యపు పిండితో పదహారు ముక్కలు చేయాలి." } },
+        { item: { roman: "Pulihora", tel: "పులిహోర" }, note: { roman: "Offered in a leaf, never a metal plate, in many families.", tel: "చాలా ఇళ్ళలో ఆకులో సమర్పిస్తారు, లోహపు పళ్ళెంలో కాదు." } },
+        { item: { roman: "Sixteen fruit", tel: "పదహారు పండ్లు" }, note: { roman: "Distributed with the tāmbūlam afterwards.", tel: "తరువాత తాంబూలంతో కలిపి పంచాలి." } },
       ],
       stotras: [{ deity: "devi", m: "gauri" }, { deity: "devi", m: "lalita sahasra" }, { deity: "devi", m: "annapurna" }],
       dos: [
@@ -754,7 +754,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not use a metal image where the family's custom is turmeric.", tel: "పసుపు గౌరిని పూజించే ఆచారం ఉన్న ఇంట్లో లోహ విగ్రహం వాడకూడదు." },
         { roman: "Do not eat before the tāmbūlam has been given.", tel: "తాంబూలం ఇచ్చేవరకు భోజనం చేయకూడదు." },
       ],
-      source: { roman: "Telugu and Marathi practice; the rice-flour lamp and the sixteen offerings are the common core, while the wick count and the udyāpana year differ from family to family — where they differ, the household's own line decides.", tel: "తెలుగు, మరాఠీ ఆచారం; బియ్యప్పిండి దీపం, పదహారు సమర్పణలు ఉమ్మడి మూలం. వత్తుల సంఖ్య, ఉద్యాపన సంవత్సరం కుటుంబానికి కుటుంబానికి మారుతాయి — అక్కడ ఇంటి ఆచారమే ప్రమాణం." },
+      source: { roman: "Telugu and Marathi practice; the rice-flour lamp and the sixteen offerings are the common core, while the wick count and the udyāpana year differ from family to family — where they differ, the household's own line decides.", tel: "ఇది తెలుగు, మరాఠీ ఆచారం. బియ్యప్పిండి దీపం, పదహారు సమర్పణలు ఉమ్మడి మూలం. వత్తుల సంఖ్య, ఉద్యాపన సంవత్సరం కుటుంబానికి కుటుంబానికి మారుతాయి. అక్కడ ఇంటి ఆచారమే ప్రమాణం." },
     },
 
     /* ---------------------------------------------------------- */
@@ -772,9 +772,9 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.shravana, T.panchami),
       duration: { roman: "Forenoon", tel: "పూర్వాహ్ణం" },
       tagline: { roman: "Five-hooded nāgas drawn in turmeric and sandal, worshipped where they are drawn.", tel: "పసుపు కలిపిన గంధంతో అయిదు పడగల నాగులను గీస్తారు. గీసిన చోటనే పూజ చేస్తారు." },
-      who: { roman: "The household; kept for protection from serpents and the family's health.", tel: "ఇంటిల్లిపాదీ చేస్తారు. పాముల భయం పోవాలని, ఇంట్లో అందరూ ఆరోగ్యంగా ఉండాలని." },
+      who: { roman: "The household; kept for protection from serpents and the family's health.", tel: "ఇంటిల్లిపాదీ చేస్తారు. పాముల భయం పోవాలని, ఇంట్లో అందరూ ఆరోగ్యంగా ఉండాలని చేస్తారు." },
       significance: [
-        { roman: "Thirteen serpent kings are worshipped, together with their wives — Ananta, Vāsuki, Śeṣa, Padma, Kambala, Kārkoṭaka, Bhujaṅga, Aśvatara, Dhṛtarāṣṭra, Śaṅkhapāla, Kālīya, Takṣaka and Piṅgala. In Śrāvaṇa, Ananta is the chief among them.", tel: "పదమూడు నాగరాజులను, వారి పత్నులతో కలిపి పూజిస్తారు — అనంత, వాసుకి, శేష, పద్మ, కంబళ, కర్కోటక, భుజంగ, అశ్వతర, ధృతరాష్ట్ర, శంఖపాల, కాళియ, తక్షక, పింగళ. శ్రావణంలో వారిలో అనంతుడే ప్రధానం." },
+        { roman: "Thirteen serpent kings are worshipped, together with their wives — Ananta, Vāsuki, Śeṣa, Padma, Kambala, Kārkoṭaka, Bhujaṅga, Aśvatara, Dhṛtarāṣṭra, Śaṅkhapāla, Kālīya, Takṣaka and Piṅgala. In Śrāvaṇa, Ananta is the chief among them.", tel: "పదమూడు నాగరాజులను, వారి పత్నులతో కలిపి పూజిస్తారు. అనంత, వాసుకి, శేష, పద్మ, కంబళ, కర్కోటక, భుజంగ, అశ్వతర, ధృతరాష్ట్ర, శంఖపాల, కాళియ, తక్షక, పింగళ అని వారి పేర్లు. శ్రావణంలో వారిలో అనంతుడే ప్రధానం." },
         { roman: "The nāgas are worshipped where they are drawn. Nothing is installed, and nothing is carried away when the worship is over.", tel: "గీసిన చోటనే నాగులను పూజిస్తారు. ప్రతిష్ఠ ఉండదు, పూజ ముగిసిన తరువాత ఎక్కడికీ తరలించరు." },
         { roman: "Milk, or something made of milk, is this day's offering above all others.", tel: "ఈ రోజు అన్నిటికన్నా ముఖ్యమైన నివేదన పాలు, లేదా పాలతో చేసినవి." },
         { roman: "The prayer at the close asks pardon for any fault in the worship, and asks that the household may never have fear from the poison of serpents.", tel: "చివరి ప్రార్థనలో పూజలో జరిగిన పొరపాట్లను క్షమించమని అడుగుతారు. ఇంట్లో ఎవరికీ ఎప్పుడూ పాము విషం భయం రాకూడదని వేడుకుంటారు." },
@@ -799,9 +799,9 @@ export const STUTI_VRATA = (function () {
         { step: { roman: "Naivedya", tel: "నైవేద్యం" }, detail: { roman: "Offer godhuma nūka as prasādam.", tel: "గోధుమనూక ప్రసాదమును నైవేద్యముగా పెట్టవలెను." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Milk", tel: "పాలు" }, note: { roman: "Milk, or something made of milk — this day's offering above all others.", tel: "పాలు, లేదా పాలతో చేసినవి — ఈ రోజు అన్నిటికన్నా ముఖ్యమైన నివేదన." } },
-        { item: { roman: "Godhuma nūka", tel: "గోధుమనూక" }, note: { roman: "Cracked wheat, offered after the nāga names are recited.", tel: "నాగ నామాలు ప్రార్థించిన తరువాత సమర్పించేది." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Milk", tel: "పాలు" }, note: { roman: "Milk, or something made of milk — this day's offering above all others.", tel: "పాలు, లేదా పాలతో చేసినవి సమర్పించాలి. ఈ రోజు అన్నిటికన్నా ముఖ్యమైన నివేదన అదే." } },
+        { item: { roman: "Godhuma nūka", tel: "గోధుమనూక" }, note: { roman: "Cracked wheat, offered after the nāga names are recited.", tel: "నాగ నామాలు ప్రార్థించిన తరువాత దీన్ని సమర్పించాలి." } },
       ],
       dos: [
         { roman: "Do the pūrvāṅga and the Gaṇapati pūjā first; this rite has no opening of its own.", tel: "ముందు పూర్వాంగం, గణపతి పూజ చేయాలి. ఈ పూజకు దానికంటూ వేరే ప్రారంభం లేదు." },
@@ -813,7 +813,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not begin the services before the pūrvāṅga and the Gaṇapati pūjā are done.", tel: "పూర్వాంగం, గణపతి పూజ అయ్యేవరకు ఉపచారాలు మొదలుపెట్టకూడదు." },
         { roman: "Do not offer the naivedyam before the nāga names have been recited.", tel: "నాగుల పేర్లు చెప్పకుండా నైవేద్యం పెట్టకూడదు." },
       ],
-      source: { roman: "Follows a widely kept Telugu household vidhi; the nāga image and its names vary slightly by family line.", tel: "తెలుగు గృహాలలో విస్తృతంగా పాటించే విధి; నాగ చిత్రం, నామాలు కుటుంబాన్ని బట్టి కొద్దిగా మారవచ్చు." },
+      source: { roman: "Follows a widely kept Telugu household vidhi; the nāga image and its names vary slightly by family line.", tel: "ఇది తెలుగు గృహాలలో విస్తృతంగా పాటించే విధి. నాగ చిత్రం, నామాలు కుటుంబాన్ని బట్టి కొద్దిగా మారవచ్చు." },
     },
 
     /* ---------------------------------------------------------- */
@@ -854,16 +854,16 @@ export const STUTI_VRATA = (function () {
         { roman: "Tāmbūlam for the seven girls who are fed", tel: "భోజనం పెట్టే ఏడుగురు కన్యలకు తాంబూలం" },
       ],
       vidhi: [
-        { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "State the month, the fortnight, the day, the place and your own gotra and name, then take the vow — for freedom from widowhood, for unbroken union with the husband, for children and grandchildren, and for wealth and grain.", tel: "మాసం, పక్షం, తిథి, స్థలం, తన గోత్రం, పేరు చెప్పి సంకల్పం చేయాలి — అవైధవ్యం, భర్తతో అవిచ్ఛిన్న సంయోగం, సంతానం, ధనధాన్యాల కోసం." } },
+        { step: { roman: "Saṅkalpa", tel: "సంకల్పం" }, detail: { roman: "State the month, the fortnight, the day, the place and your own gotra and name, then take the vow — for freedom from widowhood, for unbroken union with the husband, for children and grandchildren, and for wealth and grain.", tel: "మాసం, పక్షం, తిథి, స్థలం, తన గోత్రం, పేరు చెప్పి సంకల్పం చేయాలి. అవైధవ్యం, భర్తతో అవిచ్ఛిన్న సంయోగం, సంతానం, ధనధాన్యాల కోసం ఈ సంకల్పం చెప్పుకోవాలి." } },
         { step: { roman: "Kalaśa sthāpana", tel: "కలశ స్థాపన" }, detail: { roman: "Set an unbroken pot on a seat marked with an eight-petalled lotus, and a golden Śītalā above it.", tel: "అష్టదల పద్మం వేసిన పీఠంపై బీట లేని కలశం, దానిపై సువర్ణ శీతలా ప్రతిమ ఉంచాలి." } },
-        { step: { roman: "Dhyāna", tel: "ధ్యానం" }, detail: { roman: "Meditate with the verse beginning \"I bow to the goddess Śītalā\" — riding an ass, wearing no clothes, holding a broom and a water pot, with a winnowing fan upon her head.", tel: "'వందేఽహం శీతలాం దేవీం' అనే శ్లోకంతో ధ్యానించాలి — గాడిదపై ఆసీన, దిగంబర, చీపురు, కలశం ధరించి, శిరసుపై చేట కలిగినది." } },
+        { step: { roman: "Dhyāna", tel: "ధ్యానం" }, detail: { roman: "Meditate with the verse beginning \"I bow to the goddess Śītalā\" — riding an ass, wearing no clothes, holding a broom and a water pot, with a winnowing fan upon her head.", tel: "'వందేఽహం శీతలాం దేవీం' అనే శ్లోకంతో ధ్యానించాలి. అమ్మవారు గాడిదపై ఆసీనురాలై ఉంటుంది, దిగంబరగా ఉంటుంది, చేతుల్లో చీపురు, కలశం ధరిస్తుంది, శిరసుపై చేట కలిగి ఉంటుంది." } },
         { step: { roman: "The services", tel: "ఉపచారాలు" }, detail: { roman: "Offer the twenty-two services, from the invitation to the bowing, each with the one name-mantra, salutation to Śītalā. The food alone is offered with its own verse.", tel: "ఆవాహనం నుండి నమస్కారం వరకు ఇరవైరెండు ఉపచారాలను, ప్రతి ఒక్కటి 'ఓం శీతలాయై నమః' అనే నామ మంత్రంతోనే సమర్పించాలి. నైవేద్యం ఒక్కటి మాత్రం దాని సొంత శ్లోకంతో." } },
         { step: { roman: "Prayer & special arghya", tel: "ప్రార్థన, విశేష అర్ఘ్యం" }, detail: { roman: "Pray with the verse beginning \"Śītalā, burn away my sin\", then give the special arghya with the verse beginning \"Śītalā, cool of form\".", tel: "'శీతలే తు దహ' అనే శ్లోకంతో ప్రార్థించి, 'శీతలే శీతలరూపే' అనే శ్లోకంతో విశేష అర్ఘ్యం ఇవ్వాలి." } },
-        { step: { roman: "Seven gaurīs & vāyana", tel: "సప్త గౌరులు, వాయనం" }, detail: { roman: "Worship the seven girls and feed them, taking care over it; then give the vāyana — curd, rice, fruit and a fee — to a brāhmaṇa.", tel: "ఏడుగురు కన్యలను పూజించి శ్రద్ధగా భోజనం పెట్టాలి; తరువాత పెరుగన్నం, పండ్లు, దక్షిణతో కూడిన వాయనాన్ని బ్రాహ్మణునికి ఇవ్వాలి." } },
+        { step: { roman: "Seven gaurīs & vāyana", tel: "సప్త గౌరులు, వాయనం" }, detail: { roman: "Worship the seven girls and feed them, taking care over it; then give the vāyana — curd, rice, fruit and a fee — to a brāhmaṇa.", tel: "ఏడుగురు కన్యలను పూజించి శ్రద్ధగా భోజనం పెట్టాలి. తరువాత పెరుగన్నం, పండ్లు, దక్షిణతో కూడిన వాయనాన్ని బ్రాహ్మణునికి ఇవ్వాలి." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Dosakāya (yellow cucumber)", tel: "దోసకాయ" }, note: { roman: "The cooling fruit of her naivedya.", tel: "శీతల నైవేద్యంలో భాగం." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Dosakāya (yellow cucumber)", tel: "దోసకాయ" }, note: { roman: "The cooling fruit of her naivedya.", tel: "ఇది శీతల నైవేద్యంలో భాగం." } },
         { item: { roman: "Dadhyodanam (curd rice)", tel: "దధ్యోదనం" }, note: { roman: "Offered cool, never heated.", tel: "చల్లగానే సమర్పించాలి, వేడి చేయరాదు." } },
       ],
       stotras: [{ deity: "devi", m: "shitala" }],
@@ -877,7 +877,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not use a cracked or chipped pot.", tel: "పగిలిన కలశం గానీ, బీటలు వారిన కలశం గానీ వాడకూడదు." },
         { roman: "Do not wait for a fixed list of materials; the vow is made with whatever has been gathered.", tel: "ఇవే కావాలనే జాబితా కోసం ఆగకూడదు. దొరికినవాటితోనే సంకల్పం చెప్పుకోవచ్చు." },
       ],
-      source: { roman: "A Smārta household rite for the Śrāvaṇa saptamī. North Indian practice keeps the day in the dark fortnight and many Telugu households in the bright; your own almanac decides. Read the Śītalāṣṭakam before the naivedya is offered.", tel: "శ్రావణ సప్తమి నాటి స్మార్త గృహాచారం. ఉత్తర భారత ఆచారంలో కృష్ణ పక్షంలో, చాలా తెలుగు ఇళ్లలో శుక్ల పక్షంలో ఆచరిస్తారు; మీ పంచాంగమే నిర్ణయం. నైవేద్యం పెట్టే ముందు శీతలాష్టకము చదువుకోవాలి." },
+      source: { roman: "A Smārta household rite for the Śrāvaṇa saptamī. North Indian practice keeps the day in the dark fortnight and many Telugu households in the bright; your own almanac decides. Read the Śītalāṣṭakam before the naivedya is offered.", tel: "ఇది శ్రావణ సప్తమి నాటి స్మార్త గృహాచారం. ఉత్తర భారత ఆచారంలో కృష్ణ పక్షంలో, చాలా తెలుగు ఇళ్లలో శుక్ల పక్షంలో ఆచరిస్తారు. మీ పంచాంగమే నిర్ణయం చెబుతుంది. నైవేద్యం పెట్టే ముందు శీతలాష్టకము చదువుకోవాలి." },
     },
 
     /* ---------------------------------------------------------- */
@@ -896,18 +896,18 @@ export const STUTI_VRATA = (function () {
       find: (y) => { const d = monthStart(y, MASA.shravana); if (!d) return null; while (d.getDay() !== 0) d.setDate(d.getDate() + 1); return d; },
       duration: { roman: "Dawn to the forenoon arghya", tel: "ప్రాతఃకాలం నుండి పూర్వాహ్ణ అర్ఘ్యం వరకు" },
       tagline: { roman: "Sūrya drawn in red sandal on a betel leaf, and given arghya twelve times.", tel: "తమలపాకు మీద ఎర్రచందనంతో సూర్యుణ్ణి గీస్తారు. పన్నెండు అర్ఘ్యాలు ఇస్తారు." },
-      who: { roman: "The household; kept for health and the sun's grace.", tel: "ఇంటిల్లిపాదీ చేస్తారు. ఆరోగ్యం కోసం, సూర్యుడి అనుగ్రహం కోసం." },
+      who: { roman: "The household; kept for health and the sun's grace.", tel: "ఇంటిల్లిపాదీ చేస్తారు. ఆరోగ్యం కోసం, సూర్యుడి అనుగ్రహం కోసం చేస్తారు." },
       significance: [
         { roman: "This Sunday worship belongs to a Sūrya vrata kept on the Sundays of a whole year, with a different name of the sun worshipped in each month. In Śrāvaṇa the name is Gabhasti.", tel: "ఈ ఆదివారం పూజ, ఏడాది పొడుగునా ఆదివారాల్లో చేసే సూర్య వ్రతంలో భాగం. నెలకో పేరుతో సూర్యుణ్ణి పూజిస్తారు. శ్రావణంలో ఆ పేరు గభస్తి." },
-        { roman: "Twelve names are worshipped on the twelve petals of the lotus drawn for him — Mitra, Viṣṇu, Varuṇa, Sūrya, Bhānu, Tapana, Indra, Ravi, Gabhasti, Hiraṇyaretas and Dinakṛt among them — with Sahasrakiraṇa and Saṁjñā in the centre.", tel: "సూర్యుని కోసం గీసిన పద్మం పన్నెండు రేకులపై పన్నెండు నామాలను పూజిస్తారు — మిత్ర, విష్ణు, వరుణ, సూర్య, భాను, తపన, ఇంద్ర, రవి, గభస్తి, హిరణ్యరేతస్, దినకృత్ వారిలో ఉన్నారు — మధ్యలో సంజ్ఞాసహిత సహస్రకిరణుడు." },
+        { roman: "Twelve names are worshipped on the twelve petals of the lotus drawn for him — Mitra, Viṣṇu, Varuṇa, Sūrya, Bhānu, Tapana, Indra, Ravi, Gabhasti, Hiraṇyaretas and Dinakṛt among them — with Sahasrakiraṇa and Saṁjñā in the centre.", tel: "సూర్యుని కోసం గీసిన పద్మం పన్నెండు రేకులపై పన్నెండు నామాలను పూజిస్తారు. మిత్ర, విష్ణు, వరుణ, సూర్య, భాను, తపన, ఇంద్ర, రవి, గభస్తి, హిరణ్యరేతస్, దినకృత్ వారిలో ఉన్నారు. పద్మం మధ్యలో సంజ్ఞాసహిత సహస్రకిరణుణ్ణి పూజిస్తారు." },
         { roman: "The limbs are worshipped by name, from the feet upward, each with one of Sūrya's names.", tel: "పాదాల నుండి పైకి, సూర్యుని ఒక్కొక్క నామంతో అంగాలను పూజిస్తారు." },
-        { roman: "The fruit stated is relief from disease, skin disease first among them, and the gaining of what one asks for, whatever one's station.", tel: "వ్యాధి నివారణ — అందులో చర్మ వ్యాధి మొదటిది — ఎవరి స్థితిలో వారు కోరినది పొందడం ఫలశ్రుతి." },
+        { roman: "The fruit stated is relief from disease, skin disease first among them, and the gaining of what one asks for, whatever one's station.", tel: "ఈ వ్రతం వ్యాధులను నివారిస్తుంది, అందులో చర్మ వ్యాధి మొదటిది. ఎవరి స్థితిలో వారు కోరినది పొందుతారని ఫలశ్రుతి చెబుతుంది." },
       ],
       timeline: [
         { t: { roman: "Before dawn", tel: "సూర్యోదయానికి ముందు" }, d: { roman: "Rise and bathe in clean water, and offer water to the gods and to the forefathers.", tel: "లేచి నిర్మల జలంలో స్నానం చేసి, దేవతలకు, పితృదేవతలకు తర్పణం ఇవ్వాలి." } },
         { t: { roman: "At sunrise", tel: "సూర్యోదయాన" }, d: { roman: "Smear a clean place, draw the lotus with red sandal, and set Sūrya there.", tel: "శుభ్రమైన చోటును అలికి, ఎర్రచందనంతో పద్మం గీసి, అందులో సూర్యుని స్థాపించాలి." } },
         { t: { roman: "Forenoon", tel: "పూర్వాహ్ణం" }, d: { roman: "Offer the sixteen services, worship the limbs by name, and give the arghya.", tel: "పదహారు ఉపచారాలు సమర్పించి, అంగ పూజ చేసి, అర్ఘ్యం ఇవ్వాలి." } },
-        { t: { roman: "Afterwards", tel: "తరువాత" }, d: { roman: "Feed a brāhmaṇa with a fee, then eat the day's prāśana — three handfuls of saktu in Śrāvaṇa.", tel: "దక్షిణతో బ్రాహ్మణునికి భోజనం పెట్టి, ఆ రోజు ప్రాశనం తీసుకోవాలి — శ్రావణంలో మూడు పిడికిళ్ల సక్తువులు." } },
+        { t: { roman: "Afterwards", tel: "తరువాత" }, d: { roman: "Feed a brāhmaṇa with a fee, then eat the day's prāśana — three handfuls of saktu in Śrāvaṇa.", tel: "దక్షిణతో బ్రాహ్మణునికి భోజనం పెట్టి, ఆ రోజు ప్రాశనం తీసుకోవాలి. శ్రావణంలో ప్రాశనంగా మూడు పిడికిళ్ల సక్తువులు తీసుకుంటారు." } },
       ],
       samagri: [
         { roman: "A betel leaf and red sandal paste, to draw the sun's image", tel: "సూర్య బింబం గీయడానికి తమలపాకు, ఎర్రచందనం" },
@@ -924,9 +924,9 @@ export const STUTI_VRATA = (function () {
       ],
       stotras: [{ deity: "surya", m: "aditya hrdayam" }, { deity: "surya", m: "suryastakam" }, { deity: "surya", m: "surya suktam" }],
       naivedya: [
-        { item: { roman: "Saktu pūrikā", tel: "సక్తు పూరికలు" }, note: { roman: "Barley-meal cakes — the offering named for Śrāvaṇa.", tel: "సక్తు పిండి పూరికలు — శ్రావణానికి చెప్పిన నివేదన." } },
-        { item: { roman: "Ripe coconut and paṭikabellam", tel: "ముదిరిన కొబ్బరికాయ, పటికబెల్లం" }, note: { roman: "What Telugu households offer on this day.", tel: "ఈ రోజు తెలుగు ఇళ్లలో సమర్పించేవి." } },
-        { item: { roman: "Pāyasam with ghee", tel: "నేతితో పాయసం" }, note: { roman: "The offering of this vrata in any month.", tel: "ఏ నెలలోనైనా ఈ వ్రతానికి చెప్పిన నివేదన." } },
+        { item: { roman: "Saktu pūrikā", tel: "సక్తు పూరికలు" }, note: { roman: "Barley-meal cakes — the offering named for Śrāvaṇa.", tel: "సక్తు పిండితో పూరికలు చేయాలి. శ్రావణానికి చెప్పిన నివేదన ఇదే." } },
+        { item: { roman: "Ripe coconut and paṭikabellam", tel: "ముదిరిన కొబ్బరికాయ, పటికబెల్లం" }, note: { roman: "What Telugu households offer on this day.", tel: "ఈ రోజు తెలుగు ఇళ్లలో వీటిని సమర్పిస్తారు." } },
+        { item: { roman: "Pāyasam with ghee", tel: "నేతితో పాయసం" }, note: { roman: "The offering of this vrata in any month.", tel: "ఏ నెలలోనైనా ఈ వ్రతానికి ఇదే నివేదన చెప్పారు." } },
       ],
       dos: [
         { roman: "Keep the day's worship in red — red sandal, red flowers, red cloth.", tel: "ఈ రోజు పూజంతా ఎరుపుతోనే. ఎర్రచందనం, ఎర్రని పువ్వులు, ఎర్రని బట్ట." },
@@ -937,7 +937,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not offer the day's food before the arghya has been given.", tel: "అర్ఘ్యం ఇవ్వకుండా నైవేద్యం పెట్టకూడదు." },
         { roman: "Do not break the course once begun; this vrata runs the Sundays of a whole year.", tel: "మొదలుపెట్టిన వ్రతాన్ని మధ్యలో ఆపకూడదు. ఇది ఏడాది పొడుగునా ఆదివారాలు సాగుతుంది." },
       ],
-      source: { roman: "A widely kept Śrāvaṇa household practice for Sūrya, drawn from the year-long Sunday vrata in which each month has its own name of the sun — Gabhasti in Śrāvaṇa. The names spoken at each arghya follow your family's own list.", tel: "శ్రావణంలో సూర్యునికి విస్తృతంగా పాటించే గృహాచారం; ప్రతి నెలకు సూర్యుని ఒక నామం ఉండే సంవత్సర ఆదివార వ్రతం నుండి తీసుకున్నది — శ్రావణంలో ఆ నామం గభస్తి. అర్ఘ్యంలో పలికే నామాలు మీ కుటుంబ ఆచారాన్ని అనుసరించాలి." },
+      source: { roman: "A widely kept Śrāvaṇa household practice for Sūrya, drawn from the year-long Sunday vrata in which each month has its own name of the sun — Gabhasti in Śrāvaṇa. The names spoken at each arghya follow your family's own list.", tel: "ఇది శ్రావణంలో సూర్యునికి విస్తృతంగా పాటించే గృహాచారం. ప్రతి నెలకు సూర్యుని ఒక నామం ఉండే సంవత్సర ఆదివార వ్రతం నుండి దీన్ని తీసుకున్నాము. శ్రావణంలో ఆ నామం గభస్తి. అర్ఘ్యంలో పలికే నామాలు మీ కుటుంబ ఆచారాన్ని అనుసరించాలి." },
     },
 
     /* ---------------------------------------------------------- */
@@ -982,9 +982,9 @@ export const STUTI_VRATA = (function () {
       ],
       stotras: [{ deity: "shiva", m: "mahamrtyu" }, { deity: "shiva", m: "rudram" }],
       naivedya: [
-        { item: { roman: "Milk and pañcāmṛta", tel: "పాలు, పంచామృతం" }, note: { roman: "The pañcāmṛta bath is among the services; the milk is offered first.", tel: "పంచామృత స్నానం ఉపచారాలలో ఒకటి; పాలు ముందుగా సమర్పిస్తారు." } },
-        { item: { roman: "Pāyasam", tel: "పాయసం" }, note: { roman: "Rice in milk — the usual offering of a Śiva pūjā in Telugu households.", tel: "పాలలో బియ్యం — తెలుగు ఇళ్లలో శివ పూజకు సాధారణ నివేదన." } },
-        { item: { roman: "Whatever grains the household wishes", tel: "ఇంటివారు కోరిన ధాన్యాలు" }, note: { roman: "The food is left to the worshipper: whatever is desired is prepared.", tel: "నివేదన ఏది అన్నది పూజ చేసేవారికే వదిలారు: కోరినవి ఏవైతే ఉన్నాయో అవే సిద్ధం చేయాలి." } },
+        { item: { roman: "Milk and pañcāmṛta", tel: "పాలు, పంచామృతం" }, note: { roman: "The pañcāmṛta bath is among the services; the milk is offered first.", tel: "పంచామృత స్నానం ఉపచారాలలో ఒకటి. పాలు ముందుగా సమర్పిస్తారు." } },
+        { item: { roman: "Pāyasam", tel: "పాయసం" }, note: { roman: "Rice in milk — the usual offering of a Śiva pūjā in Telugu households.", tel: "పాలలో బియ్యం వండి సమర్పిస్తారు. తెలుగు ఇళ్లలో శివ పూజకు ఇది సాధారణ నివేదన." } },
+        { item: { roman: "Whatever grains the household wishes", tel: "ఇంటివారు కోరిన ధాన్యాలు" }, note: { roman: "The food is left to the worshipper: whatever is desired is prepared.", tel: "నివేదన ఏది అన్నది పూజ చేసేవారికే వదిలారు. కోరినవి ఏవైతే ఉన్నాయో అవే సిద్ధం చేయాలి." } },
       ],
       dos: [
         { roman: "Take the vow on the first Monday of Śrāvaṇa; Śrāvaṇa is the first of the months in which it is taken up.", tel: "శ్రావణంలో మొదటి సోమవారం నాడు సంకల్పం చెప్పుకోవాలి. మొదలుపెట్టదగిన నెలల్లో శ్రావణమే మొదటిది." },
@@ -996,7 +996,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not break the course once begun; a broken vrata loses all its fruit.", tel: "మొదలుపెట్టిన వ్రతాన్ని మధ్యలో ఆపకూడదు. మధ్యలో ఆపితే ఫలమంతా పోతుంది." },
         { roman: "Do not keep it in anger or ill will; it is kept free of anger, pride, hatred and backbiting.", tel: "కోపం, అహంకారం, ద్వేషం, చాడీలు లేకుండా చేయాలి." },
       ],
-      source: { roman: "A common Śrāvaṇa household practice for Śiva; some keep the nakta vrata strictly, others simply take grain only in the evening — follow your family's line.", tel: "శివునికి శ్రావణంలో పాటించే సాధారణ గృహాచారం; కొందరు నక్తవ్రతం కచ్చితంగా పాటిస్తారు, కొందరు సాయంత్రం వరకు మాత్రమే ధాన్యం తీసుకుంటారు — మీ కుటుంబ ఆచారాన్నే పాటించండి." },
+      source: { roman: "A common Śrāvaṇa household practice for Śiva; some keep the nakta vrata strictly, others simply take grain only in the evening — follow your family's line.", tel: "ఇది శివునికి శ్రావణంలో పాటించే సాధారణ గృహాచారం. కొందరు నక్తవ్రతం కచ్చితంగా పాటిస్తారు, కొందరు సాయంత్రం వరకు మాత్రమే ధాన్యం తీసుకుంటారు. మీ కుటుంబ ఆచారాన్నే పాటించండి." },
     },
 
     /* ---------------------------------------------------------- */
@@ -1033,16 +1033,16 @@ export const STUTI_VRATA = (function () {
       vidhi: [
         { step: { roman: "Saṅkalpa & fast", tel: "సంకల్పం, ఉపవాసం" }, detail: { roman: "At dawn, vow the fast for the husband's long life.", tel: "తెల్లవారుజామున భర్త దీర్ఘాయువు కోసం ఉపవాస సంకల్పం." } },
         { step: { roman: "At the banyan", tel: "మర్రిచెట్టు వద్ద" }, detail: { roman: "Water the root, apply turmeric and kumkum to the trunk, and offer flowers.", tel: "వేరుకు నీరు పోసి, మొద్దుకు పసుపు కుంకుమ పెట్టి, పూలు సమర్పించాలి." } },
-        { step: { roman: "Sūtra veṣṭana", tel: "సూత్ర వేష్టనం" }, detail: { roman: "Circumambulate the tree winding the thread — seven, or a hundred and eight, turns.", tel: "దారం చుడుతూ చెట్టుకు ప్రదక్షిణ — ఏడు, లేదా నూట ఎనిమిది చుట్లు." } },
+        { step: { roman: "Sūtra veṣṭana", tel: "సూత్ర వేష్టనం" }, detail: { roman: "Circumambulate the tree winding the thread — seven, or a hundred and eight, turns.", tel: "దారం చుడుతూ చెట్టుకు ప్రదక్షిణ చేయాలి. ఏడు చుట్లు, లేదా నూట ఎనిమిది చుట్లు చుట్టాలి." } },
         { step: { roman: "Vījana", tel: "వీజనం" }, detail: { roman: "Fan the tree with the hand fan, as Sāvitrī fanned her husband.", tel: "సావిత్రి భర్తకు విసిరినట్లు చెట్టుకు విసనకర్రతో విసరాలి." } },
         { step: { roman: "Kathā", tel: "కథ" }, detail: { roman: "Read the Sāvitrī–Satyavān episode from the Mahābhārata's Vana Parva.", tel: "మహాభారత వన పర్వంలోని సావిత్రీ-సత్యవంతుల ఘట్టం చదవాలి." } },
         { step: { roman: "Dāna & pāraṇa", tel: "దానం, పారణ" }, detail: { roman: "Give fruit and tāmbūlam to sumaṅgalis, then break the fast.", tel: "ముత్తైదువులకు పండ్లు, తాంబూలం ఇచ్చి, ఉపవాసం విరమించాలి." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Soaked chana with jaggery", tel: "నానబెట్టిన శనగలు, బెల్లం" }, note: { roman: "The standard offering at the tree.", tel: "చెట్టు వద్ద సాధారణ సమర్పణ." } },
-        { item: { roman: "Seasonal fruit", tel: "కాలానుగుణ పండ్లు" }, note: { roman: "Mango and jackfruit especially — it is Jyeṣṭha.", tel: "ముఖ్యంగా మామిడి, పనస — జ్యేష్ఠ మాసం కదా." } },
-        { item: { roman: "Rice with jaggery", tel: "బెల్లం అన్నం" }, note: { roman: "Offered at home before the fast is broken.", tel: "ఉపవాసం విరమించే ముందు ఇంట్లో సమర్పణ." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Soaked chana with jaggery", tel: "నానబెట్టిన శనగలు, బెల్లం" }, note: { roman: "The standard offering at the tree.", tel: "చెట్టు వద్ద దీన్నే సాధారణంగా సమర్పిస్తారు." } },
+        { item: { roman: "Seasonal fruit", tel: "కాలానుగుణ పండ్లు" }, note: { roman: "Mango and jackfruit especially — it is Jyeṣṭha.", tel: "జ్యేష్ఠ మాసం కాబట్టి ముఖ్యంగా మామిడి, పనస సమర్పిస్తారు." } },
+        { item: { roman: "Rice with jaggery", tel: "బెల్లం అన్నం" }, note: { roman: "Offered at home before the fast is broken.", tel: "ఉపవాసం విరమించే ముందు ఇంట్లో దీన్ని సమర్పిస్తారు." } },
       ],
       stotras: [{ deity: "devi", m: "lalita sahasra" }, { deity: "devi", m: "gauri" }, { deity: "shiva", m: "mrtyunjaya" }],
       dos: [
@@ -1055,7 +1055,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not leave plastic thread on the trunk — use cotton, which rots away.", tel: "చెట్టుకు ప్లాస్టిక్ దారం వదిలేయకూడదు. మట్టిలో కలిసిపోయే నూలు దారం వాడాలి." },
         { roman: "Do not keep the fast if unwell; the vrata bends, the body does not.", tel: "ఒంట్లో బాగోకపోతే ఉపవాసం చేయవద్దు. వ్రత నియమం సడలించవచ్చు, శరీరాన్ని కష్టపెట్టకూడదు." },
       ],
-      source: { roman: "Mahābhārata, Vana Parva. Kept on Amāvāsyā in the Deccan and on Pūrṇimā in the north — both are traditional.", tel: "మహాభారతం, వన పర్వం. దక్కన్‌లో అమావాస్య, ఉత్తరాదిలో పౌర్ణమి — రెండూ సంప్రదాయమే." },
+      source: { roman: "Mahābhārata, Vana Parva. Kept on Amāvāsyā in the Deccan and on Pūrṇimā in the north — both are traditional.", tel: "కథ మహాభారతం వన పర్వంలోది. దక్కన్‌లో అమావాస్య నాడు, ఉత్తరాదిలో పౌర్ణమి నాడు చేస్తారు. రెండూ సంప్రదాయమే." },
     },
 
     /* ------------------------------------------------------------------
@@ -1071,7 +1071,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.magha, 28, "nishitha"), kala: "nishitha",
       duration: { roman: "Night-long · four praharas", tel: "రాత్రంతా · నాలుగు ప్రహరాలు" },
       who: { roman: "Kept by all; the vigil is the vrata.", tel: "అందరూ చేస్తారు. జాగరణే ఈ వ్రతం." },
-      tagline: { roman: "The great night of Śiva — vigil, fasting, and the rudrābhiṣeka.", tel: "శివుని మహారాత్రి. జాగరణ, ఉపవాసం, రుద్రాభిషేకం." },
+      tagline: { roman: "The great night of Śiva — vigil, fasting, and the rudrābhiṣeka.", tel: "ఇది శివుని మహారాత్రి. జాగరణ చేస్తారు, ఉపవాసం ఉంటారు, రుద్రాభిషేకం చేస్తారు." },
       stotras: [{ deity: "shiva", m: "tandava" }, { deity: "shiva", m: "lingastakam" }, { deity: "shiva", m: "bilvastakam" }, { deity: "shiva", m: "rudram" }, { deity: "shiva", m: "mahamrtyu" }],
     },
     {
@@ -1091,7 +1091,7 @@ export const STUTI_VRATA = (function () {
       },
       duration: { roman: "Sunrise to the next sunrise", tel: "సూర్యోదయం నుండి మరుసటి సూర్యోదయం వరకు" },
       who: { roman: "Vaiṣṇavas above all, but kept widely; not by children or the unwell.", tel: "ముఖ్యంగా వైష్ణవులు చేస్తారు, కానీ అందరూ పాటిస్తారు. పిల్లలు, ఒంట్లో బాగోనివారు చేయనక్కర్లేదు." },
-      tagline: { roman: "The fortnightly fast to Viṣṇu — no grain, and the night kept awake.", tel: "విష్ణువుకు పక్షానికోసారి ఉపవాసం. ధాన్యం తినరు, రాత్రి జాగరణ చేస్తారు." },
+      tagline: { roman: "The fortnightly fast to Viṣṇu — no grain, and the night kept awake.", tel: "విష్ణువు కోసం పక్షానికోసారి ఉపవాసం ఉంటారు. ధాన్యం తినరు, రాత్రి జాగరణ చేస్తారు." },
       stotras: [{ deity: "vishnu", m: "sahasranama" }, { deity: "vishnu", m: "bhaja govindam" }],
     },
     {
@@ -1113,7 +1113,7 @@ export const STUTI_VRATA = (function () {
       },
       duration: { roman: "The pradoṣa hour — roughly 1½ hours around sunset", tel: "ప్రదోష కాలం — సూర్యాస్తమయం చుట్టూ సుమారు గంటన్నర" },
       who: { roman: "Kept by Śaivas; Śani Pradoṣa (Saturday) is held most potent.", tel: "శివభక్తులు చేస్తారు. శనివారం వచ్చే శని ప్రదోషం చాలా శ్రేష్ఠం." },
-      tagline: { roman: "Śiva in the twilight of the thirteenth tithi — an evening abhiṣeka.", tel: "త్రయోదశి నాడు సంధ్యవేళ శివుడికి అభిషేకం." },
+      tagline: { roman: "Śiva in the twilight of the thirteenth tithi — an evening abhiṣeka.", tel: "త్రయోదశి నాడు సంధ్యవేళ శివుడికి అభిషేకం చేస్తారు." },
       stotras: [{ deity: "shiva", m: "lingastakam" }, { deity: "shiva", m: "pancaksara" }],
     },
     {
@@ -1159,15 +1159,15 @@ export const STUTI_VRATA = (function () {
         { roman: "Sweets for the neighbours; a new account book if the house keeps one", tel: "ఇరుగుపొరుగుకి మిఠాయిలు; కొత్త లెక్కల పుస్తకం" },
       ],
       vidhi: [
-        { step: { roman: "Sweep and light", tel: "శుభ్రం, దీపం" }, detail: { roman: "The house is cleaned to the corners before the first lamp; Lakṣmī is said to pass a house that is dark or unswept.", tel: "మొదటి దీపానికి ముందే ఇల్లు మూలల వరకూ శుభ్రం; చీకటి, అశుభ్ర ఇంటిని లక్ష్మి దాటిపోతుందని చెబుతారు." } },
-        { step: { roman: "Abhyaṅga snāna", tel: "అభ్యంగ స్నానం" }, detail: { roman: "On Caturdaśī, oil the body before dawn and bathe while the stars are still out — the Gaṅgā is held to be in the water that hour.", tel: "చతుర్దశి నాడు తెల్లవారక ముందే నూనె రాసుకొని, నక్షత్రాలుండగానే స్నానం — ఆ ఘడియ నీటిలో గంగ ఉంటుందని." } },
-        { step: { roman: "Lakṣmī Pūjā", tel: "లక్ష్మీ పూజ" }, detail: { roman: "At pradoṣa on the amāvāsyā: kalaśa sthāpana, ṣoḍaśopacāra with the aṣṭottara, then the Śrī Sūkta or Kanakadhārā, and the lamps carried to every doorway.", tel: "అమావాస్య ప్రదోష వేళ: కలశ స్థాపన, అష్టోత్తరంతో షోడశోపచారం, శ్రీ సూక్తం లేదా కనకధార, ప్రతి గుమ్మానికి దీపాలు." } },
-        { step: { roman: "Keep the lamps", tel: "దీపాలు నిలపండి" }, detail: { roman: "One lamp burns through the night; the rest are relit each evening to Kārtika Pūrṇimā in houses that keep the month.", tel: "ఒక దీపం రాత్రంతా; మిగతావి కార్తిక పౌర్ణమి వరకూ ప్రతి సాయంత్రం మళ్ళీ — మాసం పాటించే ఇళ్ళల్లో." } },
+        { step: { roman: "Sweep and light", tel: "శుభ్రం, దీపం" }, detail: { roman: "The house is cleaned to the corners before the first lamp; Lakṣmī is said to pass a house that is dark or unswept.", tel: "మొదటి దీపం వెలిగించే ముందే ఇల్లు మూలల వరకూ శుభ్రం చేయాలి. చీకటిగా, అశుభ్రంగా ఉన్న ఇంటిని లక్ష్మి దాటిపోతుందని చెబుతారు." } },
+        { step: { roman: "Abhyaṅga snāna", tel: "అభ్యంగ స్నానం" }, detail: { roman: "On Caturdaśī, oil the body before dawn and bathe while the stars are still out — the Gaṅgā is held to be in the water that hour.", tel: "చతుర్దశి నాడు తెల్లవారక ముందే నూనె రాసుకుని, నక్షత్రాలు ఉండగానే స్నానం చేయాలి. ఆ ఘడియలో నీటిలో గంగ ఉంటుందని చెబుతారు." } },
+        { step: { roman: "Lakṣmī Pūjā", tel: "లక్ష్మీ పూజ" }, detail: { roman: "At pradoṣa on the amāvāsyā: kalaśa sthāpana, ṣoḍaśopacāra with the aṣṭottara, then the Śrī Sūkta or Kanakadhārā, and the lamps carried to every doorway.", tel: "అమావాస్య ప్రదోష వేళ కలశం స్థాపించాలి. అష్టోత్తరంతో షోడశోపచారం చేయాలి. శ్రీ సూక్తం లేదా కనకధార చదవాలి. ప్రతి గుమ్మానికీ దీపాలు పెట్టాలి." } },
+        { step: { roman: "Keep the lamps", tel: "దీపాలు నిలపండి" }, detail: { roman: "One lamp burns through the night; the rest are relit each evening to Kārtika Pūrṇimā in houses that keep the month.", tel: "ఒక దీపం రాత్రంతా వెలగాలి. మాసం పాటించే ఇళ్ళలో మిగతా దీపాలను కార్తిక పౌర్ణమి వరకూ ప్రతి సాయంత్రం మళ్ళీ వెలిగిస్తారు." } },
       ],
       naivedya: [
-        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు — ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పించేవి." } },
-        { item: { roman: "Ariselu and boorelu", tel: "అరిసెలు, బూరెలు" }, note: { roman: "The Telugu Dīpāvalī sweets; rice-flour and jaggery.", tel: "తెలుగు దీపావళి పిండివంటలు; బియ్యప్పిండి, బెల్లం." } },
-        { item: { roman: "Kheer or pāyasam, dry fruit, puffed rice", tel: "పాయసం, ఎండు ఫలాలు, మరమరాలు" }, note: { roman: "Offered to Lakṣmī with the coins laid before her.", tel: "ఎదురుగా నాణేలు పెట్టి లక్ష్మికి సమర్పణ." } },
+        { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
+        { item: { roman: "Ariselu and boorelu", tel: "అరిసెలు, బూరెలు" }, note: { roman: "The Telugu Dīpāvalī sweets; rice-flour and jaggery.", tel: "ఇవి తెలుగు దీపావళి పిండివంటలు. బియ్యప్పిండి, బెల్లంతో చేస్తారు." } },
+        { item: { roman: "Kheer or pāyasam, dry fruit, puffed rice", tel: "పాయసం, ఎండు ఫలాలు, మరమరాలు" }, note: { roman: "Offered to Lakṣmī with the coins laid before her.", tel: "ఎదురుగా నాణేలు పెట్టి లక్ష్మికి సమర్పిస్తారు." } },
       ],
       stotras: [{ deity: "devi", m: "kanakadhara" }, { deity: "devi", m: "sri suktam" }, { deity: "devi", m: "mahalaksmi" }, { deity: "devi", m: "laksmi astottara" }],
       dos: [
@@ -1178,7 +1178,7 @@ export const STUTI_VRATA = (function () {
         { roman: "Do not let the house go dark on the amāvāsyā night, even after the pūjā.", tel: "అమావాస్య రాత్రి పూజ అయ్యాక కూడా ఇంట్లో చీకటి పడనీయకూడదు." },
         { roman: "Do not lend or borrow money on the pūjā day; the ledgers open, they do not close.", tel: "పూజ రోజు అప్పు ఇవ్వకూడదు, తీసుకోకూడదు. ఆ రోజు లెక్కలు తెరుస్తారు, మూయరు." },
       ],
-      source: { roman: "Telugu smārta practice, with the north's Dhanteras and Bhāī Dūj named where the days coincide. Bengal keeps Kālī Pūjā this night instead.", tel: "తెలుగు స్మార్త ఆచారం; ఉత్తరాది ధంతేరస్, భాయి దూజ్ ఒకే రోజులు కాబట్టి పేర్కొన్నాము. బెంగాల్‌లో ఈ రాత్రి కాళీ పూజ." },
+      source: { roman: "Telugu smārta practice, with the north's Dhanteras and Bhāī Dūj named where the days coincide. Bengal keeps Kālī Pūjā this night instead.", tel: "ఇది తెలుగు స్మార్త ఆచారం. ఉత్తరాది ధంతేరస్, భాయి దూజ్ ఒకే రోజులు కాబట్టి వాటిని పేర్కొన్నాము. బెంగాల్‌లో ఈ రాత్రి కాళీ పూజ చేస్తారు." },
     },
     {
       id: "rama-navami", deity: "vishnu", brief: true,
@@ -1198,7 +1198,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.shravana, 22, "janmashtami"),
       duration: { roman: "Until midnight — the hour of the birth", tel: "అర్ధరాత్రి వరకు — జన్మ ఘడియ" },
       who: { roman: "The household; children draw the little footprints to the cradle.", tel: "కుటుంబమంతా చేస్తారు. ఊయల వరకు పిల్లల చిన్ని పాదాల గుర్తులు వేస్తారు." },
-      tagline: { roman: "The midnight birth of Kṛṣṇa — vigil, fasting, and song.", tel: "అర్ధరాత్రి కృష్ణుడు పుట్టాడు. జాగరణ, ఉపవాసం, సంకీర్తన." },
+      tagline: { roman: "The midnight birth of Kṛṣṇa — vigil, fasting, and song.", tel: "అర్ధరాత్రి కృష్ణుడు పుట్టాడు. జాగరణ చేస్తారు, ఉపవాసం ఉంటారు, సంకీర్తన చేస్తారు." },
       stotras: [{ deity: "vishnu", m: "madhura" }, { deity: "vishnu", m: "krsnastakam" }, { deity: "vishnu", m: "karnamrta" }],
     },
     {
@@ -1212,7 +1212,7 @@ export const STUTI_VRATA = (function () {
       ruleBy: (s) => s ? { roman: "Vaiśākha · Kṛṣṇa Daśamī", deva: "वैशाख कृष्ण दशमी", tel: "వైశాఖ కృష్ణ దశమి" } : { roman: "Caitra · Pūrṇimā", deva: "चैत्र पूर्णिमा", tel: "చైత్ర పౌర్ణమి" },
       duration: { roman: "One day", tel: "ఒక రోజు" },
       who: { roman: "Kept by all; especially those under Śani's period.", tel: "అందరూ చేస్తారు. ముఖ్యంగా శని దశ నడుస్తున్నవారు." },
-      tagline: { roman: "The birth of Hanumān — the Cālīsā and Saṅkaṭamocana are read.", tel: "హనుమంతుడు పుట్టిన రోజు. హనుమాన్ చాలీసా, సంకటమోచన పారాయణం." },
+      tagline: { roman: "The birth of Hanumān — the Cālīsā and Saṅkaṭamocana are read.", tel: "ఈ రోజు హనుమంతుడు పుట్టాడు. హనుమాన్ చాలీసా, సంకటమోచనం పారాయణం చేస్తారు." },
       stotras: [{ deity: "hanuman", m: "calisa" }, { deity: "hanuman", m: "sankatamocana" }, { deity: "hanuman", m: "bajaranga" }],
     },
     {
@@ -1221,7 +1221,7 @@ export const STUTI_VRATA = (function () {
       rule: { roman: "Āṣāḍha · Pūrṇimā", deva: "आषाढ पूर्णिमा", tel: "ఆషాఢ పౌర్ణమి" },
       find: (y) => lunar(y, MASA.ashadha, T.purnima),
       duration: { roman: "Forenoon", tel: "పూర్వాహ్ణం" },
-      who: { roman: "Disciples, students, and anyone who has been taught.", tel: "శిష్యులు, విద్యార్థులు, నేర్చుకున్న ప్రతి ఒక్కరూ." },
+      who: { roman: "Disciples, students, and anyone who has been taught.", tel: "శిష్యులు, విద్యార్థులు, నేర్చుకున్న ప్రతి ఒక్కరూ చేస్తారు." },
       tagline: { roman: "Honour the teacher — the day of Vyāsa, source of the śāstras.", tel: "గురువులకు నమస్కరించే రోజు. ఇది వ్యాస పూర్ణిమ. శాస్త్రాలన్నిటికీ మూలం వ్యాసుడే." },
       stotras: [{ deity: "guru", m: "guru stotram" }, { deity: "guru", m: "guru gita" }, { deity: "guru", m: "paduka stotram" }],
     },
@@ -1232,7 +1232,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.magha, 6),
       duration: { roman: "Dawn — the bath before sunrise", tel: "ప్రాతఃకాలం — సూర్యోదయానికి ముందు స్నానం" },
       who: { roman: "All; the arka leaves are placed on the head at the bath.", tel: "అందరూ చేస్తారు. స్నానం చేసేటప్పుడు జిల్లేడు ఆకులు తలపై పెట్టుకుంటారు." },
-      tagline: { roman: "The Sun turns his chariot north — bathe at dawn and salute Sūrya.", tel: "సూర్యుని రథం ఉత్తరం వైపు తిరుగుతుంది. పొద్దున్నే స్నానం, సూర్య నమస్కారం." },
+      tagline: { roman: "The Sun turns his chariot north — bathe at dawn and salute Sūrya.", tel: "సూర్యుని రథం ఉత్తరం వైపు తిరుగుతుంది. పొద్దున్నే స్నానం చేసి, సూర్య నమస్కారం చేస్తారు." },
       stotras: [{ deity: "surya", m: "aditya hrdayam" }, { deity: "surya", m: "suryastakam" }, { deity: "surya", m: "surya suktam" }],
     },
     {
@@ -1241,7 +1241,7 @@ export const STUTI_VRATA = (function () {
       rule: { roman: "Caitra · Śukla Pratipadā", deva: "चैत्र शुक्ल प्रतिपदा", tel: "చైత్ర శుక్ల పాడ్యమి" },
       find: (y) => lunar(y, MASA.caitra, T.pratipada),
       duration: { roman: "The day — pañcāṅga śravaṇam by evening", tel: "పగలు — సాయంత్రానికి పంచాంగ శ్రవణం" },
-      who: { roman: "The Telugu and Kannada new year — the whole household.", tel: "తెలుగు, కన్నడ వారి కొత్త సంవత్సరం. ఇంటిల్లిపాదీ జరుపుకుంటారు." },
+      who: { roman: "The Telugu and Kannada new year — the whole household.", tel: "తెలుగు, కన్నడ వారికి ఇది కొత్త సంవత్సరం. ఇంటిల్లిపాదీ జరుపుకుంటారు." },
       tagline: { roman: "The samvatsara opens — ugādi pacchadi, and the year read aloud.", tel: "కొత్త సంవత్సరం మొదటి రోజు. ఉగాది పచ్చడి తిని, పంచాంగ శ్రవణం వింటారు." },
       stotras: [{ deity: "vishnu", m: "sahasranama" }],
     },
@@ -1252,7 +1252,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.kartika, 5),
       duration: { roman: "Six days, ending on Ṣaṣṭhī", tel: "ఆరు రోజులు, షష్ఠితో ముగింపు" },
       who: { roman: "Kept especially in Tamil and Telugu households.", tel: "ముఖ్యంగా తమిళ, తెలుగు కుటుంబాల్లో చేస్తారు." },
-      tagline: { roman: "Six days to Skanda's victory over Sūrapadma — the Kavacam is read.", tel: "స్కందుడు గెలిచిన ఆరు రోజులు. కవచ పారాయణం చేస్తారు." },
+      tagline: { roman: "Six days to Skanda's victory over Sūrapadma — the Kavacam is read.", tel: "స్కందుడు గెలిచిన ఆరు రోజులు ఇవి. కవచ పారాయణం చేస్తారు." },
       stotras: [{ deity: "subrahmanya", m: "skanda sasthi kavacam" }, { deity: "subrahmanya", m: "bhujangam" }, { deity: "subrahmanya", m: "kandar" }],
     },
 
@@ -1266,7 +1266,7 @@ export const STUTI_VRATA = (function () {
       rule: { roman: "Vaiśākha · Śukla Caturdaśī", deva: "वैशाख शुक्ल चतुर्दशी", tel: "వైశాఖ శుక్ల చతుర్దశి" },
       find: (y) => lunar(y, MASA.vaisakha, 13, "sayahna"), kala: "sayahna",
       duration: { roman: "Dusk — the hour between day and night, which is when he came", tel: "సాయం సంధ్య — పగలు, రాత్రి కానివేళ; అదే ఆవిర్భావ ఘడియ" },
-      who: { roman: "Kept by Vaiṣṇavas; especially those asking for protection.", tel: "వైష్ణవులు చేస్తారు. ముఖ్యంగా రక్షణ కోరుకునేవారు." },
+      who: { roman: "Kept by Vaiṣṇavas; especially those asking for protection.", tel: "వైష్ణవులు చేస్తారు. ముఖ్యంగా రక్షణ కోరుకునేవారు చేస్తారు." },
       tagline: { roman: "Neither man nor beast, neither day nor night — the pillar opens at dusk.", tel: "నరుడూ కాదు, మృగమూ కాదు. పగలూ కాదు, రాత్రీ కాదు. సంధ్యవేళ స్తంభం చీల్చుకుని వచ్చాడు." },
       stotras: [{ deity: "vishnu", m: "dasavatara" }, { deity: "vishnu", m: "sahasranama" }, { deity: "vishnu", m: "achyuta" }],
     },
@@ -1276,8 +1276,8 @@ export const STUTI_VRATA = (function () {
       rule: { roman: "Māgha · Pūrṇimā", deva: "माघ पूर्णिमा", tel: "మాఘ పౌర్ణమి" },
       find: (y) => lunar(y, MASA.magha, T.purnima),
       duration: { roman: "One day, the sahasranāma at its centre", tel: "ఒక రోజు, మధ్యలో సహస్రనామ పారాయణం" },
-      who: { roman: "Śrīvidyā upāsakas above all, and any household that keeps the sahasranāma.", tel: "ముఖ్యంగా శ్రీవిద్యా ఉపాసకులు. సహస్రనామం చదివే ఇళ్ళన్నీ చేస్తాయి." },
-      tagline: { roman: "The day of the thousand names — Lalitā's appearance, read from Śrīmātā to Lalitāmbikā.", tel: "సహస్రనామం చదివే రోజు. 'శ్రీమాతా' నుండి 'లలితాంబికా' వరకు పారాయణం." },
+      who: { roman: "Śrīvidyā upāsakas above all, and any household that keeps the sahasranāma.", tel: "ముఖ్యంగా శ్రీవిద్యా ఉపాసకులు చేస్తారు. సహస్రనామం చదివే ఇళ్ళన్నీ చేస్తాయి." },
+      tagline: { roman: "The day of the thousand names — Lalitā's appearance, read from Śrīmātā to Lalitāmbikā.", tel: "ఈ రోజు సహస్రనామం చదువుతారు. 'శ్రీమాతా' నుండి 'లలితాంబికా' వరకు పారాయణం చేస్తారు." },
       stotras: [{ deity: "devi", m: "lalita sahasra" }, { deity: "devi", m: "lalita pancaratna" }, { deity: "devi", m: "lalita sahasra" }],
     },
     {
@@ -1287,7 +1287,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.vaisakha, 8),
       duration: { roman: "Forenoon", tel: "పూర్వాహ్ణం" },
       who: { roman: "Married women especially; the furrow's daughter is asked for a steady house.", tel: "ముఖ్యంగా ముత్తైదువులు చేస్తారు. భూమి కూతురైన సీతను ఇంటి స్థిరత్వం కోసం వేడుకుంటారు." },
-      tagline: { roman: "Jānakī, found in the furrow — a month after Rāma's own navamī.", tel: "నాగలి చాలులో దొరికిన జానకి. రామనవమి తరువాత నెల రోజులకు." },
+      tagline: { roman: "Jānakī, found in the furrow — a month after Rāma's own navamī.", tel: "జానకి నాగలి చాలులో దొరికింది. ఈ రోజు రామనవమి తరువాత నెల రోజులకు వస్తుంది." },
       stotras: [{ deity: "vishnu", m: "rama raksa" }, { deity: "vishnu", m: "nama ramayanam" }],
     },
     {
@@ -1297,7 +1297,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.vaisakha, T.tritiya, "pradosha"), kala: "pradosha",
       duration: { roman: "Forenoon; the tithi needs no muhūrta of its own", tel: "పూర్వాహ్ణం; ఈ తిథికి వేరే ముహూర్తం అక్కరలేదు" },
       who: { roman: "Kept where the axe-bearer is the family's own; the tithi itself is kept by all.", tel: "పరశురాముణ్ణి కులదైవంగా కొలిచే ఇళ్ళలో చేస్తారు. ఈ తిథిని అందరూ పాటిస్తారు." },
-      tagline: { roman: "The sixth descent, on the tithi that is said to lose nothing.", tel: "ఆరవ అవతారం. ఏదీ తరగని తిథి నాడు పుట్టాడు." },
+      tagline: { roman: "The sixth descent, on the tithi that is said to lose nothing.", tel: "ఆయన ఆరవ అవతారం. ఏదీ తరగని తిథి నాడు పుట్టాడు." },
       stotras: [{ deity: "vishnu", m: "dasavatara" }, { deity: "vishnu", m: "sahasranama" }],
     },
     {
@@ -1307,7 +1307,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.bhadrapada, 11),
       duration: { roman: "Noon — the hour of the asking", tel: "మధ్యాహ్నం — దానం అడిగిన ఘడియ" },
       who: { roman: "Vaiṣṇava households; kept with the dvādaśī's own fast.", tel: "వైష్ణవ కుటుంబాలు ద్వాదశి ఉపవాసంతో చేస్తారు." },
-      tagline: { roman: "Three steps of ground, asked by a boy and given by a king.", tel: "మూడడుగుల నేల — బాలుడు అడిగాడు, రాజు ఇచ్చాడు." },
+      tagline: { roman: "Three steps of ground, asked by a boy and given by a king.", tel: "బాలుడు మూడడుగుల నేల అడిగాడు, రాజు ఇచ్చాడు." },
       stotras: [{ deity: "vishnu", m: "dasavatara" }, { deity: "vishnu", m: "sahasranama" }],
     },
     {
@@ -1336,8 +1336,8 @@ export const STUTI_VRATA = (function () {
       rule: { roman: "Mārgaśīrṣa · Pūrṇimā", deva: "मार्गशीर्ष पूर्णिमा", tel: "మార్గశిర పౌర్ణమి" },
       find: (y) => lunar(y, MASA.margashirsha, T.purnima),
       duration: { roman: "Evening, at the rise of the full moon", tel: "సాయంత్రం, పూర్ణచంద్రోదయ వేళ" },
-      who: { roman: "Datta upāsakas, strong in Marāṭhī and Telugu households.", tel: "దత్తుని ఉపాసకులు చేస్తారు. మరాఠీ, తెలుగు ఇళ్ళలో ఎక్కువ." },
-      tagline: { roman: "Guru, Viṣṇu and Śiva in one body — the day the three were born as a teacher.", tel: "గురువు, విష్ణువు, శివుడు ఒకే రూపంలో. ముగ్గురూ గురువుగా పుట్టిన రోజు." },
+      who: { roman: "Datta upāsakas, strong in Marāṭhī and Telugu households.", tel: "దత్తుని ఉపాసకులు చేస్తారు. మరాఠీ, తెలుగు ఇళ్ళలో ఎక్కువగా చేస్తారు." },
+      tagline: { roman: "Guru, Viṣṇu and Śiva in one body — the day the three were born as a teacher.", tel: "గురువు, విష్ణువు, శివుడు ఒకే రూపంలో ఉన్నారు. ఈ రోజు ముగ్గురూ గురువుగా పుట్టారు." },
       stotras: [{ deity: "guru", m: "guru stotram" }, { deity: "guru", m: "paduka" }, { deity: "guru", m: "guru gita" }],
     },
     {
@@ -1356,7 +1356,7 @@ export const STUTI_VRATA = (function () {
       rule: { roman: "Māgha · Śukla Pañcamī", deva: "माघ शुक्ल पञ्चमी", tel: "మాఘ శుక్ల పంచమి" },
       find: (y) => lunar(y, MASA.magha, T.panchami, "purvahna"), kala: "purvahna",
       duration: { roman: "Forenoon; the akṣarābhyāsa is done in it", tel: "పూర్వాహ్ణం; అక్షరాభ్యాసం ఈ వేళలోనే" },
-      who: { roman: "Students, musicians, and any child beginning letters.", tel: "విద్యార్థులు, పాటలు పాడేవారు, అక్షరాభ్యాసం చేసే పిల్లలు." },
+      who: { roman: "Students, musicians, and any child beginning letters.", tel: "విద్యార్థులు, పాటలు పాడేవారు, అక్షరాభ్యాసం చేసే పిల్లలు చేస్తారు." },
       tagline: { roman: "Spring's first day belongs to Sarasvatī — books are worshipped, not opened.", tel: "వసంతం మొదటి రోజు సరస్వతికి. ఆ రోజు పుస్తకాలను పూజిస్తారు, చదవరు." },
       stotras: [{ deity: "devi", m: "sarasvati" }, { deity: "devi", m: "syamala" }],
     },
@@ -1374,7 +1374,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.caitra, T.pratipada), days: 9, until: (s) => onOrAfter((y) => lunar(y, MASA.caitra, 8), s),
       duration: { roman: "Nine nights, ending on Rāma Navamī", tel: "తొమ్మిది రాత్రులు, రామనవమితో ముగింపు" },
       who: { roman: "Devī upāsakas; in Rāma temples the same nine days are kept as Rāma's.", tel: "దేవీ ఉపాసకులు చేస్తారు. రామాలయాల్లో ఇవే తొమ్మిది రోజులు రాముడికి." },
-      tagline: { roman: "The spring nine nights — the year's other Navarātri, closing on Rāma's birth.", tel: "వసంతంలో తొమ్మిది రాత్రులు. ఏడాదిలో రెండో నవరాత్రి, రాముడు పుట్టిన రోజుతో ముగుస్తుంది." },
+      tagline: { roman: "The spring nine nights — the year's other Navarātri, closing on Rāma's birth.", tel: "వసంతంలో తొమ్మిది రాత్రులు చేస్తారు. ఏడాదిలో ఇది రెండో నవరాత్రి, రాముడు పుట్టిన రోజుతో ముగుస్తుంది." },
       stotras: [{ deity: "devi", m: "lalita sahasra" }, { deity: "devi", m: "mahisasuramardini" }, { deity: "devi", m: "argala" }],
     },
     {
@@ -1396,7 +1396,7 @@ export const STUTI_VRATA = (function () {
       find: (y) => lunar(y, MASA.ashadha, T.pratipada), days: 9, until: (s) => onOrAfter((y) => lunar(y, MASA.ashadha, 8), s),
       duration: { roman: "Nine nights, kept quietly", tel: "తొమ్మిది రాత్రులు, నిశ్శబ్దంగా" },
       who: { roman: "Śrīvidyā upāsakas; Vārāhī is the commander of the Devī's forces, asked for protection.", tel: "శ్రీవిద్యా ఉపాసకులు చేస్తారు. వారాహీదేవి అమ్మవారి సేనాధిపతి. రక్షణ కోసం వేడుకుంటారు." },
-      tagline: { roman: "The other gupta nine nights — to Daṇḍanāthā, who removes what stands in the way.", tel: "మరో గుప్త నవరాత్రి. అడ్డంకులు తొలగించే దండనాథకు." },
+      tagline: { roman: "The other gupta nine nights — to Daṇḍanāthā, who removes what stands in the way.", tel: "ఇది మరో గుప్త నవరాత్రి. అడ్డంకులు తొలగించే దండనాథకు చేస్తారు." },
       stotras: [{ deity: "devi", m: "lalita sahasra" }, { deity: "devi", m: "durga" }],
     },
   ];
