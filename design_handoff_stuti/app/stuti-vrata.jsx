@@ -191,7 +191,10 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
   const [tab, setTab] = useStateV2("year");
   const arr = window.useLensArrange({ lenses: [{ id: "year", key: "vrataTabYear" }, { id: "month", key: "vrataTabMonth" }, { id: "vow", key: "vrataTabVow" }], storageKey: "stuti-vrata-tab-order", lang });
   const now = new Date();
-  const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v)));
+  /* Pitṛ Tarpaṇam is the monthly amāvāsyā rite, not a festival day, so it is
+     not listed among the parvas (user, 31 Dec 2026). It is still reached from
+     the calendar, the day’s band and the pitṛ drawer. */
+  const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v) && x.v.id !== "pitru-tarpanam"));
   /* the vows bound to no month sit on their own tab; the dated list is annual */
   const monthly = only === "vratam" ? pool.filter((x) => vIsMonthly(x.v)) : [];
   const vows = only === "vratam" ? pool.filter((x) => vIsVow(x.v) && !vIsMonthly(x.v)) : [];
@@ -612,14 +615,18 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   const away = date ? V.daysAway(date) : null;
   const font = vFont(lang);
   const vLbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
+  /* a tarpaṇa rite has no kathā and no prāśastya screen: the story and the
+     kriyā indexes carry nothing for it, and what it is was said on the card
+     that opened it (user, 31 Dec 2026) */
+  const isTarp = !!(v && v.kind === "tarpana");
   const vTabs = !v ? [] : [
-    ["katha", vLbl("Katha", "कथा", "కథ")],
+    !isTarp && ["katha", vLbl("Katha", "कथा", "కథ")],
     v.samagri && ["samagri", L.t("samagri", lang)],
     v.patri && ["patri", L.t("patri", lang)],
     v.vidhi && ["vidhi", L.t("vidhi", lang)],
     v.sankalpas && ["sankalpas", L.t("sankalpas", lang)],
     v.recipients && ["recipients", L.t("recipients", lang)],
-    v.significance && ["significance", L.t("significance", lang)],
+    v.significance && !isTarp && ["significance", L.t("significance", lang)],
     v.timeline && ["timeline", L.t("howTheDayRuns", lang)],
     v.naivedya && ["naivedya", L.t("naivedya", lang)],
     (v.dos || v.donts) && ["rules", vLbl("Niyama", "नियम", "నియమం")],
