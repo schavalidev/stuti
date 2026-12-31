@@ -1532,3 +1532,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* the plate fills its circle: at 92% the drawing left a ring of bare ground
    inside the medallion (user, 31 Dec 2026, S151) */
 .nomu-seal .seal-emblem { width: 100%; height: 100%; object-fit: cover; }
+
+/* no card corner beside the medallion: the band's plate now ends under the
+   circle, so the medallion caps the right end (user, 31 Dec 2026, S151) */
+.view .vr-hero.par-head.nomu-head .deity-hero-row::before { right: 44px !important; border-top-right-radius: 0 !important; border-bottom-right-radius: 0 !important; border-right: 0 !important; }
