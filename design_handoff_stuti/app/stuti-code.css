@@ -1285,3 +1285,18 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .rhb-row > .rhb-row-v, .cal-detail-grid .pdrow > .pdrow-v { text-align: left !important; justify-self: start !important; margin-top: 6px !important; }
 /* sunset glyph: the sun half below the horizon, not sunk out of sight (user, 31 Dec 2026) */
 .hz-sunset { animation: none !important; transform: translateY(1px) !important; }
+/* title bands: a cream card running the band's full width, not a pill — the pill shape
+   crowded the medallion and overlapped on narrow screens (user, 31 Dec 2026, S147) */
+.view .vr-hero .deity-hero-row::before,
+.view .vr-hero.hero-flip .deity-hero-row::before,
+.view .vr-hero.par-head .deity-hero-row::before,
+.view .deity-hero-row:has(.vr-medal)::before {
+  left: 0 !important; right: 0 !important;
+  border-radius: 10px !important;
+  background: #fffdf8 !important;
+  border: 1.5px solid rgba(43, 32, 23, 0.1) !important;
+  box-shadow: none !important;
+}
+.view .vr-hero.hero-flip .deity-hero-row { width: auto !important; margin-left: 0 !important; }
+.view .vr-hero.hero-flip .deity-hero-text,
+.view .vr-hero.par-head .deity-hero-text { flex: 1 1 auto !important; min-width: 0 !important; }
