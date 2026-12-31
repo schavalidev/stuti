@@ -58,6 +58,7 @@ export const STUTI_PARVA_STORIES = (function () {
     "skanda-shashti": 7,
     "ksheerabdi-dvadashi": 7,
     "nagula-cavithi": 7,
+    "margashira-lakshmi": 8,
     "subrahmanya-shashti": 8,
     "mitra-saptami": 8,
     "dhanurmasa": 8,
