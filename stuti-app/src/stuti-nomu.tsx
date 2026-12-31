@@ -269,8 +269,8 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
         )}
 
         {n.caution && <div className="vr-caveat">{nomP(n.caution, lang)}</div>}
-        {n.prov && STUTI_PROV && <div className="vr-source vr-prov">{STUTI_PROV.line(n, lang)}</div>}
-        <div className="vr-caveat">{L.t("nomuNote", lang)}</div>
+        {/* one short P.S. in place of the two notes that stood here (user, 31 Dec 2026) */}
+        <div className="nomu-cd-ps">{L.t("nomuNote", lang)}</div>
 
         {/* no Chadavalsinavi section, as on vrata pages (user, 31 Dec 2026) */}
 
