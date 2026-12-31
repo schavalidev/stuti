@@ -1386,3 +1386,13 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .tt-row-name { font-size: clamp(13.3px, 4.36vw, 17px) !important; }
 .vows-title { font-size: clamp(16.4px, 5.38vw, 21px) !important; }
 .vr-row-name { font-size: clamp(14.8px, 4.87vw, 19px) !important; }
+
+/* the medallion stays inside the screen: it no longer hangs past the band's right
+   edge, where the screen cut it (user, 31 Dec 2026, S147) */
+.view .vr-hero .deity-hero-row { padding-right: 4px !important; }
+.view .vr-hero.par-head .seal { margin-right: 0 !important; margin-left: 0 !important; }
+.view .vr-hero .deity-hero-row > .seal { flex-shrink: 0; }
+
+/* the practice band follows the same rule: the deity at the right (user, 31 Dec 2026, S147) */
+.view .practice-hero .deity-hero-row { flex-direction: row-reverse !important; padding-right: 4px !important; }
+.view .practice-hero .deity-hero-text { flex: 1 1 auto !important; min-width: 0 !important; }
