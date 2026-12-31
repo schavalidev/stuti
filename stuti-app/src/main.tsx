@@ -25,6 +25,8 @@ import { installWebPush } from "./stuti-webpush"; // on the web, a server keeps 
 import { applyCachedCorrections, refreshCorrections } from "./stuti-corrections";
 import { installCorpus } from "./stuti-corpus"; // texts fetched one at a time from the corpus host, kept on the device // verse corrections published without a release
 import { STUTI_BUILD } from "./stuti-build";
+import { installImgGuard } from "./stuti-img-guard"; // a picture that fails is hidden and fetched again, never shown broken
+installImgGuard();
 import "./stuti.css";
 import "./stuti-components.css";
 import "./stuti-palette.css";
