@@ -232,7 +232,10 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : lens === "nomu" ? (
           <NomuTracker go={go} lang={lang} />
         ) : lens === "mokku" ? (
-          <MokkuTracker go={go} lang={lang} />
+          <React.Fragment>
+            <MokkuTracker go={go} lang={lang} />
+            <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("vows", lang)}</div></div></div><VowsCard go={go} lang={lang} /></section>
+          </React.Fragment>
         ) : (
           <React.Fragment>
             <TodayBand go={go} lang={lang} />
