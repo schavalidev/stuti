@@ -943,7 +943,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
       <div className="daily-list">
         <button className="daily-add-row" onClick={() => go("search", { from: "daily" })}>
           <Icon name="search" size={18} />
-          <span>{L.t("findHymn", lang)} — {L.t("tapFlowerAdd", lang).split("__")[0]}<Icon name="diya" size={18} filled className="inline-flower-icon" />{L.t("tapFlowerAdd", lang).split("__")[1]}</span>
+          <span>{L.t("tapFlowerAdd", lang).split("__")[0]}<Icon name="diya" size={18} filled className="inline-flower-icon" />{L.t("tapFlowerAdd", lang).split("__")[1]}</span>
         </button>
         {items.map(h => row(h, false))}
       </div>
@@ -957,7 +957,7 @@ function DailyCard({ go, lang = "deva", from = "daily" }) {
       <div className="daily-list">
         <button className="daily-add-row daily-add-week" onClick={() => go("search", { from: "daily", weekday: viewDay })}>
           <Icon name="spark" size={18} />
-          <span>{L.t("addForWeekday", lang).replace("{d}", L.t(WEEKDAY_KEYS[viewDay], lang))}</span>
+          <span>{(function(){const p=L.t("addForWeekday", lang).replace("{d}", L.t(WEEKDAY_KEYS[viewDay], lang)).split("__"); return (<React.Fragment>{p[0]}<Icon name="diya" size={18} filled className="inline-flower-icon" />{p[1]}</React.Fragment>);})()}</span>
         </button>
         {weekItems.map(h => row(h, true))}
       </div>
