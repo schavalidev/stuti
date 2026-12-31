@@ -80,8 +80,8 @@ function ParayanaLens({ go, lang, onOpen }) {
               <div className="par-leaf par-leaf-list">
                 {(hits || P.list).filter((p) => p.deity === id).map((p) => (
                   <div key={p.id} className="par-row">
-                    <button className="par-item" style={{ fontFamily: parFont(lang) }} onClick={() => onOpen(p.id)}>{parP(p.name, lang)}</button>
                     <ParDiya id={p.id} lang={lang} />
+                    <button className="par-item" style={{ fontFamily: parFont(lang) }} onClick={() => onOpen(p.id)}>{parP(p.name, lang)}</button>
                   </div>
                 ))}
               </div>

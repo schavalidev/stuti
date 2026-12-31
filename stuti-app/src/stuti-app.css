@@ -548,7 +548,7 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-wheel { height: 108px; padding: 36px 0; }
 .cal-wheel-opt { height: 36px; font-size: 0.95rem; padding: 0 8px; }
 /* closing: the ✕ beside the wheels, or a tap anywhere outside */
-.cal-picker-scrim { position: fixed; inset: 0; z-index: 20; }
+.cal-picker-scrim { position: fixed; inset: 0; z-index: 20; pointer-events: none; }
 .cal-picker:has(.cal-wheels) { position: relative; z-index: 21; width: 286px; }
 .cal-picker:has(.cal-wheels) .cal-picker-close { display: inline-flex; top: 50%; right: 4px; transform: translateY(-50%); width: 28px; height: 28px; }
 .cal-picker:has(.cal-wheels) .cal-wheels { margin-right: 30px; }
@@ -560,10 +560,12 @@ body:has(.ob-wrap) .app-overlay, body:has(.ob-wrap) .app-overlay .pd-wrap { z-in
 .cal-mine .cal-mytabs { margin-bottom: 4px; }
 .cal-mine .tt-add-tile + .tt-card { margin-top: 0; }
 /* the + sits on the tabs' line, at the right; the card holds only its rows */
-.cal-mine .tt-add-tile { position: relative; z-index: 2; width: 36px; height: 36px; border-radius: 50%; margin: -46px 16px 10px auto; box-shadow: none; }
+.cal-mytabs-row { display: flex; align-items: center; gap: 10px; }
+.cal-mytabs-row .cal-mytabs { flex: 1; min-width: 0; }
+.cal-mytabs-row .tt-add-tile { flex: none; width: 36px; height: 36px; border-radius: 50%; margin: 0; box-shadow: none; }
 .cal-mine .tt-card { margin-top: 0; padding: 6px 14px; }
 .cal-mine .tt-card .tt-list { margin-top: 0; flex: 1; }
-.cal-mine .tt-add-tile { width: 32px; height: 32px; margin-top: -52px; margin-bottom: 20px; }
+.cal-mine .cal-mytabs-row .tt-add-tile { width: 32px; height: 32px; }
 .rg-edit-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-right: 48px; }
 .rg-edit-top .rg-edit-rel { margin: 0; }
 .rg-edit-acts:not(:has(button)) { display: none; }
@@ -1295,6 +1297,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* pārāyaṇa list: a diya beside each, lit once taken up; header counter (user, 31 Dec 2026) */
 .par-row { display: flex; align-items: center; gap: 6px; }
 .par-row .par-item { flex: 1 1 auto; min-width: 0; }
+.par-row .par-diya { flex: 0 0 auto; align-self: flex-start; margin-top: 6px; }
 .view .vr-hero.par-head .par-cd { position: relative; z-index: 2; flex: 0 0 64px; width: 64px; height: 64px; margin-right: -24px; border-radius: 50%; background: #fffdf8; border: 1.5px solid #c9ad84; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; color: #7a5a2e; }
 .par-cd-day { font-size: 11.5px; }
 .par-cd-n { font-size: 15px; font-weight: 600; color: #1d1712; }
