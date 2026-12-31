@@ -1,5 +1,6 @@
 import { Icon } from "./stuti-icons";
 import React from "react";
+import { useTapAway } from "./stuti-picker";
 import { CompassDial } from "./stuti-compass";
 import { STUTI_GAZ } from "./stuti-gaz";
 import { STUTI_L } from "./stuti-i18n";
@@ -151,9 +152,10 @@ function LocationControl({ compass }) {
     return () => { live = false; clearTimeout(t); };
   }, [qf]);
   const pickPlace = (p) => { STUTI_LOC.pick(p); setQ(""); setOpen(false); };
+  useTapAway(open, () => { setOpen(false); setQ(""); });
 
   return (
-    <div className={"locctl" + (open ? " open" : "")}>
+    <div className={"locctl" + (open ? " open" : "")} data-popover>
       {compass && CompassDial && <CompassDial loc={loc} lang={(() => { try { return localStorage.getItem("stuti-lang") || "roman"; } catch (e) { return "roman"; } })()} />}
       <button className="loc-chip" onClick={() => setOpen(o => !o)} aria-haspopup="listbox" aria-expanded={open}>
         {loc.city}

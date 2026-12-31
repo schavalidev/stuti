@@ -106,6 +106,22 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
   <div class="release-body">
     <h2 class="release-title">The text is data, so the engine may read it as data</h2>
     <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>A tap outside a dropdown reaches the field it was aimed at</h3></div>
+      <p>Every dropdown and small menu lay over an invisible sheet that caught the next tap. The tap closed the menu and went no further, so to reach another box the reader had to tap it twice. The invisible sheet no longer takes the tap: the menu closes from the press itself and the tap lands where it was aimed. This covers the location chooser, the script menu, the house date field, the month and year pickers and the place field on the tithi sheet. The sheets that dim the screen behind them are unchanged, since a dimmed sheet is meant to be closed before anything else is touched.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Fixed</span><h3>The place list on the tithi sheet is no longer cut off</h3></div>
+      <p>On a narrow phone the search box inside the place dropdown was wider than the dropdown, so the browser slid the whole panel sideways to show it and the town names lost their first letters. The search box now takes the width it is given, and the panel opens at a readable width against the right edge of the field.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Changed</span><h3>Add a tithi from either tab</h3></div>
+      <p>The + that adds a tithi appeared only on the important tithis tab. It now sits on the line of the tabs themselves, so it is there whichever tab is open.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="tag tag-fix">Changed</span><h3>Fewer words on the tithi sheet</h3></div>
+      <p>Three paragraphs of explanation stood between the date and the tithi it yields, and most of what they said the reader already knew. Each is now one short line: where the tithi is read from, how to change it, and what the sign of a latitude means.</p>
+    </div>
+    <div class="entry">
       <div class="entry-head"><span class="tag tag-fix">Changed</span><h3>Headings and subtitles follow the width of the screen</h3></div>
       <p>Headings and subtitles were set at a fixed size, so on a narrow phone a long Telugu name broke across three lines or pushed past the card it sat in. Fifty-two of them now take their size from the screen: at 390 points and wider they keep the size they were designed at, and below that they shrink with the screen. Tile names and the title bands, which already had their own sizing, are left alone.</p>
     </div>

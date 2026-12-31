@@ -46,6 +46,7 @@ function CalendarView({ go, lang = "deva" }) {
   const [lens, setLensRaw] = useCS(calLens);
   const setLens = (v) => { calLens = v; setLensRaw(v); };
   const [pickerOpen, setPickerOpen] = useCS(false);
+  useTapAway(pickerOpen, () => setPickerOpen(false));
   const [pickYear, setPickYear] = useCS(() => today.getFullYear());
   const [yearOpen, setYearOpen] = useCS(false);
   const yearListRef = useCR(null);
@@ -426,7 +427,7 @@ function CalendarView({ go, lang = "deva" }) {
       <div className="cal-month">{/* the month, small and to one side under మా తిథులు */}
       <div className="cal-nav">
         <button className="icon-btn" onClick={() => step(-1)} aria-label={window.STUTI_L.a("aPrevMonth")}><Icon name="prev" size={20} /></button>
-        <button className="cal-nav-title display" onClick={() => { setPickYear(cursor.y); setPickerOpen(o => !o); }} aria-expanded={pickerOpen}>
+        <button className="cal-nav-title display" data-popover onClick={() => { setPickYear(cursor.y); setPickerOpen(o => !o); }} aria-expanded={pickerOpen}>
           {monthTitle} <Icon name="chev" size={16} />
         </button>
         <button className="icon-btn" onClick={() => step(1)} aria-label={window.STUTI_L.a("aNextMonth")}><Icon name="next" size={20} /></button>
@@ -434,7 +435,7 @@ function CalendarView({ go, lang = "deva" }) {
 
       {pickerOpen && (<React.Fragment>
         <div className="cal-picker-scrim" onClick={() => setPickerOpen(false)} />{/* a tap anywhere else closes it */}
-        <div className="cal-picker">
+        <div className="cal-picker" data-popover>
           <button className="icon-btn cal-picker-close" onClick={() => setPickerOpen(false)} aria-label={window.STUTI_L.a("aClose")}><Icon name="close" size={16} /></button>
           {/* month and year each scroll on their own (user, 30 Dec 2026) */}
           <div className="cal-wheels" ref={yearListRef}>
@@ -594,10 +595,14 @@ function CalendarView({ go, lang = "deva" }) {
 
       {lens === "tithis" && (
         <React.Fragment>
+          <div className="cal-mytabs-row">
           <div className="cal-mytabs fsel fsel-printed" role="tablist"><div className="fsel-track"><div className="fsel-inner">
             <button role="tab" aria-selected={myTab === "month"} className={"fsel-item" + (myTab === "month" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("month")}>{lang === "telugu" ? "ఈ నెల తిథులు" : lang === "deva" ? "इस मास की तिथियाँ" : "This month"}</button>
             <button role="tab" aria-selected={myTab === "mine"} className={"fsel-item" + (myTab === "mine" ? " on" : "")} style={{ fontFamily: calFont(lang) }} onClick={() => setMyTab("mine")}>{lang === "telugu" ? "ముఖ్య తిథులు" : lang === "deva" ? "मुख्य तिथियाँ" : "Important tithis"}</button>
           </div></div></div>
+          {/* add a tithi: the same + on both tabs (user, 31 Dec 2026) */}
+          <button className="tt-add-tile" onClick={() => setTithiSheet({})} aria-label={window.ttT("add", lang)}><Icon name="plus" size={20} /></button>
+          </div>
           {myTab === "day" && <section className="cal-detail">
             <div className="cal-detail-head">
               <div className="cal-detail-headbody">

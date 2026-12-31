@@ -66,8 +66,9 @@ function HouseDate({ value, onChange, lang, min, max, ariaLabel }) {
   const step = (n) => setCursor((c) => { const d = new Date(c.y, c.m + n, 1); return { y: d.getFullYear(), m: d.getMonth() }; });
   const choose = (date) => { onChange(dpKey(date)); setOpen(false); };
 
+  useTapAway(open, () => { setOpen(false); setYearOpen(false); });
   return (
-    <div className={"hd" + (open ? " open" : "")}>
+    <div className={"hd" + (open ? " open" : "")} data-popover>
       <button type="button" className={"hd-face" + (sel ? "" : " is-empty")} aria-label={ariaLabel || faceLabel}
         aria-expanded={open} onClick={() => { if (!open && sel) setCursor({ y: sel.getFullYear(), m: sel.getMonth() }); setOpen((o) => !o); }}>
         <span className="hd-face-date">{faceLabel}</span>

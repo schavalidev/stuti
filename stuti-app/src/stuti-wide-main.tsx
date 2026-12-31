@@ -2,6 +2,7 @@ import { DeityView, ReaderView } from "./stuti-reader";
 import { DeityTile, FavButton, Flame, Icon, Seal, deityStyle } from "./stuti-icons";
 import ReactDOM from "react-dom/client";
 import React from "react";
+import { useTapAway } from "./stuti-picker";
 import { AccountView } from "./stuti-account-cloud";
 import { CalendarView } from "./stuti-calendar";
 import { STUTI } from "./stuti-data";
@@ -304,8 +305,9 @@ const READ_SCRIPTS = [
 function LangPicker({ lang, setLang, align }) {
   const [open, setOpen] = useStateM(false);
   const cur = READ_SCRIPTS.find(s => s.k === lang) || READ_SCRIPTS[0];
+  useTapAway(open, () => setOpen(false));
   return (
-    <div className={"langpick" + (open ? " open" : "")}>
+    <div className={"langpick" + (open ? " open" : "")} data-popover>
       <button className="langpick-btn" onClick={() => setOpen(o => !o)}
         aria-haspopup="listbox" aria-expanded={open} aria-label="Reading script">
         {/* the chosen script names itself; a globe in front of తెలుగు says nothing

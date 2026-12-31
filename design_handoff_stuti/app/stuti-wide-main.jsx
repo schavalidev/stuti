@@ -275,8 +275,9 @@ const READ_SCRIPTS = [
 function LangPicker({ lang, setLang, align }) {
   const [open, setOpen] = useStateM(false);
   const cur = READ_SCRIPTS.find(s => s.k === lang) || READ_SCRIPTS[0];
+  useTapAway(open, () => setOpen(false));
   return (
-    <div className={"langpick" + (open ? " open" : "")}>
+    <div className={"langpick" + (open ? " open" : "")} data-popover>
       <button className="langpick-btn" onClick={() => setOpen(o => !o)}
         aria-haspopup="listbox" aria-expanded={open} aria-label="Reading script">
         {/* the chosen script names itself; a globe in front of తెలుగు says nothing

@@ -141,9 +141,10 @@ function LocationControl({ compass }) {
     return () => { live = false; clearTimeout(t); };
   }, [qf]);
   const pickPlace = (p) => { window.STUTI_LOC.pick(p); setQ(""); setOpen(false); };
+  useTapAway(open, () => { setOpen(false); setQ(""); });
 
   return (
-    <div className={"locctl" + (open ? " open" : "")}>
+    <div className={"locctl" + (open ? " open" : "")} data-popover>
       {compass && window.CompassDial && <window.CompassDial loc={loc} lang={(() => { try { return localStorage.getItem("stuti-lang") || "roman"; } catch (e) { return "roman"; } })()} />}
       <button className="loc-chip" onClick={() => setOpen(o => !o)} aria-haspopup="listbox" aria-expanded={open}>
         {loc.city}

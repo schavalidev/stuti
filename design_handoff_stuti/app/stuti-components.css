@@ -74,7 +74,7 @@ i, em, cite, var, dfn, address { font-style: normal; }
 }
 .langpick.open .langpick-btn, .langpick-btn:hover { border-color: color-mix(in oklab, var(--accent) 40%, transparent); color: var(--accent-ink); }
 .langpick-cur { line-height: 1; }
-.langpick-scrim { position: fixed; inset: 0; z-index: 60; }
+.langpick-scrim { position: fixed; inset: 0; z-index: 60; pointer-events: none; }
 /* no caption: three script names are self-evidently a choice of script, and a
    heading over them was the tallest thing in a menu meant to be compact */
 .langpick-menu {
@@ -229,7 +229,7 @@ i, em, cite, var, dfn, address { font-style: normal; }
 .cp-prad-done{padding:8px 0 0;font-size:0.9375rem;font-weight:600;color:var(--accent-ink)}
 .cp-prad-on{width:100%;min-height:46px;margin-top:4px;border-radius: 10px;background:var(--accent-soft);border:1px solid transparent;color:var(--accent-ink);font-size:0.9375rem;font-weight:600}
 .cp-prad-say{padding:8px 0 2px;font-size:0.8125rem;line-height:1.45;color:var(--ink-faint);text-wrap:pretty}
-.loc-scrim { position: fixed; inset: 0; z-index: 39; }
+.loc-scrim { position: fixed; inset: 0; z-index: 39; pointer-events: none; }
 .locctl .loc-menu {
   position: absolute; top: calc(100% + 8px); right: 0; z-index: 40;
   width: min(240px, 72vw); margin-top: 0; box-shadow: var(--shadow);
@@ -432,7 +432,7 @@ i, em, cite, var, dfn, address { font-style: normal; }
 .cal-picker-y { font-family: var(--font-display); font-size: 1.125rem; color: var(--ink); min-width: 88px; text-align: center; font-variant-numeric: tabular-nums; }
 .cal-yearpick { position: relative; }
 .cal-picker-y-btn { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-display); font-size: 1.0625rem; color: var(--ink); background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; min-width: 100px; justify-content: center; font-variant-numeric: tabular-nums; }
-.cal-yearpick-scrim { position: fixed; inset: 0; z-index: 60; }
+.cal-yearpick-scrim { position: fixed; inset: 0; z-index: 60; pointer-events: none; }
 .cal-yearpick-list { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 61; width: auto; min-width: 84px; max-height: 200px; overflow-y: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 4px; display: flex; flex-direction: column; gap: 1px; }
 .cal-yearpick-opt { padding: 6px 14px; border-radius: 7px; font-size: 0.875rem; color: var(--ink); text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .cal-yearpick-opt:hover { background: var(--surface-2); }
@@ -1347,16 +1347,17 @@ select.sk-input {
 .tt-place{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:0 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--bg);color:var(--ink);font-family:var(--font-ui);font-size:.8125rem;text-align:left}
 .tt-place svg{flex:none;color:var(--ink-faint)}
 .tt-placewrap{position:relative}
-.tt-placescrim{position:fixed;inset:0;z-index:60}
-.tt-placebox-float{position:absolute;top:0;left:0;right:0;z-index:61;display:flex;flex-direction:column;max-height:min(58vh,340px);box-shadow:0 18px 40px -14px rgba(0,0,0,.28),0 2px 8px rgba(0,0,0,.06)}
+.tt-placescrim{position:fixed;inset:0;z-index:60;pointer-events:none}
+.tt-placebox-float{position:absolute;top:0;left:auto;right:0;z-index:61;display:flex;flex-direction:column;min-width:min(264px,calc(100vw - 32px));max-height:min(58vh,340px);box-shadow:0 18px 40px -14px rgba(0,0,0,.28),0 2px 8px rgba(0,0,0,.06)}
 .tt-placecap{padding:8px 12px 4px;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink-faint);background:var(--surface-2)}
 .tt-placebox{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--bg);overflow:hidden}
-.tt-placesearch{display:flex;align-items:center;gap:8px;padding:0 12px;min-height:48px;border-bottom:1px solid var(--line-2);color:var(--ink-faint)}
-.tt-placesearch input{flex:1;border:0;background:none;font-family:var(--font-ui);font-size:.8125rem;color:var(--ink);outline:none}
-.tt-placelist{max-height:230px;overflow-y:auto}
+.tt-placesearch{display:flex;align-items:center;gap:8px;padding:0 12px;min-width:0;min-height:48px;border-bottom:1px solid var(--line-2);color:var(--ink-faint)}
+.tt-placesearch input{flex:1;min-width:0;width:100%;border:0;background:none;font-family:var(--font-ui);font-size:.8125rem;color:var(--ink);outline:none}
+.tt-placelist{max-height:230px;overflow-y:auto;overflow-x:hidden}
 .tt-placebox-float .tt-placelist{flex:1;min-height:0;max-height:none;overscroll-behavior:contain}
-.tt-placerow{display:flex;flex-direction:column;align-items:flex-start;gap:1px;width:100%;padding:8px 12px;text-align:left;border-bottom:1px solid var(--line-2);color:var(--ink);font-size:.8125rem}
+.tt-placerow{display:flex;flex-direction:column;align-items:flex-start;gap:1px;width:100%;min-width:0;padding:8px 12px;text-align:left;border-bottom:1px solid var(--line-2);color:var(--ink);font-size:.8125rem}
 .tt-placerow small{color:var(--ink-faint);font-size:.6875rem}
+.tt-placerow span,.tt-placerow small{max-width:100%;overflow-wrap:break-word}
 .tt-placerow.on{background:var(--accent-soft);color:var(--accent-ink)}
 .tt-placecustom{background:var(--surface-2)}
 .tt-placecustom span{color:var(--accent-ink)}
@@ -2840,7 +2841,7 @@ input:is([type="date"],[type="time"],[type="month"],[type="datetime-local"]) { a
 .hd-face{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:46px;padding:8px 14px;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-family:var(--font-ui);font-size:0.9375rem;text-align:left;cursor:pointer}
 .hd-face.is-empty{color:var(--ink-faint)}
 .hd-face-tithi{font-size:0.75rem;color:var(--ink-soft)}
-.hd-scrim{position:fixed;inset:0;z-index:var(--z-pop,45)}
+.hd-scrim{position:fixed;inset:0;z-index:var(--z-pop,45);pointer-events:none}
 .hd.open{z-index:calc(var(--z-pop,45) + 1)}
 .hd-pop{position:absolute;top:calc(100% + 8px);left:0;z-index:calc(var(--z-pop,45) + 2);width:min(320px,86vw);padding:10px 4px 6px;border-radius:18px;border:1px solid var(--line);background:var(--surface-2);box-shadow:var(--shadow)}
 .hd-nav{padding:0 10px 10px}

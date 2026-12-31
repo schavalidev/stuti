@@ -5,6 +5,26 @@
    ============================================================ */
 const { useState: useStateSel, useEffect: useEffectSel } = React;
 
+/* A popover's scrim used to eat the next tap: you closed the dropdown with one
+   tap and had to aim again. The transparent scrims now let the tap through
+   (pointer-events:none) and the popover closes from here, so the tap lands on
+   the field you were aiming at. Everything the popover owns — its panel and the
+   field that opens it — sits inside an element marked data-popover. */
+function useTapAway(open, close) {
+  const ref = React.useRef(close);
+  ref.current = close;
+  React.useEffect(() => {
+    if (!open) return;
+    const onDown = (e) => {
+      const t = e.target;
+      if (t && t.closest && t.closest("[data-popover]")) return;
+      ref.current();
+    };
+    document.addEventListener("pointerdown", onDown, true);
+    return () => document.removeEventListener("pointerdown", onDown, true);
+  }, [open]);
+}
+
 function Picker({ value, options, onChange, placeholder, font, id, ariaLabel, searchable }) {
   const [open, setOpen] = useStateSel(false);
   const [q, setQ] = useStateSel("");

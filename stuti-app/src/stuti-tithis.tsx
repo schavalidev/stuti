@@ -6,7 +6,7 @@ import { Icon } from "./stuti-icons";
 import { DayPick } from "./stuti-japa";
 import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
 import { useLoc } from "./stuti-panchanga";
-import { OverlayPortal } from "./stuti-picker";
+import { OverlayPortal, useTapAway } from "./stuti-picker";
 import { STUTI_TITHIS } from "./stuti-tithis-core";
 import { STUTI_BACKSTOP } from "./stuti-backstop";
 import { STUTI_TRANSLIT } from "./stuti-translit";
@@ -37,7 +37,7 @@ const TT = {
   nmDeva:   { roman: "In Hindi", deva: "हिन्दी में", telugu: "హిందీలో" },
   nmTel:    { roman: "In Telugu", deva: "तेलुगु में", telugu: "తెలుగులో" },
   fromDate: { roman: "The date you remember", deva: "जो तारीख़ याद है", telugu: "మీకు గుర్తున్న తేదీ" },
-  fromNote: { roman: "The pañcāṅga reads the tithi off it. Adjust below if the family keeps it differently.", deva: "पञ्चाङ्ग इसी से तिथि निकालता है। अगर आपका परिवार कोई और तिथि मानता है, तो नीचे बदल लें।", telugu: "ఈ తేదీని బట్టి పంచాంగం తిథిని తీస్తుంది. మీ ఇంట్లో వేరే రోజు పాటిస్తే కింద మార్చుకోండి." },
+  fromNote: { roman: "Change it below if the family keeps another day.", deva: "परिवार कोई और दिन मानता हो तो नीचे बदल लें।", telugu: "మీ ఇంట్లో వేరే రోజు పాటిస్తే కింద మార్చుకోండి." },
   adhika:   { roman: "That date fell in an adhika māsa; the nija month is used.", deva: "वह तारीख़ अधिक मास में पड़ी थी, इसलिए निज मास लिया गया है।", telugu: "ఆ తేదీ అధిక మాసంలో పడింది, అందుకే నిజ మాసాన్ని తీసుకున్నాము." },
   rule:     { roman: "Kept on", deva: "तिथि", telugu: "తిథి" },
   masa:     { roman: "Māsa", deva: "मास", telugu: "మాసం" },
@@ -59,7 +59,7 @@ const TT = {
   placeCustomSub: { roman: "Enter its latitude and longitude", deva: "अक्षांश और देशांतर भरें", telugu: "అక్షాంశం, రేఖాంశం ఇవ్వండి" },
   latLabel: { roman: "Latitude", deva: "अक्षांश", telugu: "అక్షాంశం" },
   lonLabel: { roman: "Longitude", deva: "देशांतर", telugu: "రేఖాంశం" },
-  coordNote: { roman: "North and east positive. The zone is taken from the nearest listed city — accurate anywhere the clock is the same.", deva: "उत्तर और पूर्व को धन (+) में लिखें। समय-क्षेत्र सूची के सबसे पास वाले शहर से लिया जाता है।", telugu: "ఉత్తరం, తూర్పు దిక్కులు ధన సంఖ్యలు. సమయ మండలాన్ని దగ్గరలో ఉన్న నగరం నుంచి తీసుకుంటాము." },
+  coordNote: { roman: "North and east positive. The zone comes from the nearest city.", deva: "उत्तर और पूर्व धन (+) में। समय-क्षेत्र पास के शहर से लिया जाता है।", telugu: "ఉత్తరం, తూర్పు ధన సంఖ్యలు. సమయ మండలం దగ్గరి నగరం నుంచి తీసుకుంటాము." },
   placeNone: { roman: "No city by that name.", deva: "उस नाम का कोई शहर नहीं।", telugu: "ఆ పేరుతో నగరం లేదు." },
   atTime:   { roman: "At what hour", deva: "किस समय", telugu: "ఏ సమయంలో" },
   atTimeNote:{ roman: "Śrāddha is named by the tithi running at the moment of death — after nightfall that is often already the next tithi. Leave it blank and the day's sunrise tithi is used.", deva: "श्राद्ध उस तिथि से तय होता है जो देहान्त के समय चल रही थी। रात के बाद का समय हो तो अक्सर वह अगली तिथि होती है। यह खाली छोड़ेंगे तो सूर्योदय की तिथि ली जाएगी।", telugu: "మరణించిన క్షణంలో ఏ తిథి నడుస్తోందో దాన్ని బట్టే శ్రాద్ధం చేస్తారు; రాత్రి పొద్దుపోయాక అయితే చాలాసార్లు అది తరువాతి తిథి అవుతుంది. ఖాళీగా వదిలితే సూర్యోదయ తిథిని తీసుకుంటాము." },
@@ -72,7 +72,7 @@ const TT = {
   optional: { roman: "optional", deva: "वैकल्पिक", telugu: "ఐచ్ఛికం" },
   hh:       { roman: "Hour", deva: "घंटा", telugu: "గంట" },
   mm:       { roman: "Minute", deva: "मिनट", telugu: "నిమిషం" },
-  placeNote:{ roman: "The tithi is read at that place's sunrise — a birth abroad can fall on a different tithi than it would here.", deva: "तिथि उसी जगह के सूर्योदय से देखी जाती है। इसलिए विदेश में हुए जन्म की तिथि यहाँ की तिथि से अलग हो सकती है।", telugu: "పుట్టిన ఊరిలో సూర్యోదయం ఎప్పుడో దాన్ని బట్టి తిథి లెక్కిస్తాము; విదేశంలో పుట్టి ఉంటే ఇక్కడి తిథికి కొంచెం తేడా రావచ్చు." },
+  placeNote:{ roman: "The tithi is read at that place's sunrise.", deva: "तिथि उसी जगह के सूर्योदय से देखी जाती है।", telugu: "ఆ ఊరి సూర్యోదయాన్ని బట్టి తిథి లెక్కిస్తాము." },
   shraddhaNote: { roman: "A śrāddha follows the tithi at aparāhṇa, so the day can differ from the sunrise tithi by one.", deva: "श्राद्ध दोपहर बाद की तिथि से रखा जाता है, इसलिए उसका दिन सूर्योदय वाली तिथि से एक दिन अलग हो सकता है।", telugu: "శ్రాద్ధం మధ్యాహ్నం తరువాత (అపరాహ్ణంలో) ఉన్న తిథిని బట్టి చేస్తారు; అందుకే సూర్యోదయ తిథితో పోలిస్తే ఒక రోజు తేడా రావచ్చు." },
 };
 const ttT = (k, lang) => (TT[k] || {})[lang === "telugu" ? "telugu" : lang === "deva" ? "deva" : "roman"] || (TT[k] || {}).roman || k;
@@ -112,9 +112,10 @@ function PlaceField({ locs, value, onChange, onPick, customLabel, lang }) {
     return () => { live = false; clearTimeout(t); };
   }, [needle, open]);
   const close = () => { setOpen(false); setQ(""); };
+  useTapAway(open, close);
   return (
-    <div className="tt-placewrap">
-      <button type="button" className="tt-place" onClick={() => { setQ(""); setOpen(true); }}>
+    <div className="tt-placewrap" data-popover>
+      <button type="button" className="tt-place" onClick={() => { if (open) close(); else { setQ(""); setOpen(true); } }}>
         <span>{label}</span><Icon name="search" size={15} />
       </button>
       {open && (
@@ -420,8 +421,6 @@ function MyTithisCard({ lang = "deva", onJump }) {
   const rows = T.list().map((r) => { const v = T.asVrata(r); let d = null; try { d = V.nextDate(v); } catch (e) {} return { r, v, d, away: d ? V.daysAway(d) : null }; }).sort((a, b) => (a.d || 0) - (b.d || 0));
   return (
     <React.Fragment>
-    {/* add sits outside the card as a small + tile (user, 30 Dec 2026) */}
-    <button className="tt-add-tile" onClick={() => setSheet({})} aria-label={ttT("add", lang)}><Icon name="plus" size={22} /></button>
     <section className="tt-card" data-private>
       <div className="tt-head">
         <div className="eyebrow" style={{ color: "var(--accent-ink)" }}>{ttT("cap", lang)}</div>
