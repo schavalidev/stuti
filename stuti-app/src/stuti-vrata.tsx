@@ -634,19 +634,21 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   const away = date ? V.daysAway(date) : null;
   const font = vFont(lang);
   const vLbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
-  /* a tarpaṇa rite has no kathā and no prāśastya screen: the story and the
-     kriyā indexes carry nothing for it, and what it is was said on the card
-     that opened it (user, 31 Dec 2026) */
+  /* a tarpaṇa rite shows the rite and nothing around it: no kathā (the story
+     and kriyā indexes carry nothing for any of them), no prāśastyam, no
+     vidhānam and no dinakramam — one household’s worked prayoga is not the procedure, and the
+     screen’s own stotra links carry the tarpaṇa vidhi text (user, 31 Dec 2026).
+     The data stays in stuti-tarpana.ts; only the tab is withheld. */
   const isTarp = !!(v && v.kind === "tarpana");
   const vTabs = !v ? [] : [
     !isTarp && ["katha", vLbl("Katha", "कथा", "కథ")],
     v.samagri && ["samagri", L.t("samagri", lang)],
     v.patri && ["patri", L.t("patri", lang)],
-    v.vidhi && ["vidhi", L.t("vidhi", lang)],
+    v.vidhi && !isTarp && ["vidhi", L.t("vidhi", lang)],
     v.sankalpas && ["sankalpas", L.t("sankalpas", lang)],
     v.recipients && ["recipients", L.t("recipients", lang)],
     v.significance && !isTarp && ["significance", L.t("significance", lang)],
-    v.timeline && ["timeline", L.t("howTheDayRuns", lang)],
+    v.timeline && !isTarp && ["timeline", L.t("howTheDayRuns", lang)],
     v.naivedya && ["naivedya", L.t("naivedya", lang)],
     (v.dos || v.donts) && ["rules", vLbl("Niyama", "नियम", "నియమం")],
   ].filter(Boolean);
