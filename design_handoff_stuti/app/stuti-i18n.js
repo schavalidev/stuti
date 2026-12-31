@@ -378,7 +378,7 @@ window.STUTI_L = (function () {
     danaLampNoName: { roman: "Without a name", deva: "नाम रहित", telugu: "పేరు లేకుండా" },
     danaPreviewNote:{ roman: "This is only a preview — no money was taken; you lit this lamp yourself.", deva: "यह सिर्फ़ प्रीव्यू है, कोई पैसा नहीं लिया गया। यह दीप आपने ख़ुद जलाया है।", telugu: "ఇది ప్రివ్యూ మాత్రమే, మేము డబ్బు తీసుకోలేదు. ఈ దీపం మీరే వెలిగించారు." },
     danaPreviewShort:{ roman: "a preview lamp", deva: "पूर्वावलोकन दीप", telugu: "ప్రివ్యూ దీపం" },
-    danaPutOut:     { roman: "Put the lamp out", deva: "दीप बुझा दें", telugu: "దీపం ఆపు" },
+    danaPutOut:     { roman: "Put the lamp out", deva: "दीप बुझा दें", telugu: "దీపం ఆర్పండి" },
     danaRowAsk:     { roman: "Support this work", deva: "इस कार्य को सहयोग दें", telugu: "ఈ యాప్‌కు సహాయం చేయండి" },
     danaRowSub:     { roman: "Nothing is withheld — a lamp, if you can", deva: "सब मुफ़्त — हो सके तो दक्षिणा दें", telugu: "అన్నీ ఉచితం — వీలైతే దక్షిణ ఇవ్వండి" },
     danaRowLit:     { roman: "Your lamp", deva: "आपका दीप", telugu: "మీ దీపం" },
