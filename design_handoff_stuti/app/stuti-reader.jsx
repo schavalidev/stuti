@@ -376,6 +376,9 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
   useEffect(() => { setForm(defaultForm === "principal" ? principal : "all"); }, [defaultForm, deity.id]);
 
   const indexFont = scriptFontFor(lang);
+  /* the lit texts are listed above the index, so the page must re-render
+     when a diya is lit or put out anywhere on it (user, 31 Dec 2026) */
+  const favs = useFavs();
   /* a shelf can run to forty texts: the field narrows it by name in any script,
      so a reader who arrives with a title in mind need not scroll the genres */
   const [q, setQ] = useState("");
@@ -406,6 +409,12 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
      in order), then texts with their own verses before catalogue-only ones */
   groups.forEach(g => g.rows.sort((a, b) =>
     ((a.sort == null ? 1e9 : a.sort) - (b.sort == null ? 1e9 : b.sort)) || ((a.catalog ? 1 : 0) - (b.catalog ? 1 : 0))));
+
+  /* the texts this reader has lit, taken in the index's own order so the
+     short list reads as an extract of the page, not a second arrangement */
+  const LIT_KEY = "__lit";
+  const lit = [];
+  groups.forEach(g => g.rows.forEach(h => { if (!h.catalog && favs.has(h.id)) lit.push(h); }));
 
   const section = t => {
     const lab = (LIB && LIB.TYPE_LABELS && LIB.TYPE_LABELS[t]) || null;
@@ -456,8 +465,8 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
   });
 
   let n = 0;
-  const entry = (h) => {
-    const no = folio(++n);
+  const entry = (h, bare) => {
+    const no = bare ? null : folio(++n);
     const soon = h.catalog && !PAR_TILE[h.title];
     const cfgParts = !soon && !PAR_TILE[h.title] && hymnParts(h);
     const sibs = (window.STUTI_LIB && window.STUTI_LIB.siblingsOf) ? window.STUTI_LIB.siblingsOf(h) : [];
@@ -465,7 +474,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       <div key={h.id} className={"gs-en-wrap" + ((cfgParts || sibs.length) ? " has-sub" : "")}>
         <div className={"gs-en" + (soon ? " soon" : "")}>
           <button className="gs-main" onClick={() => PAR_TILE[h.title] ? go("browse", { libSub: { kind: "parayana", key: PAR_TILE[h.title], returnTo: { view: "deity", params: { deity: deity.id, from: "browse" } } } }) : go("reader", { hymn: h.id, deity: deity.id, from: "deity", ret: backView })}>
-            <span className="gs-no" style={{ fontFamily: indexFont }}>{no}</span>
+            {no ? <span className="gs-no" style={{ fontFamily: indexFont }}>{no}</span> : <span className="gs-no" aria-hidden="true" />}
             <span className="gs-ti">
               <span className="gs-d" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[0]}</span>{titleParts(hymnTitle(h, lang))[1] && <span className="gs-sk" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[1]}</span>}
             </span>
@@ -555,6 +564,19 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         </div>
       ) : (
         <div className="gs-ix">
+          {/* what the reader has already taken up, in the index's own order,
+             above the granthasūcī and outside its numbering (user, 31 Dec 2026) */}
+          {genre === "all" && lit.length > 0 && (
+            <React.Fragment>
+              <button className={"gs-sec gs-sec-btn gs-sec-lit" + (folded.has(LIT_KEY) ? " shut" : "")}
+                onClick={() => toggleFold(LIT_KEY)} aria-expanded={!folded.has(LIT_KEY)}>
+                <span className="gs-sec-caret" aria-hidden="true" />
+                <span className="gs-sec-name">{L.t("yoursLit", lang)}</span>
+                <span className="gs-sec-n">{L.works(lit)}</span>
+              </button>
+              {!folded.has(LIT_KEY) && lit.map(h => entry(h, true))}
+            </React.Fragment>
+          )}
           {groups.map(g => {
             const s = section(g.type);
             const shut = folded.has(g.type);

@@ -15,6 +15,7 @@ export const STUTI_L = (function () {
     allDeities:  { roman: "All Devas",  deva: "सभी देव",       telugu: "అన్ని దేవతలు" },
     seeAll:      { roman: "See all",      deva: "सब देखें",       telugu: "అన్నీ చూడండి" },
     otherRecensions: { roman: "Other recensions", deva: "अन्य पाठान्तर", telugu: "ఇతర పాఠాంతరాలు" },
+    yoursLit:        { roman: "Yours",            deva: "आपके",          telugu: "మీవి" },
     allLanguages:    { roman: "All languages",    deva: "सभी भाषाएँ",    telugu: "అన్ని భాషలు" },
     reciteTo:    { roman: "Recite to",    deva: "किसे स्तुति करें", telugu: "ఎవరిని స్తుతించాలి" },
     deities:     { roman: "Devas",      deva: "देवता",          telugu: "దేవతలు" },
