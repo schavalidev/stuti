@@ -1555,3 +1555,26 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .lens-pad:has(.vr-tabbar) .vr-sect:not(.vr-rules) > .eyebrow:first-child:not(.vr-strip),
 .lens-pad:has(.vr-tabbar) .sam-head > .eyebrow:not(.vr-strip) { display: none; }
 .lens-pad .vr-sect > .eyebrow.vr-strip { display: block !important; }
+
+/* a festival page wears the same band as a nomu page: the hārati medallion at the
+   right end, the name at the left and the day's rule at the right, and no card
+   corner beside the circle (user, 31 Dec 2026, S151) */
+.view .vr-hero.parva-head .deity-hero-text { text-align: left !important; }
+.view .vr-hero.parva-head .deity-hero-epithet { width: auto !important; max-width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; text-align: right !important; }
+.view .vr-hero.parva-head .nomu-seal { width: 118px !important; height: 118px !important; flex: 0 0 118px !important; }
+.view .vr-hero.parva-head .deity-hero-row::before { right: 58px !important; border-top-right-radius: 0 !important; border-bottom-right-radius: 0 !important; border-right: 0 !important; }
+
+/* a festival page wears the same band as a nomu page: the hārati medallion at the
+   right end, the name at the left and the day's rule at the right, and no card
+   corner beside the circle (user, 31 Dec 2026, S151) */
+.view .vr-hero.parva-head .deity-hero-text { text-align: left !important; }
+.view .vr-hero.parva-head .deity-hero-epithet { width: auto !important; max-width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; text-align: right !important; }
+.view .vr-hero.parva-head .nomu-seal { width: 118px !important; height: 118px !important; flex: 0 0 118px !important; }
+.view .vr-hero.parva-head .deity-hero-row::before { right: 58px !important; border-top-right-radius: 0 !important; border-bottom-right-radius: 0 !important; border-right: 0 !important; }
+
+/* the date is read as three lines, not stamped in a circle: a rule under the
+   month and a rule over the weekday hold the day between them (user, 31 Dec 2026, S151) */
+.vr-medal-disc { width: auto !important; height: auto !important; min-width: 78px; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; gap: 0 !important; }
+.vr-medal-m { border-bottom: 1px solid currentColor; padding-bottom: 3px; width: 100%; }
+.vr-medal-y { border-top: 1px solid currentColor; padding-top: 3px; width: 100%; }
+.vr-medal-m, .vr-medal-y { max-width: none !important; }

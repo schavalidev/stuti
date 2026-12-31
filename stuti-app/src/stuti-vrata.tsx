@@ -576,6 +576,17 @@ function ParvaKriya({ v, lang, font }) {
   );
 }
 
+/* A parva's medallion is the hārati plate its own shelf carries, not a deity
+   seal: the day belongs to the whole house (user, 31 Dec 2026) */
+function ParvaSeal({ size = 118 }) {
+  return (
+    <div className="seal nomu-seal" style={{ width: size, height: size }}>
+      <img className="seal-emblem seal-emblem--day" src="emblems/harathi-inkday.png" alt="" draggable="false" />
+      <img className="seal-emblem seal-emblem--night" src="emblems/harathi-inknight.png" alt="" draggable="false" />
+    </div>
+  );
+}
+
 /* ---------------- the guide ---------------- */
 function VrataDetail({ vrataId, go, lang, onBack }) {
   const S = STUTI, L = STUTI_L, V = STUTI_VRATA;
@@ -583,6 +594,7 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   const v = V.lookup ? V.lookup(vrataId) : V.byId[vrataId];
   if (!v) return null;
   const d = S.deityById[v.deity];
+  const isParva = !vIsVratam(v);
   const date = V.nextDate(v);
   const away = date ? V.daysAway(date) : null;
   const font = vFont(lang);
@@ -609,11 +621,11 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   return (
     <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
       <div className="lens-pad">
-        <header className="vr-hero">
+        <header className={"vr-hero" + (isParva ? " parva-head" : "")}>
           {/* back at the page's left, before the medallion; the band as it was (user, 31 Dec 2026) */}
           <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
-            <Seal d={d} size={56} />
+            {isParva ? <ParvaSeal /> : <Seal d={d} size={56} />}
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{vp3(v.name, lang)}</h1>
               <div className="deity-hero-epithet">{vp3(vRule(v), lang)}</div>
