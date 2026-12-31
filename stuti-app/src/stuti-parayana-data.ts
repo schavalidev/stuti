@@ -109,7 +109,7 @@ export const STUTI_PARAYANA = (function () {
         { roman: "Half an hour a day, the same hour, for as long as the vow runs — that is the whole of it. Most houses keep it for a maṇḍala of forty-eight days, or on every Ekādaśī and Saturday, and a good number simply never stop.", deva: "रोज़ आधा घण्टा, उसी समय पर, जब तक संकल्प चले। अक्सर अड़तालीस दिन का मण्डल होता है, या हर एकादशी और शनिवार को पाठ होता है। बहुत से लोग तो इसे कभी नहीं छोड़ते।", tel: "రోజుకు అరగంట, అదే వేళకు చదువుతారు. సంకల్పం ఉన్నంత కాలం కొనసాగిస్తారు. చాలా ఇళ్లలో నలభై ఎనిమిది రోజుల మండలంగా చేస్తారు. కొందరు ప్రతి ఏకాదశి, శనివారం చదువుతారు. కొందరు అసలు ఆపరు." },
       ],
       schedules: [
-        { span: { roman: "A maṇḍala — 48 days", deva: "मण्डल — ४८ दिन", tel: "మండలం — 48 రోజులు" }, how: { roman: "Once a day without a break; a missed day restarts the count in strict houses.", deva: "रोज़ एक बार, बिना कोई दिन छोड़े। कड़ी परम्परा में अगर कोई दिन छूट जाये, तो गिनती फिर से शुरू होती है।", tel: "రోజుకు ఒకసారి, మానకుండా చదువుతారు. నియమంగా చేసే ఇళ్లలో ఒక రోజు తప్పితే లెక్క మళ్లీ మొదటి నుంచి మొదలుపెడతారు." } },
+        { span: { roman: "A maṇḍala — 48 days", deva: "मण्डल — ४८ दिन", tel: "48 రోజుల మండలం" }, how: { roman: "Once a day without a break; a missed day restarts the count in strict houses.", deva: "रोज़ एक बार, बिना कोई दिन छोड़े। कड़ी परम्परा में अगर कोई दिन छूट जाये, तो गिनती फिर से शुरू होती है।", tel: "రోజుకు ఒకసారి, మానకుండా చదువుతారు. నియమంగా చేసే ఇళ్లలో ఒక రోజు తప్పితే లెక్క మళ్లీ మొదటి నుంచి మొదలుపెడతారు." } },
         { span: { roman: "Ekādaśī and Saturday", deva: "एकादशी और शनिवार", tel: "ఏకాదశి, శనివారం" }, how: { roman: "The lighter keeping — once each fortnight, on Ekādaśī, and once each week, on Saturday.", deva: "आसान तरीका यह है कि हर पक्ष में एक बार एकादशी को, और हर हफ़्ते में एक बार शनिवार को पढ़ें।", tel: "తేలికగా చేయాలంటే, ప్రతి ఏకాదశి నాడు, ప్రతి శనివారం నాడు ఒకసారి చదువుతారు." } },
       ],
       when: { roman: "Begun on Ekādaśī, Vaikuṇṭha Ekādaśī above all.", deva: "एकादशी से शुरू करें, ख़ासकर वैकुण्ठ एकादशी से।", tel: "ఏకాదశి నాడు మొదలుపెడతారు. వైకుంఠ ఏకాదశి అయితే ఇంకా మంచిది." },
@@ -156,7 +156,7 @@ export const STUTI_PARAYANA = (function () {
       ],
       schedules: [
         { span: { roman: "Every Friday", deva: "प्रत्येक शुक्रवार", tel: "ప్రతి శుక్రవారం" }, how: { roman: "The common keeping — with kuṅkuma arcana where the household has the leisure.", deva: "आम रीति यह है कि जब समय मिले, कुङ्कुम अर्चना के साथ पढ़ें।", tel: "చాలా మంది ఇలాగే చేస్తారు. వీలుంటే కుంకుమతో అర్చన కూడా చేస్తారు." } },
-        { span: { roman: "A maṇḍala — 48 days", deva: "मण्डल — ४८ दिन", tel: "మండలం — 48 రోజులు" }, how: { roman: "Daily at the same hour, closed with an arcana on the forty-eighth.", deva: "रोज़ तय समय पर पढ़ें। अड़तालीसवें दिन अर्चना करके समापन करें।", tel: "రోజూ ఒకే సమయంలో చదువుతారు. నలభై ఎనిమిదో రోజు అర్చన చేసి ముగిస్తారు." } },
+        { span: { roman: "A maṇḍala — 48 days", deva: "मण्डल — ४८ दिन", tel: "48 రోజుల మండలం" }, how: { roman: "Daily at the same hour, closed with an arcana on the forty-eighth.", deva: "रोज़ तय समय पर पढ़ें। अड़तालीसवें दिन अर्चना करके समापन करें।", tel: "రోజూ ఒకే సమయంలో చదువుతారు. నలభై ఎనిమిదో రోజు అర్చన చేసి ముగిస్తారు." } },
       ],
       when: { roman: "Fridays, Pūrṇimā, Navarātri, and the Śrāvaṇa month.", deva: "शुक्रवार, पूर्णिमा, नवरात्रि, और श्रावण का महीना।", tel: "శుక్రవారాలు, పౌర్ణమి, నవరాత్రులు, శ్రావణ మాసం మంచి రోజులు." },
     },

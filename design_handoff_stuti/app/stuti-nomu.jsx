@@ -163,7 +163,7 @@ function NomuPS({ id, lang }) {
    under one deity's name, so no deity seal is shown here (user, 31 Dec 2026) */
 function NomuSeal({ size = 56 }) {
   return (
-    <div className="seal" style={{ width: size, height: size }}>
+    <div className="seal nomu-seal" style={{ width: size, height: size }}>
       <img className="seal-emblem seal-emblem--day" src="emblems/vayanam-inkday.png" alt="" draggable="false" />
       <img className="seal-emblem seal-emblem--night" src="emblems/vayanam-inknight.png" alt="" draggable="false" />
     </div>

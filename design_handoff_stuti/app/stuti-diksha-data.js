@@ -18,23 +18,23 @@ window.STUTI_DIKSHA_EXTRA = (function () {
     S({ roman: "The mālā", deva: "माला", tel: "మాల" },
       { roman: "Taken from the guru or at the temple, with the saṅkalpa. Worn until the dīkṣā ends.", deva: "माला गुरु से या मन्दिर में सङ्कल्प लेकर पहनी जाती है। दीक्षा पूरी होने तक इसे पहने रखते हैं।", tel: "గురువు దగ్గర లేదా గుడిలో సంకల్పంతో ధరిస్తారు. దీక్ష ముగిసేదాకా తీయరు." }),
     S({ roman: "Food", deva: "आहार", tel: "ఆహారం" },
-      { roman: "One cooked meal a day, sattvika, without onion or garlic. No meat, no drink, no tobacco.", deva: "दिन में एक बार सादा सात्त्विक भोजन करते हैं, बिना प्याज़-लहसुन के। मांस, शराब और तम्बाकू नहीं लेते।", tel: "రోజుకు ఒక పూట సాత్త్విక భోజనం, ఉల్లి వెల్లుల్లి లేకుండా. మాంసం, మద్యం, పొగాకు ఉండవు." }),
+      { roman: "One cooked meal a day, sattvika, without onion or garlic. No meat, no drink, no tobacco.", deva: "दिन में एक बार सादा सात्त्विक भोजन करते हैं, बिना प्याज़-लहसुन के। मांस, शराब और तम्बाकू नहीं लेते।", tel: "రోజుకు ఒక పూట మాత్రమే సాత్త్విక భోజనం చేస్తారు. ఉల్లి, వెల్లుల్లి వాడరు. మాంసం, మద్యం, పొగాకు ముట్టరు." }),
     S({ roman: "Conduct", deva: "आचरण", tel: "నడవడి" },
-      { roman: "Brahmacarya. Bare feet or plain footwear. Sleep on the floor. No harsh words.", deva: "ब्रह्मचर्य रखते हैं। नंगे पाँव या सादी चप्पल में चलते हैं, ज़मीन पर सोते हैं, और कड़वा नहीं बोलते।", tel: "బ్రహ్మచర్యం. చెప్పులు లేకుండా లేదా సాధారణ చెప్పులు. నేలపై నిద్ర. కటువైన మాట లేదు." }),
+      { roman: "Brahmacarya. Bare feet or plain footwear. Sleep on the floor. No harsh words.", deva: "ब्रह्मचर्य रखते हैं। नंगे पाँव या सादी चप्पल में चलते हैं, ज़मीन पर सोते हैं, और कड़वा नहीं बोलते।", tel: "బ్రహ్మచర్యం పాటిస్తారు. చెప్పులు లేకుండా గానీ సాధారణ చెప్పులతో గానీ నడుస్తారు. నేల మీద పడుకుంటారు. కటువుగా మాట్లాడరు." }),
     S({ roman: "Pūjā", deva: "पूजा", tel: "పూజ" },
-      { roman: "Bath before dawn and at dusk. The deity's names or the given stotra, twice a day, with the lamp.", deva: "सुबह और शाम नहाते हैं। दिन में दो बार दीया जलाकर नाम या गुरु का दिया स्तोत्र पढ़ते हैं।", tel: "వేకువన, సాయంత్రం స్నానం. రోజుకు రెండు పూటలు దీపంతో నామాలు లేదా ఇచ్చిన స్తోత్రం." }),
+      { roman: "Bath before dawn and at dusk. The deity's names or the given stotra, twice a day, with the lamp.", deva: "सुबह और शाम नहाते हैं। दिन में दो बार दीया जलाकर नाम या गुरु का दिया स्तोत्र पढ़ते हैं।", tel: "వేకువనా సాయంత్రమూ స్నానం చేస్తారు. రోజుకు రెండు పూటలు దీపం పెట్టి నామాలు గానీ గురువు ఇచ్చిన స్తోత్రం గానీ చదువుకుంటారు." }),
   ];
 
   const entries = [
     {
       id: "ayyappa-mandala", masa: [MASA.kartika, MASA.margashirsha], deity: "vishnu", brief: true, kind: "vratam", type: "diksha", quiet: true,
       name: { roman: "Ayyappa Maṇḍala Vratam", deva: "अय्यप्प मण्डल व्रतम्", tel: "అయ్యప్ప మండల దీక్ష" },
-      rule: { roman: "Forty-one days from Vṛścika Saṅkrānti, the first of the Malayalam month Vṛścikam.", deva: "वृश्चिक सङ्क्रान्ति से इकतालीस दिन।", tel: "వృశ్చిక సంక్రాంతి నుంచి నలభై ఒక్క రోజులు." },
+      rule: { roman: "Forty-one days from Vṛścika Saṅkrānti, the first of the Malayalam month Vṛścikam.", deva: "वृश्चिक सङ्क्रान्ति से इकतालीस दिन।", tel: "వృశ్చిక సంక్రాంతి నుంచి నలభై ఒక్క రోజులు చేస్తారు." },
       find: (y) => { try { return P().sankrantiDay(y, 7); } catch (e) { return null; } }, days: 41,
       tagline: { roman: "The black cloth, the mālā, and the irumudi. The dīkṣā ends at Śabarimalai, or at the local Ayyappa temple with the guru-svāmi.",
                  tel: "నల్లని బట్టలు, మాల, ఇరుముడి. దీక్ష శబరిమలలో గానీ, గురుస్వామితో కలిసి ఊరి అయ్యప్ప గుడిలో గానీ ముగుస్తుంది." },
       vidhi: common.concat([S({ roman: "Address", deva: "सम्बोधन", tel: "సంబోధన" },
-        { roman: "Every other dīkṣādhāri is called Svāmi; the greeting is Svāmiye Śaraṇam Ayyappā.", deva: "हर दीक्षा लेने वाले को स्वामी कहते हैं। आपस में स्वामिये शरणम् अय्यप्पा कहकर नमस्कार करते हैं।", tel: "దీక్షలో ఉన్న ప్రతివారినీ స్వామి అని పిలుస్తారు; పలకరింపు స్వామియే శరణం అయ్యప్పా." })]),
+        { roman: "Every other dīkṣādhāri is called Svāmi; the greeting is Svāmiye Śaraṇam Ayyappā.", deva: "हर दीक्षा लेने वाले को स्वामी कहते हैं। आपस में स्वामिये शरणम् अय्यप्पा कहकर नमस्कार करते हैं।", tel: "దీక్షలో ఉన్న ప్రతివారినీ స్వామి అని పిలుస్తారు. ఒకరినొకరు స్వామియే శరణం అయ్యప్ప అని పలకరించుకుంటారు." })]),
     },
     {
       id: "bhavani-diksha", masa: [MASA.bhadrapada, MASA.ashvina], deity: "devi", brief: true, kind: "vratam", type: "diksha", quiet: true,
@@ -48,10 +48,10 @@ window.STUTI_DIKSHA_EXTRA = (function () {
     {
       id: "kedara-gauri-diksha", udyapana: true, masa: MASA.ashvina, deity: "shiva", brief: true, kind: "vratam", type: "diksha", quiet: true,
       name: { roman: "Kedāra Gaurī Dīkṣā", deva: "केदार गौरी दीक्षा", tel: "కేదార గౌరీ దీక్ష" },
-      rule: { roman: "Twenty-one days, ending on Dīpāvalī Amāvāsyā.", deva: "इक्कीस दिन, जो दीपावली की अमावस्या को पूरे होते हैं।", tel: "ఇరవై ఒక్క రోజులు, దీపావళి అమావాస్యతో ముగుస్తుంది." },
+      rule: { roman: "Twenty-one days, ending on Dīpāvalī Amāvāsyā.", deva: "इक्कीस दिन, जो दीपावली की अमावस्या को पूरे होते हैं।", tel: "ఇరవై ఒక్క రోజులు చేస్తారు. దీపావళి అమావాస్యతో ముగుస్తుంది." },
       find: L(MASA.ashvina, 29, "pradosha"), days: 21, lead: 20,
       tagline: { roman: "The twenty-one-strand thread and the mālā. Twenty-one of each offering, the pūjā daily, and the udyāpana on Amāvāsyā at the Śiva temple. The one-day Kedāreśvara Vratam is under Nomus.",
-                 tel: "ఇరవై ఒక్క పోగుల తోరం, మాల వేసుకుంటారు. ఒక్కొక్కటి ఇరవై ఒకటి చొప్పున రోజూ పూజ చేస్తారు. అమావాస్య నాడు శివాలయంలో ఉద్యాపన. ఒక్క రోజు చేసే కేదారేశ్వర వ్రతం నోముల్లో ఉంది." },
+                 tel: "ఇరవై ఒక్క పోగుల తోరం, మాల వేసుకుంటారు. ఒక్కొక్కటి ఇరవై ఒకటి చొప్పున రోజూ పూజ చేస్తారు. అమావాస్య నాడు శివాలయంలో ఉద్యాపన చేస్తారు. ఒక్క రోజు చేసే కేదారేశ్వర వ్రతం నోముల జాబితాలో ఉంది." },
       vidhi: common,
     },
     {

@@ -98,7 +98,7 @@ export const STUTI_BACKLOG_EXTRA = (function () {
     KE("aja-ekadashi", BH, "Ajā Ekādaśī", "अजा एकादशी", "అజా ఏకాదశి"),
     /* Āśvayuja */
     R("bathukamma", BH, 29, "devi", "regional", "Bathukamma", "बतुकम्मा", "బతుకమ్మ", { days: 9, until: (s) => (onOrAfter ? onOrAfter("durgashtami", s) : null),
-      rule: { roman: "Nine days from Mahālaya Amāvāsyā to Durgāṣṭamī — Telangana", deva: "महालय अमावस्या से दुर्गाष्टमी तक नौ दिन — तेलंगाणा", tel: "మహాలయ అమావాస్య నుంచి దుర్గాష్టమి దాకా తొమ్మిది రోజులు — తెలంగాణ" } }),
+      rule: { roman: "Nine days from Mahālaya Amāvāsyā to Durgāṣṭamī — Telangana", deva: "महालय अमावस्या से दुर्गाष्टमी तक नौ दिन — तेलंगाणा", tel: "తెలంగాణలో మహాలయ అమావాస్య నుంచి దుర్గాష్టమి దాకా తొమ్మిది రోజులు చేస్తారు." } }),
     R("lalita-panchami", AV, 4, "devi", "puja", "Lalitā Pañcamī", "ललिता पञ्चमी", "లలితా పంచమి", { kala: "madhyahna" }),
     /* set by Mūla nakṣatra (index 18) in the aparāhṇa of the bright
        fortnight, not by a tithi */
