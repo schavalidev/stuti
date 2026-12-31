@@ -76,7 +76,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       name: { roman: "Mahālaya Amāvāsyā", deva: "महालय अमावस्या", tel: "మహాలయ అమావాస్య" },
       rule: { roman: "Bhādrapada · Amāvāsyā — the last day of Pitṛ Pakṣa", deva: "भाद्रपद अमावस्या — पितृपक्ष का अन्त", tel: "భాద్రపద అమావాస్య. పితృపక్షంలో ఇదే చివరి రోజు." },
       find: L(MASA.bhadrapada, 29, "aparahna"), kala: "aparahna",
-      tagline: { roman: "Tarpaṇa for every ancestor whose tithi is not known; the fortnight of the fathers closes, and Navarātri opens tomorrow.", tel: "తిథి తెలియని పితరులందరికీ ఈ రోజు తర్పణం విడుస్తారు. పితృపక్షం ఈ రోజుతో ముగుస్తుంది, రేపటి నుంచి నవరాత్రి." },
+      tagline: { roman: "Tarpaṇa for every ancestor whose tithi is not known; the fortnight of the fathers closes, and Navarātri opens tomorrow.", tel: "తిథి తెలియని పితరులందరికీ ఈ రోజు నువ్వుల నీళ్ళు వదులుతారు. పితృపక్షం ఈ రోజుతో ముగుస్తుంది, రేపటి నుంచి నవరాత్రి." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {
@@ -125,7 +125,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       id: "vaikuntha-ekadashi", deity: "vishnu", brief: true, kind: "vratam", asEkadashi: true,
       alias: ["Mukkoṭi", "Mukkoti", "Mokṣadā", "Vaikunta"],
       name: { roman: "Vaikuṇṭha Ekādaśī · Gītā Jayantī", deva: "वैकुण्ठ एकादशी · गीता जयन्ती", tel: "వైకుంఠ ఏకాదశి · ముక్కోటి ఏకాదశి" },
-      rule: { roman: "The Śukla Ekādaśī of Dhanurmāsa — after the sun enters Dhanu", deva: "धनुर्मास की शुक्ल एकादशी — मोक्षदा एकादशी", tel: "ధనుస్సంక్రమణం తరువాత వచ్చే శుద్ధ ఏకాదశి ఇది." },
+      rule: { roman: "The Śukla Ekādaśī of Dhanurmāsa — after the sun enters Dhanu", deva: "धनुर्मास की शुक्ल एकादशी — मोक्षदा एकादशी", tel: "సూర్యుడు ధనుస్సులోకి మారాక వచ్చే మొదటి శుద్ధ ఏకాదశి ఇది." },
       /* solar-bounded: the bright ekādaśī that falls between the Dhanu and
          Makara saṅkrāntis. A tithi-in-month rule lands a month off in the
          years the two calendars part. */
@@ -190,7 +190,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       rule: { roman: "Bhādrapada · Kṛṣṇa Pratipadā to Amāvāsyā", deva: "भाद्रपद कृष्ण प्रतिपदा से अमावस्या", tel: "భాద్రపద బహుళ పాడ్యమి నుండి అమావాస్య వరకు ఉంటుంది." },
       find: L(MASA.bhadrapada, 15),
       days: 15, until: (s) => (onOrAfter ? onOrAfter("mahalaya-amavasya", s) : null),
-      tagline: { roman: "The fortnight of the fathers — tarpaṇa daily, or at least on the ancestor's own tithi; the last day gathers every one left out.", tel: "పితరుల పక్షం. రోజూ తర్పణం విడుస్తారు, కుదరకపోతే కనీసం పితరులు పోయిన తిథి నాడు. చివరి రోజు మిగిలినవాళ్ళందరికీ కలిపి విడుస్తారు." },
+      tagline: { roman: "The fortnight of the fathers — tarpaṇa daily, or at least on the ancestor's own tithi; the last day gathers every one left out.", tel: "పితరుల పక్షం. రోజూ పితరులకు నువ్వుల నీళ్ళు వదులుతారు, కుదరకపోతే కనీసం వాళ్ళు పోయిన తిథి నాడు. చివరి రోజు మిగిలినవాళ్ళందరికీ కలిపి విడుస్తారు." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
     },
     {

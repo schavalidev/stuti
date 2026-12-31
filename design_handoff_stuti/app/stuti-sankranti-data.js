@@ -35,13 +35,13 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "Kept across the whole country under different names — Saṅkrānti, Poṅgal, Lohṛī, Māgha Bihu, Uttarāyaṇ, Khicaṛī.",
              tel: "దేశమంతటా జరుపుకుంటారు, ఒక్కోచోట ఒక్కో పేరుతో: సంక్రాంతి, పొంగల్, లోహ్రీ, మాఘ బిహు, ఉత్తరాయణ్, ఖిచడీ." },
       significance: [
-        { roman: "Uttarāyaṇa is the devayāna, the gods' half of the year; the six months it opens are held fit for every auspicious undertaking.", tel: "ఉత్తరాయణం దేవయానం. ఇది సంవత్సరంలో దేవతల భాగం. ఈ రోజు మొదలయ్యే ఆరు నెలలూ శుభకార్యాలకు మంచివి." },
-        { roman: "The puṇyakāla is the bathing and giving hour around the transit — sesame, jaggery, a blanket, ghee, and food to whoever asks.", tel: "సంక్రమణం జరిగే వేళ పుణ్యకాలం. ఆ వేళ స్నానం చేసి దానం చేస్తారు. నువ్వులు, బెల్లం, కంబళి, నెయ్యి ఇస్తారు. అడిగినవారికి అన్నం పెడతారు." },
+        { roman: "Uttarāyaṇa is the devayāna, the gods' half of the year; the six months it opens are held fit for every auspicious undertaking.", tel: "ఉత్తరాయణం దేవతల దారి. ఈ ఆరు నెలలూ దేవతల కాలం. శుభకార్యాలకు మంచివి." },
+        { roman: "The puṇyakāla is the bathing and giving hour around the transit — sesame, jaggery, a blanket, ghee, and food to whoever asks.", tel: "సూర్యుడు ఒక రాశి నుండి మరో రాశిలోకి మారే వేళను పుణ్యకాలం అంటారు. ఆ వేళ స్నానం చేసి దానం చేస్తారు. నువ్వులు, బెల్లం, కంబళి, నెయ్యి ఇస్తారు. అడిగినవారికి అన్నం పెడతారు." },
         { roman: "Sesame and jaggery are the day's own foods, and its own courtesy: take the til and the gur, and speak sweetly.", tel: "ఈ రోజు నువ్వులు, బెల్లం తింటారు. ఒకరికొకరు నువ్వుండలు ఇచ్చుకుని తియ్యగా మాట్లాడుకుంటారు." },
       ],
       timeline: [
         { t: { roman: "The eve — Bhogi", tel: "ముందు రోజు — భోగి" }, d: { roman: "The old is burnt: worn things onto the bonfire before dawn, and the house swept out for the turning year.", tel: "తెల్లవారుజామున భోగి మంట వేసి పాత సామాను అందులో వేస్తారు. ఇల్లంతా శుభ్రం చేసుకుంటారు." } },
-        { t: { roman: "Before the transit", tel: "సంక్రమణానికి ముందు" }, d: { roman: "Bathe — in a river if one is near, with sesame in the water if not. New cloth. Ancestors are remembered with tarpaṇa.", tel: "దగ్గరలో నది ఉంటే నదిలో స్నానం చేస్తారు. లేకపోతే స్నానం నీళ్ళలో నువ్వులు వేసుకుంటారు. కొత్త బట్టలు కట్టుకుని, పితరులకు తర్పణం విడుస్తారు." } },
+        { t: { roman: "Before the transit", tel: "సంక్రమణానికి ముందు" }, d: { roman: "Bathe — in a river if one is near, with sesame in the water if not. New cloth. Ancestors are remembered with tarpaṇa.", tel: "దగ్గరలో నది ఉంటే నదిలో స్నానం చేస్తారు. లేకపోతే స్నానం నీళ్ళలో నువ్వులు వేసుకుంటారు. కొత్త బట్టలు కట్టుకుని, పితరులకు నువ్వుల నీళ్ళు వదులుతారు." } },
         { t: { roman: "The puṇyakāla", tel: "పుణ్యకాలం" }, d: { roman: "Sūrya is offered arghya and the Gāyatrī; then the giving — sesame, jaggery, rice, cloth, and a blanket to someone who needs one.", tel: "సూర్యుడికి అర్ఘ్యం ఇచ్చి, గాయత్రి చెప్పుకుంటారు. తరువాత నువ్వులు, బెల్లం, బియ్యం, బట్టలు దానం చేస్తారు. అవసరమైనవాళ్ళకు కంబళి ఇస్తారు." } },
         { t: { roman: "The day after — Kanuma", tel: "మరునాడు — కనుమ" }, d: { roman: "The cattle are washed, painted and garlanded; nothing is asked of them. In Tamil households this is Māṭṭu Poṅgal.", tel: "పశువులకు స్నానం చేయించి, రంగులు వేసి, పూలదండలు వేస్తారు. ఆ రోజు వాటితో పని చేయించరు. తమిళుల ఇళ్ళలో దీన్ని మాట్టు పొంగల్ అంటారు." } },
       ],
@@ -54,7 +54,7 @@ window.STUTI_SANKRANTI = (function () {
       ],
       stotras: [{ deity: "surya", m: "aditya" }, { deity: "surya", m: "japakusuma" }, { deity: "surya", m: "suryastakam" }],
       dos: [
-        { roman: "Bathe before the transit, not after — the puṇyakāla is for giving, and one gives clean.", tel: "సంక్రమణానికి ముందే స్నానం చేయాలి. పుణ్యకాలం దానం చేసే వేళ. శుచిగా ఉండి దానం చేయాలి." },
+        { roman: "Bathe before the transit, not after — the puṇyakāla is for giving, and one gives clean.", tel: "సూర్యుడు రాశి మారకముందే స్నానం చేయాలి. ఆ తరువాతి వేళ దానం చేసే వేళ. శుచిగా ఉండి దానం చేయాలి." },
         { roman: "Give something warm. In the coldest fortnight of the year the blanket is the point, not the symbol.", tel: "వెచ్చని వస్తువు ఏదైనా ఇవ్వాలి. ఏడాదిలో అతి చలి ఉండే పక్షం ఇదే. ఇక్కడ కంబళి ప్రతీక కాదు, నిజంగా అవసరం." },
         { roman: "Feed the cattle and the birds first on Kanuma.", tel: "కనుమనాడు ముందు పశువులకు, పక్షులకు ఆహారం పెట్టాలి." },
       ],
@@ -77,7 +77,7 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "The solar new year of Tamil Nadu, Kerala, Bengal, Assam, Odisha and Punjab — Puthāṇḍu, Viṣu, Poilā Boiśākh, Bohāg Bihu, Paṇā Saṅkrānti, Baisākhī.",
              tel: "తమిళనాడు, కేరళ, బెంగాల్, అస్సాం, ఒడిశా, పంజాబ్ వాళ్ళకు ఇది సౌర కొత్త సంవత్సరం. పుత్తాండు, విషు, పొయిలా బోయిశాఖ్, బోహాగ్ బిహు, పణా సంక్రాంతి, బైసాఖీ అని పిలుస్తారు." },
       significance: [
-        { roman: "Meṣa is the head of the zodiac, so this transit is the viṣuva — the balance point the solar calendar counts from.", tel: "మేషం రాశిచక్రంలో మొదటిది. అందుకే ఈ సంక్రమణాన్ని విషువం అంటారు. సౌర పంచాంగం ఇక్కడినుండే లెక్క మొదలుపెడుతుంది." },
+        { roman: "Meṣa is the head of the zodiac, so this transit is the viṣuva — the balance point the solar calendar counts from.", tel: "మేషం రాశిచక్రంలో మొదటిది. ఈ రోజు పగలూ రాత్రీ సమానంగా ఉంటాయి. అలాంటి రోజును విషువం అంటారు. సౌర పంచాంగం ఇక్కడినుండే లెక్క మొదలుపెడుతుంది." },
         { roman: "In Kerala the first thing seen on waking is arranged the night before — the viṣu-kaṇi of grain, gold, fruit, mirror and lamp. What the year is met with, it returns.", tel: "కేరళలో మేల్కొన్నాక మొదట కనిపించేదాన్ని ముందు రాత్రే సిద్ధం చేస్తారు. ధాన్యం, బంగారం, పండ్లు, అద్దం, దీపం పెట్టి విషు-కణి అమరుస్తారు. సంవత్సరాన్ని ఎలా ఎదురుకొంటామో అదే తిరిగి వస్తుందని నమ్ముతారు." },
         { roman: "The pañcāṅga for the coming year is read aloud on this day in Tamil households — the year's almanac, opened in company.", tel: "తమిళ ఇళ్లలో ఈ రోజు రాబోయే సంవత్సర పంచాంగం చదువుతారు. అందరూ కలిసి కూర్చుని వింటారు." },
       ],
@@ -117,18 +117,18 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "Marked in Tamil Nadu as the opening of Āḍi, in Kerala as Karkiḍakam, and by anyone who keeps the pitṛ observances.",
              tel: "తమిళనాడులో ఆడి నెల మొదలుగా, కేరళలో కర్కిడకంగా జరుపుకుంటారు. పితృకార్యాలు చేసేవాళ్ళందరూ ఈ రోజును పాటిస్తారు." },
       significance: [
-        { roman: "Dakṣiṇāyana is the pitṛyāna — the ancestors' road. Tarpaṇa on this day carries further than on most.", tel: "దక్షిణాయనం పితృయానం. ఇది పితరుల మార్గం. ఈ రోజు విడిచే తర్పణం మిగిలిన రోజులకంటే దూరం చేరుతుంది." },
+        { roman: "Dakṣiṇāyana is the pitṛyāna — the ancestors' road. Tarpaṇa on this day carries further than on most.", tel: "దక్షిణాయనం పితరుల దారి. ఈ ఆరు నెలలూ పితరుల కాలం. ఈ రోజు పితరులకు వదిలే నీళ్ళు మిగిలిన రోజులకంటే దూరం చేరుతాయి." },
         { roman: "Āḍi and Karkiḍakam are held inauspicious for weddings and new ventures — not from ill omen but because the monsoon is the season to consolidate, not to begin.", tel: "ఆడి, కర్కిడకం నెలలు పెళ్లిళ్లకు, కొత్త పనులకు పనికిరావు. అపశకునం వల్ల కాదు. వర్షాకాలం ఉన్నది కూడబెట్టుకునే కాలం, కొత్తగా మొదలుపెట్టే కాలం కాదు." },
         { roman: "In Kerala the whole month is given to reading the Rāmāyaṇa through, a little each evening.", tel: "కేరళలో ఈ నెలంతా రామాయణం చదువుతారు. ప్రతి సాయంత్రం కొంత భాగం చదువుతారు." },
       ],
       timeline: [
         { t: { roman: "At dawn", tel: "వేకువన" }, d: { roman: "Bathe and offer arghya; the transit day is a snāna-dāna day like every saṅkramaṇa.", tel: "స్నానం చేసి సూర్యుడికి అర్ఘ్యం ఇస్తారు. ప్రతి సంక్రమణం లాగే ఈ రోజు కూడా స్నానం, దానం చేసే రోజు." } },
-        { t: { roman: "Forenoon", tel: "పూర్వాహ్ణం" }, d: { roman: "Tarpaṇa for the ancestors, with sesame and water, facing south.", tel: "దక్షిణాభిముఖంగా నువ్వులు, నీటితో పితృ తర్పణం." } },
+        { t: { roman: "Forenoon", tel: "పూర్వాహ్ణం" }, d: { roman: "Tarpaṇa for the ancestors, with sesame and water, facing south.", tel: "దక్షిణం వైపు తిరిగి, పితరులకు నువ్వుల నీళ్ళు వదలడం." } },
         { t: { roman: "Through the month", tel: "మాసమంతా" }, d: { roman: "Begin the Rāmāyaṇa, or a daily reading of one's own choosing, and hold to it till the next transit.", tel: "ఈ రోజు రామాయణం గానీ మీకు ఇష్టమైన ఏదైనా నిత్యపారాయణం గానీ మొదలుపెట్టి, తరువాతి సంక్రమణం వరకు రోజూ చదువుతారు." } },
       ],
       stotras: [{ deity: "surya", m: "aditya" }, { deity: "vishnu", m: "rama" }, { deity: "vishnu", m: "sahasranama" }],
       dos: [
-        { roman: "Offer tarpaṇa if you know the rite; if not, give food in the ancestors' name.", tel: "విధి తెలిస్తే తర్పణం విడవాలి. తెలియకపోతే పితరుల పేరున అన్నదానం చేయాలి." },
+        { roman: "Offer tarpaṇa if you know the rite; if not, give food in the ancestors' name.", tel: "విధి తెలిస్తే పితరులకు నువ్వుల నీళ్ళు వదలాలి. తెలియకపోతే పితరుల పేరున అన్నదానం చేయాలి." },
         { roman: "Start the reading you have been putting off. The month is built for it.", tel: "వాయిదా వేస్తున్న పారాయణం ఈ రోజు మొదలుపెట్టాలి. ఈ మాసం అందుకే ఉంది." },
       ],
       donts: [
@@ -151,7 +151,7 @@ window.STUTI_SANKRANTI = (function () {
       significance: [
         { roman: "Viśvakarmā is the maker — of Indra's weapon, of the gods' chariots, of the first city. The craft is his, and so is the tool.", tel: "విశ్వకర్మ నిర్మాత. ఇంద్రుని ఆయుధం, దేవతల రథాలు, తొలి నగరం ఆయన చేసినవే. శిల్పం ఆయనది, పనిముట్టు కూడా ఆయనదే." },
         { roman: "This is the one day the workshop stops for its own sake: machines cleaned, oiled, garlanded, and left idle.", tel: "పనిశాల తన కోసమే ఆగే రోజు ఇదొక్కటే. యంత్రాలు శుభ్రం చేసి, నూనె పెట్టి, పూలదండ వేస్తారు. ఆ రోజు వాటితో పని చేయించరు." },
-        { roman: "Kanyā opens the fortnight in which the ancestors are remembered; the transit day itself is a snāna-dāna day.", tel: "కన్యా సంక్రమణంతో పితరులను స్మరించే పక్షం మొదలవుతుంది. సంక్రమణం రోజు స్నానం చేసి దానం చేస్తారు." },
+        { roman: "Kanyā opens the fortnight in which the ancestors are remembered; the transit day itself is a snāna-dāna day.", tel: "సూర్యుడు కన్యారాశిలోకి మారడంతో పితరులను స్మరించే పక్షం మొదలవుతుంది. ఆ రోజు స్నానం చేసి దానం చేస్తారు." },
       ],
       timeline: [
         { t: { roman: "Morning", tel: "ఉదయం" }, d: { roman: "Clean the workspace and every tool in it before the pūjā — the cleaning is the pūjā's first half.", tel: "పూజకు ముందు పనిచేసే చోటు, ప్రతి పనిముట్టు శుభ్రం చేస్తారు. శుభ్రం చేయడమే సగం పూజ." } },
@@ -166,7 +166,7 @@ window.STUTI_SANKRANTI = (function () {
       donts: [
         { roman: "Do not use the tools once they have been worshipped, until the next day.", tel: "పూజ చేసిన పనిముట్లను మరునాటి వరకు వాడరాదు." },
       ],
-      source: { roman: "Following eastern and northern artisan practice; the date is the transit, not a tithi, so it holds to mid-September.", tel: "తూర్పు, ఉత్తర భారత శిల్పుల ఆచారం ప్రకారం ఇది రాసినది. ఇది తిథి కాదు, సంక్రమణం. అందుకే ఏటా సెప్టెంబర్ మధ్యలోనే వస్తుంది." },
+      source: { roman: "Following eastern and northern artisan practice; the date is the transit, not a tithi, so it holds to mid-September.", tel: "తూర్పు, ఉత్తర భారత శిల్పుల ఆచారం ప్రకారం ఇది రాసినది. ఇది తిథిని బట్టి రాదు, సూర్యుడు రాశి మారడాన్ని బట్టి వస్తుంది. అందుకే ఏటా సెప్టెంబర్ మధ్యలోనే వస్తుంది." },
     },
 
     /* ---------------------------------------------------------- */
@@ -181,7 +181,7 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "Kept through Kodagu and the Kāverī basin, and in Odisha as Garbhaṇa Saṅkrānti, when the paddy is in ear.",
              tel: "కొడగులో, కావేరి ప్రవహించే ప్రాంతమంతటా జరుపుకుంటారు. ఒడిశాలో వరి ఈనే సమయంలో గర్భణ సంక్రాంతిగా జరుపుకుంటారు." },
       significance: [
-        { roman: "Tulā is the second viṣuva, the balance opposite Meṣa — day and night level again, the year's other hinge.", tel: "తులం రెండవ విషువం. ఇది మేషానికి ఎదురుగా ఉండే సమతౌల్యం. ఈ రోజు పగలూ రాత్రీ సమానంగా ఉంటాయి. ఇది సంవత్సరపు మరో మలుపు." },
+        { roman: "Tulā is the second viṣuva, the balance opposite Meṣa — day and night level again, the year's other hinge.", tel: "ఈ రోజు కూడా పగలూ రాత్రీ సమానంగా ఉంటాయి. ఏడాదిలో అలాంటి రెండో రోజు ఇది. మేషానికి సరిగ్గా ఎదురుగా వచ్చే, సంవత్సరపు మరో మలుపు." },
         { roman: "Bathing in the Kāverī through the month that follows is held equal to bathing in the Gaṅgā.", tel: "తరువాతి మాసంలో కావేరీలో స్నానం చేస్తే అది గంగా స్నానంతో సమానమని చెబుతారు." },
         { roman: "In Odisha the standing paddy is treated as a woman with child — the field is given turmeric, and nothing is cut.", tel: "ఒడిశాలో ఈనిన వరిని గర్భిణిగా భావిస్తారు. పొలానికి పసుపు పెడతారు. ఆ రోజు కోత కోయరు." },
       ],

@@ -51,7 +51,7 @@ window.STUTI_DIKSHA_EXTRA = (function () {
       rule: { roman: "Twenty-one days, ending on Dīpāvalī Amāvāsyā.", deva: "इक्कीस दिन, जो दीपावली की अमावस्या को पूरे होते हैं।", tel: "ఇరవై ఒక్క రోజులు చేస్తారు. దీపావళి అమావాస్యతో ముగుస్తుంది." },
       find: L(MASA.ashvina, 29, "pradosha"), days: 21, lead: 20,
       tagline: { roman: "The twenty-one-strand thread and the mālā. Twenty-one of each offering, the pūjā daily, and the udyāpana on Amāvāsyā at the Śiva temple. The one-day Kedāreśvara Vratam is under Nomus.",
-                 tel: "ఇరవై ఒక్క పోగుల తోరం, మాల వేసుకుంటారు. ఒక్కొక్కటి ఇరవై ఒకటి చొప్పున రోజూ పూజ చేస్తారు. అమావాస్య నాడు శివాలయంలో ఉద్యాపన చేస్తారు. ఒక్క రోజు చేసే కేదారేశ్వర వ్రతం నోముల జాబితాలో ఉంది." },
+                 tel: "ఇరవై ఒక్క పోగుల తోరం, మాల వేసుకుంటారు. ఒక్కొక్కటి ఇరవై ఒకటి చొప్పున రోజూ పూజ చేస్తారు. అమావాస్య నాడు శివాలయంలో ఉద్యాపన, అంటే ముగింపు పూజ చేస్తారు. ఒక్క రోజు చేసే కేదారేశ్వర వ్రతం నోముల జాబితాలో ఉంది." },
       vidhi: common,
     },
     {
