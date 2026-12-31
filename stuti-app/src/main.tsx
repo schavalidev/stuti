@@ -27,6 +27,8 @@ import { installCorpus } from "./stuti-corpus"; // texts fetched one at a time f
 import { STUTI_BUILD } from "./stuti-build";
 import { installImgGuard } from "./stuti-img-guard"; // a picture that fails is hidden and fetched again, never shown broken
 installImgGuard();
+import { installSpotReport } from "./stuti-spot-report"; // long-press anything to report it, with a screenshot
+installSpotReport();
 import "./stuti.css";
 import "./stuti-components.css";
 import "./stuti-palette.css";

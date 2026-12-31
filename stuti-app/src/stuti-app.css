@@ -1383,6 +1383,12 @@ button.cp-prad-n:active { transform: scale(0.96); }
 
 /* first-run setup: keep the brand clear of the phone's status bar (S122) */
 .ob-top { padding-top: calc(16px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* .ob-wrap is inset:0 over the frame, so it covers the frame's own inset */
+
+/* long-press report (S122) */
+.fb-shot { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 12px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.fb-shot img { width: 96px; flex: none; border-radius: 6px; border: 1px solid var(--line); }
+.fb-shot-text { font-size: .9rem; color: var(--ink); line-height: 1.45; }
+.ob-spot { margin: 0 22px 8px; font-size: .85rem; color: var(--ink-2, var(--ink)); text-align: center; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */

@@ -252,6 +252,7 @@ function Onboarding({ lang, setLang, onDone }) {
           )}
         </div>
 
+        {i === 0 && <p className="ob-spot">{L.tIn("obSpot", lang)}</p>}
         {i === 0 && <LegalNote lang={lang} />}
         <div className="ob-foot">
           <div className="ob-dots">

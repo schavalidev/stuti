@@ -540,6 +540,7 @@ export const STUTI_L = (function () {
     obKeepSub:    { roman: "Those you choose stand first in the library.", deva: "आप जिन्हें चुनेंगे, वे पुस्तकालय में सबसे पहले दिखेंगे।", telugu: "మీరు ఎంచుకున్నవారు గ్రంథాలయంలో మొదట కనపడతారు." },
     obPlace:      { roman: "Where do you recite?", deva: "आप कहाँ पाठ करते हैं?", telugu: "మీరు ఎక్కడ పారాయణం చేస్తారు?" },
     obPlaceSub:   { roman: "Tithi, nakṣatra and sunrise are computed for your place.", deva: "तिथि, नक्षत्र और सूर्योदय आपकी जगह के हिसाब से निकाले जाते हैं।", telugu: "తిథి, నక్షత్రం, సూర్యోదయం మీ ప్రాంతానికి లెక్కిస్తాం." },
+    obSpot:       { roman: "Something not right? Long-press anything, on any screen, to tell us about it.", deva: "कुछ ठीक नहीं लगा? किसी भी स्क्रीन पर किसी चीज़ को देर तक दबाकर हमें बताइए।", telugu: "ఏదైనా సరిగా లేదా? ఏ తెరపైనైనా దేనినైనా కొద్దిసేపు నొక్కి పట్టి మాకు చెప్పండి." },
     obWhen:       { roman: "When shall we remind you to recite?", deva: "पाठ की याद कब दिलाएँ?", telugu: "పారాయణ రిమైండర్ ఎప్పుడు కావాలి?" },
     obWhenSub:    { roman: "Once a day, at the hour you choose, we remind you of the day's stotra to recite.", deva: "दिन में एक बार, आपके चुने समय पर, उस दिन के स्तोत्र की याद दिलाएँगे।", telugu: "రోజుకు ఒకసారి, మీరు ఎంచుకున్న సమయానికి, ఆ రోజు చదవాల్సిన స్తోత్రాన్ని గుర్తు చేస్తాం." },
     obNoReminder: { roman: "No reminder for now", deva: "अभी कोई स्मरण नहीं", telugu: "ఇప్పుడు రిమైండర్ వద్దు" },

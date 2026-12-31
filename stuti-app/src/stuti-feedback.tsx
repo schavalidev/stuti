@@ -1,6 +1,6 @@
 import React from "react";
 import { STUTI_BUILD } from "./stuti-build";
-import { sendFeedback, FB_SENT } from "./stuti-feedback-send";
+import { sendFeedback, sendShot, FB_SENT } from "./stuti-feedback-send";
 import { STUTI_COUNT } from "./stuti-count";
 import { STUTI_DANA } from "./stuti-dana-core";
 import { STUTI_L } from "./stuti-i18n";
@@ -40,7 +40,7 @@ const FB_SPOT = {
   deva: { mark: "जो शब्द अशुद्ध है, उसे छुएँ", wording: "पाठ", meaning: "अर्थ" },
   telugu: { mark: "తప్పుగా ఉన్న పదాన్ని తాకండి", wording: "పాఠం", meaning: "అర్థం" },
 };
-function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about, quote = "", place = "" }) {
+function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about, quote = "", place = "", spot = "", shot = "" }) {
   const S = FB_SPOT[lang] || FB_SPOT.roman;
   const qWords = quote ? quote.split(" ") : [];
   const [marked, setMarked] = useFbS([]);
@@ -79,12 +79,13 @@ function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about, quote = "",
   };
 
   const subject = "[Stuti] " + L.t("fbKind_" + kind, "roman");
-  const body = () => text.trim() + (quote ? "\n\nparagraph: " + quote : "") + "\n\n—\n" + facts() + (reply.trim() ? "\nreply to: " + reply.trim() : "");
+  const body = () => text.trim() + (spot ? "\n\npressed: " + spot : "") + (shot ? "\nscreenshot: filed beside this message" : "") + (quote ? "\n\nparagraph: " + quote : "") + "\n\n—\n" + facts() + (reply.trim() ? "\nreply to: " + reply.trim() : "");
 
   const ready = !!(text.trim() || marked.length);
   const send = async () => {
     if (!ready || sent === "sending") return;
     setSent("sending");
+    if (shot) sendShot(shot, place);
     if (await sendFeedback(kind, subject, body())) { setSent("server"); setText(""); count(); return; }
     const href = "mailto:" + fbTo() + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body());
     try { window.location.href = href; setSent("mail"); count(); } catch (e) { setSent("fail"); }
@@ -117,6 +118,12 @@ function FeedbackSheet({ lang = "deva", onClose, kind: kind0, about, quote = "",
               ))}
             </div>
             <p className="fb-hint">{L.t("fbHint_" + kind, lang)}</p>
+            {(shot || spot) && (
+              <div className="fb-shot">
+                {shot && <img src={shot} alt="" />}
+                {spot && <div className="fb-shot-text" style={script}>{spot}</div>}
+              </div>
+            )}
             {quote && kind === "text" && (
               <div className="fb-spot">
                 <div className="eyebrow">{S.mark}{place ? " · " + place : ""}</div>

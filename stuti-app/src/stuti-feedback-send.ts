@@ -60,3 +60,19 @@ export const FB_SENT: Record<string, string> = {
   deva: "भेज दिया। धन्यवाद — हम हर संदेश पढ़ते हैं।",
   telugu: "పంపాము. ధన్యవాదాలు — ప్రతి సందేశాన్నీ చదువుతాము.",
 };
+
+/* the long-press report's screenshot, filed beside its message as a small
+   html page (the relay takes text; a JPEG data URL inside an <img> is text) */
+export async function sendShot(dataUrl: string, tag: string): Promise<boolean> {
+  if (!dataUrl || dataUrl.length > 3_500_000) return false;
+  const onSite = /netlify\.app$/.test(location.hostname);
+  const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
+  const name = "feedback-" + deviceId() + "-" + stamp + "-shot.html";
+  try {
+    const r = await fetch((onSite ? "" : SITE) + PATH, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, mime: "text/html", text: '<!doctype html><meta charset="utf-8"><p>' + tag.replace(/</g, "&lt;") + '</p><img style="max-width:100%" src="' + dataUrl + '">', build: buildLabel() }),
+    });
+    return r.ok;
+  } catch (e) { return false; }
+}
