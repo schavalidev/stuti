@@ -569,21 +569,9 @@ function AtTempleCard({ go, lang }) {
   }, [TP.count(), TP.mayNotice()]);
   /* asked once, on home: may the app notice a temple when it opens? Until this
      is answered yes, no position is ever taken (user, 30 Dec 2026) */
-  if (!TP.asked()) {
-    const q = lang === "telugu" ? ["గుడిలో ఉన్నప్పుడు మీ స్థానం తీసుకుని సూచనలు ఇవ్వమంటారా?", "యాప్ తెరిచినప్పుడు మాత్రమే మీ స్థానం చూస్తుంది. అది ఫోన్ దాటి ఎక్కడికీ వెళ్ళదు.", "సరే", "వద్దు"]
-      : lang === "deva" ? ["मंदिर में होने पर ऐप आपका स्थान लेकर सुझाव दे?", "ऐप खुलने पर ही स्थान देखा जाएगा। वह फ़ोन से बाहर कहीं नहीं जाता।", "हाँ", "नहीं"]
-      : ["Pick up your location at a temple and offer suggestions?", "The app looks at your location only when it opens. It never leaves your phone.", "Yes", "No"];
-    return (
-      <section className="tpl-card tpl-ask">
-        <h3 className="tpl-card-nm" style={{ fontFamily: L.font(lang) }}>{q[0]}</h3>
-        <div className="tpl-card-d" style={{ fontFamily: L.font(lang) }}>{q[1]}</div>
-        <div className="tpl-card-acts">
-          <button className="tpl-card-prad" style={{ fontFamily: L.font(lang) }} onClick={() => TP.setNotice(true)}>{q[2]}</button>
-          <button className="tpl-card-more" style={{ fontFamily: L.font(lang) }} onClick={() => TP.setNotice(false)}>{q[3]}</button>
-        </div>
-      </section>
-    );
-  }
+  /* the question is asked once during onboarding (stuti-onboard); home never
+     asks it again (user, 31 Dec 2026) */
+  if (!TP.asked()) return null;
   if (!found) return null;
   const pin = found;
   const d = pin.deity ? S.deityById[pin.deity] : null;
