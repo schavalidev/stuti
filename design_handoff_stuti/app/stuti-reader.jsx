@@ -458,20 +458,21 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
   let n = 0;
   const entry = (h) => {
     const no = folio(++n);
-    const cfgParts = !h.catalog && hymnParts(h);
+    const soon = h.catalog && !PAR_TILE[h.title];
+    const cfgParts = !soon && !PAR_TILE[h.title] && hymnParts(h);
     const sibs = (window.STUTI_LIB && window.STUTI_LIB.siblingsOf) ? window.STUTI_LIB.siblingsOf(h) : [];
     return (
       <div key={h.id} className={"gs-en-wrap" + ((cfgParts || sibs.length) ? " has-sub" : "")}>
-        <div className={"gs-en" + (h.catalog ? " soon" : "")}>
-          <button className="gs-main" onClick={() => go("reader", { hymn: h.id, deity: deity.id, from: "deity", ret: backView })}>
+        <div className={"gs-en" + (soon ? " soon" : "")}>
+          <button className="gs-main" onClick={() => PAR_TILE[h.title] ? go("browse", { libSub: { kind: "parayana", key: PAR_TILE[h.title], returnTo: { view: "deity", params: { deity: deity.id, from: "browse" } } } }) : go("reader", { hymn: h.id, deity: deity.id, from: "deity", ret: backView })}>
             <span className="gs-no" style={{ fontFamily: indexFont }}>{no}</span>
             <span className="gs-ti">
               <span className="gs-d" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[0]}</span>{titleParts(hymnTitle(h, lang))[1] && <span className="gs-sk" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[1]}</span>}
             </span>
             <span className="gs-dl" />
-            {h.catalog && <span className="gs-vc">{L.t("soon", lang)}</span>}
+            {soon && <span className="gs-vc">{L.t("soon", lang)}</span>}
           </button>
-          {!h.catalog && (
+          {!soon && !PAR_TILE[h.title] && (
             <span className="gs-marks">
               <window.LearnButton id={h.id} size={20} go={go} from="deity" />
               <FavButton id={h.id} size={20} />
@@ -690,6 +691,11 @@ function SizePicker({ dec, inc, atMin, atMax }) {
     </div>
   );
 }
+
+/* catalogue tiles that are whole pārāyaṇas, not single texts: they open the
+   pārāyaṇa's own page (its chapters, its rule on who recites what) rather
+   than a reader with nothing in it (S143) */
+const PAR_TILE = { "Devī Mahātmyam (Durgā Saptaśatī)": "devi-mahatmyam", "Śrī Rudram (Namakam · Camakam)": "rudram-ekadasini" };
 
 /* ---------------- The story behind the hymn — pūrva pīṭhikā, in full ---------------- */function StorySheet({ hymn, lang, onClose, onNext }) {
   const L = window.STUTI_L, raw = hymn.about;
