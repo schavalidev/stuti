@@ -951,7 +951,7 @@ window.STUTI_L = (function () {
     dos:            { roman: "Do",           deva: "करें",        telugu: "చేయాల్సినవి" },
     donts:          { roman: "Do not",       deva: "न करें",      telugu: "చేయరానివి" },
     lensPatha:   { roman: "Recitation", deva: "पाठ",   telugu: "పారాయణం" },
-    lensSadhana: { roman: "Sādhana",   deva: "साधन",  telugu: "సాధన" },
+    lensSadhana: { roman: "Today",   deva: "आज",  telugu: "నేడు" },
     lensJapa:    { roman: "Japa",      deva: "जप",     telugu: "జపం" },
     lensLearn:   { roman: "Learn",     deva: "कण्ठस्थ", telugu: "కంఠస్థం" },
     backToToday: { roman: "Back to today", deva: "आज पर लौटें", telugu: "నేటికి తిరిగి" },
