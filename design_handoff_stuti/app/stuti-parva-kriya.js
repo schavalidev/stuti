@@ -37,6 +37,7 @@ window.STUTI_PARVA_KRIYA = (function () {
     "kartika-snana": 7,
     "bhishma-panchaka": 7,
     "margashira-snana": 8,
+    "margashira-lakshmi": 8,
     "dhanurmasa": 8,
     "ratha-saptami": 10,
     "magha-snana": 10,

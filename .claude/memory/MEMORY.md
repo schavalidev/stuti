@@ -76,3 +76,4 @@
 - [Wrap at phrases](stuti-wrap-at-phrases.md) — text wraps on narrow screens, never "…", breaking only between whole phrases (S122 rule).
 - [Saptaśatī needs initiation](stuti-saptashati-initiation.md) — whole Durgā Saptaśatī only with initiation; chapters 1, 4, 5, 11 open to all.
 - [No term explains a term](stuti-no-term-explains-term.md) — a word the reader doesn't know explains nothing; name the thing plainly first.
+- [Never drop from provided text](never-drop-from-provided-text.md) — ask before leaving anything out of a text the user hands over, even when a standing rule seems to require the cut.
