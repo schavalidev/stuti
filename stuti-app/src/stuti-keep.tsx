@@ -365,12 +365,11 @@ function NomuTracker({ go, lang = "telugu" }) {
           <div className="eyebrow">{L.t("ntEyebrow", lang)}</div>
           <div className="vows-title display" style={{ fontFamily: font }}>{L.t("ntTitle", lang)}</div>
         </div>
-        {items.length > 0 && <button className="vows-add" onClick={toLib}>{L.t("ntGoLib", lang)}</button>}
+        <button className="vows-add" onClick={toLib}>{L.t("ntGoLib", lang)}</button>
       </div>
       {items.length === 0 ? (
         <React.Fragment>
           <p className="vows-empty">{L.t("ntEmpty", lang)}</p>
-          <button className="vow-do nt-find" onClick={toLib}><Icon name="vayanam" size={16} /> {L.t("ntBrowse", lang)}</button>
         </React.Fragment>
       ) : (
         <div className="vows-list">
