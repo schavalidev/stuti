@@ -71,3 +71,7 @@
 - [Corpus text reaches the reader](stuti-corpus-text-reaches-reader.md) — a new text only shows up where readers look if its Title and shelf match the app catalogue's existing tile; grep stotra-index-data.ts before titling.
 - [No bundled texts](stuti-no-bundled-texts.md) — S121, 29 Dec 2026: every text comes from the corpus; missing ones get added to the corpus, never to the app.
 - [Port pipeline broken](stuti-port-pipeline-broken.md) — run-all.sh fails midway (S123); hand-apply small UI edits to both design and src.
+- [Guide voice, no padding](stuti-telugu-guide-voice.md) — UI text: full short sentences, no filler, రోజు not దినం (S122).
+- [No lotus-bud glyph](stuti-no-lotus-bud-glyph.md) — never use the pink lotus bud anywhere; the hibiscus stands in.
+- [Wrap at phrases](stuti-wrap-at-phrases.md) — text wraps on narrow screens, never "…", breaking only between whole phrases (S122 rule).
+- [Saptaśatī needs initiation](stuti-saptashati-initiation.md) — whole Durgā Saptaśatī only with initiation; chapters 1, 4, 5, 11 open to all.

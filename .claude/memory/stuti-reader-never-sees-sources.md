@@ -26,3 +26,5 @@ claim about the text, and can name real people as having supplied something the 
 - **Known debt (2026-09-12): 597 occurrences in 418 files**, mostly `Author`, `Verse count`,
   `Sections` and `Blurb`, written before this rule. Cleaning them means editing other sessions'
   files, so it needs the user's word first — see [[stuti-never-merge-files]].
+
+30 Dec 2026 (S122): user made it strict and app-wide, not only corpus — no source, edition, website, compiler or reviewer name anywhere a reader looks (about, guides, proof line, sources lists). Rule now in CLAUDE.md. Exception: public/legal/attributions.html (licences).
