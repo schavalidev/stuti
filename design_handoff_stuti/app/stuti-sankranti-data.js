@@ -27,7 +27,7 @@ window.STUTI_SANKRANTI = (function () {
     {
       id: "makara-sankranti", deity: "surya", solar: R.makara,
       name: { roman: "Makara Saṅkrānti", deva: "मकर सङ्क्रान्ति", tel: "మకర సంక్రాంతి" },
-      rule: { roman: "The sun enters Makara — Uttarāyaṇa begins", deva: "सूर्य का मकर प्रवेश — उत्तरायण आरम्भ", tel: "సూర్యుడు మకరంలో ప్రవేశం — ఉత్తరాయణ ఆరంభం" },
+      rule: { roman: "The sun enters Makara — Uttarāyaṇa begins", deva: "सूर्य का मकर प्रवेश — उत्तरायण आरम्भ", tel: "సూర్యుడు మకరంలో ప్రవేశిస్తాడు. ఉత్తరాయణం మొదలవుతుంది." },
       find: on(R.makara),
       duration: { roman: "One day; kept as four in Tamil households, from Bhogi to Kāṇum", tel: "ఒక రోజు. తమిళుల ఇళ్ళలో భోగి నుండి కాణుం వరకు నాలుగు రోజులు జరుపుకుంటారు." },
       tagline: { roman: "The sun turns north. The only major festival fixed to the sun rather than the moon — which is why it holds to mid-January while everything else wanders.",
@@ -35,9 +35,9 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "Kept across the whole country under different names — Saṅkrānti, Poṅgal, Lohṛī, Māgha Bihu, Uttarāyaṇ, Khicaṛī.",
              tel: "దేశమంతటా జరుపుకుంటారు, ఒక్కోచోట ఒక్కో పేరుతో: సంక్రాంతి, పొంగల్, లోహ్రీ, మాఘ బిహు, ఉత్తరాయణ్, ఖిచడీ." },
       significance: [
-        { roman: "Uttarāyaṇa is the devayāna, the gods' half of the year; the six months it opens are held fit for every auspicious undertaking.", tel: "ఉత్తరాయణం దేవయానం, సంవత్సరపు దేవభాగం; ఇది ప్రారంభించే ఆరు నెలలు శుభకార్యాలకు యోగ్యమైనవి." },
-        { roman: "The puṇyakāla is the bathing and giving hour around the transit — sesame, jaggery, a blanket, ghee, and food to whoever asks.", tel: "సంక్రమణ సమయపు స్నాన దాన పుణ్యకాలం — నువ్వులు, బెల్లం, కంబళి, నెయ్యి, అడిగినవారికి అన్నం." },
-        { roman: "Sesame and jaggery are the day's own foods, and its own courtesy: take the til and the gur, and speak sweetly.", tel: "నువ్వులు, బెల్లం ఈ రోజు ఆహారమూ, మర్యాదా: నువ్వుండ తీసుకో, తీయగా మాట్లాడు." },
+        { roman: "Uttarāyaṇa is the devayāna, the gods' half of the year; the six months it opens are held fit for every auspicious undertaking.", tel: "ఉత్తరాయణం దేవయానం. ఇది సంవత్సరంలో దేవతల భాగం. ఈ రోజు మొదలయ్యే ఆరు నెలలూ శుభకార్యాలకు మంచివి." },
+        { roman: "The puṇyakāla is the bathing and giving hour around the transit — sesame, jaggery, a blanket, ghee, and food to whoever asks.", tel: "సంక్రమణం జరిగే వేళ పుణ్యకాలం. ఆ వేళ స్నానం చేసి దానం చేస్తారు. నువ్వులు, బెల్లం, కంబళి, నెయ్యి ఇస్తారు. అడిగినవారికి అన్నం పెడతారు." },
+        { roman: "Sesame and jaggery are the day's own foods, and its own courtesy: take the til and the gur, and speak sweetly.", tel: "ఈ రోజు నువ్వులు, బెల్లం తింటారు. ఒకరికొకరు నువ్వుండలు ఇచ్చుకుని తియ్యగా మాట్లాడుకుంటారు." },
       ],
       timeline: [
         { t: { roman: "The eve — Bhogi", tel: "ముందు రోజు — భోగి" }, d: { roman: "The old is burnt: worn things onto the bonfire before dawn, and the house swept out for the turning year.", tel: "తెల్లవారుజామున భోగి మంట వేసి పాత సామాను అందులో వేస్తారు. ఇల్లంతా శుభ్రం చేసుకుంటారు." } },
@@ -54,22 +54,22 @@ window.STUTI_SANKRANTI = (function () {
       ],
       stotras: [{ deity: "surya", m: "aditya" }, { deity: "surya", m: "japakusuma" }, { deity: "surya", m: "suryastakam" }],
       dos: [
-        { roman: "Bathe before the transit, not after — the puṇyakāla is for giving, and one gives clean.", tel: "సంక్రమణానికి ముందే స్నానం — పుణ్యకాలం దానానికి; శుచిగా దానం చేయాలి." },
-        { roman: "Give something warm. In the coldest fortnight of the year the blanket is the point, not the symbol.", tel: "వెచ్చనిదేదో ఇవ్వాలి. ఏటిలో అతి చలి పక్షంలో కంబళి ప్రతీక కాదు, అవసరం." },
-        { roman: "Feed the cattle and the birds first on Kanuma.", tel: "కనుమనాడు మొదట పశువులకు, పక్షులకు ఆహారం." },
+        { roman: "Bathe before the transit, not after — the puṇyakāla is for giving, and one gives clean.", tel: "సంక్రమణానికి ముందే స్నానం చేయాలి. పుణ్యకాలం దానం చేసే వేళ. శుచిగా ఉండి దానం చేయాలి." },
+        { roman: "Give something warm. In the coldest fortnight of the year the blanket is the point, not the symbol.", tel: "వెచ్చని వస్తువు ఏదైనా ఇవ్వాలి. ఏడాదిలో అతి చలి ఉండే పక్షం ఇదే. ఇక్కడ కంబళి ప్రతీక కాదు, నిజంగా అవసరం." },
+        { roman: "Feed the cattle and the birds first on Kanuma.", tel: "కనుమనాడు ముందు పశువులకు, పక్షులకు ఆహారం పెట్టాలి." },
       ],
       donts: [
-        { roman: "Do not set out on a journey on Kanuma — the day is for the household and its animals.", tel: "కనుమనాడు ప్రయాణం చేయరాదు — ఆ రోజు ఇంటికి, ఇంటి జంతువులకు." },
+        { roman: "Do not set out on a journey on Kanuma — the day is for the household and its animals.", tel: "కనుమనాడు ప్రయాణం చేయరాదు. ఆ రోజు ఇంటికి, ఇంటి జంతువులకు కేటాయించాలి." },
         { roman: "Do not turn away anyone who comes to the door on Saṅkrānti.", tel: "సంక్రాంతినాడు ఇంటికి వచ్చినవారిని తిప్పి పంపరాదు." },
       ],
-      source: { roman: "Following Telugu household practice; the four-day sequence and the names differ across Tamil Nadu, Maharashtra, Punjab and Assam.", tel: "తెలుగు గృహాచారం ప్రకారం; నాలుగు రోజుల క్రమం, పేర్లు తమిళనాడు, మహారాష్ట్ర, పంజాబ్, అస్సాంలలో మారుతాయి." },
+      source: { roman: "Following Telugu household practice; the four-day sequence and the names differ across Tamil Nadu, Maharashtra, Punjab and Assam.", tel: "తెలుగు గృహాచారం ప్రకారం ఇది రాసినది. నాలుగు రోజుల క్రమం, పేర్లు తమిళనాడు, మహారాష్ట్ర, పంజాబ్, అస్సాంలలో మారతాయి." },
     },
 
     /* ---------------------------------------------------------- */
     {
       id: "mesha-sankranti", deity: "surya", solar: R.mesha,
       name: { roman: "Meṣa Saṅkrānti", deva: "मेष सङ्क्रान्ति", tel: "మేష సంక్రాంతి" },
-      rule: { roman: "The sun enters Meṣa — the solar year begins", deva: "सूर्य का मेष प्रवेश — सौर वर्षारम्भ", tel: "సూర్యుడు మేషంలో ప్రవేశం — సౌర సంవత్సరారంభం" },
+      rule: { roman: "The sun enters Meṣa — the solar year begins", deva: "सूर्य का मेष प्रवेश — सौर वर्षारम्भ", tel: "సూర్యుడు మేషంలో ప్రవేశిస్తాడు. సౌర సంవత్సరం మొదలవుతుంది." },
       find: on(R.mesha),
       duration: { roman: "One day", tel: "ఒక రోజు" },
       tagline: { roman: "The sun returns to the first degree of the zodiac. Half of India keeps its new year here — and keeps it on the same date every year, because the sun does not wander.",
@@ -77,9 +77,9 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "The solar new year of Tamil Nadu, Kerala, Bengal, Assam, Odisha and Punjab — Puthāṇḍu, Viṣu, Poilā Boiśākh, Bohāg Bihu, Paṇā Saṅkrānti, Baisākhī.",
              tel: "తమిళనాడు, కేరళ, బెంగాల్, అస్సాం, ఒడిశా, పంజాబ్ వాళ్ళకు ఇది సౌర కొత్త సంవత్సరం. పుత్తాండు, విషు, పొయిలా బోయిశాఖ్, బోహాగ్ బిహు, పణా సంక్రాంతి, బైసాఖీ అని పిలుస్తారు." },
       significance: [
-        { roman: "Meṣa is the head of the zodiac, so this transit is the viṣuva — the balance point the solar calendar counts from.", tel: "మేషం రాశిచక్రపు శిరస్సు; ఈ సంక్రమణం విషువం — సౌర పంచాంగం లెక్కించే సమతౌల్య బిందువు." },
-        { roman: "In Kerala the first thing seen on waking is arranged the night before — the viṣu-kaṇi of grain, gold, fruit, mirror and lamp. What the year is met with, it returns.", tel: "కేరళలో మేల్కొన్నప్పుడు మొదట కనిపించేది రాత్రే సిద్ధం చేస్తారు — ధాన్యం, బంగారం, పండ్లు, అద్దం, దీపంతో విషు-కణి. సంవత్సరాన్ని ఎలా ఎదుర్కొంటే అదే తిరిగివస్తుంది." },
-        { roman: "The pañcāṅga for the coming year is read aloud on this day in Tamil households — the year's almanac, opened in company.", tel: "తమిళ ఇళ్లలో ఈ రోజు రాబోయే సంవత్సర పంచాంగ పఠనం — అందరి మధ్య సంవత్సర పంచాంగం తెరవడం." },
+        { roman: "Meṣa is the head of the zodiac, so this transit is the viṣuva — the balance point the solar calendar counts from.", tel: "మేషం రాశిచక్రంలో మొదటిది. అందుకే ఈ సంక్రమణాన్ని విషువం అంటారు. సౌర పంచాంగం ఇక్కడినుండే లెక్క మొదలుపెడుతుంది." },
+        { roman: "In Kerala the first thing seen on waking is arranged the night before — the viṣu-kaṇi of grain, gold, fruit, mirror and lamp. What the year is met with, it returns.", tel: "కేరళలో మేల్కొన్నాక మొదట కనిపించేదాన్ని ముందు రాత్రే సిద్ధం చేస్తారు. ధాన్యం, బంగారం, పండ్లు, అద్దం, దీపం పెట్టి విషు-కణి అమరుస్తారు. సంవత్సరాన్ని ఎలా ఎదురుకొంటామో అదే తిరిగి వస్తుందని నమ్ముతారు." },
+        { roman: "The pañcāṅga for the coming year is read aloud on this day in Tamil households — the year's almanac, opened in company.", tel: "తమిళ ఇళ్లలో ఈ రోజు రాబోయే సంవత్సర పంచాంగం చదువుతారు. అందరూ కలిసి కూర్చుని వింటారు." },
       ],
       timeline: [
         { t: { roman: "The night before", tel: "ముందు రాత్రి" }, d: { roman: "Set out the kaṇi or the auspicious tray — grain, fruit, coin, mirror, a lamp — to be the first sight of the year.", tel: "ముందు రోజే కణి, అంటే శుభపాత్ర, సిద్ధం చేసుకుంటారు. అందులో ధాన్యం, పండ్లు, నాణెం, అద్దం, దీపం పెడతారు. కొత్త సంవత్సరంలో మొదట చూసేది ఇదే." },
@@ -96,30 +96,30 @@ window.STUTI_SANKRANTI = (function () {
       ],
       stotras: [{ deity: "surya", m: "aditya" }, { deity: "surya", m: "japakusuma" }, { deity: "vishnu", m: "sahasranama" }],
       dos: [
-        { roman: "Arrange the first sight the night before. The point is that the year is met deliberately, not stumbled into.", tel: "మొదటి దృశ్యాన్ని ముందు రాత్రే సిద్ధం చేయాలి. సంవత్సరాన్ని ఉద్దేశపూర్వకంగా ఎదుర్కోవాలి, తడబడి కాదు." },
-        { roman: "Include the bitter taste in the meal — neem flower with the jaggery.", tel: "భోజనంలో చేదు ఉండాలి — బెల్లంతో పాటు వేప పువ్వు." },
+        { roman: "Arrange the first sight the night before. The point is that the year is met deliberately, not stumbled into.", tel: "మొదట కనిపించే దృశ్యాన్ని ముందు రాత్రే సిద్ధం చేయాలి. సంవత్సరాన్ని తెలిసి ఎదురుకోవాలి, తడబడుతూ కాదు." },
+        { roman: "Include the bitter taste in the meal — neem flower with the jaggery.", tel: "భోజనంలో చేదు కూడా ఉండాలి. బెల్లంతో పాటు వేప పువ్వు వేసుకోవాలి." },
       ],
       donts: [
-        { roman: "Do not quarrel or settle accounts on this day; what the year opens with, it repeats.", tel: "ఈ రోజు కలహం, లెక్కల తగాదా వద్దు; సంవత్సరం ఏమితో మొదలైతే అదే పునరావృతమవుతుంది." },
+        { roman: "Do not quarrel or settle accounts on this day; what the year opens with, it repeats.", tel: "ఈ రోజు కలహాలు పెట్టుకోరాదు, లెక్కల తగాదాలు తీర్చరాదు. సంవత్సరం దేనితో మొదలైతే అదే మళ్ళీ మళ్ళీ వస్తుంది." },
       ],
-      source: { roman: "Composite of Tamil and Malayalam practice; Bengal, Assam, Odisha and Punjab keep the same transit with quite different customs.", tel: "తమిళ, మలయాళ ఆచారాల సమాహారం; బెంగాల్, అస్సాం, ఒడిశా, పంజాబ్ అదే సంక్రమణాన్ని వేరే ఆచారాలతో జరుపుకుంటాయి." },
+      source: { roman: "Composite of Tamil and Malayalam practice; Bengal, Assam, Odisha and Punjab keep the same transit with quite different customs.", tel: "తమిళ, మలయాళ ఆచారాలను కలిపి రాసినది. బెంగాల్, అస్సాం, ఒడిశా, పంజాబ్ కూడా అదే సంక్రమణాన్ని జరుపుకుంటాయి, కానీ అక్కడి ఆచారాలు వేరు." },
     },
 
     /* ---------------------------------------------------------- */
     {
       id: "karka-sankranti", deity: "surya", solar: R.karka,
       name: { roman: "Karka Saṅkrānti", deva: "कर्क सङ्क्रान्ति", tel: "కర్కాటక సంక్రాంతి" },
-      rule: { roman: "The sun enters Karka — Dakṣiṇāyana begins", deva: "सूर्य का कर्क प्रवेश — दक्षिणायन आरम्भ", tel: "సూర్యుడు కర్కాటకంలో ప్రవేశం — దక్షిణాయన ఆరంభం" },
+      rule: { roman: "The sun enters Karka — Dakṣiṇāyana begins", deva: "सूर्य का कर्क प्रवेश — दक्षिणायन आरम्भ", tel: "సూర్యుడు కర్కాటకంలో ప్రవేశిస్తాడు. దక్షిణాయనం మొదలవుతుంది." },
       find: on(R.karka),
-      duration: { roman: "One day; the month it opens is kept for the ancestors", tel: "ఒక రోజు; ఇది ప్రారంభించే మాసం పితరులకు" },
+      duration: { roman: "One day; the month it opens is kept for the ancestors", tel: "ఒక రోజు. ఈ రోజు మొదలయ్యే మాసం పితరులకు కేటాయించినది." },
       tagline: { roman: "The sun turns south and the gods' night begins. The half of the year in which one does less, and remembers more.",
                  tel: "ఈ రోజు సూర్యుడు దక్షిణం వైపు తిరుగుతాడు, దేవతలకు రాత్రి మొదలవుతుంది. ఈ ఆరు నెలలు హడావిడి తగ్గించి, ఎక్కువగా భగవంతుణ్ణి తలచుకునే కాలం." },
       who: { roman: "Marked in Tamil Nadu as the opening of Āḍi, in Kerala as Karkiḍakam, and by anyone who keeps the pitṛ observances.",
              tel: "తమిళనాడులో ఆడి నెల మొదలుగా, కేరళలో కర్కిడకంగా జరుపుకుంటారు. పితృకార్యాలు చేసేవాళ్ళందరూ ఈ రోజును పాటిస్తారు." },
       significance: [
-        { roman: "Dakṣiṇāyana is the pitṛyāna — the ancestors' road. Tarpaṇa on this day carries further than on most.", tel: "దక్షిణాయనం పితృయానం — పితరుల మార్గం. ఈ రోజు తర్పణం మిగిలిన రోజులకన్నా దూరం చేరుతుంది." },
-        { roman: "Āḍi and Karkiḍakam are held inauspicious for weddings and new ventures — not from ill omen but because the monsoon is the season to consolidate, not to begin.", tel: "ఆడి, కర్కిడకం పెళ్లిళ్లకు, కొత్త పనులకు అనుకూలం కాదు — అపశకునం వల్ల కాదు, వర్షాకాలం కూర్చుకునే కాలం, ప్రారంభించే కాలం కాదు." },
-        { roman: "In Kerala the whole month is given to reading the Rāmāyaṇa through, a little each evening.", tel: "కేరళలో నెలంతా రామాయణ పారాయణం, ప్రతి సాయంత్రం కొంచెం." },
+        { roman: "Dakṣiṇāyana is the pitṛyāna — the ancestors' road. Tarpaṇa on this day carries further than on most.", tel: "దక్షిణాయనం పితృయానం. ఇది పితరుల మార్గం. ఈ రోజు విడిచే తర్పణం మిగిలిన రోజులకంటే దూరం చేరుతుంది." },
+        { roman: "Āḍi and Karkiḍakam are held inauspicious for weddings and new ventures — not from ill omen but because the monsoon is the season to consolidate, not to begin.", tel: "ఆడి, కర్కిడకం నెలలు పెళ్లిళ్లకు, కొత్త పనులకు పనికిరావు. అపశకునం వల్ల కాదు. వర్షాకాలం ఉన్నది కూడబెట్టుకునే కాలం, కొత్తగా మొదలుపెట్టే కాలం కాదు." },
+        { roman: "In Kerala the whole month is given to reading the Rāmāyaṇa through, a little each evening.", tel: "కేరళలో ఈ నెలంతా రామాయణం చదువుతారు. ప్రతి సాయంత్రం కొంత భాగం చదువుతారు." },
       ],
       timeline: [
         { t: { roman: "At dawn", tel: "వేకువన" }, d: { roman: "Bathe and offer arghya; the transit day is a snāna-dāna day like every saṅkramaṇa.", tel: "స్నానం చేసి సూర్యుడికి అర్ఘ్యం ఇస్తారు. ప్రతి సంక్రమణం లాగే ఈ రోజు కూడా స్నానం, దానం చేసే రోజు." } },
@@ -128,20 +128,20 @@ window.STUTI_SANKRANTI = (function () {
       ],
       stotras: [{ deity: "surya", m: "aditya" }, { deity: "vishnu", m: "rama" }, { deity: "vishnu", m: "sahasranama" }],
       dos: [
-        { roman: "Offer tarpaṇa if you know the rite; if not, give food in the ancestors' name.", tel: "విధి తెలిస్తే తర్పణం; తెలియకపోతే పితరుల పేరున అన్నదానం." },
-        { roman: "Start the reading you have been putting off. The month is built for it.", tel: "వాయిదా వేస్తున్న పారాయణం మొదలుపెట్టాలి. ఈ మాసం అందుకే." },
+        { roman: "Offer tarpaṇa if you know the rite; if not, give food in the ancestors' name.", tel: "విధి తెలిస్తే తర్పణం విడవాలి. తెలియకపోతే పితరుల పేరున అన్నదానం చేయాలి." },
+        { roman: "Start the reading you have been putting off. The month is built for it.", tel: "వాయిదా వేస్తున్న పారాయణం ఈ రోజు మొదలుపెట్టాలి. ఈ మాసం అందుకే ఉంది." },
       ],
       donts: [
-        { roman: "Weddings and house-warmings are held over past Āḍi in most southern families.", tel: "చాలా దక్షిణ కుటుంబాలలో పెళ్లిళ్లు, గృహప్రవేశాలు ఆడి దాటాకే." },
+        { roman: "Weddings and house-warmings are held over past Āḍi in most southern families.", tel: "చాలా దక్షిణ కుటుంబాలలో పెళ్లిళ్లు, గృహప్రవేశాలు ఆడి నెల దాటాకే చేస్తారు." },
       ],
-      source: { roman: "Following southern practice; the pitṛ observances vary considerably by sampradāya.", tel: "దక్షిణ ఆచారం ప్రకారం; పితృ కర్మలు సంప్రదాయాన్ని బట్టి బాగా మారతాయి." },
+      source: { roman: "Following southern practice; the pitṛ observances vary considerably by sampradāya.", tel: "దక్షిణ ఆచారం ప్రకారం ఇది రాసినది. పితృ కర్మలు సంప్రదాయాన్ని బట్టి బాగా మారతాయి." },
     },
 
     /* ---------------------------------------------------------- */
     {
       id: "kanya-sankranti", deity: "surya", solar: R.kanya,
       name: { roman: "Kanyā Saṅkrānti", deva: "कन्या सङ्क्रान्ति", tel: "కన్యా సంక్రాంతి" },
-      rule: { roman: "The sun enters Kanyā", deva: "सूर्य का कन्या प्रवेश", tel: "సూర్యుడు కన్యలో ప్రవేశం" },
+      rule: { roman: "The sun enters Kanyā", deva: "सूर्य का कन्या प्रवेश", tel: "సూర్యుడు కన్యారాశిలో ప్రవేశిస్తాడు." },
       find: on(R.kanya),
       duration: { roman: "One day", tel: "ఒక రోజు" },
       tagline: { roman: "Viśvakarmā's day — the tools are put down, cleaned, and worshipped as what they are.",
@@ -149,41 +149,41 @@ window.STUTI_SANKRANTI = (function () {
       who: { roman: "Kept by artisans, smiths, weavers, mechanics and engineers, chiefly in the east and north; and as Kanni saṅkramaṇa in Kerala.",
              tel: "శిల్పులు, కమ్మరులు, నేతపనివాళ్ళు, మెకానిక్‌లు, ఇంజినీర్లు ఎక్కువగా జరుపుకుంటారు. ముఖ్యంగా తూర్పు, ఉత్తర భారతంలో. కేరళలో దీన్ని కన్ని సంక్రమణం అంటారు." },
       significance: [
-        { roman: "Viśvakarmā is the maker — of Indra's weapon, of the gods' chariots, of the first city. The craft is his, and so is the tool.", tel: "విశ్వకర్మ నిర్మాత — ఇంద్రుని ఆయుధం, దేవరథాలు, తొలి నగరం. శిల్పం ఆయనది, పనిముట్టూ ఆయనదే." },
-        { roman: "This is the one day the workshop stops for its own sake: machines cleaned, oiled, garlanded, and left idle.", tel: "పనిశాల తన కోసమే ఆగే ఒకే ఒక రోజు: యంత్రాలు శుభ్రం, నూనె, పూలదండ, పని లేదు." },
-        { roman: "Kanyā opens the fortnight in which the ancestors are remembered; the transit day itself is a snāna-dāna day.", tel: "కన్య పితృ స్మరణ పక్షాన్ని ప్రారంభిస్తుంది; సంక్రమణ దినం స్నాన దాన దినం." },
+        { roman: "Viśvakarmā is the maker — of Indra's weapon, of the gods' chariots, of the first city. The craft is his, and so is the tool.", tel: "విశ్వకర్మ నిర్మాత. ఇంద్రుని ఆయుధం, దేవతల రథాలు, తొలి నగరం ఆయన చేసినవే. శిల్పం ఆయనది, పనిముట్టు కూడా ఆయనదే." },
+        { roman: "This is the one day the workshop stops for its own sake: machines cleaned, oiled, garlanded, and left idle.", tel: "పనిశాల తన కోసమే ఆగే రోజు ఇదొక్కటే. యంత్రాలు శుభ్రం చేసి, నూనె పెట్టి, పూలదండ వేస్తారు. ఆ రోజు వాటితో పని చేయించరు." },
+        { roman: "Kanyā opens the fortnight in which the ancestors are remembered; the transit day itself is a snāna-dāna day.", tel: "కన్యా సంక్రమణంతో పితరులను స్మరించే పక్షం మొదలవుతుంది. సంక్రమణం రోజు స్నానం చేసి దానం చేస్తారు." },
       ],
       timeline: [
         { t: { roman: "Morning", tel: "ఉదయం" }, d: { roman: "Clean the workspace and every tool in it before the pūjā — the cleaning is the pūjā's first half.", tel: "పూజకు ముందు పనిచేసే చోటు, ప్రతి పనిముట్టు శుభ్రం చేస్తారు. శుభ్రం చేయడమే సగం పూజ." } },
         { t: { roman: "Pūjā", tel: "పూజ" }, d: { roman: "Viśvakarmā is invoked over the assembled tools; kalaśa, dhūpa, dīpa, and a red thread tied to each.", tel: "పనిముట్లన్నీ ఒకచోట పెట్టి వాటిలో విశ్వకర్మను ఆవాహన చేస్తారు. కలశం పెట్టి, ధూపం, దీపం చూపించి, ఒక్కో పనిముట్టుకు ఎర్రదారం కడతారు." } },
-        { t: { roman: "The rest of the day", tel: "మిగిలిన రోజు" }, d: { roman: "No work with them. Prasāda is shared with everyone who works in the place.", tel: "వాటితో పని లేదు. ఆ చోట పనిచేసే అందరికీ ప్రసాదం." } },
+        { t: { roman: "The rest of the day", tel: "మిగిలిన రోజు" }, d: { roman: "No work with them. Prasāda is shared with everyone who works in the place.", tel: "ఆ రోజు వాటితో పని చేయించరు. ఆ చోట పనిచేసే అందరికీ ప్రసాదం పంచుతారు." } },
       ],
       stotras: [{ deity: "surya", m: "aditya" }, { deity: "ganesha", m: "vakratu" }],
       dos: [
-        { roman: "Include every tool, however humble — the broom belongs on the cloth beside the lathe.", tel: "ఎంత చిన్నదైనా ప్రతి పనిముట్టూ చేర్చాలి — చీపురుకూ లేత్ పక్కన వస్త్రంపై చోటు ఉంది." },
+        { roman: "Include every tool, however humble — the broom belongs on the cloth beside the lathe.", tel: "ఎంత చిన్నదైనా ప్రతి పనిముట్టూ చేర్చాలి. లేత్ పక్కన వస్త్రం మీద చీపురుకూ చోటు ఉంటుంది." },
         { roman: "Feed those who work with you before eating.", tel: "తినే ముందు తనతో పనిచేసేవారికి పెట్టాలి." },
       ],
       donts: [
-        { roman: "Do not use the tools once they have been worshipped, until the next day.", tel: "పూజ అయిన పనిముట్లను మరునాటి వరకు వాడరాదు." },
+        { roman: "Do not use the tools once they have been worshipped, until the next day.", tel: "పూజ చేసిన పనిముట్లను మరునాటి వరకు వాడరాదు." },
       ],
-      source: { roman: "Following eastern and northern artisan practice; the date is the transit, not a tithi, so it holds to mid-September.", tel: "తూర్పు, ఉత్తర శిల్పి ఆచారం ప్రకారం; తేదీ సంక్రమణం, తిథి కాదు — కాబట్టి సెప్టెంబర్ మధ్యలోనే నిలుస్తుంది." },
+      source: { roman: "Following eastern and northern artisan practice; the date is the transit, not a tithi, so it holds to mid-September.", tel: "తూర్పు, ఉత్తర భారత శిల్పుల ఆచారం ప్రకారం ఇది రాసినది. ఇది తిథి కాదు, సంక్రమణం. అందుకే ఏటా సెప్టెంబర్ మధ్యలోనే వస్తుంది." },
     },
 
     /* ---------------------------------------------------------- */
     {
       id: "tula-sankranti", deity: "surya", solar: R.tula,
       name: { roman: "Tulā Saṅkrānti", deva: "तुला सङ्क्रान्ति", tel: "తులా సంక్రాంతి" },
-      rule: { roman: "The sun enters Tulā — Kāverī saṅkramaṇa", deva: "सूर्य का तुला प्रवेश — कावेरी सङ्क्रमण", tel: "సూర్యుడు తులలో ప్రవేశం — కావేరీ సంక్రమణం" },
+      rule: { roman: "The sun enters Tulā — Kāverī saṅkramaṇa", deva: "सूर्य का तुला प्रवेश — कावेरी सङ्क्रमण", tel: "సూర్యుడు తులారాశిలో ప్రవేశిస్తాడు. దీన్ని కావేరీ సంక్రమణం అంటారు." },
       find: on(R.tula),
-      duration: { roman: "One day; the Kāverī bathing month follows", tel: "ఒక రోజు; తరువాత కావేరీ స్నాన మాసం" },
+      duration: { roman: "One day; the Kāverī bathing month follows", tel: "ఒక రోజు. తరువాత కావేరీ స్నాన మాసం వస్తుంది." },
       tagline: { roman: "At the moment of the transit the spring at Talakāverī rises of itself. The river's birthday, kept where it is born.",
                  tel: "సంక్రమణం జరిగే క్షణంలో తలకావేరిలో ఊట తనంతట తానే పైకి ఉబుకుతుంది. ఇది నది పుట్టినరోజు, అదీ నది పుట్టిన చోటే." },
       who: { roman: "Kept through Kodagu and the Kāverī basin, and in Odisha as Garbhaṇa Saṅkrānti, when the paddy is in ear.",
              tel: "కొడగులో, కావేరి ప్రవహించే ప్రాంతమంతటా జరుపుకుంటారు. ఒడిశాలో వరి ఈనే సమయంలో గర్భణ సంక్రాంతిగా జరుపుకుంటారు." },
       significance: [
-        { roman: "Tulā is the second viṣuva, the balance opposite Meṣa — day and night level again, the year's other hinge.", tel: "తులం రెండవ విషువం, మేషానికి ఎదురుగా సమతౌల్యం — పగలు రాత్రి సమానం, సంవత్సరపు మరో మలుపు." },
-        { roman: "Bathing in the Kāverī through the month that follows is held equal to bathing in the Gaṅgā.", tel: "తరువాతి మాసంలో కావేరీ స్నానం గంగా స్నానంతో సమానం." },
-        { roman: "In Odisha the standing paddy is treated as a woman with child — the field is given turmeric, and nothing is cut.", tel: "ఒడిశాలో ఈనిన వరిని గర్భిణిగా భావిస్తారు — పొలానికి పసుపు, కోత లేదు." },
+        { roman: "Tulā is the second viṣuva, the balance opposite Meṣa — day and night level again, the year's other hinge.", tel: "తులం రెండవ విషువం. ఇది మేషానికి ఎదురుగా ఉండే సమతౌల్యం. ఈ రోజు పగలూ రాత్రీ సమానంగా ఉంటాయి. ఇది సంవత్సరపు మరో మలుపు." },
+        { roman: "Bathing in the Kāverī through the month that follows is held equal to bathing in the Gaṅgā.", tel: "తరువాతి మాసంలో కావేరీలో స్నానం చేస్తే అది గంగా స్నానంతో సమానమని చెబుతారు." },
+        { roman: "In Odisha the standing paddy is treated as a woman with child — the field is given turmeric, and nothing is cut.", tel: "ఒడిశాలో ఈనిన వరిని గర్భిణిగా భావిస్తారు. పొలానికి పసుపు పెడతారు. ఆ రోజు కోత కోయరు." },
       ],
       timeline: [
         { t: { roman: "At the transit", tel: "సంక్రమణ సమయం" }, d: { roman: "Where the river is near, bathe at the hour itself; elsewhere, water from the household vessel with the river named over it.", tel: "నది దగ్గర ఉంటే ఆ ఘడియలోనే స్నానం చేస్తారు. లేకపోతే ఇంట్లో పాత్రలోని నీళ్ళ మీద నదిని తలచుకుని స్నానం చేస్తారు." } },
@@ -194,26 +194,26 @@ window.STUTI_SANKRANTI = (function () {
         { roman: "Give from what is about to be harvested, not from what is already stored.", tel: "నిల్వ ఉన్నదానినుండి కాదు, కోయబోయే దానినుండి ఇవ్వాలి." },
       ],
       donts: [
-        { roman: "Do not cut or harvest on this day where the crop is in ear.", tel: "పంట ఈనిన చోట ఈ రోజు కోత వద్దు." },
+        { roman: "Do not cut or harvest on this day where the crop is in ear.", tel: "పంట ఈనిన చోట ఈ రోజు కోత కోయరాదు." },
       ],
-      source: { roman: "Kodagu and Odia practice; observed thinly elsewhere, though the transit is reckoned everywhere.", tel: "కొడగు, ఒడియా ఆచారం; ఇతర చోట్ల తక్కువ, కానీ సంక్రమణం అంతటా లెక్కిస్తారు." },
+      source: { roman: "Kodagu and Odia practice; observed thinly elsewhere, though the transit is reckoned everywhere.", tel: "కొడగు, ఒడియా ఆచారం ప్రకారం ఇది రాసినది. ఇతర చోట్ల దీన్ని తక్కువగా జరుపుకుంటారు, కానీ సంక్రమణాన్ని మాత్రం అంతటా లెక్కిస్తారు." },
     },
 
     /* ---------------------------------------------------------- */
     {
       id: "dhanu-sankranti", deity: "vishnu", solar: R.dhanu,
       name: { roman: "Dhanurmāsa ārambha", deva: "धनुर्मास आरम्भ", tel: "ధనుర్మాస ఆరంభం" },
-      rule: { roman: "The sun enters Dhanu — Dhanurmāsa begins, and runs to Makara Saṅkrānti", deva: "सूर्य का धनु प्रवेश — मकर सङ्क्रान्ति तक धनुर्मास", tel: "సూర్యుడు ధనూరాశిలోకి ప్రవేశించినప్పటి నుండి మకర సంక్రాంతి వరకు ధనుర్మాసం" },
+      rule: { roman: "The sun enters Dhanu — Dhanurmāsa begins, and runs to Makara Saṅkrānti", deva: "सूर्य का धनु प्रवेश — मकर सङ्क्रान्ति तक धनुर्मास", tel: "సూర్యుడు ధనూరాశిలో ప్రవేశిస్తాడు. అక్కడి నుండి మకర సంక్రాంతి వరకు ధనుర్మాసం." },
       find: on(R.dhanu),
-      duration: { roman: "Thirty days, ending at Makara Saṅkrānti", tel: "ముప్పై రోజులు, మకర సంక్రాంతితో ముగింపు" },
+      duration: { roman: "Thirty days, ending at Makara Saṅkrānti", tel: "ముప్పై రోజులు. మకర సంక్రాంతితో ముగుస్తుంది." },
       tagline: { roman: "The month of the earliest hour. Viṣṇu is woken before dawn for thirty days, and the Tiruppāvai is sung a verse a day.",
                  tel: "ఇది తెల్లవారుజాము పూజల నెల. ముప్పై రోజులూ వేకువకు ముందే విష్ణువును మేల్కొలుపుతారు. రోజుకొక తిరుప్పావై పాశురం పాడతారు." },
       who: { roman: "Kept in every Vaiṣṇava temple and household; Mārgaḻi in Tamil Nadu, where the streets are awake before the sky is.",
              tel: "ప్రతి వైష్ణవ ఆలయంలో, ఇంట్లో జరుపుకుంటారు. తమిళనాడులో దీన్ని మార్గళి అంటారు. అక్కడ తెల్లవారకముందే వీధులన్నీ మేల్కొంటాయి." },
       significance: [
-        { roman: "Dhanurmāsa worship is done at aruṇodaya, before sunrise — the hour the Tiruppāvai calls the girls out of their houses.", tel: "ధనుర్మాస పూజ అరుణోదయంలో, సూర్యోదయానికి ముందు — తిరుప్పావై గోపికలను ఇళ్లలోంచి పిలిచే ఘడియ." },
-        { roman: "Āṇḍāḷ's thirty pāsurams are sung one a day through the month, and the Tirupalliyeḻucci wakes the deity.", tel: "ఆండాళ్ ముప్పై పాశురాలు నెలంతా రోజుకొకటి; తిరుప్పళ్ళియెళుచ్చి స్వామిని మేల్కొలుపుతుంది." },
-        { roman: "The month is held unfit for weddings and new undertakings — it is given wholly to the morning worship, and ends the moment the sun turns north.", tel: "ఈ మాసం పెళ్లిళ్లకు, కొత్త పనులకు యోగ్యం కాదు — పూర్తిగా ప్రాతఃకాల పూజకే; సూర్యుడు ఉత్తరాభిముఖుడైన క్షణం ముగుస్తుంది." },
+        { roman: "Dhanurmāsa worship is done at aruṇodaya, before sunrise — the hour the Tiruppāvai calls the girls out of their houses.", tel: "ధనుర్మాస పూజ అరుణోదయంలో, సూర్యోదయానికి ముందు చేస్తారు. తిరుప్పావై గోపికలను ఇళ్లలోంచి పిలిచే వేళ ఇదే." },
+        { roman: "Āṇḍāḷ's thirty pāsurams are sung one a day through the month, and the Tirupalliyeḻucci wakes the deity.", tel: "ఆండాళ్ రాసిన ముప్పై పాశురాలను నెలంతా రోజుకొకటి చొప్పున పాడతారు. తిరుప్పళ్ళియెళుచ్చితో స్వామిని మేల్కొలుపుతారు." },
+        { roman: "The month is held unfit for weddings and new undertakings — it is given wholly to the morning worship, and ends the moment the sun turns north.", tel: "ఈ మాసం పెళ్లిళ్లకు, కొత్త పనులకు పనికిరాదు. ఇది పూర్తిగా ప్రాతఃకాల పూజకే కేటాయించినది. సూర్యుడు ఉత్తరం వైపు తిరిగిన క్షణం ఈ మాసం ముగుస్తుంది." },
       ],
       timeline: [
         { t: { roman: "Before dawn, daily", tel: "ప్రతిరోజు వేకువకు ముందు" }, d: { roman: "Bathe and finish the worship before sunrise. The whole discipline of the month is that hour.", tel: "సూర్యోదయానికి ముందే స్నానం, పూజ పూర్తి చేసుకుంటారు. ఈ నెల నియమమంతా ఆ తెల్లవారుజాము వేళే." } },
@@ -229,12 +229,12 @@ window.STUTI_SANKRANTI = (function () {
       stotras: [{ deity: "vishnu", m: "venkatesvara suprabhata" }, { deity: "vishnu", m: "sahasranama" }, { deity: "vishnu", m: "madhurastakam" }],
       dos: [
         { roman: "Finish before sunrise. A Dhanurmāsa pūjā after sunrise has missed its own point.", tel: "సూర్యోదయానికి ముందే ముగించాలి. సూర్యోదయం తరువాతి ధనుర్మాస పూజ తన ప్రయోజనాన్నే కోల్పోతుంది." },
-        { roman: "Keep the same hour every day for the thirty. The month is a habit, not thirty separate rites.", tel: "ముప్పై రోజులు ఒకే ఘడియ ఉంచాలి. ఈ మాసం అలవాటు, ముప్పై వేరు వేరు పూజలు కాదు." },
+        { roman: "Keep the same hour every day for the thirty. The month is a habit, not thirty separate rites.", tel: "ముప్పై రోజులూ ఒకే వేళకు పూజ చేయాలి. ఈ మాసం ఒక అలవాటు, ముప్పై వేరు వేరు పూజలు కాదు." },
       ],
       donts: [
         { roman: "Weddings, gṛhapraveśa and new ventures wait for Makara Saṅkrānti.", tel: "పెళ్లిళ్లు, గృహప్రవేశం, కొత్త పనులు మకర సంక్రాంతి వరకు ఆగాలి." },
       ],
-      source: { roman: "Following Śrīvaiṣṇava and Telugu household practice; the naivedya and the pāsuram order are as commonly kept.", tel: "శ్రీవైష్ణవ, తెలుగు గృహాచారం ప్రకారం; నైవేద్యం, పాశుర క్రమం సాధారణంగా ఆచరించే విధంగా." },
+      source: { roman: "Following Śrīvaiṣṇava and Telugu household practice; the naivedya and the pāsuram order are as commonly kept.", tel: "శ్రీవైష్ణవ, తెలుగు గృహాచారం ప్రకారం ఇది రాసినది. నైవేద్యం, పాశురాల క్రమం సాధారణంగా ఆచరించే విధంగానే ఉన్నాయి." },
     },
   ];
 

@@ -158,11 +158,22 @@ function NomuPS({ id, lang }) {
   return <div className="nomu-cd-ps">{lb("P.S. Usually finished by Ratha Saptamī; Mahāśivarātri is the last day. Past it, take the nomu up again.", "पुनश्च: प्रायः रथ सप्तमी तक पूरा करते हैं; महाशिवरात्रि अंतिम दिन है। उसके बाद फिर से लेना होता है।", "గమనిక: సాధారణంగా రథసప్తమి లోపు పూర్తి చేస్తారు. మహాశివరాత్రి ఆఖరి రోజు. అది దాటితే నోము మళ్ళీ పట్టాలి.")}</div>;
 }
 
+/* The nomu's own medallion: the two women of the vāyanam plate, the same one
+   the nomu shelf carries. A nomu is kept by the women of the house, not sat
+   under one deity's name, so no deity seal is shown here (user, 31 Dec 2026) */
+function NomuSeal({ size = 56 }) {
+  return (
+    <div className="seal" style={{ width: size, height: size }}>
+      <img className="seal-emblem seal-emblem--day" src="emblems/vayanam-inkday.png" alt="" draggable="false" />
+      <img className="seal-emblem seal-emblem--night" src="emblems/vayanam-inknight.png" alt="" draggable="false" />
+    </div>
+  );
+}
+
 function NomuDetail({ nomuId, go, lang, onBack }) {
   const S = window.STUTI, L = window.STUTI_L, N = window.STUTI_NOMU;
   const n = N.get(nomuId);
   if (!n) return null;
-  const d = S.deityById[n.deity];
   const font = nomFont(lang);
   const nLbl = (r, dv, t) => (lang === "telugu" ? t : lang === "deva" ? dv : r);
   /* every section is a tab, with short names (user, 31 Dec 2026) */
@@ -176,14 +187,13 @@ function NomuDetail({ nomuId, go, lang, onBack }) {
   const nt = nTabs.some((x) => x[0] === nTab) ? nTab : (nTabs[0] ? nTabs[0][0] : null);
 
   return (
-    <div className="view libhub scroll" style={deityStyle(d, { flex: 1 })}>
+    <div className="view libhub scroll" style={{ flex: 1, "--deity-hue": 25 }}>
       <div className="lens-pad">
-        {/* deity medallion on the right (user, 31 Dec 2026) */}
         <header className="vr-hero hero-flip par-head">
           {/* back as a word, top-left, as on vrata pages (user, 31 Dec 2026) */}
           <button className="icon-btn hero-back-l hero-back-word" onClick={onBack}>{lang === "roman" ? "BACK" : window.STUTI_L.a("aBack")}</button>
           <div className="deity-hero-row">
-            <Seal d={d} size={56} />
+            <NomuSeal size={56} />
             <div className="deity-hero-text">
               <h1 className="deity-hero-name display" style={{ fontFamily: font }}>{nomP(n.name, lang)}</h1>
               <div className="deity-hero-epithet">{nomP(n.when, lang)}</div>

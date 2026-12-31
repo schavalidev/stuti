@@ -2780,12 +2780,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "From Ashwina krishna amavasya to Kartika krishna amavasya — one month.",
         deva: "",
-        tel: "ఆశ్వయుజ బహుళ అమావాస్య మొదలు కార్తీక బహుళ అమావాస్య వరకు — నెలరోజులు."
+        tel: "ఆశ్వయుజ బహుళ అమావాస్య నుండి కార్తీక బహుళ అమావాస్య వరకు చేయవలెను. ఇది నెల రోజుల నోము."
       },
     forwhat: {
         roman: "The fruit of setting the lamp with shraddha and bhakti.",
         deva: "",
-        tel: "శ్రద్ధాభక్తులతో దీపము పెట్టిన ఫలము."
+        tel: "శ్రద్ధాభక్తులతో దీపము పెట్టిన ఫలము లభించును."
       },
     how: {
         roman: "Each day, before daybreak, bathe and set the lamp. The katha is told and akshatalu placed.",
@@ -2820,17 +2820,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Kartika Purnima — for three years.",
         deva: "",
-        tel: "కార్తీక పౌర్ణమి — మూడు సంవత్సరములు."
+        tel: "కార్తీక పౌర్ణమినాడు చేయవలెను. ఈ నోము మూడు సంవత్సరములు జరుపవలెను."
       },
     forwhat: {
         roman: "Wealth, children, sowbhagyam.",
         deva: "",
-        tel: "సంపద, సంతానము, సౌభాగ్యము."
+        tel: "సంపద, సంతానము, సౌభాగ్యము కలుగును."
       },
     how: {
         roman: "In the first year, five manikas of chalimidi to five muttaiduvas at the river bathing steps; in the second, ten manikas to ten under a tree branch; in the third, fifteen manikas to fifteen in the temple. The chalimidi is rolled into balls and given as vayanam with pasupu, kumkuma, tambulam and dakshina.",
         deva: "",
-        tel: "మొదటి సంవత్సరము అయిదు మానికల చలిమిడి అయిదుగురు ముత్తయిదువులకు నదీస్నాన రేవులో; రెండవ సంవత్సరము పది మానికలు పదిమందికి చెట్టు కొమ్మ క్రింద; మూడవ సంవత్సరము పదిహేను మానికలు పదిహేనుమందికి ఆలయమున. చలిమిడి ముద్దలు చేసి పసుపు, కుంకుమ, తాంబూలము, దక్షిణతో వాయనము ఇవ్వవలెను."
+        tel: "మొదటి సంవత్సరము అయిదు మానికల చలిమిడి అయిదుగురు ముత్తయిదువులకు నదీస్నాన రేవులో ఇవ్వవలెను. రెండవ సంవత్సరము పది మానికలు పదిమందికి చెట్టు కొమ్మ క్రింద ఇవ్వవలెను. మూడవ సంవత్సరము పదిహేను మానికలు పదిహేనుమందికి ఆలయమున ఇవ్వవలెను. చలిమిడి ముద్దలు చేసి పసుపు, కుంకుమ, తాంబూలము, దక్షిణతో వాయనము ఇవ్వవలెను."
       },
     katha: {
         roman: "A king's daughter and a minister's daughter took up the nomu together. The minister's daughter gave the chalimidi vayanams by rule for three years — the first at the river steps, the second under a tree branch, the third in the temple. Wealth, children and sowbhagyam came to her. The princess transgressed and suffered poverty and her husband's illness. On Parvati and Parameshwara's instruction she completed the nomu again, and her troubles were lifted.",
@@ -2865,7 +2865,7 @@ export const STUTI_NOMU = (function () {
     forwhat: {
         roman: "The lifting of poverty and of kadupu-shokam.",
         deva: "",
-        tel: "దారిద్ర్యము, కడుపుశోకము తొలగుట."
+        tel: "దారిద్ర్యము, కడుపుశోకము తొలగును."
       },
     how: {
         roman: "Three hundred and twenty wicks with a giddedu of oil are set and the lamp lit in a Shiva temple.",
@@ -2900,12 +2900,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Deepavali amavasya.",
         deva: "",
-        tel: "ఆశ్వయుజ బహుళ అమావాస్య — దీపావళి అమావాస్య."
+        tel: "ఆశ్వయుజ బహుళ అమావాస్యనాడు చేయవలెను. దీనినే దీపావళి అమావాస్య అందురు."
       },
     forwhat: {
         roman: "Marital wellbeing. Traditionally kept twenty-one years.",
         deva: "",
-        tel: "అయిదోతనము. ఇరవై ఒక్క సంవత్సరములు చేయుదురు."
+        tel: "అయిదోతనము కలుగును. ఈ నోము ఇరవై ఒక్క సంవత్సరములు చేయుదురు."
       },
     how: {
         roman: "Shiva and Gauri are worshipped together as Kedareswara. A twenty-one-knot toram is tied.",
@@ -2920,7 +2920,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "In the twenty-first year.",
         deva: "",
-        tel: "ఇరవై ఒకటవ సంవత్సరమున."
+        tel: "ఇరవై ఒకటవ సంవత్సరమున ఉద్యాపన చేయవలెను."
       },
     vayanam: {
         roman: "Twenty-one items, corresponding to the knots.",
@@ -2940,12 +2940,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Thirty-three consecutive purnimas.",
         deva: "",
-        tel: "వరుసగా ముప్పదిమూడు పౌర్ణములు."
+        tel: "వరుసగా ముప్పదిమూడు పౌర్ణములు చేయవలెను."
       },
     forwhat: {
         roman: "Long sowbhagyam; the saving of the husband's life.",
         deva: "",
-        tel: "దీర్ఘసౌభాగ్యము; భర్త ప్రాణరక్షణ."
+        tel: "దీర్ఘసౌభాగ్యము కలుగును. భర్తకు ప్రాణరక్షణ కలుగును."
       },
     how: {
         roman: "On the purnima, puja, the reading of the katha, and the sighting of the moon. Fasting, or whatever rule the family keeps.",
@@ -2960,7 +2960,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "Thirty-three atlu; thirty-three betel leaves; thirty-three areca; thirty-three coins; thirty-three strings of black beads; thirty-three lakka jollu; thirty-three lamps; a saree and a ravike — set in a new sieve of thirty-three holes, covered with an old sieve, and given to a muttaiduva.",
         deva: "",
-        tel: "ముప్పదిమూడు అట్లు; ముప్పదిమూడు తమలపాకులు; ముప్పదిమూడు వక్కలు; ముప్పదిమూడు నాణేలు; ముప్పదిమూడు నల్లపూసల కోళ్ళు; ముప్పదిమూడు లక్కజోళ్ళు; ముప్పదిమూడు జ్యోతులు; చీర, రవికె — వీటిని ముప్పదిమూడు కన్నుల క్రొత్త జల్లెడలో పెట్టి పాత జల్లెడతో మూసి ముత్తయిదువుకు ఇవ్వవలెను."
+        tel: "ముప్పదిమూడు అట్లు, ముప్పదిమూడు తమలపాకులు, ముప్పదిమూడు వక్కలు, ముప్పదిమూడు నాణేలు, ముప్పదిమూడు నల్లపూసల కోళ్ళు, ముప్పదిమూడు లక్కజోళ్ళు, ముప్పదిమూడు జ్యోతులు, చీర, రవికె సిద్ధము చేయవలెను. వీటిని ముప్పదిమూడు కన్నుల క్రొత్త జల్లెడలో పెట్టి పాత జల్లెడతో మూసి ముత్తయిదువుకు ఇవ్వవలెను."
       },
     vayanam: {
         roman: "Atlu, leaves, areca, coins, black beads, lakka jollu, lamps, saree, ravike — in the sieve.",
@@ -2980,12 +2980,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "On the tadiya following each purnima — for one year.",
         deva: "",
-        tel: "ప్రతి పౌర్ణమి తరువాత వచ్చు తదియనాడు — ఒక సంవత్సరము."
+        tel: "ప్రతి పౌర్ణమి తరువాత వచ్చు తదియనాడు చేయవలెను. ఒక సంవత్సరము జరుపవలెను."
       },
     forwhat: {
         roman: "The removal of the fault that brings widowhood.",
         deva: "",
-        tel: "వైధవ్య దోష నివారణ."
+        tel: "వైధవ్య దోషము తొలగును."
       },
     how: {
         roman: "A fast is kept. Rice is cooked WITHOUT SPEAKING TO ANYONE, and eaten plain and unsalted. The katha is read and akshatalu placed.",
@@ -3000,7 +3000,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "The turmeric is mixed WITHOUT SPEAKING TO ANYONE and placed in thirteen bamboo boxes. In each box: a coin, lakka jodu or bangles, a ravike, black beads, pasupu, kumkuma, tambulam and dakshina. The vayanam is given to thirteen muttaiduvas.",
         deva: "",
-        tel: "పసుపును ఎవరితోను మాట్లాడకుండా కలిపి పదమూడు వెదురు పెట్టెలలో పెట్టవలెను. ఒక్కొక్క పెట్టెలో — నాణెము, లక్కజోడు లేక గాజులు, రవికె, నల్లపూసలు, పసుపు, కుంకుమ, తాంబూలము, దక్షిణ. పదముగ్గురు ముత్తయిదువులకు వాయనము ఇవ్వవలెను."
+        tel: "పసుపును ఎవరితోను మాట్లాడకుండా కలిపి పదమూడు వెదురు పెట్టెలలో పెట్టవలెను. ఒక్కొక్క పెట్టెలో నాణెము, లక్కజోడు లేక గాజులు, రవికె, నల్లపూసలు, పసుపు, కుంకుమ, తాంబూలము, దక్షిణ పెట్టవలెను. పదముగ్గురు ముత్తయిదువులకు వాయనము ఇవ్వవలెను."
       },
     vayanam: {
         roman: "Pasupu, coin, bangles, ravike, black beads, kumkuma, tambulam, dakshina — in bamboo boxes.",
@@ -3020,12 +3020,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Daily before sunrise, one year. A nomu for unmarried girls.",
         deva: "",
-        tel: "ప్రతిదినము సూర్యోదయమునకు ముందు — ఒక సంవత్సరము. కన్నెపిల్లలు చేసుకొనవలసిన నోము."
+        tel: "ప్రతిరోజు సూర్యోదయమునకు ముందు చేయవలెను. ఒక సంవత్సరము జరుపవలెను. ఇది కన్నెపిల్లలు చేసుకొనవలసిన నోము."
       },
     forwhat: {
         roman: "Mangalyam; sirisampadalu.",
         deva: "",
-        tel: "మాంగల్యము; సిరిసంపదలు."
+        tel: "మాంగల్యము, సిరిసంపదలు కలుగును."
       },
     how: {
         roman: "Rise before sunrise, complete the kalakrityalu, bathe, put on bottu and katuka, and make namaskaram and puja to Gauri Devi. So for one year.",
@@ -3060,17 +3060,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "The undoing of poverty; the return of what was lost.",
         deva: "",
-        tel: "దారిద్ర్య నివారణ; పోయిన రాజ్యము తిరిగి రావడము."
+        tel: "దారిద్ర్యము తొలగును. పోయిన రాజ్యము తిరిగి వచ్చును."
       },
     how: {
         roman: "Each day she herself places the bottu on a punyastri, shows her the mirror, and gives tambulam. It must NOT be done through servants — that is the whole point of this nomu.",
         deva: "",
-        tel: "ప్రతిదినము ఒక పుణ్యస్త్రీకి తానే బొట్టుపెట్టి, అద్దము చూపించి, తాంబూలమివ్వవలెను. దాసీలచే పెట్టించరాదు — ఇదే ఈ నోము యొక్క మర్మము."
+        tel: "ప్రతిరోజు ఒక పుణ్యస్త్రీకి తానే బొట్టుపెట్టి, అద్దము చూపించి, తాంబూలమివ్వవలెను. దాసీలచే పెట్టించరాదు. ఇదే ఈ నోము మర్మము."
       },
     katha: {
         roman: "A king's wife and a minister's wife took up the nitya sringaram nomu. The minister's wife carefully placed the bottu on the perantalu herself and gave tambulam, completed the vratam entire, and became wealthy. The king's wife had servants place the bottu on the muttaiduvas, and became poor. Grieving at her state she prayed to Parvati Devi, who appeared and said: 'Carelessly you had servants place the bottu on the perantalu, and so you became poor. Keep that nomu now with care' — and vanished. From then the king's wife each day placed the bottu on a punyastri herself, showed her the mirror, gave tambulam, and when the year had passed did the udyapana. Then the kingdom her husband had lost came back to him.",
@@ -3100,17 +3100,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Daily, for one year.",
         deva: "",
-        tel: "ఒక సంవత్సరము, ప్రతిదినము."
+        tel: "ప్రతిరోజు ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "Peace of mind, contentment, the wellbeing of the household.",
         deva: "",
-        tel: "మనశ్శాంతి, సంతృప్తి, కుటుంబసౌఖ్యము."
+        tel: "మనశ్శాంతి, సంతృప్తి, కుటుంబసౌఖ్యము కలుగును."
       },
     how: {
         roman: "Each day a muttaiduva's hair is combed and the bottu placed; she is adorned with flowers and bangles as means allow, given tambulam, and namaskaram made to her.",
         deva: "",
-        tel: "ప్రతిదినము ఒక ముత్తయిదువుకు తలదువ్వి బొట్టు పెట్టవలెను; శక్తిమేరకు పూలు, గాజులతో అలంకరించి, తాంబూలము ఇచ్చి నమస్కరించవలెను."
+        tel: "ప్రతిరోజు ఒక ముత్తయిదువుకు తలదువ్వి బొట్టు పెట్టవలెను. శక్తిమేరకు పూలు, గాజులతో అలంకరించి, తాంబూలము ఇచ్చి నమస్కరించవలెను."
       },
     katha: {
         roman: "A young woman who, though she had every wealth, was ceaselessly discontented, was taught this nomu by her father. For a year she kept the rule of honouring a muttaiduva each day, adorning her and giving her tambulam. Peace of mind, contentment and the wellbeing of her household came to her.",
@@ -3120,7 +3120,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "Five tambulams; five packets of vibhuti; sarees or ravikes; dakshina — puja is done in a Shiva temple and the vayanam given to five muttaiduvas. The vibhuti is offered in Shiva's presence.",
         deva: "",
-        tel: "అయిదు తాంబూలములు; అయిదు విభూతి పొట్లములు; చీరలు లేక రవికెలు; దక్షిణ — అయిదుగురు ముత్తయిదువులకు శివాలయమున పూజ చేసి వాయనము ఇవ్వవలెను. విభూతిని శివసన్నిధిలో సమర్పించవలెను."
+        tel: "అయిదు తాంబూలములు, అయిదు విభూతి పొట్లములు, చీరలు లేక రవికెలు, దక్షిణ సిద్ధము చేయవలెను. శివాలయమున పూజ చేసి అయిదుగురు ముత్తయిదువులకు వాయనము ఇవ్వవలెను. విభూతిని శివసన్నిధిలో సమర్పించవలెను."
       },
     vayanam: {
         roman: "Tambulam, vibhuti, saree or ravike, dakshina.",
@@ -3140,17 +3140,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Daily, one year.",
         deva: "",
-        tel: "ఒక సంవత్సరము, ప్రతిదినము."
+        tel: "ప్రతిరోజు ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "Relief from ajirna; expiation of the fault of miserliness carried from a former birth.",
         deva: "",
-        tel: "అజీర్ణ నివారణ; పూర్వజన్మ పిసినితనపు దోష పరిహారము."
+        tel: "అజీర్ణము తొలగును. పూర్వజన్మలోని పిసినితనపు దోషము పరిహారమగును."
       },
     how: {
         roman: "Each day a double handful of grain and one vegetable are given in dana to a brahmana.",
         deva: "",
-        tel: "ప్రతిదినము ఒక బ్రాహ్మణునకు దోసెడు ధాన్యమును, ఒక కూరను దానము చేయవలెను."
+        tel: "ప్రతిరోజు ఒక బ్రాహ్మణునకు దోసెడు ధాన్యమును, ఒక కూరను దానము చేయవలెను."
       },
     katha: {
         roman: "A king suffered from ajirna; however many medicines he took, health did not come. Then a brahmana came to the city singing loudly, 'What is born is the witness of what is given.' The king, on the fort tower, heard the words, had him brought to the court and asked why he said so. The brahmana said: 'Raja, you yourself are the proof of my words. In a former birth you gathered wealth and neither ate it yourself nor gave it to others, but were a miser. The fruit of that papam has now come to you as ajirna. To be rid of it, do nitya danam.' From then the king did nitya danam for one year, then did the udyapana, and lived in comfort.",
@@ -3180,17 +3180,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Five years.",
         deva: "",
-        tel: "అయిదు సంవత్సరములు."
+        tel: "అయిదు సంవత్సరములు చేయవలెను."
       },
     forwhat: {
         roman: "The removal of fault; nitya sowbhagyam. Giving is the chief rule of this nomu.",
         deva: "",
-        tel: "దోష నివారణ; నిత్యసౌభాగ్యము. దానధర్మమే ఈ నోములో ప్రధాన నియమము."
+        tel: "దోషములు తొలగి నిత్యసౌభాగ్యము కలుగును. దానధర్మమే ఈ నోములో ప్రధాన నియమము."
       },
     how: {
         roman: "A muggu is drawn in the shape of a parrot. Lakshmi and Narayana are worshipped. Chalimidi is made, one part given to a brahmana and the rest distributed as prasadam. Each year muttaiduvas and brahmanas are fed according to means.",
         deva: "",
-        tel: "చిలుక ఆకారములో ముగ్గు వేయవలెను. లక్ష్మీనారాయణులను పూజించవలెను. చలిమిడి చేసి ఒక భాగము బ్రాహ్మణునికి, మిగిలినది ప్రసాదముగా పంచవలెను. ప్రతి సంవత్సరము శక్తిమేరకు ముత్తయిదువులకు, బ్రాహ్మణులకు భోజనము పెట్టవలెను."
+        tel: "చిలుక ఆకారములో ముగ్గు వేయవలెను. లక్ష్మీనారాయణులను పూజించవలెను. చలిమిడి చేసి ఒక భాగము బ్రాహ్మణునికి ఇవ్వవలెను, మిగిలినది ప్రసాదముగా పంచవలెను. ప్రతి సంవత్సరము శక్తిమేరకు ముత్తయిదువులకు, బ్రాహ్మణులకు భోజనము పెట్టవలెను."
       },
     katha: {
         roman: "The parents of a girl named Narayanamma learned that the fault of widowhood lay on her. They married her to an image of Krishna, and that image too broke. After her parents died she lived alone, praying to Vishnu; but she gave nothing to anyone. Vishnu told her that the fruit of her merit was not complete because she had no dana in her. Afterwards, while keeping the chiluku muggula nomu, Lakshmi Devi poured out to Narayanamma a single drop of the fruit of that vratam. With it her faults were lifted and nitya sowbhagyam came to her.",
@@ -3200,7 +3200,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "In the fifth year — chalimidi from five manikas of rice; appalu from rice; a saree and ravike for five muttaiduvas; a meal for fifteen brahmanas; fifteen kalashams; fifteen angavastrams; dakshina and tambulam. Another recension gives fifteen kalashams, lamps of fifteen wicks, muggulu, and the dana of a tulasi-kota in silver or another metal.",
         deva: "",
-        tel: "అయిదవ సంవత్సరమున — అయిదు మానికల బియ్యముతో చలిమిడి; బియ్యముతో అప్పాలు; అయిదుగురు ముత్తయిదువులకు చీర, రవికె; పదిహేనుమంది బ్రాహ్మణులకు భోజనము; పదిహేను కలశములు; పదిహేను అంగవస్త్రములు; దక్షిణ తాంబూలము. మరొక పాఠమున పదిహేను కలశములు, పదిహేను వత్తుల దీపములు, ముగ్గులు, వెండి లేక లోహపు తులసికోట దానము చెప్పబడినది."
+        tel: "అయిదవ సంవత్సరమున అయిదు మానికల బియ్యముతో చలిమిడి చేయవలెను. బియ్యముతో అప్పాలు చేయవలెను. అయిదుగురు ముత్తయిదువులకు చీర, రవికె ఇవ్వవలెను. పదిహేనుమంది బ్రాహ్మణులకు భోజనము పెట్టవలెను. పదిహేను కలశములు, పదిహేను అంగవస్త్రములు, దక్షిణ తాంబూలము ఇవ్వవలెను. మరొక పాఠమున పదిహేను కలశములు, పదిహేను వత్తుల దీపములు, ముగ్గులు, వెండి లేక లోహపు తులసికోట దానము చెప్పబడినది."
       },
     vayanam: {
         roman: "Chalimidi, appalu, saree, ravike, kalashams, angavastrams, dakshina, tambulam.",
@@ -3225,12 +3225,12 @@ export const STUTI_NOMU = (function () {
     forwhat: {
         roman: "Bringing the husband out from mortal danger.",
         deva: "",
-        tel: "భర్తను గండముల నుండి బయటపడవేయుట."
+        tel: "భర్తకు గండములు తొలగును."
       },
     how: {
         roman: "Taking fruit, pasupu and kumkuma, she distributes them street by street. Once begun, the distribution must not be stopped until it is complete — that is the whole point of this nomu.",
         deva: "",
-        tel: "పండ్లు, పసుపు, కుంకుమ పట్టుకొని వీధివీధులలో పంచిపెట్టవలెను. మొదలుపెట్టిన పంపకము పూర్తియగువరకు ఆగరాదు — ఇదే ఈ నోము యొక్క మర్మము."
+        tel: "పండ్లు, పసుపు, కుంకుమ పట్టుకొని వీధివీధులలో పంచిపెట్టవలెను. మొదలుపెట్టిన పంపకము పూర్తియగువరకు ఆగరాదు. ఇదే ఈ నోము మర్మము."
       },
     katha: {
         roman: "A brahmana was under mortal danger. His wife kept the grama kunkuma nomu and, in due form, took fruit, pasupu and kumkuma and began distributing them street by street. As she was distributing in the first street the eldest son came and said his father was ill; she said, 'There is another street.' In the second street the second son came and said the illness had worsened; 'There is another street.' In the third, the third son said his life was in danger; 'There is another street.' In the fourth, the fourth son said they had laid his father on the ground; 'There is only one more street.' As she was distributing in the fifth street the fifth son came and said he had died; but she did not go home until the whole street had been given to. When she reached home, the husband who had died had risen and was sitting up.",
@@ -3260,17 +3260,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Daily, one year.",
         deva: "",
-        tel: "ఒక సంవత్సరము, ప్రతిదినము."
+        tel: "ప్రతిరోజు ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "Relief from grief without cause.",
         deva: "",
-        tel: "అకారణ శోక నివారణ."
+        tel: "కారణము లేని శోకము తొలగును."
       },
     how: {
         roman: "Each day one totakura stalk and one dabbu are given in dana. Doing it once a year instead is itself the transgression.",
         deva: "",
-        tel: "ప్రతిదినము ఒక తోటకూర కాడ, ఒక డబ్బు చొప్పున దానము చేయవలెను. సంవత్సరమునకు ఒకసారి చేయుట ఉల్లంఘనమే."
+        tel: "ప్రతిరోజు ఒక తోటకూర కాడ, ఒక డబ్బు చొప్పున దానము చేయవలెను. సంవత్సరమునకు ఒకసారి చేయుట ఉల్లంఘనమే."
       },
     katha: {
         roman: "A king's wife and a minister's wife in one town took up the shaka danam nomu. The minister's wife gave each day one totakura stalk and one dabbu, for a year, and lived in gladness. The king's wife did the shaka danam only once in the year; and because that was a transgression, grief without cause came to her. She laid the matter before Parvati Devi, who gave the word: 'Trouble came because you took up the shaka danam nomu and transgressed it. Therefore keep that nomu in due form.' Afterwards she kept it properly and lived in comfort, free of grief.",
@@ -3300,17 +3300,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "A nomu for young women.",
         deva: "",
-        tel: "యువతులు చేయవలసిన నోము."
+        tel: "ఇది యువతులు చేయవలసిన నోము."
       },
     forwhat: {
         roman: "Beauty, gladness, sirisampada, pasupu-kumkuma, sowbhagyam, cattle and crops, progeny — as the nomu's own refrain has it.",
         deva: "",
-        tel: "అందము, ఆనందము, సిరిసంపద, పసుపు కుంకుమ, సౌభాగ్యము, పాడిపంటలు, పుత్రపౌత్రాభివృద్ధి — 'అంగరాగాల నోము అనుభవాల గీము.'"
+        tel: "అందము, ఆనందము, సిరిసంపద, పసుపు కుంకుమ, సౌభాగ్యము, పాడిపంటలు, పుత్రపౌత్రాభివృద్ధి కలుగును. 'అంగరాగాల నోము అనుభవాల గీము' అని చెప్పుదురు."
       },
     how: {
         roman: "Akshatalu on the head; then five each of bottu-pettelu, katuka bharinelu, kumkuma bharinelu, combs, savaramulu, agarbatti bundles, sandalwood pieces, nallapusalu, gold flowers, mirrors and sarees.",
         deva: "",
-        tel: "పవిత్రాక్షతలు శిరసున వేసుకొని — అయిదు బొట్టుపెట్టెలు, అయిదు కాటుక భరిణెలు, అయిదు కుంకుమ భరిణెలు, అయిదు దువ్వెనలు, అయిదు సవరములు, అయిదు అగరవత్తుల కట్టలు, అయిదు గంధపు చెక్కలు, అయిదు నల్లపూసలు, అయిదు బంగారు పూలు, అయిదు అద్దములు, అయిదు చీరలు తెప్పించవలెను."
+        tel: "పవిత్రాక్షతలు శిరసున వేసుకొనవలెను. అయిదు బొట్టుపెట్టెలు, అయిదు కాటుక భరిణెలు, అయిదు కుంకుమ భరిణెలు, అయిదు దువ్వెనలు, అయిదు సవరములు, అయిదు అగరవత్తుల కట్టలు, అయిదు గంధపు చెక్కలు, అయిదు నల్లపూసలు, అయిదు బంగారు పూలు, అయిదు అద్దములు, అయిదు చీరలు తెప్పించవలెను."
       },
     katha: {
         roman: "This nomu has no narrative katha but a paata (song), and that song is itself its transmission.",
@@ -3340,17 +3340,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "From Ashwina krishna amavasya to Kartika shuddha purnima; for three years.",
         deva: "",
-        tel: "ఆశ్వయుజ బహుళ అమావాస్య మొదలు కార్తీక శుద్ధ పూర్ణిమ వరకు; మూడు సంవత్సరములు."
+        tel: "ఆశ్వయుజ బహుళ అమావాస్య నుండి కార్తీక శుద్ధ పూర్ణిమ వరకు చేయవలెను. మూడు సంవత్సరములు జరుపవలెను."
       },
     forwhat: {
         roman: "For the woman who sets the padmam, aidavatanam for ten thousand years; for her who lays the muggu, three thousand.",
         deva: "",
-        tel: "పద్మము పెట్టిన చానకు పదివేల యేండ్లు అయిదవతనము; ముగ్గు పెట్టిన చానకు మూడువేల యేండ్లు."
+        tel: "పద్మము పెట్టిన చానకు పదివేల యేండ్లు అయిదవతనము కలుగును. ముగ్గు పెట్టిన చానకు మూడువేల యేండ్లు కలుగును."
       },
     how: {
         roman: "Three meals are taken; at evening a kaṇṭha-snanam and purification. In the first year, four padmas are set at the tulasi, a lamp of four wicks lit, the bottu placed on four muttaiduvas WITHOUT SPEAKING, and four stars counted. In the second year eight; in the third twelve. The nomu song is sung while making pradakshinam of Tulasamma, and akshatalu placed.",
         deva: "",
-        tel: "మూడు పూటలు భోజనము చేసి, సాయంకాలమున కంఠస్నానము చేసి శుచియై — తొలియేట తులసి వద్ద నాలుగు పద్మములు పెట్టి, నాలుగు వత్తుల దీపము పెట్టి, మాట్లాడకుండా నలుగురు ముత్తయిదువులకు బొట్టుపెట్టి, నాలుగు నక్షత్రములు లెక్కపెట్టవలెను. రెండవయేట ఎనిమిది; మూడవయేట పండ్రెండు. నోము పాట పాడుచు తులసమ్మకు ప్రదక్షిణలు చేసి అక్షింతలు వేసుకొనవలెను."
+        tel: "మూడు పూటలు భోజనము చేయవలెను. సాయంకాలమున కంఠస్నానము చేసి శుచియై ఉండవలెను. తొలియేట తులసి వద్ద నాలుగు పద్మములు పెట్టి, నాలుగు వత్తుల దీపము పెట్టి, మాట్లాడకుండా నలుగురు ముత్తయిదువులకు బొట్టుపెట్టి, నాలుగు నక్షత్రములు లెక్కపెట్టవలెను. రెండవయేట ఎనిమిది పెట్టవలెను. మూడవయేట పండ్రెండు పెట్టవలెను. నోము పాట పాడుచు తులసమ్మకు ప్రదక్షిణలు చేసి అక్షింతలు వేసుకొనవలెను."
       },
     katha: {
         roman: "This nomu has no narrative katha but a song. It names, one after another, the hours of the house — the hour when flowers bloom, when water is fetched, when the evening lamp is set, when the cows come in, when the brothers mount their palanquins, when the daughters-in-law pound the turmeric, when the younger sister ties marigolds in her hair — and closes: her sweet face is like a beloved's, her own face like a lotus.",
@@ -3360,7 +3360,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "In the first year, four atlu each are given as vayanam to four muttaiduvas, with dakshina, tambulam, nallapusalu and lakka jodu. Eight in the second year, twelve in the third. The girl who keeps the nomu holds two atlu and two coins on her two hands and two atlu and two coins on her two feet; her brother calls from behind the door; she answers 'come now'; he comes, gives four taps with a book, and takes the four atlu and four coins.",
         deva: "",
-        tel: "తొలియేట నలుగురు ముత్తయిదువులకు నాలుగేసి అట్లు వాయనమిచ్చి, దక్షిణ తాంబూలము, నల్లపూసలు, లక్కజోడు ఇవ్వవలెను. రెండవయేట ఎనిమిది, మూడవయేట పండ్రెండు వాయనములు. నోము పట్టిన కన్య రెండు చేతులమీద రెండు అట్లు, రెండు డబ్బులు; రెండు కాళ్ళమీద రెండు అట్లు, రెండు డబ్బులు ఉంచుకొనగా — అన్నగారు తలుపు వెనుకనుండి పిలుపు పలుకును; ఆమె 'ఇప్పుడే రమ్ము' అనవలెను; అన్న వచ్చి పుస్తకముతో నాలుగు దెబ్బలు కొట్టి నాలుగు అట్లు, నాలుగు డబ్బులు తీసుకొనవలెను."
+        tel: "తొలియేట నలుగురు ముత్తయిదువులకు నాలుగేసి అట్లు వాయనమిచ్చి, దక్షిణ తాంబూలము, నల్లపూసలు, లక్కజోడు ఇవ్వవలెను. రెండవయేట ఎనిమిది వాయనములు, మూడవయేట పండ్రెండు వాయనములు ఇవ్వవలెను. నోము పట్టిన కన్య రెండు చేతులమీద రెండు అట్లు, రెండు డబ్బులు, రెండు కాళ్ళమీద రెండు అట్లు, రెండు డబ్బులు ఉంచుకొనవలెను. అప్పుడు అన్నగారు తలుపు వెనుకనుండి పిలుపు పలుకును. ఆమె 'ఇప్పుడే రమ్ము' అనవలెను. అన్న వచ్చి పుస్తకముతో నాలుగు దెబ్బలు కొట్టి నాలుగు అట్లు, నాలుగు డబ్బులు తీసుకొనవలెను."
       },
     vayanam: {
         roman: "Atlu, coins, dakshina, tambulam, nallapusalu, lakka jodu.",
@@ -3380,7 +3380,7 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "In the town where the gudise nomu is kept, search as you will, there is no widow.",
@@ -3420,17 +3420,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "The Dasara navaratris; or a year, according to the family's practice.",
         deva: "",
-        tel: "దసరా నవరాత్రులు; లేక కుటుంబాచారము ప్రకారము ఒక సంవత్సరము."
+        tel: "దసరా నవరాత్రులలో చేయవలెను. లేదా కుటుంబాచారము ప్రకారము ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "To teach girls devotion, the running of a household, adornment, hospitality and sharing; good children; the wellbeing of the household.",
         deva: "",
-        tel: "ఆడపిల్లలకు దైవభక్తి, గృహనిర్వహణ, అలంకరణ, ఆతిథ్యము, పంచుకొనుట నేర్పుట; సత్సంతానము; కుటుంబసౌఖ్యము."
+        tel: "ఆడపిల్లలకు దైవభక్తి, గృహనిర్వహణ, అలంకరణ, ఆతిథ్యము, పంచుకొనుట అలవడును. సత్సంతానము, కుటుంబసౌఖ్యము కలుగును."
       },
     how: {
         roman: "The dolls are arranged on a peetham or on tiers — the deity dolls on the upper steps, the rest below. Gauri Devi or Bala Tripurasundari is worshipped, naivedyam offered to the dolls, the katha read and akshatalu placed. Each day muttaiduvas and unmarried girls are invited and given pasupu, kumkuma, fruit and tambulam.",
         deva: "",
-        tel: "పీట లేదా మెట్లపై బొమ్మలను అమర్చవలెను — దేవతా బొమ్మలు పైమెట్లలో, మిగిలినవి క్రిందిమెట్లలో. గౌరీదేవి లేక బాలాత్రిపురసుందరిని పూజించి, బొమ్మలకు నైవేద్యము సమర్పించి, కథ చదివి అక్షతలు వేసుకొనవలెను. ప్రతిదినము ముత్తయిదువులను, కన్యలను పిలిచి పసుపు, కుంకుమ, పండు, తాంబూలము ఇవ్వవలెను."
+        tel: "పీట లేదా మెట్లపై బొమ్మలను అమర్చవలెను. దేవతా బొమ్మలు పైమెట్లలో, మిగిలినవి క్రిందిమెట్లలో పెట్టవలెను. గౌరీదేవి లేక బాలాత్రిపురసుందరిని పూజించి, బొమ్మలకు నైవేద్యము సమర్పించి, కథ చదివి అక్షతలు వేసుకొనవలెను. ప్రతిరోజు ముత్తయిదువులను, కన్యలను పిలిచి పసుపు, కుంకుమ, పండు, తాంబూలము ఇవ్వవలెను."
       },
     katha: {
         roman: "From childhood a girl regarded her dolls as devatas and worshipped them, offering them even the prasadam that came to her. Her stepmother mocked her — 'these are only toys; what worship is this?' — and one day pushed the dolls aside with a broom. From that moment the wealth of the house began to fall away. The girl prayed to Gauri Devi in grief, and the mother appeared and said: 'Even dolls, worshipped with bhakti, become the seat of the divine; and with those who mock, wealth does not stay' — and directed the bommala nomu. The girl completed it and wealth settled again in the house; and the stepmother, recognising her fault, cared for her as her own child.",
@@ -3440,7 +3440,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "On the last day a special puja is made to the dolls, and a pair of new dolls — usually a dampatula pair — with a saree, ravike, pasupu, kumkuma, bangles, fruit, pindivantalu, dakshina and tambulam, is given as vayanam to a muttaiduva or an unmarried girl. It is the practice to keep the dolls safely and set them out again the next year.",
         deva: "",
-        tel: "చివరి దినమున బొమ్మలకు ప్రత్యేక పూజ చేసి — ఒక జత క్రొత్త బొమ్మలు (సాధారణముగా దంపతుల బొమ్మలు), చీర, రవికె, పసుపు, కుంకుమ, గాజులు, పండ్లు, పిండివంటలు, దక్షిణ తాంబూలము — ఒక ముత్తయిదువుకు లేక కన్యకు వాయనము ఇవ్వవలెను. బొమ్మలను భద్రపరచి మరుసటి సంవత్సరము తిరిగి అమర్చుట సంప్రదాయము."
+        tel: "చివరి రోజున బొమ్మలకు ప్రత్యేక పూజ చేయవలెను. ఒక జత క్రొత్త బొమ్మలు (సాధారణముగా దంపతుల బొమ్మలు), చీర, రవికె, పసుపు, కుంకుమ, గాజులు, పండ్లు, పిండివంటలు, దక్షిణ తాంబూలము ఒక ముత్తయిదువుకు లేక కన్యకు వాయనము ఇవ్వవలెను. బొమ్మలను భద్రపరచి మరుసటి సంవత్సరము తిరిగి అమర్చుట సంప్రదాయము."
       },
     vayanam: {
         roman: "A pair of new dolls, saree, ravike, pasupu, kumkuma, bangles, fruit, pindivantalu, dakshina, tambulam.",
@@ -3460,17 +3460,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "The lifting of an aversion to milk foods; the wellbeing of the household.",
         deva: "",
-        tel: "పాలపదార్థముల యెడ అసహ్యము తొలగుట; కుటుంబసౌఖ్యము."
+        tel: "పాలపదార్థముల యెడ అసహ్యము తొలగును. కుటుంబసౌఖ్యము కలుగును."
       },
     how: {
         roman: "Each day for a year, surya-namaskaram.",
         deva: "",
-        tel: "ఒక సంవత్సరము ప్రతిదినము సూర్యనమస్కారము చేయవలెను."
+        tel: "ఒక సంవత్సరము ప్రతిరోజు సూర్యనమస్కారము చేయవలెను."
       },
     katha: {
         roman: "A girl felt disgust at milk, curd, butter and ghee alike. A swami told her that in a former birth she had poured away the milk foods that were left over rather than share them with anyone, and directed her, as the remedy for that fault, to give curd and ghee in dana. After she completed the nomu she was able to take milk foods as prasadam, and the wellbeing of her household came to her.",
@@ -3480,7 +3480,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "On the closing day cow's milk is boiled and set for curd. On the thick curd a lump of cow ghee is placed. With the curd vessel, a ravike, pasupu, kumkuma, tambulam and dakshina are given to a muttaiduva.",
         deva: "",
-        tel: "ముగింపు దినమున ఆవుపాలను కాచి పెరుగు తోడుపెట్టవలెను. గట్టి పెరుగుపైన ఆవునెయ్యి ముద్ద పెట్టవలెను. పెరుగు పాత్రతోపాటు రవికె, పసుపు, కుంకుమ, తాంబూలము, దక్షిణ ఒక ముత్తయిదువుకు ఇవ్వవలెను."
+        tel: "ముగింపు రోజున ఆవుపాలను కాచి పెరుగు తోడుపెట్టవలెను. గట్టి పెరుగుపైన ఆవునెయ్యి ముద్ద పెట్టవలెను. పెరుగు పాత్రతోపాటు రవికె, పసుపు, కుంకుమ, తాంబూలము, దక్షిణ ఒక ముత్తయిదువుకు ఇవ్వవలెను."
       },
     vayanam: {
         roman: "Ghee set upon curd, ravike, pasupu, kumkuma, tambulam, dakshina.",
@@ -3505,7 +3505,7 @@ export const STUTI_NOMU = (function () {
     forwhat: {
         roman: "Herds, a great harvest, the play of children, an elder's protection, granaries of paddy, auspicious occasions, nitya kalyanam.",
         deva: "",
-        tel: "గొల్ల మంద, గొప్ప పంట, బిడ్డల ఆటలు, పెద్ద దిక్కు, వడ్ల గరిసెలు, శుభకార్యములు, నిత్యకల్యాణములు."
+        tel: "గొల్ల మంద, గొప్ప పంట, బిడ్డల ఆటలు, పెద్ద దిక్కు, వడ్ల గరిసెలు, శుభకార్యములు, నిత్యకల్యాణములు కలుగును."
       },
     how: {
         roman: "",
@@ -3540,17 +3540,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Daily, for one year.",
         deva: "",
-        tel: "ఒక సంవత్సరము, ప్రతిదినము."
+        tel: "ప్రతిరోజు ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "Relief from ajirna; expiation of the fault of having hoarded grain in a former birth.",
         deva: "",
-        tel: "అజీర్ణ నివారణ; పూర్వజన్మలో ధాన్యము దాచిన దోష పరిహారము."
+        tel: "అజీర్ణము తొలగును. పూర్వజన్మలో ధాన్యము దాచిన దోషము పరిహారమగును."
       },
     how: {
         roman: "Each day a double handful of grain and one vegetable are given in dana. The katha is read and akshatalu placed.",
         deva: "",
-        tel: "ప్రతిదినము ఒక దోసెడు ధాన్యము, ఒక కూరగాయ దానము చేయవలెను. కథ చదివి అక్షతలు వేసుకొనవలెను."
+        tel: "ప్రతిరోజు ఒక దోసెడు ధాన్యము, ఒక కూరగాయ దానము చేయవలెను. కథ చదివి అక్షతలు వేసుకొనవలెను."
       },
     katha: {
         roman: "A king who had every wealth suffered from ajirna and could not eat. An old brahmana told him the cause was the papam of a former birth, in which, having wealth, he had fed no one and hoarded the grain. He directed him to give grain and vegetables in dana each day. The king gave for a year, did the udyapana, and regained his health.",
@@ -3560,7 +3560,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "Grain untrodden by oxen — eighty kunchams in the old text — with a gold thread about it, new cloth, vegetables, root vegetables, the materials for pindivantalu, ghee, buttermilk, dakshina and tambulam — given in dana to a brahmana who is a good householder.",
         deva: "",
-        tel: "ఎద్దు తొక్కని ధాన్యము — పాత గ్రంథమున ఎనుబది కుంచాలు — దాని చుట్టూ బంగారు తీగ, క్రొత్త వస్త్రములు, కూరగాయలు, దుంపలు, పిండివంటల సామగ్రి, నెయ్యి, మజ్జిగ, దక్షిణ తాంబూలము — వీటిని సద్గృహస్థుడైన బ్రాహ్మణునికి దానము చేయవలెను."
+        tel: "ఎద్దు తొక్కని ధాన్యమును సిద్ధము చేయవలెను. పాత గ్రంథమున ఎనుబది కుంచాలు అని చెప్పబడినది. దాని చుట్టూ బంగారు తీగ, క్రొత్త వస్త్రములు, కూరగాయలు, దుంపలు, పిండివంటల సామగ్రి, నెయ్యి, మజ్జిగ, దక్షిణ తాంబూలము ఉంచవలెను. వీటిని సద్గృహస్థుడైన బ్రాహ్మణునికి దానము చేయవలెను."
       },
     vayanam: {
         roman: "Grain, vegetables, cloth, ghee, buttermilk, dakshina, tambulam.",
@@ -3580,12 +3580,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "The lifting of weeping without cause.",
         deva: "",
-        tel: "కారణము లేని ఏడుపు తొలగుట."
+        tel: "కారణము లేని ఏడుపు తొలగును."
       },
     how: {
         roman: "The nomu is taken up, akshatalu placed for a year, and the udyapana done.",
@@ -3620,12 +3620,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "A stepmother's affection; healing within the household.",
         deva: "",
-        tel: "సవతి తల్లి ఆదరణ; కుటుంబమున ప్రేమ."
+        tel: "సవతి తల్లి ఆదరణ కలుగును. కుటుంబమున ప్రేమ పెరుగును."
       },
     how: {
         roman: "Ariselu are offered to Tulasamma and puja done.",
@@ -3665,7 +3665,7 @@ export const STUTI_NOMU = (function () {
     forwhat: {
         roman: "Victory over death; the return of a life that has gone.",
         deva: "",
-        tel: "మృత్యుంజయము; పోయిన ప్రాణము తిరిగి రావడము."
+        tel: "మృత్యుంజయము కలుగును. పోయిన ప్రాణము తిరిగి వచ్చును."
       },
     how: {
         roman: "A silver leaf, a golden leaf and a bilva leaf together, with three double handfuls of rice, are used in puja to Shiva.",
@@ -3700,17 +3700,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Daily, one year.",
         deva: "",
-        tel: "ఒక సంవత్సరము, ప్రతిదినము."
+        tel: "ప్రతిరోజు ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "A face like Lakshmi's; radiance.",
         deva: "",
-        tel: "లక్ష్మి ముఖము వంటి ముఖము; కళ."
+        tel: "లక్ష్మి ముఖము వంటి ముఖము, కళ కలుగును."
       },
     how: {
         roman: "Each day a kamala wick is lit in cow ghee.",
         deva: "",
-        tel: "ప్రతిదినము ఒక కమల వత్తిని ఆవునేతితో వెలిగించవలెను."
+        tel: "ప్రతిరోజు ఒక కమల వత్తిని ఆవునేతితో వెలిగించవలెను."
       },
     katha: {
         roman: "A king's daughter asked the purohita why the minister's daughter's face shone like a lotus more than her own. He told her to take up the Vishnu Kamalala nomu, and told her the katha of its greatness — that in swarga-loka Vishnu appointed a vratam for women that they might have a face like Lakshmi's, and that is called the Vishnu Kamalala nomu.",
@@ -3740,17 +3740,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "Affection between husband and wife; that there be no separation.",
         deva: "",
-        tel: "భార్యాభర్తల నడుమ అనురాగము; ఎడబాటు లేకుండుట."
+        tel: "భార్యాభర్తల నడుమ అనురాగము పెరుగును. ఎడబాటు ఉండదు."
       },
     how: {
         roman: "Two lamps each day — in the morning to Surya, at night to Chandra.",
         deva: "",
-        tel: "ఉదయము సూర్యునికి, రాత్రి చంద్రునికి — ప్రతిదినము రెండు దీపములు వెలిగించవలెను."
+        tel: "ప్రతిరోజు ఉదయము సూర్యునికి, రాత్రి చంద్రునికి దీపము వెలిగించవలెను."
       },
     katha: {
         roman: "Between one couple there were ceaseless quarrels. A rishi taught them that as Surya and Chandra never meet face to face and yet both give light to the world, so a husband and wife must work with one another; and he directed this nomu. Each day they lit a lamp in the morning to Surya and at night to Chandra, kept it a year and did the udyapana, and affection settled between them.",
@@ -3760,7 +3760,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "Silver images of Surya and Chandra; two pramidas; cloth in white and red; fruit; dakshina and tambulam — given as vayanam to a couple.",
         deva: "",
-        tel: "వెండి సూర్య, చంద్ర ప్రతిమలు; రెండు ప్రమిదలు; తెల్లని, ఎఱ్ఱని వస్త్రములు; పండ్లు; దక్షిణ తాంబూలము — దంపతులకు వాయనము ఇవ్వవలెను."
+        tel: "వెండి సూర్య చంద్ర ప్రతిమలు, రెండు ప్రమిదలు, తెల్లని ఎఱ్ఱని వస్త్రములు, పండ్లు, దక్షిణ తాంబూలము దంపతులకు వాయనము ఇవ్వవలెను."
       },
     vayanam: {
         roman: "The images of Surya and Chandra, pramidas, cloth, fruit, dakshina, tambulam.",
@@ -3785,7 +3785,7 @@ export const STUTI_NOMU = (function () {
     forwhat: {
         roman: "Affection between husband and wife; that there be no separation.",
         deva: "",
-        tel: "భార్యాభర్తల మధ్య ఇష్టము; ఎడబాటు లేకుండుట."
+        tel: "భార్యాభర్తల మధ్య ఇష్టము పెరుగును. ఎడబాటు ఉండదు."
       },
     how: {
         roman: "The udyapana is to be done before sunrise.",
@@ -3820,12 +3820,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఏడాది."
+        tel: "ఏడాది చేయవలెను."
       },
     forwhat: {
         roman: "The attaining of swarga.",
         deva: "",
-        tel: "స్వర్గప్రాప్తి."
+        tel: "స్వర్గప్రాప్తి కలుగును."
       },
     how: {
         roman: "The katha is told, akshatalu placed for a year, and the udyapana done.",
@@ -3860,12 +3860,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "The husband's health.",
         deva: "",
-        tel: "భర్త ఆరోగ్యము."
+        tel: "భర్తకు ఆరోగ్యము కలుగును."
       },
     how: {
         roman: "The katha is told and akshatalu placed on the head.",
@@ -3905,12 +3905,12 @@ export const STUTI_NOMU = (function () {
     forwhat: {
         roman: "Hardness gone and softness in its place; the favour of all the devatas; sirisampadalu.",
         deva: "",
-        tel: "కాఠిన్యము తొలగి మృదుత్వము; సమస్త దేవతల అనుగ్రహము; సిరిసంపదలు."
+        tel: "కాఠిన్యము తొలగి మృదుత్వము కలుగును. సమస్త దేవతల అనుగ్రహము, సిరిసంపదలు కలుగును."
       },
     how: {
         roman: "Five sers of each of the eight articles named in the katha are prepared, the corresponding devatas worshipped and the nivedana made. Brahmanas are invited and fed to their satisfaction. The articles must NOT be carried across the threshold, and must be finished before sunset.",
         deva: "",
-        tel: "కథలో చెప్పిన ఎనిమిది పదార్థములను రకమునకు అయిదు శేర్ల చొప్పున తయారు చేసి, ఆయా దేవతలను పూజించి నివేదన చేయవలెను. బ్రాహ్మణులను పిలిచి తృప్తిగా భుజింపజేయవలెను. పదార్థములు గడప దాటించరాదు; సూర్యాస్తమయము లోగా సరుకు చెల్లిపోవలెను."
+        tel: "కథలో చెప్పిన ఎనిమిది పదార్థములను రకమునకు అయిదు శేర్ల చొప్పున తయారు చేసి, ఆయా దేవతలను పూజించి నివేదన చేయవలెను. బ్రాహ్మణులను పిలిచి తృప్తిగా భుజింపజేయవలెను. పదార్థములు గడప దాటించరాదు. సూర్యాస్తమయము లోగా సరుకు చెల్లిపోవలెను."
       },
     katha: {
         roman: "One day in Kailasa, while Parvati was pressing Parameshwara's feet, he told her to stop, because her hands were hard. She asked why her hands were hard and what would make them soft. He taught her: 'It is because you are hard toward someone. Go to the bathing ghat and give talantu snanam to the women who come and go.' Parvati came to the earth, stood at the ghat and gave talantu to everyone who came. Among them came a proud old perantalu, who thought, 'I have kept so many vratas — what vratam is this?' and sat with her head bowed; and going away she did not say even one courteous word. Even so, because her own hands had grown soft, Parvati favoured her and granted her wealth. Understanding that this wealth was the cause of her arrogance, and deciding she would steady if the wealth were taken, Parvati sent Vighneshwara; the woman offered him undrallu and he granted her yet more wealth and left. She sent Nandi; shanagalu were given as vayanam, and Nandikeshwara turned back. To Bhairava, garelu; to Chandra, chalimidi; to Surya, ksheerannam; to Arjuna, appalu; to Gauri Devi, atlu; to Sadashiva, chimmili — each was received with his own article and each turned back. At last Parvati came herself. The devotee welcomed her warmly, set a peetham and seated her, applied pasupu, placed the kumkuma bottu, worshipped her with dhupa, dipa and naivedyam, cooked pulagam and made the offering. Parvati was pleased and withdrew her decision; the woman's hardness lessened and her mind and body both grew soft. 'Whoever offers to those devatas the very articles offered here, and completes the udyapana with puja, will have the favour of all the devatas and their hardness will go' — and she departed.",
@@ -3940,17 +3940,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Kartika shuddha dwadashi — Ksheerabdhi Dwadashi. Some keep it from ekadashi to purnima.",
         deva: "",
-        tel: "కార్తీక శుద్ధ ద్వాదశి — క్షీరాబ్ధి ద్వాదశి. కొందరు ఏకాదశి నుండి పౌర్ణమి వరకు ఆచరింతురు."
+        tel: "కార్తీక శుద్ధ ద్వాదశినాడు చేయవలెను. దీనినే క్షీరాబ్ధి ద్వాదశి అందురు. కొందరు ఏకాదశి నుండి పౌర్ణమి వరకు ఆచరింతురు."
       },
     forwhat: {
         roman: "Marital wellbeing; children; the destruction of papam; the attaining of Vishnu-loka.",
         deva: "",
-        tel: "దాంపత్య సౌఖ్యము; సంతానము; పాపనాశనము; విష్ణులోక ప్రాప్తి."
+        tel: "దాంపత్య సౌఖ్యము, సంతానము కలుగును. పాపములు నశించును. విష్ణులోకము ప్రాప్తించును."
       },
     how: {
         roman: "In the evening a muggu is laid at the tulasi-kota, the tulasi adorned, and an usiri branch set beside her — the usiri being Vishnu's form and the tulasi Lakshmi's. It is the practice to perform the tulasi-usiri kalyanam. Lamps are lit, Dhatri and Lakshmi-Narayana worshipped, the katha read and harati given. Where possible, tulasi puja with deeparadhana and pradakshinas.",
         deva: "",
-        tel: "సాయంకాలము తులసికోట వద్ద ముగ్గు వేసి, తులసిని అలంకరించి, ఉసిరి కొమ్మను తులసి పక్కన ఉంచవలెను — ఉసిరి విష్ణుస్వరూపము, తులసి లక్ష్మీస్వరూపము. తులసి-ఉసిరి కల్యాణమును చేయుట సంప్రదాయము. దీపములు వెలిగించి, ధాత్రీ లక్ష్మీ నారాయణులను పూజించి, కథ చదివి, హారతి ఇవ్వవలెను. వీలైనచో దీపారాధనతో తులసిపూజ చేసి ప్రదక్షిణలు చేయవలెను."
+        tel: "సాయంకాలము తులసికోట వద్ద ముగ్గు వేసి, తులసిని అలంకరించి, ఉసిరి కొమ్మను తులసి పక్కన ఉంచవలెను. ఉసిరి విష్ణుస్వరూపము, తులసి లక్ష్మీస్వరూపము. తులసి-ఉసిరి కల్యాణమును చేయుట సంప్రదాయము. దీపములు వెలిగించి, ధాత్రీ లక్ష్మీ నారాయణులను పూజించి, కథ చదివి, హారతి ఇవ్వవలెను. వీలైనచో దీపారాధనతో తులసిపూజ చేసి ప్రదక్షిణలు చేయవలెను."
       },
     katha: {
         roman: "At the churning of the ocean of milk, the devas and asuras churned for amritam. Lakshmi Devi, arising then, chose Vishnu. It is held that Vishnu, in yoga-nidra through the Chaturmasya, wakes upon the ocean of milk on Kartika shuddha dwadashi. On that day it became the practice to regard the tulasi as Lakshmi's form and the usiri as Vishnu's and to perform their kalyanam. It is said that to the women who keep this vratam come marital wellbeing, children and the destruction of papam, and the attaining of Vishnu-loka.",
@@ -3960,7 +3960,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "The tulasi-usiri kalyanam is completed, and a tulasi plant, an usiri branch, a saree, ravike, pasupu, kumkuma, bangles, fruit, dakshina and tambulam given as vayanam to a muttaiduva. Taking the meal beneath an usiri tree, and annadanam, are held to be best.",
         deva: "",
-        tel: "తులసి-ఉసిరి కల్యాణము పూర్తి చేసి — తులసి మొక్క, ఉసిరి కొమ్మ, చీర, రవికె, పసుపు, కుంకుమ, గాజులు, పండ్లు, దక్షిణ తాంబూలము — ఒక ముత్తయిదువుకు వాయనము ఇవ్వవలెను. ఉసిరి చెట్టు క్రింద భోజనము చేయుట, అన్నదానము చేయుట శ్రేష్ఠము."
+        tel: "తులసి-ఉసిరి కల్యాణము పూర్తి చేయవలెను. తులసి మొక్క, ఉసిరి కొమ్మ, చీర, రవికె, పసుపు, కుంకుమ, గాజులు, పండ్లు, దక్షిణ తాంబూలము ఒక ముత్తయిదువుకు వాయనము ఇవ్వవలెను. ఉసిరి చెట్టు క్రింద భోజనము చేయుట, అన్నదానము చేయుట శ్రేష్ఠము."
       },
     vayanam: {
         roman: "Tulasi plant, usiri branch, saree, ravike, pasupu, kumkuma, bangles, fruit, dakshina, tambulam.",
@@ -3980,12 +3980,12 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "That no illness fall at times of auspicious occasions.",
         deva: "",
-        tel: "శుభకార్యములందు అనారోగ్యములు లేకుండుట."
+        tel: "శుభకార్యములందు అనారోగ్యములు రావు."
       },
     how: {
         roman: "",
@@ -4020,17 +4020,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "Each vidiya — for one year.",
         deva: "",
-        tel: "ప్రతి విదియ — ఒక సంవత్సరము."
+        tel: "ప్రతి విదియనాడు చేయవలెను. ఒక సంవత్సరము జరుపవలెను."
       },
     forwhat: {
         roman: "Steadiness of mind in the dhyanam of Vishnu; knowledge.",
         deva: "",
-        tel: "విష్ణువును ధ్యానించుటకు ఏకాగ్రత; జ్ఞానము."
+        tel: "విష్ణువును ధ్యానించుటకు ఏకాగ్రత కలుగును. జ్ఞానము కలుగును."
       },
     how: {
         roman: "On each vidiya, Vishnu is worshipped and archana done with tulasi leaves. A fast, or fruit only.",
         deva: "",
-        tel: "ప్రతి విదియనాడు విష్ణువును పూజించి తులసిదళములతో అర్చన చేయవలెను. ఉపవాసము లేక ఫలాహారము."
+        tel: "ప్రతి విదియనాడు విష్ణువును పూజించి తులసిదళములతో అర్చన చేయవలెను. ఉపవాసము ఉండవలెను, లేదా ఫలాహారము తీసుకొనవలెను."
       },
     katha: {
         roman: "A devotee, though he worshipped Vishnu, could not hold his mind steady. An acharya taught him that bhakti must grow by degrees like the moon of the vidiya, and directed the nomu of worshipping Vishnu on each vidiya. He kept it a year and did the udyapana, and steadiness and knowledge came to him.",
@@ -4040,7 +4040,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "Tulasi leaves; a silver tulasi image; fruit; cloth; dakshina and tambulam — puja is done in a Vishnu temple and the dana given to a brahmana.",
         deva: "",
-        tel: "తులసిదళములు; వెండి తులసి ప్రతిమ; పండ్లు; వస్త్రము; దక్షిణ తాంబూలము — విష్ణ్వాలయమున పూజ చేసి బ్రాహ్మణునికి దానము చేయవలెను."
+        tel: "తులసిదళములు, వెండి తులసి ప్రతిమ, పండ్లు, వస్త్రము, దక్షిణ తాంబూలము సిద్ధము చేయవలెను. విష్ణ్వాలయమున పూజ చేసి బ్రాహ్మణునికి దానము చేయవలెను."
       },
     vayanam: {
         roman: "Tulasi leaves, silver tulasi image, fruit, cloth, dakshina, tambulam.",
@@ -4060,17 +4060,17 @@ export const STUTI_NOMU = (function () {
     when: {
         roman: "One year.",
         deva: "",
-        tel: "ఒక సంవత్సరము."
+        tel: "ఒక సంవత్సరము చేయవలెను."
       },
     forwhat: {
         roman: "Health; aishwaryam; the grace of Shiva.",
         deva: "",
-        tel: "ఆరోగ్యము; ఐశ్వర్యము; శివానుగ్రహము."
+        tel: "ఆరోగ్యము, ఐశ్వర్యము, శివానుగ్రహము కలుగును."
       },
     how: {
         roman: "Each day, abhishekam to the Shivalingam and bilvarchana.",
         deva: "",
-        tel: "ప్రతిదినము శివలింగమునకు అభిషేకము చేసి బిల్వార్చన చేయవలెను."
+        tel: "ప్రతిరోజు శివలింగమునకు అభిషేకము చేసి బిల్వార్చన చేయవలెను."
       },
     katha: {
         roman: "A wealthy man grew negligent in the abhishekam of the Shivalingam, and his wealth wasted away by degrees. A shaiva acharya told him the fault would go if he kept the lingadanam nomu. For a year he did the abhishekam daily and gave a sphatika lingam in dana, and health and aishwaryam came back to him.",
@@ -4080,7 +4080,7 @@ export const STUTI_NOMU = (function () {
     udyapana: {
         roman: "A sphatika or silver lingam; bilva leaves; cloth; dakshina and tambulam — puja is done in a Shiva temple and the dana given to a shaiva devotee or a brahmana.",
         deva: "",
-        tel: "స్ఫటిక లింగము లేక వెండి లింగము; బిల్వదళములు; వస్త్రము; దక్షిణ తాంబూలము — శివాలయమున పూజ చేసి శివభక్తునికి లేక బ్రాహ్మణునికి దానము చేయవలెను."
+        tel: "స్ఫటిక లింగము లేక వెండి లింగము, బిల్వదళములు, వస్త్రము, దక్షిణ తాంబూలము సిద్ధము చేయవలెను. శివాలయమున పూజ చేసి శివభక్తునికి లేక బ్రాహ్మణునికి దానము చేయవలెను."
       },
     vayanam: {
         roman: "The lingam, bilva leaves, cloth, dakshina, tambulam.",

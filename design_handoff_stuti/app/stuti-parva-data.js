@@ -25,7 +25,7 @@ window.STUTI_PARVA_EXTRA = (function () {
     {
       id: "holi", deity: "vishnu", brief: true, days: 2, kala: "pradosha", kalaDay: 1,
       name: { roman: "Holikā Dahana · Holi", deva: "होलिका दहन · होली", tel: "హోళికా దహనం · హోళీ" },
-      rule: { roman: "Phālguna · Pūrṇimā, the fire at pradoṣa; colours the next morning", deva: "फाल्गुन पूर्णिमा को प्रदोष में होलिका दहन, अगली सुबह रंग", tel: "ఫాల్గుణ పౌర్ణమి నాడు ప్రదోషవేళ హోళిక దహనం, మరుసటి ఉదయం రంగులు" },
+      rule: { roman: "Phālguna · Pūrṇimā, the fire at pradoṣa; colours the next morning", deva: "फाल्गुन पूर्णिमा को प्रदोष में होलिका दहन, अगली सुबह रंग", tel: "ఫాల్గుణ పౌర్ణమి నాడు ప్రదోష వేళ హోళికా దహనం చేస్తారు. మరుసటి ఉదయం రంగులు చల్లుకుంటారు." },
       find: L(MASA.phalguna, 14, "pradosha"),
       dayLines: [
         { roman: "Holikā Dahana at pradoṣa", deva: "प्रदोष में होलिका दहन", tel: "ప్రదోష వేళ హోళికా దహనం" },
@@ -59,7 +59,7 @@ window.STUTI_PARVA_EXTRA = (function () {
     Object.assign({
       id: "bonalu", deity: "devi", brief: true,
       name: { roman: "Bonālu", deva: "बोनालु", tel: "బోనాలు" },
-      rule: { roman: "Every Sunday of Āṣāḍha — Telangana", deva: "आषाढ के प्रत्येक रविवार — तेलंगाणा", tel: "ఆషాఢ మాసంలోని ప్రతి ఆదివారం — తెలంగాణ" },
+      rule: { roman: "Every Sunday of Āṣāḍha — Telangana", deva: "आषाढ के प्रत्येक रविवार — तेलंगाणा", tel: "తెలంగాణలో ఆషాఢ మాసంలోని ప్రతి ఆదివారం జరుపుకుంటారు." },
       tagline: { roman: "Cooked rice carried to the Mother in a decorated pot — Golconda first, then Ujjaini Mahākāḻi, then Lāl Darwāzā.", tel: "అలంకరించిన కుండలో అమ్మవారికి బోనం తీసుకెళ్తారు. గోల్కొండ, ఉజ్జయిని మహంకాళి, లాల్ దర్వాజా, ఈ వరుసలో జరుగుతాయి." },
       stotras: [{ deity: "devi", m: "mahisasuramardini" }, { deity: "devi", m: "durga" }],
     }, weeklyIn(MASA.ashadha, 0)),
@@ -74,7 +74,7 @@ window.STUTI_PARVA_EXTRA = (function () {
     {
       id: "mahalaya-amavasya", deity: "vishnu", brief: true,
       name: { roman: "Mahālaya Amāvāsyā", deva: "महालय अमावस्या", tel: "మహాలయ అమావాస్య" },
-      rule: { roman: "Bhādrapada · Amāvāsyā — the last day of Pitṛ Pakṣa", deva: "भाद्रपद अमावस्या — पितृपक्ष का अन्त", tel: "భాద్రపద అమావాస్య — పితృపక్షం చివరి రోజు" },
+      rule: { roman: "Bhādrapada · Amāvāsyā — the last day of Pitṛ Pakṣa", deva: "भाद्रपद अमावस्या — पितृपक्ष का अन्त", tel: "భాద్రపద అమావాస్య. పితృపక్షంలో ఇదే చివరి రోజు." },
       find: L(MASA.bhadrapada, 29, "aparahna"), kala: "aparahna",
       tagline: { roman: "Tarpaṇa for every ancestor whose tithi is not known; the fortnight of the fathers closes, and Navarātri opens tomorrow.", tel: "తిథి తెలియని పితరులందరికీ ఈ రోజు తర్పణం విడుస్తారు. పితృపక్షం ఈ రోజుతో ముగుస్తుంది, రేపటి నుంచి నవరాత్రి." },
       stotras: [{ deity: "vishnu", m: "visnu sahasra" }],
@@ -98,10 +98,10 @@ window.STUTI_PARVA_EXTRA = (function () {
     {
       id: "karva-chauth", deity: "devi", brief: true, kind: "vratam",
       name: { roman: "Karvā Cauth", deva: "करवा चौथ", tel: "కర్వా చౌత్" },
-      rule: { roman: "Āśvayuja · Kṛṣṇa Caturthī — the north", deva: "कार्तिक कृष्ण चतुर्थी (पूर्णिमान्त) — उत्तर भारत", tel: "ఆశ్వయుజ బహుళ చవితి — ఉత్తరాది" },
-      ruleP: { roman: "Kārtika · Kṛṣṇa Caturthī — the north", deva: "कार्तिक कृष्ण चतुर्थी — उत्तर भारत", tel: "కార్తిక బహుళ చవితి — ఉత్తరాది" },
+      rule: { roman: "Āśvayuja · Kṛṣṇa Caturthī — the north", deva: "कार्तिक कृष्ण चतुर्थी (पूर्णिमान्त) — उत्तर भारत", tel: "ఉత్తరాదిలో ఆశ్వయుజ బహుళ చవితి నాడు చేస్తారు." },
+      ruleP: { roman: "Kārtika · Kṛṣṇa Caturthī — the north", deva: "कार्तिक कृष्ण चतुर्थी — उत्तर भारत", tel: "ఉత్తరాదిలో కార్తిక బహుళ చవితి నాడు చేస్తారు." },
       find: L(MASA.ashvina, 18, "moonrise"), kala: "moonrise",
-      tagline: { roman: "A waterless fast from dawn to moonrise, broken through the sieve at the husband's face.", tel: "సూర్యోదయం నుండి చంద్రోదయం వరకు నిర్జల ఉపవాసం." },
+      tagline: { roman: "A waterless fast from dawn to moonrise, broken through the sieve at the husband's face.", tel: "సూర్యోదయం నుండి చంద్రోదయం వరకు నీళ్ళు కూడా ముట్టకుండా ఉపవాసం ఉంటారు. జల్లెడలోంచి భర్త ముఖం చూసి ఉపవాసం విరమిస్తారు." },
       stotras: [{ deity: "devi", m: "gauri" }],
     },
     {
@@ -125,7 +125,7 @@ window.STUTI_PARVA_EXTRA = (function () {
       id: "vaikuntha-ekadashi", deity: "vishnu", brief: true, kind: "vratam", asEkadashi: true,
       alias: ["Mukkoṭi", "Mukkoti", "Mokṣadā", "Vaikunta"],
       name: { roman: "Vaikuṇṭha Ekādaśī · Gītā Jayantī", deva: "वैकुण्ठ एकादशी · गीता जयन्ती", tel: "వైకుంఠ ఏకాదశి · ముక్కోటి ఏకాదశి" },
-      rule: { roman: "The Śukla Ekādaśī of Dhanurmāsa — after the sun enters Dhanu", deva: "धनुर्मास की शुक्ल एकादशी — मोक्षदा एकादशी", tel: "ధనుర్మాసంలోని శుద్ధ ఏకాదశి — ధనుస్సంక్రమణం తర్వాత" },
+      rule: { roman: "The Śukla Ekādaśī of Dhanurmāsa — after the sun enters Dhanu", deva: "धनुर्मास की शुक्ल एकादशी — मोक्षदा एकादशी", tel: "ధనుస్సంక్రమణం తరువాత వచ్చే శుద్ధ ఏకాదశి ఇది." },
       /* solar-bounded: the bright ekādaśī that falls between the Dhanu and
          Makara saṅkrāntis. A tithi-in-month rule lands a month off in the
          years the two calendars part. */
@@ -178,7 +178,7 @@ window.STUTI_PARVA_EXTRA = (function () {
     {
       id: "dhanurmasa", deity: "vishnu", brief: true, quiet: true,
       name: { roman: "Dhanurmāsa", deva: "धनुर्मास", tel: "ధనుర్మాసం" },
-      rule: { roman: "The sun in Dhanu — mid-December to Makara Saṅkrānti", deva: "सूर्य धनु राशि में — मध्य दिसम्बर से मकर सङ्क्रान्ति", tel: "సూర్యుడు ధనూరాశిలో ఉండే కాలం, డిసెంబరు మధ్య నుండి మకర సంక్రాంతి వరకు" },
+      rule: { roman: "The sun in Dhanu — mid-December to Makara Saṅkrānti", deva: "सूर्य धनु राशि में — मध्य दिसम्बर से मकर सङ्क्रान्ति", tel: "సూర్యుడు ధనూరాశిలో ఉండే కాలం ఇది. డిసెంబరు మధ్య నుండి మకర సంక్రాంతి వరకు ఉంటుంది." },
       find: (y) => { try { return P().sankrantiDay(y - 1, 8) || P().sankrantiDay(y, 8); } catch (e) { return null; } },
       days: 30, wholeSolarMonth: true,
       tagline: { roman: "The month of the dawn pūjā — Tiruppāvai one verse a day, the temple doors open before the stars go.", tel: "తెల్లవారుజాము పూజల నెల. రోజుకొక తిరుప్పావై పాశురం పాడతారు. నక్షత్రాలు ఉండగానే గుడి తలుపులు తెరుస్తారు." },
@@ -187,7 +187,7 @@ window.STUTI_PARVA_EXTRA = (function () {
     {
       id: "pitru-paksha", deity: "vishnu", brief: true, quiet: true,
       name: { roman: "Pitṛ Pakṣa · Mahālaya", deva: "पितृपक्ष · महालय", tel: "పితృపక్షం · మహాలయం" },
-      rule: { roman: "Bhādrapada · Kṛṣṇa Pratipadā to Amāvāsyā", deva: "भाद्रपद कृष्ण प्रतिपदा से अमावस्या", tel: "భాద్రపద బహుళ పాడ్యమి నుండి అమావాస్య" },
+      rule: { roman: "Bhādrapada · Kṛṣṇa Pratipadā to Amāvāsyā", deva: "भाद्रपद कृष्ण प्रतिपदा से अमावस्या", tel: "భాద్రపద బహుళ పాడ్యమి నుండి అమావాస్య వరకు ఉంటుంది." },
       find: L(MASA.bhadrapada, 15),
       days: 15, until: (s) => (onOrAfter ? onOrAfter("mahalaya-amavasya", s) : null),
       tagline: { roman: "The fortnight of the fathers — tarpaṇa daily, or at least on the ancestor's own tithi; the last day gathers every one left out.", tel: "పితరుల పక్షం. రోజూ తర్పణం విడుస్తారు, కుదరకపోతే కనీసం పితరులు పోయిన తిథి నాడు. చివరి రోజు మిగిలినవాళ్ళందరికీ కలిపి విడుస్తారు." },
