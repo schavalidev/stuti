@@ -67,6 +67,11 @@ const PI_T = {
 };
 const piT = (k, lang) => piPick(PI_T[k], lang);
 
+/* one leaf colour per category of tarpaṇa day (user, 31 Dec 2026) */
+const PI_CAT = { "pitru-tarpanam": "amavasya", "sankranti-pitru": "sankranti", "grahana-tarpanam": "grahana",
+  "yama-tarpanam": "yama", "yama-angaraka": "yama", "yama-dipavali": "yama", "bhishma-tarpanam": "special" };
+const piCat = (id) => "cal-leaf tp-" + (PI_CAT[id] || id || "special");
+
 function PiBadge({ kind, lang }) {
   if (!kind) return null;
   return <span className={"pit-badge is-" + kind}>{piT("badge_" + kind, lang)}</span>;
@@ -179,7 +184,7 @@ function PitruDaysBody({ lang = "deva" }) {
               <div className="pit-row" key={u.v.id + u.date.getTime()}>
                 {KeepBell && <span className="pit-row-bell"><KeepBell kind="vrata" id={u.v.id} lang={lang} size={18} /></span>}
                 {/* the same calendar leaf as the next tarpaṇa (user, 30 Dec 2026) */}
-                <span className="cal-leaf" aria-hidden="true">
+                <span className={piCat(u.v.id)} aria-hidden="true">
                   <span className="cal-leaf-m" style={{ fontFamily: font }}>{u.date.toLocaleDateString(piLocale(lang), { month: "long" })}</span>
                   <span className="cal-leaf-d">{u.date.getDate()}</span>
                 </span>
@@ -230,7 +235,7 @@ function PitruDaysBody({ lang = "deva" }) {
                     <div className="pit-days">
                       {itemsOf(g).map((it, i) => (
                         <span className="pit-day pit-day-leaf" key={i}>
-                          <span className="cal-leaf" aria-hidden="true">
+                          <span className={piCat(g.id)} aria-hidden="true">
                             <span className="cal-leaf-m" style={{ fontFamily: font }}>{it.date.toLocaleDateString(piLocale(lang), { month: "long" })}</span>
                             <span className="cal-leaf-d">{it.date.getDate()}</span>
                           </span>

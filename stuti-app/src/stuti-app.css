@@ -1365,6 +1365,21 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .rhb-row > .rhb-row-v, .cal-detail-grid .pdrow > .pdrow-v { text-align: left !important; justify-self: start !important; margin-top: 6px !important; }
 /* sunset glyph: the sun half below the horizon, not sunk out of sight (user, 31 Dec 2026) */
 .hz-sunset { animation: none !important; transform: translateY(1px) !important; }
+
+/* tarpaṇa days: one leaf colour per category (S122) */
+.cal-leaf[class*="tp-"] { border-color: var(--tp); }
+.cal-leaf[class*="tp-"] .cal-leaf-m { background: var(--tp); }
+.tp-amavasya { --tp: #3f4a6b; }
+.tp-sankranti { --tp: #c7741e; }
+.tp-mahalaya { --tp: #8a3b2e; }
+.tp-vyatipata { --tp: #5d6f3a; }
+.tp-vaidhriti { --tp: #2f6b66; }
+.tp-manvadi { --tp: #6b4a8a; }
+.tp-yugadi { --tp: #a3862a; }
+.tp-ashtaka { --tp: #7a5a3c; }
+.tp-grahana { --tp: #4b4f57; }
+.tp-yama { --tp: #4a3a5c; }
+.tp-special { --tp: #9a4f6a; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
