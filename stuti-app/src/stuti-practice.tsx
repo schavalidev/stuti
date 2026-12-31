@@ -239,9 +239,9 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : (
           <React.Fragment>
             <TodayBand go={go} lang={lang} />
-            {/* no Dīkṣā section here: a dīkṣā is taken on Pārāyaṇam or Mokku,
-                and the band above names it on the day it is due (user, 31 Dec 2026) */}
-            <ParayanaRuns go={go} lang={lang} />
+            {/* the band above is the whole of the day: the nitya pāṭha, the
+                pārāyaṇas taken up, dīkṣā, nomulu, mokkulu, japa and what is
+                being memorised, in one list (user, 31 Dec 2026) */}
             <WatchCard go={go} lang={lang} />
             {showPractices && (
               <React.Fragment>

@@ -11,6 +11,8 @@ import { STUTI_KEEP } from "./stuti-keep-core";
 import { STUTI_JAPA, STUTI_PLANS, STUTI_THREAD, STUTI_VOWS } from "./stuti-sadhana";
 import { STUTI_TITHIS } from "./stuti-tithis-core";
 import { STUTI_TRANSLIT } from "./stuti-translit";
+import { parTotal, PAR_RUN } from "./stuti-parayana-texts";
+import { STUTI_PARAYANA } from "./stuti-parayana-data";
 
 /* ============================================================
    STUTI — what today asks
@@ -52,7 +54,7 @@ function TodayBand({ go, lang = "deva" }) {
   useEffectT(() => { if (arm == null) return; const t = setTimeout(() => setArm(null), 3000); return () => clearTimeout(t); }, [arm]);
   useEffectT(() => {
     const f = () => bump((n) => n + 1);
-    const offs = [STUTI_PREFS, STUTI_VOWS, STUTI_PLANS, STUTI_JAPA, STUTI_THREAD, STUTI_LOC, STUTI_KEEP]
+    const offs = [STUTI_PREFS, STUTI_VOWS, STUTI_PLANS, STUTI_JAPA, STUTI_THREAD, STUTI_LOC, STUTI_KEEP, PAR_RUN]
       .map((s) => { try { return s.subscribe(f); } catch (e) { return null; } });
     /* the running juncture is a live fact — a band left open must not keep
        claiming prātaḥ is open an hour after it closed */
@@ -128,6 +130,18 @@ function TodayBand({ go, lang = "deva" }) {
           const h = hymnOf(o.hymn); if (!h) return null;
           return row(o.id, chapName(L.hymnTitle(h, lang)), L.t("bandVow", lang),
             () => go("reader", { deity: h.deity, hymn: h.id, from: "daily" }), null, "diya");
+        }
+        if (o.kind === "recite") {
+          const h = hymnOf(o.hymn); if (!h) return null;
+          return row(o.id, chapName(L.hymnTitle(h, lang)), L.t("bandRecite", lang),
+            () => go("reader", { deity: h.deity, hymn: h.id, from: "daily" }), null, "diya");
+        }
+        if (o.kind === "parayana") {
+          const nm = lang === "telugu" ? (o.name.tel || o.name.roman) : lang === "deva" ? (o.name.deva || o.name.roman) : o.name.roman;
+          let total = 0; try { total = parTotal(o.ref, lang).length; } catch (e) {}
+          const note = L.t("digestPlanDay", lang).replace("{n}", o.day) + (total ? " \u00b7 " + o.read + " / " + total : "");
+          return row(o.id, nm, note, () => go("browse", { libSub: { kind: "parayana", key: o.ref, returnTo: "daily" } }), null, "book",
+            () => { try { PAR_RUN.stop(o.ref); } catch (e) {} });
         }
         if (o.kind === "plan") {
           const h = hymnOf(o.hymn); if (!h) return null;

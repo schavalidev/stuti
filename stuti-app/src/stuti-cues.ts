@@ -2,6 +2,7 @@ import { STUTI } from "./stuti-data";
 import { STUTI_KEEP } from "./stuti-keep-core";
 import { STUTI_LEDGER } from "./stuti-ledger-core";
 import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
+import { STUTI_PARAYANA } from "./stuti-parayana-data";
 import { STUTI_PREFS } from "./stuti-prefs";
 import { STUTI_PLANS, STUTI_VOWS } from "./stuti-sadhana";
 import { STUTI_SANDHYA } from "./stuti-sandhya-core";
@@ -154,6 +155,26 @@ export const STUTI_CUES = (function () {
       out.push({ kind: "vow", id: "vow-" + v.id, ref: v.id, hymn: v.hymn, deity: v.deity, vkind: v.kind, label: v.label,
         occasion: v.occasion, weekday: v.weekday, remind: v.remind !== false,
         done: (v.kept || []).indexOf(key) >= 0 });
+    });
+
+    /* the weekday's nitya pāṭha. The ledger already knows what the day asked
+       and what of it was said; the band names each text still unsaid, so the
+       morning's recitation is a line in the day's list and not a card apart. */
+    try {
+      const LGr = ctx.engines.ledger;
+      if (LGr) {
+        const r = LGr.recite(now);
+        (r.due || []).forEach((id) => out.push({ kind: "recite", id: "recite-" + id, ref: id, hymn: id,
+          done: (r.hit || []).indexOf(id) >= 0 }));
+      }
+    } catch (e) {}
+
+    /* a pārāyaṇa taken up asks every day until it is put down: it has no
+       due date of its own, and that is the whole of its discipline */
+    (ctx.state.parRuns || []).forEach((r) => {
+      let day = 1;
+      try { const [y, m, d] = String(r.start).split("-").map(Number); day = Math.max(1, Math.round((noon(now) - noon(new Date(y, m - 1, d))) / DAY) + 1); } catch (e) {}
+      out.push({ kind: "parayana", id: "par-" + r.id, ref: r.id, name: r.name, day: day, read: (r.read || []).length, done: false });
     });
 
     const plans = ctx.state.plans || {};
@@ -406,12 +427,20 @@ export const STUTI_CUES = (function () {
     try { plans = JSON.parse(localStorage.getItem("stuti-plans") || "{}") || {}; } catch (e) {}
     let vows = []; try { vows = STUTI_VOWS.list(); } catch (e) {}
     let keeps = []; try { keeps = STUTI_KEEP.list(); } catch (e) {}
+    let parRuns = [];
+    try {
+      parRuns = (STUTI_PARAYANA.list || []).map((p) => {
+        const r = JSON.parse(localStorage.getItem("stuti-par-run-" + p.id) || "null");
+        return r ? { id: p.id, name: p.name, start: r.start, read: r.read || [] } : null;
+      }).filter(Boolean);
+    } catch (e) {}
     let fired = {};
     try { fired = JSON.parse(localStorage.getItem("stuti-nudge-fired") || "{}") || {}; } catch (e) {}
     return {
       now: now || new Date(), place: place, prefs: prefs, fired: fired,
       state: {
         vows: vows, plans: plans, japa: japa, keeps: keeps,
+        parRuns: parRuns,
         japaLast: (function () { try { return localStorage.getItem("stuti-japa-last") || ""; } catch (e) { return ""; } })(),
         hymnById: (id) => { try { return STUTI.hymnById(id); } catch (e) { return null; } },
       },

@@ -603,6 +603,7 @@ export const STUTI_L = (function () {
     quietSwallows: { roman: "Today these hours silence {k}.", deva: "आज ये घण्टे {k} को मौन कर देते हैं।", telugu: "ఈ రోజు ఈ సమయం {k} ను నిశ్శబ్దం చేస్తుంది." },
     vowRemind:     { roman: "Remind me of this dīkṣā", deva: "इस व्रत की सूचना", telugu: "ఈ వ్రతానికి సూచన" },
     digestJapa:    { roman: "beads untold", deva: "जप शेष", telugu: "జపం మిగిలింది" },
+    bandRecite:    { roman: "Today’s pāṭha", deva: "आज का पाठ", telugu: "ఈరోజు పఠనం" },
     digestPlanDay: { roman: "day {n}", deva: "दिन {n}", telugu: "{n}వ రోజు" },
     notifNote:     { roman: "On a phone this arrives as a notification. Here it is shown as it would appear.", deva: "फ़ोन पर यह नोटिफ़िकेशन की तरह आता है। यहाँ वही दिखाया गया है।", telugu: "ఫోన్‌లో ఇది నోటిఫికేషన్‌గా వస్తుంది. ఇక్కడ అదే రూపంలో చూపిస్తున్నాం." },
 
