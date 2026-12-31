@@ -47,6 +47,9 @@ function chapName(t) {
 function TodayBand({ go, lang = "deva" }) {
   const L = STUTI_L, C = STUTI_CUES;
   const [, bump] = useStateT(0);
+  /* a plan dropped from the band itself: two taps, like the kaṇṭhastham list (user, 31 Dec 2026) */
+  const [arm, setArm] = useStateT(null);
+  useEffectT(() => { if (arm == null) return; const t = setTimeout(() => setArm(null), 3000); return () => clearTimeout(t); }, [arm]);
   useEffectT(() => {
     const f = () => bump((n) => n + 1);
     const offs = [STUTI_PREFS, STUTI_VOWS, STUTI_PLANS, STUTI_JAPA, STUTI_THREAD, STUTI_LOC, STUTI_KEEP]
@@ -84,16 +87,28 @@ function TodayBand({ go, lang = "deva" }) {
 
   /* each ask wears its own glyph: the lamp for a text to be said,
      the mālā for beads to be told */
-  const row = (key, name, note, onClick, mod, icon) => (
-    <button className={"tb-row" + (mod ? " " + mod : "")} key={key} onClick={onClick} disabled={!onClick}>
-      {icon && <span className="tb-row-ico" aria-hidden="true"><Icon name={icon} size={20} filled={icon === "diya"} /></span>}
-      <span className="tb-row-body">
-        <span className="tb-row-name" style={{ fontFamily: font }}>{name}</span>
-        {note && <span className="tb-row-note">{note}</span>}
-      </span>
-      {onClick && <Icon name="chev" size={17} />}
-    </button>
-  );
+  const row = (key, name, note, onClick, mod, icon, onDrop) => {
+    const btn = (
+      <button className={"tb-row" + (mod ? " " + mod : "")} key={key} onClick={onClick} disabled={!onClick}>
+        {icon && <span className="tb-row-ico" aria-hidden="true"><Icon name={icon} size={20} filled={icon === "diya"} /></span>}
+        <span className="tb-row-body">
+          <span className="tb-row-name" style={{ fontFamily: font }}>{name}</span>
+          {note && <span className="tb-row-note">{note}</span>}
+        </span>
+        {onClick && <Icon name="chev" size={17} />}
+      </button>
+    );
+    if (!onDrop) return btn;
+    return (
+      <div className="tb-row-wrap" key={key}>
+        {btn}
+        <button className={"plan-x" + (arm === key ? " arm" : "")} aria-label={L.t("removePlan", lang)}
+          onClick={() => { if (arm === key) { onDrop(); setArm(null); } else setArm(key); }}>
+          {arm === key ? L.t("removePlan", lang) : "\u00d7"}
+        </button>
+      </div>
+    );
+  };
 
   return (
     <section className="tb-card">
@@ -117,7 +132,8 @@ function TodayBand({ go, lang = "deva" }) {
         if (o.kind === "plan") {
           const h = hymnOf(o.hymn); if (!h) return null;
           const note = L.t("digestPlanDay", lang).replace("{n}", o.day) + (o.days ? " / " + o.days : "") + since("plan", o.ref);
-          return row(o.id, chapName(L.hymnTitle(h, lang)), note, () => go("plan", { plan: o.hymn, from: "daily" }), null, "diya");
+          return row(o.id, chapName(L.hymnTitle(h, lang)), note, () => go("plan", { plan: o.hymn, from: "daily" }), null, "diya",
+            () => { try { STUTI_PLANS.drop(o.hymn); } catch (e) {} });
         }
         if (o.kind === "japa") return row(o.id, L.t("bandJapa", lang), L.t("bandJapaNote", lang) + since("japa", o.ref), () => go("japa"), null, "mala");
         if (o.kind === "mytithi") {

@@ -218,7 +218,6 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : (
           <React.Fragment>
             <window.TodayBand go={go} lang={lang} />
-            <window.VowsCard go={go} lang={lang} />
             <window.WatchCard go={go} lang={lang} />
             {showPractices && (
               <React.Fragment>

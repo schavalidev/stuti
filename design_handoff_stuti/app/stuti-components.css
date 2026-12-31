@@ -3114,6 +3114,8 @@ input:is([type="date"],[type="time"],[type="month"],[type="datetime-local"]) { a
 .tb-miss{margin-top:10px;padding-top:7px;border-top:1px dashed var(--line);display:flex;flex-direction:column}
 .tb-miss-cap{display:flex;align-items:center;gap:7px;padding:3px 2px 1px;font-size: 0.6875rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:color-mix(in oklab,var(--caution) 58%,var(--ink))}
 .tb-miss-cap .icon{color:inherit;flex:none}
+.tb-row-wrap{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line-2)}
+.tb-row-wrap .tb-row{border-top:none}
 .tb-row-miss{border-top:none;padding:7px 2px;min-height:0}
 .tb-row-miss .tb-row-name{font-size: 0.9063rem;color:var(--ink-soft)}
 .tb-row-miss .tb-row-note{color:color-mix(in oklab,var(--caution) 50%,var(--ink-faint))}

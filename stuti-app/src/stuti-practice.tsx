@@ -239,8 +239,8 @@ function NityaView({ go, lang = "deva", showPractices = true, openRemind, initLe
         ) : (
           <React.Fragment>
             <TodayBand go={go} lang={lang} />
-            {/* dīkṣā as a section, headed like Nitya pārāyaṇam (user, 31 Dec 2026) */}
-            <section className="daily nv-sect"><div className="daily-head"><div><div className="daily-title display" style={{ fontFamily: L.font(lang) }}>{L.t("vows", lang)}</div></div></div><VowsCard go={go} lang={lang} /></section>
+            {/* no Dīkṣā section here: a dīkṣā is taken on Pārāyaṇam or Mokku,
+                and the band above names it on the day it is due (user, 31 Dec 2026) */}
             <ParayanaRuns go={go} lang={lang} />
             <WatchCard go={go} lang={lang} />
             {showPractices && (
