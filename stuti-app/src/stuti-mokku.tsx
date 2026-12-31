@@ -90,7 +90,6 @@ function MokkuTracker({ go, lang = "telugu" }) {
       {all.length === 0 ? (
         <React.Fragment>
           <p className="vows-empty">{L.t("mkEmpty", lang)}</p>
-          <button className="vow-do nt-find" onClick={() => setOpen(true)}><Icon name="vayanam" size={16} /> {L.t("mkAdd", lang)}</button>
         </React.Fragment>
       ) : (
         <React.Fragment>
