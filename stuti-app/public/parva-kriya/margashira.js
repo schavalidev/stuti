@@ -57,4 +57,19 @@
       source: { roman: "Skanda Purāṇa, Vaiṣṇava-khaṇḍa, Mārgaśīrṣamāsa-māhātmya 2.14–16", deva: "स्कन्द पुराण, वैष्णव-खण्ड, मार्गशीर्षमास-माहात्म्य 2.14–16", tel: "స్కంద పురాణం, వైష్ణవఖండం, మార్గశీర్షమాస మాహాత్మ్యం 2.14–16" },
     },
   ],
+  "dhanurmasa": [
+    {
+      act: { roman: "The Purāṇa's own rule for this month: the worship is done at the hour before dawn, and one who cannot keep the whole month keeps at least three days of it.", deva: "इस मास के लिए पुराण का अपना विधान — पूजा उषःकाल में होती है, और जो पूरा मास न रख सके वह कम से कम तीन दिन रखे।", tel: "ఈ మాసానికి పురాణం చెప్పే నియమం ఇది — పూజ ఉషఃకాలంలో, తెల్లవారుజామునే చేయాలి. నెలంతా చేయలేనివారు కనీసం మూడు రోజులైనా చేయాలి." },
+      verse: {
+        tel: "మార్గశీర్షే హ్యుషఃకాలే దినత్రయమథాపి వా ।\nయజేద్దేవాన్భోగకామో నాధనుర్మాసికో భవేత్ ॥",
+        deva: "मार्गशीर्षे ह्युषःकाले दिनत्रयमथापि वा ।\nयजेद्देवान्भोगकामो नाधनुर्मासिको भवेत् ॥",
+      },
+      meaning: {
+        roman: "In Mārgaśīrṣa, at the hour before dawn, let one who desires well-being worship the gods — if not the whole month, then for three days at the least — so that he does not pass the month of Dhanus without having kept it.",
+        deva: "मार्गशीर्ष में उषःकाल के समय, कल्याण चाहनेवाला देवताओं की पूजा करे — पूरा मास न हो सके तो कम से कम तीन दिन — जिससे धनुर्मास उसके लिए बिना अनुष्ठान के न बीते।",
+        tel: "మార్గశీర్షంలో ఉషఃకాలాన, శుభం కోరేవాడు దేవతలను పూజించాలి. నెలంతా కుదరకపోతే కనీసం మూడు రోజులైనా చేయాలి. ధనుర్మాసం ఏ ఆచరణా లేకుండా గడిచిపోకూడదు.",
+      },
+      source: { roman: "Śiva Purāṇa, Vidyeśvara Saṁhitā 16.66", deva: "शिव पुराण, विद्येश्वर संहिता 16.66", tel: "శివ పురాణం, విద్యేశ్వర సంహిత 16.66" },
+    },
+  ],
 }));
