@@ -191,10 +191,10 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
   const [tab, setTab] = useStateV2("year");
   const arr = window.useLensArrange({ lenses: [{ id: "year", key: "vrataTabYear" }, { id: "month", key: "vrataTabMonth" }, { id: "vow", key: "vrataTabVow" }], storageKey: "stuti-vrata-tab-order", lang });
   const now = new Date();
-  /* Pitṛ Tarpaṇam is the monthly amāvāsyā rite, not a festival day, so it is
-     not listed among the parvas (user, 31 Dec 2026). It is still reached from
-     the calendar, the day’s band and the pitṛ drawer. */
-  const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v) && x.v.id !== "pitru-tarpanam"));
+  /* Pitṛ Tarpaṇam stands among the parvas again (user, 31 Dec 2026). It is
+     the day three generations are given water, and a reciter looking for it
+     looks where the other parva days are. */
+  const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v)));
   /* the vows bound to no month sit on their own tab; the dated list is annual */
   const monthly = only === "vratam" ? pool.filter((x) => vIsMonthly(x.v)) : [];
   const vows = only === "vratam" ? pool.filter((x) => vIsVow(x.v) && !vIsMonthly(x.v)) : [];
@@ -615,11 +615,12 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   const away = date ? V.daysAway(date) : null;
   const font = vFont(lang);
   const vLbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
-  /* a tarpaṇa rite shows the rite and nothing around it: no kathā (the story
-     and kriyā indexes carry nothing for any of them), no prāśastyam, no
-     vidhānam and no dinakramam — one household’s worked prayoga is not the procedure, and the
-     screen’s own stotra links carry the tarpaṇa vidhi text (user, 31 Dec 2026).
-     The data stays in stuti-tarpana.ts; only the tab is withheld. */
+  /* a tarpaṇa rite carries the same write-up as any other parva day — its
+     prāśastyam, and where it has one its dinakramam (user, 31 Dec 2026).
+     Two tabs stay withheld: the kathā, because the story and kriyā indexes
+     carry nothing for any of these rites, and the vidhānam, because the one
+     held here is a single household’s worked prayoga and not the procedure;
+     the screen’s own stotra links carry the tarpaṇa vidhi text. */
   const isTarp = !!(v && v.kind === "tarpana");
   const vTabs = !v ? [] : [
     !isTarp && ["katha", vLbl("Katha", "कथा", "కథ")],
@@ -628,8 +629,8 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
     v.vidhi && !isTarp && ["vidhi", L.t("vidhi", lang)],
     v.sankalpas && ["sankalpas", L.t("sankalpas", lang)],
     v.recipients && ["recipients", L.t("recipients", lang)],
-    v.significance && !isTarp && ["significance", L.t("significance", lang)],
-    v.timeline && !isTarp && ["timeline", L.t("howTheDayRuns", lang)],
+    v.significance && ["significance", L.t("significance", lang)],
+    v.timeline && ["timeline", L.t("howTheDayRuns", lang)],
     v.naivedya && ["naivedya", L.t("naivedya", lang)],
     (v.dos || v.donts) && ["rules", vLbl("Niyama", "नियम", "నియమం")],
   ].filter(Boolean);

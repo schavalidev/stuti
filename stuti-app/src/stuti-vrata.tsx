@@ -11,6 +11,8 @@ import { STUTI_PARVA_STORIES } from "./stuti-parva-stories";
 import { STUTI_PREFS } from "./stuti-prefs";
 import { STUTI_PROV } from "./stuti-provenance";
 import { STUTI_PURNIMA } from "./stuti-purnima-data";
+import { AKSHARA_PANCHANGA } from "./stuti-panchanga-engine";
+import { STUTI_TARPANA } from "./stuti-tarpana";
 import { masaSys } from "./stuti-reckoning";
 import { STUTI_TRANSLIT } from "./stuti-translit";
 import { VidhiJump, vidhiReady } from "./stuti-vidhi-jump";
@@ -24,7 +26,7 @@ import { STUTI_VRATA } from "./stuti-vrata-data";
    samagri to gather (tickable — it is a shopping list before it
    is anything else), the vidhi in order, and the texts.
    ============================================================ */
-const { useState: useStateV2, useEffect: useEffectV2 } = React;
+const { useState: useStateV2, useEffect: useEffectV2, useMemo: useMemoV2 } = React;
 
 const vRule = (v) => {
   if (v.ruleBy && STUTI_VRATA && STUTI_VRATA.southern) return v.ruleBy(STUTI_VRATA.southern());
@@ -163,6 +165,35 @@ function VrataRow({ entry, lang, onOpen, no }) {
   );
 }
 
+
+/* ---- a grahaṇa on the festival list (user, 31 Dec 2026) ----
+   A grahaṇa is not derived from a tithi, so STUTI_VRATA never held one, and
+   the Festivals tab said nothing about the two or three days in a year that
+   stop a house's cooking and worship outright. The days come from the same
+   reader the tarpaṇa calendar uses, so the two screens cannot disagree: seen
+   from HERE, and no upacchāyā, because an eclipse nobody here can see brings
+   no observance with it. They are rows and not entries — there is no vidhi
+   page behind a grahaṇa — so the hours are printed on the row itself. */
+function GrahanaRow({ entry, lang, no }) {
+  const gr = entry.grahana, font = vFont(lang), P = AKSHARA_PANCHANGA;
+  const soon = entry.away <= 10;
+  const span = gr && gr.seenFromMin != null && gr.seenToMin != null
+    ? P.fmtTime(gr.seenFromMin) + " – " + P.fmtTime(gr.seenToMin) : null;
+  return (
+    <div className="gs-en gs-en-day">
+      <div className="gs-main">
+        <span className="gs-no" style={{ fontFamily: font }}>{String(no)}</span>
+        <span className="gs-ti">
+          <span className="gs-d" style={{ fontFamily: font }}>{vp3(entry.v.name, lang)}</span>
+          {span && <span className="gs-day-line" style={{ fontFamily: font }}>{span}</span>}
+        </span>
+        <span className="gs-dl" />
+        <span className={"gs-vc" + (soon ? " gs-vc-soon" : "")}>{vDateStr(entry.date, lang) + " · " + vAwayLabel(entry.away, lang)}</span>
+      </div>
+    </div>
+  );
+}
+
 /* ---------------- the lens ---------------- */
 /* One engine, two lenses. A vratam is something you keep — fast, niyama,
    samagri — and a parva is something the whole house observes; the same
@@ -210,10 +241,23 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
   const [tab, setTab] = useStateV2("year");
   const arr = useLensArrange({ lenses: [{ id: "year", key: "vrataTabYear" }, { id: "month", key: "vrataTabMonth" }, { id: "vow", key: "vrataTabVow" }], storageKey: "stuti-vrata-tab-order", lang });
   const now = new Date();
-  /* Pitṛ Tarpaṇam is the monthly amāvāsyā rite, not a festival day, so it is
-     not listed among the parvas (user, 31 Dec 2026). It is still reached from
-     the calendar, the day’s band and the pitṛ drawer. */
-  const pool = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v) && x.v.id !== "pitru-tarpanam"));
+  /* Pitṛ Tarpaṇam stands among the parvas again (user, 31 Dec 2026). It is
+     the day three generations are given water, and a reciter looking for it
+     looks where the other parva days are. */
+  const poolBase = V.upcoming().filter((x) => (only === "vratam" ? vIsVratam(x.v) : !vIsVratam(x.v)));
+  /* the grahaṇas of the year ahead join the parva list, dated among it */
+  const grahanas = useMemoV2(() => {
+    if (only !== "parva" || !STUTI_TARPANA) return [];
+    let days = [];
+    try { days = STUTI_TARPANA.grahanaDaysAhead(14) || []; } catch (e) { return []; }
+    const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    return days.map((g) => ({
+      grahana: g.gr, date: g.date, start: g.date, days: 1,
+      away: Math.round((new Date(g.date.getFullYear(), g.date.getMonth(), g.date.getDate()) - t0) / 86400000),
+      v: { id: "grahana|" + g.date.toDateString(), kind: "grahana", name: STUTI_TARPANA.grahanaName(g.gr) },
+    }));
+  }, [only]);
+  const pool = grahanas.length ? poolBase.concat(grahanas).sort((a, b) => (a.date || 0) - (b.date || 0)) : poolBase;
   /* the vows bound to no month sit on their own tab; the dated list is annual */
   const monthly = only === "vratam" ? pool.filter((x) => vIsMonthly(x.v)) : [];
   const vows = only === "vratam" ? pool.filter((x) => vIsVow(x.v) && !vIsMonthly(x.v)) : [];
@@ -233,6 +277,7 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
   const thisMonth = all.filter(inThisMonth);
   const later = all.filter((x) => thisMonth.indexOf(x) === -1);
   const monthName = now.toLocaleDateString(vLocale(lang), { month: "long" });
+  const rowOf = (x, n2) => (x.grahana ? <GrahanaRow key={x.v.id} entry={x} lang={lang} no={n2} /> : <VrataRow key={x.v.id} entry={x} lang={lang} onOpen={onOpen} no={n2} />);
   let n = 0;
   return (
     <div className="lens-pad">
@@ -270,7 +315,7 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
       {hits ? (
         <div className="gs-ix">
           <div className="gs-sec">{hits.length ? L.t("vrataFound", lang).replace("{n}", hits.length) : L.t(none, lang)}</div>
-          {hits.map((x) => (vIsVow(x.v) && only === "vratam" ? <VowRow key={x.v.id} v={x.v} entry={x} lang={lang} onOpen={onOpen} no={++n} /> : <VrataRow key={x.v.id} entry={x} lang={lang} onOpen={onOpen} no={++n} />))}
+          {hits.map((x) => (vIsVow(x.v) && only === "vratam" ? <VowRow key={x.v.id} v={x.v} entry={x} lang={lang} onOpen={onOpen} no={++n} /> : rowOf(x, ++n)))}
         </div>
       ) : tab === "month" && only === "vratam" ? (
       <div className="gs-ix">
@@ -304,11 +349,11 @@ function VrataLens({ go, lang, onOpen, only = "vratam", ph = "vrataSearchPh", no
         {thisMonth.length > 0 && (
           <React.Fragment>
             <div className="gs-sec">{monthName}</div>
-            {thisMonth.map((x) => <VrataRow key={x.v.id} entry={x} lang={lang} onOpen={onOpen} no={++n} />)}
+            {thisMonth.map((x) => rowOf(x, ++n))}
           </React.Fragment>
         )}
         <div className="gs-sec">{L.t("vrataComing", lang)}</div>
-        {later.map((x) => <VrataRow key={x.v.id} entry={x} lang={lang} onOpen={onOpen} no={++n} />)}
+        {later.map((x) => rowOf(x, ++n))}
       </div>
       )}
 
@@ -634,11 +679,12 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
   const away = date ? V.daysAway(date) : null;
   const font = vFont(lang);
   const vLbl = (r, d, t) => (lang === "telugu" ? t : lang === "deva" ? d : r);
-  /* a tarpaṇa rite shows the rite and nothing around it: no kathā (the story
-     and kriyā indexes carry nothing for any of them), no prāśastyam, no
-     vidhānam and no dinakramam — one household’s worked prayoga is not the procedure, and the
-     screen’s own stotra links carry the tarpaṇa vidhi text (user, 31 Dec 2026).
-     The data stays in stuti-tarpana.ts; only the tab is withheld. */
+  /* a tarpaṇa rite carries the same write-up as any other parva day — its
+     prāśastyam, and where it has one its dinakramam (user, 31 Dec 2026).
+     Two tabs stay withheld: the kathā, because the story and kriyā indexes
+     carry nothing for any of these rites, and the vidhānam, because the one
+     held here is a single household’s worked prayoga and not the procedure;
+     the screen’s own stotra links carry the tarpaṇa vidhi text. */
   const isTarp = !!(v && v.kind === "tarpana");
   const vTabs = !v ? [] : [
     !isTarp && ["katha", vLbl("Katha", "कथा", "కథ")],
@@ -647,8 +693,8 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
     v.vidhi && !isTarp && ["vidhi", L.t("vidhi", lang)],
     v.sankalpas && ["sankalpas", L.t("sankalpas", lang)],
     v.recipients && ["recipients", L.t("recipients", lang)],
-    v.significance && !isTarp && ["significance", L.t("significance", lang)],
-    v.timeline && !isTarp && ["timeline", L.t("howTheDayRuns", lang)],
+    v.significance && ["significance", L.t("significance", lang)],
+    v.timeline && ["timeline", L.t("howTheDayRuns", lang)],
     v.naivedya && ["naivedya", L.t("naivedya", lang)],
     (v.dos || v.donts) && ["rules", vLbl("Niyama", "नियम", "నియమం")],
   ].filter(Boolean);
