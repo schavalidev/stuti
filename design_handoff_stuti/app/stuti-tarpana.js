@@ -225,8 +225,8 @@ window.STUTI_TARPANA = (function () {
     "pitru-tarpanam": {
       badge: "core", status: "verified", decision: "aparahna", performance: "aparahna", offset: 0,
       trigger: { roman: "Every amāvāsyā", deva: "प्रत्येक अमावस्या", tel: "ప్రతి అమావాస్య" },
-      rule: { roman: "Aparāhṇa, the afternoon, is the chief time for tarpaṇa. A new moon that has already ended by then belongs, for this purpose, to the day before.",
-              tel: "తర్పణానికి అపరాహ్ణ కాలం (మధ్యాహ్న కాలం) ప్రధానం. అప్పటికే ముగిసిన అమావాస్య ఈ విషయంలో ముందు రోజుకే చెందుతుంది." },
+      rule: { roman: "Aparāhṇa, the afternoon, is the chief time for tarpaṇa.",
+              tel: "తర్పణానికి అపరాహ్ణ కాలం (మధ్యాహ్న కాలం) ప్రధానం." },
       sources: [SRC.ds26, SRC.sd],
     },
     "yama-tarpanam": {
