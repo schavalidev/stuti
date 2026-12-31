@@ -779,7 +779,7 @@ window.STUTI_VRATA = (function () {
         { step: { roman: "Draw the nāgas", tel: "నాగులను గీయడం" }, detail: { roman: "On a wall, draw images of five-hooded nāgas with sandal paste mixed with turmeric.", tel: "పసుపు కలిపిన చందనంతో గోడపై అయిదు పడగలు కలిగిన నాగ చిత్రములు లిఖించాలి." } },
         { step: { roman: "Worship", tel: "పూజ" }, detail: { roman: "Offer dūrvā grass, flowers and akṣatas to the drawn nāgas.", tel: "గీసిన నాగులను దూర్వాలు, పువ్వులు, అక్షతలతో పూజించాలి." } },
         { step: { roman: "The nāga names", tel: "నాగ నామాలు" }, detail: { roman: "Recite: anantaṁ vāsukiṁ śeṣaṁ padmanābhaṁ ca kambalam, tathā karkoṭakaṁ nāma nāgam aśvaṁ tathāṣṭamam, dhṛtarāṣṭraṁ śaṅkhapālaṁ kāḷiyaṁ takṣakaṁ tathā.", tel: "'అనంతం వాసుకిం శేషం పద్మనాభం చ కంబళం, తథా కర్కోటకం నామ నాగమశ్వం తథాష్టమం, ధృతరాష్ట్రం శంఖపాలం కాళియం తక్షకం తథా' అని ప్రార్థించాలి." } },
-        { step: { roman: "Naivedya", tel: "నైవేద్యం" }, detail: { roman: "Offer godhuma nūka as prasādam.", tel: "గోధుమనూక ప్రసాదమును నైవేద్యముగా పెట్టవలెను." } },
+        { step: { roman: "Naivedya", tel: "నైవేద్యం" }, detail: { roman: "Offer godhuma nūka as prasādam.", tel: "గోధుమనూక ప్రసాదాన్ని నైవేద్యంగా పెట్టాలి." } },
       ],
       naivedya: [
         { item: { roman: "Panakam & vaḍapappu", tel: "పానకం, వడపప్పు" }, note: { roman: "Jaggery water and soaked moong — offered in every household before the rest.", tel: "బెల్లం నీరు, నానబెట్టిన పెసరపప్పు ప్రతి ఇంటిలో అన్నిటికన్నా ముందు సమర్పిస్తారు." } },
@@ -960,7 +960,7 @@ window.STUTI_VRATA = (function () {
       vidhi: [
         { step: { roman: "Nakta vrata", tel: "నక్తవ్రతం" }, detail: { roman: "Keep a single meal, taken in the evening.", tel: "నక్తవ్రతం ఆచరించి సాయంత్రం ఒంటిపూట భోజనం చేయాలి." } },
         { step: { roman: "Ṣoḍaśopacāra", tel: "షోడశోపచారం" }, detail: { roman: "Worship Śiva with the sixteen upacāras.", tel: "శివుని షోడశోపచారములతో పూజించాలి." } },
-        { step: { roman: "Stotra & kathā", tel: "స్తోత్రం, కథ" }, detail: { roman: "Recite Śiva's stotras, then read or listen to his stories.", tel: "స్తోత్రాదులు చేసి శివుని కథలను చదువవలెను లేదా వినవలెను." } },
+        { step: { roman: "Stotra & kathā", tel: "స్తోత్రం, కథ" }, detail: { roman: "Recite Śiva's stotras, then read or listen to his stories.", tel: "స్తోత్రాలు చదివి శివుని కథలను చదవాలి లేదా వినాలి." } },
         { step: { roman: "The names", tel: "నామాలు" }, detail: { roman: "Chant: Bhavāya Bhavanāśāya Mahādevāya dhīmate, Ugrāya ca Ugranāśāya Śarvāya Śaśimauline, Rudrāya Nīlakaṇṭhāya Śivāya Bhavahāriṇe — and worship the limbs with them, from the feet upward.", tel: "'భవాయ భవనాశాయ మహాదేవాయ ధీమతే, ఉగ్రాయ చోగ్రనాశాయ శర్వాయ శశిమౌళినే, రుద్రాయ నీలకంఠాయ శివాయ భవహారిణే' అనే నామాలను జపిస్తూ, పాదాల నుండి పైకి అంగ పూజ చేయాలి." } },
       ],
       stotras: [{ deity: "shiva", m: "mahamrtyu" }, { deity: "shiva", m: "rudram" }],
