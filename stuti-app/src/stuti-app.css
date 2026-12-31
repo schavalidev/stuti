@@ -1427,3 +1427,30 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .view .vr-hero.hero-flip .deity-hero-row { width: auto !important; margin-left: 0 !important; }
 .view .vr-hero.hero-flip .deity-hero-text,
 .view .vr-hero.par-head .deity-hero-text { flex: 1 1 auto !important; min-width: 0 !important; }
+
+/* the deity medallion sits at the right end of every title band; the date disc or
+   counter takes the left end (user, 31 Dec 2026, S147) */
+.view .vr-hero .deity-hero-row,
+.view .deity-hero-row:has(.vr-medal) { flex-direction: row-reverse !important; }
+.view .vr-hero .vr-medal { right: auto !important; left: 16px !important; margin: 0 !important; }
+.view .vr-hero .deity-hero-text,
+.view .deity-hero-row:has(.vr-medal) .deity-hero-text {
+  flex: 1 1 auto !important; min-width: 0 !important;
+  margin-left: 0 !important; margin-right: 0 !important;
+  padding-left: 16px !important; padding-right: 16px !important;
+}
+.view .deity-hero-row:has(.vr-medal) .deity-hero-text { padding-left: 86px !important; padding-right: 4px !important; }
+.view .vr-hero .vr-medal { left: 10px !important; }
+.view .vr-hero.par-head .seal { margin-left: 0 !important; margin-right: -40px !important; }
+
+/* a soft glow around the title band's rule, and a title that takes its size from the
+   screen so it does not wrap on a narrow phone (user, 31 Dec 2026, S147) */
+.view .vr-hero .deity-hero-row::before,
+.view .deity-hero-row:has(.vr-medal)::before {
+  border-color: color-mix(in oklab, var(--gold) 45%, var(--line)) !important;
+  box-shadow: 0 1px 10px rgba(138, 90, 43, 0.14), 0 0 0 4px rgba(255, 253, 248, 0.9) !important;
+}
+.view .vr-hero .deity-hero-name,
+.view .deity-hero-row:has(.vr-medal) .deity-hero-name { font-size: clamp(1.05rem, 5.2vw, 1.6rem) !important; }
+.view .vr-hero .deity-hero-epithet,
+.view .deity-hero-row:has(.vr-medal) .deity-hero-epithet { font-size: clamp(0.72rem, 3.1vw, 0.95rem) !important; }
