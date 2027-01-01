@@ -121,7 +121,7 @@
    is real and the two would stack, and on an older one env() is 0 and the
    frame is all there is either way. */
 .topbar { padding-top: 8px; }
-.app-gearrow { top: calc(6px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* absolute in the frame, so the frame's padding does not move it: add the inset itself, level with the topbar's buttons */
+.app-gearrow { top: calc(1.5rem - 18px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* absolute in the frame, so the frame's padding does not move it: add the inset itself, level with the topbar's buttons */
 .brandbar { padding-top: 14px; }
 .rd-toppanel.is-pinned { padding-top: 8px; }
 .app > .rd-toppanel.is-pinned { position: relative; } /* the pin is absolute: without this it measured from the frame, under the status bar */

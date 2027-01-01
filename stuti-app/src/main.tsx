@@ -29,6 +29,8 @@ import { installImgGuard } from "./stuti-img-guard"; // a picture that fails is 
 installImgGuard();
 import { installSpotReport } from "./stuti-spot-report"; // long-press anything to report it, with a screenshot
 installSpotReport();
+import { installPinAlign } from "./stuti-pin-align"; // the pin stays level with each page's title, below the status bar
+installPinAlign();
 import "./stuti.css";
 import "./stuti-components.css";
 import "./stuti-palette.css";
