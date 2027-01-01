@@ -11,7 +11,7 @@
    sat under the status bar. One rule for all screens; env() covers iOS
    Safari and any WebView that exposes the insets natively. */
 .app {
-  padding-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px)); /* the one carrier of the top inset: Capacitor's variable on the phone, env() on the web */
+  padding-top: calc(12px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); /* 12px of breathing room below the status bar (user, 1 Jan 2027) */ /* the one carrier of the top inset: Capacitor's variable on the phone, env() on the web */
 }
 
 /* @design:begin — from here to the matching end is also carried by the design prototype (tools/mirror-to-design.mjs) */
@@ -1385,7 +1385,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .tp-special { --tp: #9a4f6a; }
 
 /* first-run setup: keep the brand clear of the phone's status bar (S122) */
-.ob-top { padding-top: calc(16px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* .ob-wrap is inset:0 over the frame, so it covers the frame's own inset */
+.ob-top { padding-top: calc(28px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* .ob-wrap is inset:0 over the frame, so it covers the frame's own inset */
 
 /* long-press report (S122) */
 .fb-shot { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 12px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
