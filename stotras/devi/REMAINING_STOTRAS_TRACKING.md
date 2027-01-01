@@ -115,8 +115,11 @@ Saraswati Kavacham [Brahma Vaivarta Purana], Sri Sharada Pancharatna Stotram) + 
 Stotram**, **Śrī Sarasvatī Stotram 2**, **Śrī Sarasvatī Stotram** [Rudrayāmale
 Bṛhaspati-kṛtam], **Śrī Sarasvatī Stotram** [Vāmana Purāṇe Mārkaṇḍeya-kṛtam], **Śrī Sarasvatī
 Stuti** [Varāha Purāṇe Brahma-kṛtā], **Śrī Kamalajadayitāṣṭakam**, **Śrī Vāsara Sarasvatī
-Stotram**, **Śrī Śāradā Bhujaṅga Prayātāṣṭakam**), remainder
-researched.
+Stotram**, **Śrī Śāradā Bhujaṅga Prayātāṣṭakam**) + **Śrī Vāgdevī Stavaḥ** on 2027-01-01
+(`21_vagdevi_stavam.txt`, incipit `vāde śaktipradātrī`, DONE, 3 verses, Sragdharā; composed by
+the same Śṛṅgeri pontiff as the Vāgvādinī Ṣaṭkam and the Śāradā Daśakam; collated against an
+independent ITRANS witness; one spelling difference at 3c flagged in the file and not
+adjudicated), remainder researched.
 
 **Genuine stotra/stuti/stava/kavacham/aṣṭakam (36):**
 Sri Bhavasodari Ashtakam · **Sri Saraswati Ashtakam** · **Sri Saraswati Dasha Shloki Stuti** ·
