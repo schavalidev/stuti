@@ -1,3 +1,4 @@
+import { STUTI_TRANSLIT } from "./stuti-translit";
 /* ============================================================
    STUTI — the corpus the app fetches
    Hand-authored. The reader's texts are compiled into the app,
@@ -131,6 +132,8 @@ function place(rows: Row[]) {
         catalog: false,   // not "soon": the text is there to fetch
         verses: [], corpus: r.id, corpusHash: r.hash, lang: r.lang, corpusType: r.type,
       };
+      /* everything in puja/ is an order of worship (pūjā, vrata kalpa, tarpaṇa), never a stotra (user, 1 Jan 2027) */
+      if (/^puja\//.test(r.id) && (!r.genre || r.genre === "Stotra")) h.type = "Vidhi";
       h.form = r.form || X.assignForm(d, r.title);
       carry(h, r);
       hymns.push(h); byId.set(id, h); (byCorpusId[r.id] ||= []).push(h);
@@ -160,6 +163,8 @@ function dropUnlisted() {
 
 function fill(h: any, doc: Doc) {
   const sections = (doc.sections || []).map((s: any) => ({ ...s, roman: s.roman || s.deva || "" }));
+  /* a heading given only in Devanāgarī is written in Telugu letters for the Telugu reader: no Hindi script inside Telugu (user, 1 Jan 2027) */
+  sections.forEach((s: any) => { if (!s.tel && s.deva && /[\u0900-\u097F]/.test(s.deva)) { try { s.tel = STUTI_TRANSLIT.convert(s.deva, "telugu"); } catch (e) {} } });
   sections.forEach((s: any) => { if (RITUAL.test(s.roman || "")) s.ritual = true; });
   h.verses = doc.verses || [];
   h.sections = sections;
