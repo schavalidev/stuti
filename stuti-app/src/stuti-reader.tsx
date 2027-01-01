@@ -604,7 +604,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
 
   return (
     <div className="view deity-view deity-index scroll" style={deityStyle(deity, { flex: 1 })}>
-      <button className="icon-btn gs-back" onClick={() => go(backView, { from: retView })} aria-label={STUTI_L.a("aBackDeities")}>
+      <button className="icon-btn gs-back" onClick={() => (sub ? setSub(null) : go(backView, { from: retView }))} aria-label={STUTI_L.a("aBackDeities")}>
         <Icon name="back" />
       </button>
       <header className="gs-head gs-head-nb gs-head-medal">
@@ -641,11 +641,6 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
             </button>
           ))}
         </div>
-      )}
-      {subTiles.length > 0 && sub && (
-        <button className="itara-back" onClick={() => setSub(null)}>
-          <Icon name="back" size={16} /> {(() => { const t = ITARA_SUBS.find(x => x.id === sub); return t ? (lang === "telugu" ? t.tel : lang === "deva" ? t.deva : t.roman) : ""; })()}
-        </button>
       )}
       {!(subTiles.length > 0 && !sub && !q) && GENRE_TABS.length > 0 && (
         <FormSelector forms={GENRE_TABS} value={genre} onChange={setGenre} lang={lang} showCounts={false} variant="printed" />
