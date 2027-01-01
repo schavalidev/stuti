@@ -2,7 +2,7 @@
 
 ## ఈ వ్రతం ఎందుకు
 
-సొంత ఇల్లు కావాలని కోరిక ఉన్నవారు, అప్పుల బాధ నుండి బయటపడాలని అనుకునేవారు ఈ వ్రతం చేస్తారు. భూమి, ఇల్లు, స్థిరమైన ఆస్తి — ఇవన్నీ కుజుడి అనుగ్రహంతో కలిసి వస్తాయి. కుజుడు భూదేవి కుమారుడు. ఆయన అనుగ్రహం ఉంటే భూదేవి కటాక్షం ఉంటుంది.
+కొందరికి ముఖంలో కళ ఉండదు. రూపం చూసి ఎవరైనా నవ్వితే మనసు చిన్నబోతుంది. కుజుడి అనుగ్రహం ఉంటే మంచి రూపం, సౌభాగ్యం, సంపద — ఇవి జన్మ జన్మలకూ ఉంటాయి. కుజుడు భూదేవి కుమారుడు. ఆయన అనుగ్రహం ఉంటే భూదేవి కటాక్షం ఉంటుంది. భూమి, ఇల్లు కూడా కలుగుతాయి. అప్పులు తీరతాయి.
 
 ## ఎప్పుడు
 
@@ -13,45 +13,52 @@
 1. తెల్లవారుజామునే లేవాలి. ఉదయం ఐదున్నర లోపు లేస్తే మంచిది.
 2. శుభ్రమైన మట్టిని కొంచెం తీసుకోవాలి. కుక్కలు, జంతువులు తిరిగిన చోటి మట్టి తీసుకోకూడదు.
 3. ఆ మట్టిని ఒంటికి పూసుకోవాలి.
-4. ఉత్తరం వైపు తిరిగి "అగ్నిర్మూర్ధా దివః" అనే మంత్రం చెప్పుకుంటూ స్నానం చేయాలి.
+4. ఉత్తరం వైపు తిరిగి ఈ మంత్రం చెప్పుకుంటూ స్నానం చేయాలి.
+
+> అగ్నిర్మూర్ధా దివః కకుత్పతిః పృథివ్యా అయమ్ ।
+> అపాం రేతాంసి జిన్వతి ॥
+>
+> అర్థం: ఈ అగ్ని ఆకాశానికి శిరస్సు. భూమికి అధిపతి. నీటిలోని బీజాలను పెంచేవాడు.
+
 5. ఆ రోజంతా మౌనంగా ఉండాలి. మాట్లాడకుండా ఉండాలి.
 6. ఆ రోజు ఒక్క పూట మాత్రమే భోజనం చేయాలి. మాంసం, మద్యం ముట్టకూడదు.
-7. రోజంతా కుజుడిని తలచుకుంటూ ఉండాలి. "ఓం అంగారకాయ నమః" అనే మంత్రం జపించాలి. లేదా కింది ధ్యాన శ్లోకం చదువుకోవాలి.
+7. రోజంతా కుజుడిని తలచుకుంటూ ఉండాలి. ఈ మంత్రం జపించాలి.
+
+> ఓం అంగారకాయ నమః
+
+   లేదా ఈ ధ్యాన శ్లోకం చదువుకోవాలి.
+
+> ధరణీగర్భసంభూతం విద్యుత్కాంతిసమప్రభమ్ ।
+> కుమారం శక్తిహస్తం తం మంగళం ప్రణమామ్యహమ్ ॥
+>
+> అర్థం: భూదేవి గర్భాన పుట్టినవాడు, మెరుపు కాంతి వంటి కాంతి కలవాడు, చిరుప్రాయంలో ఉన్నవాడు, చేతిలో శక్తి అనే ఆయుధం పట్టినవాడు — ఆ మంగళుడికి నమస్కారం.
+
 8. పగలు ఒంట్లో ఓపిక తగ్గితే పండు, పాలు, బెల్లం తీసుకోవచ్చు.
 9. సూర్యుడు అస్తమించగానే ఇంటి ముందు కళ్ళాపి చల్లి ముగ్గు పెట్టాలి.
-10. తరువాత సంధ్యా దీపం వెలిగించాలి. సూర్యుడు అస్తమించే వేళ వెలిగించే దీపాన్ని సంధ్యా దీపం అంటారు. దీపం వెలిగించేటప్పుడు కింది దీప శ్లోకం చదువుకోవాలి.
+10. తరువాత సంధ్యా దీపం వెలిగించాలి. సూర్యుడు అస్తమించే వేళ వెలిగించే దీపాన్ని సంధ్యా దీపం అంటారు. దీపం వెలిగించేటప్పుడు ఈ శ్లోకం చదువుకోవాలి.
+
+> సాజ్యం చ వర్తిసంయుక్తం వహ్నినా యోజితం మయా ।
+> దీపం గృహాణ దేవేశ త్రైలోక్యతిమిరాపహమ్ ॥
+>
+> అర్థం: నెయ్యి పోసి, వత్తి పెట్టి, నేను వెలిగించిన ఈ దీపాన్ని స్వీకరించు. ఈ దీపం మూడు లోకాల చీకటినీ పోగొట్టేది.
+
 11. పూజ గదిలో ఒక పళ్ళెం పెట్టుకోవాలి. అందులో కుంకుమతో ఎనిమిది రేకుల తామర పువ్వు వేయాలి. కుంకుమ లేకపోతే రక్త చందనంతో వేయవచ్చు.
 12. ఆ పువ్వు మీద ఒక తువ్వాలు పరవాలి. నలుపు రంగు తువ్వాలు గానీ, నల్ల అంచు ఉన్న తువ్వాలు గానీ వాడకూడదు.
-13. అందులోకి కుజుడిని ఆవాహన చేయాలి. "కుజగ్రహం ఆవాహయామి, స్థాపయామి, పూజయామి" అని చెప్పాలి.
+13. అందులోకి కుజుడిని ఆవాహన చేయాలి. ఇలా చెప్పాలి.
+
+> కుజగ్రహం ఆవాహయామి । స్థాపయామి । పూజయామి ॥
+
 14. వరి బియ్యంతో అన్నం వండాలి. నాలుగు రకాల కూరగాయలతో కూరలు చేయాలి. బెండ, దొండ, వంకాయ పనికొస్తాయి. దుంపలు వాడకూడదు. ఘాటు ఎక్కువ ఉన్న కూరలు వాడకూడదు.
 15. నాలుగు గిన్నెల్లో ఆ అన్నం, కూరలు పెట్టాలి. ఒక పళ్ళెంలో కందులు పోయాలి.
 16. కుజుడిని తమ శక్తి కొద్దీ పూజించి ఈ నైవేద్యం పెట్టాలి.
 17. ఆ ప్రసాదాన్ని ఇంట్లో అందరూ తినాలి.
 18. చివరగా దానం చేయాలి. స్తోమత ఉన్నవారు బంగారం, ఆవు దానం చేయవచ్చు. లేనివారు తువ్వాలు, కందులు దానం చేయాలి. కందులు కనీసం ఒక కిలో ఉండాలి.
-19. దానం ఇచ్చేటప్పుడు కింది అర్ఘ్య శ్లోకం చదవాలి. అర్ఘ్యం ఇచ్చేవారు రక్త చందనం కలిపిన నీటితో ఇవ్వాలి.
+19. దానం ఇచ్చేటప్పుడు ఈ శ్లోకం చదవాలి. అర్ఘ్యం ఇచ్చేవారు రక్త చందనం కలిపిన నీటితో ఇవ్వాలి.
 
-## శ్లోకాలు
-
-### ధ్యానం
-
-ధరణీగర్భసంభూతం విద్యుత్కాంతిసమప్రభమ్ ।
-కుమారం శక్తిహస్తం తం మంగళం ప్రణమామ్యహమ్ ॥
-
-అర్థం: భూదేవి గర్భాన పుట్టినవాడు, మెరుపు కాంతి వంటి కాంతి కలవాడు, చిరుప్రాయంలో ఉన్నవాడు, చేతిలో శక్తి అనే ఆయుధం పట్టినవాడు — ఆ మంగళుడికి నమస్కారం.
-
-### దీపం
-
-సాజ్యం చ వర్తిసంయుక్తం వహ్నినా యోజితం మయా ।
-దీపం గృహాణ దేవేశ త్రైలోక్యతిమిరాపహమ్ ॥
-
-అర్థం: నెయ్యి పోసి, వత్తి పెట్టి, నేను వెలిగించిన ఈ దీపాన్ని స్వీకరించు. ఈ దీపం మూడు లోకాల చీకటినీ పోగొట్టేది.
-
-### అర్ఘ్యం
-
-భూమిపుత్ర మహాభాగ స్వేదోద్భవ పినాకినః ।
-రూపార్థీ త్వాం ప్రపన్నోఽహం గృహాణార్ఘ్యం నమోఽస్తు తే ॥
-
-అర్థం: భూదేవి కుమారుడా, గొప్ప భాగ్యము కలవాడా, శివుని చెమట బిందువు నుండి పుట్టినవాడా — మంచి రూపం కావాలని కోరి నిన్ను శరణు వేడుతున్నాను. ఈ అర్ఘ్యం స్వీకరించు. నీకు నమస్కారం.
+> భూమిపుత్ర మహాభాగ స్వేదోద్భవ పినాకినః ।
+> రూపార్థీ త్వాం ప్రపన్నోఽహం గృహాణార్ఘ్యం నమోఽస్తు తే ॥
+>
+> అర్థం: భూదేవి కుమారుడా, గొప్ప భాగ్యము కలవాడా, శివుని చెమట బిందువు నుండి పుట్టినవాడా — మంచి రూపం కావాలని కోరి నిన్ను శరణు వేడుతున్నాను. ఈ అర్ఘ్యం స్వీకరించు. నీకు నమస్కారం.
 
 ## ఎన్ని వారాలు
 
@@ -75,6 +82,6 @@
 
 Not in chapter 24, and therefore carried here on the strength of the spoken tradition alone: rising before 5.30; the ban on meat and liquor; the fruit, milk and jaggery allowance; the muggu; the lamp and the `धरणीगर्भ` dhyāna verse; `ओं अङ्गारकाय नमः`; the plate and towel with the rule against black; the āvāhana wording; the four named vegetables and the bar on tubers; the kandulu and the one-kilo measure; eight Tuesdays as Aṅgāraka Aṣṭamī; and the five-year cakravartin. The Purāṇa says the vow is to be kept eight or four times, which is the root of the count. Nothing from the transcript has been dropped.
 
-**Verses corrected from received liturgy, not heard from speech.** The dīpa verse is the standard `साज्यं च वर्तिसंयुक्तं वह्निना योजितं मया । दीपं गृहाण देवेश त्रैलोक्यतिमिरापहम्` (the transcript's "సాధ్యం త్రివర్తి సంయుక్తం వందినా యోజితం ప్రియం … గృహాణ మంగళం దీపం త్రైలోక్యతి విరాపం" is that verse misheard). It is a general dīpa-dāna verse addressed to देवेश, not to Maṅgala, and it is not in the chapter; printed here because the speaker gives it, with the received wording restored. The dhyāna verse is the common Maṅgala dhyāna from the navagraha sequence. The bath mantra is Ṛgveda 8.44.16, `अग्निर्मूर्धा दिवः ककुत्पतिः पृथिव्या अयम्`; the chapter's OCR has the instruction but its mantra line is illegible, so only the pratīka is given and the accented line is deliberately not supplied.
+**Verses corrected from received liturgy, not heard from speech.** The dīpa verse is the standard `साज्यं च वर्तिसंयुक्तं वह्निना योजितं मया । दीपं गृहाण देवेश त्रैलोक्यतिमिरापहम्` (the transcript's "సాధ్యం త్రివర్తి సంయుక్తం వందినా యోజితం ప్రియం … గృహాణ మంగళం దీపం త్రైలోక్యతి విరాపం" is that verse misheard). It is a general dīpa-dāna verse addressed to देवेश, not to Maṅgala, and it is not in the chapter; printed here because the speaker gives it, with the received wording restored. The dhyāna verse is the common Maṅgala dhyāna from the navagraha sequence. The bath mantra is Ṛgveda 8.44.16, `अग्निर्मूर्धा दिवः ककुत्पतिः पृथिव्या अयम्`; the chapter's OCR has the instruction but its mantra line is illegible. The line is printed here unaccented, because the reader has to know what to say; **the accented line must be lifted by machine from an accented source in the reciter's own śākhā before this ships** — it has not been typed from memory beyond the pratīka the transcript gives.
 
 **Open for the user.** The frame story differs between witnesses. Deshpande's English has Bhārgava laughing at Virocana's *form*, and the vow given to mend it — which fits रूपार्थी and the beauty-phala. The transcript has Virocana asking how to win rulership of the earth, which fits the seven-dvīpa phala and the closing sentence written above. Both readings are in the chapter's own material; the draft keeps the transcript's framing. Whether the text should lead with form rather than land and debt is the user's call, and it decides the `ఈ వ్రతం ఎందుకు` section.
