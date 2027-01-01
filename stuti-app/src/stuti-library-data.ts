@@ -21,7 +21,7 @@ export const STUTI_LIB = (function () {
   /* canonical display order; anything unlisted sorts after */
   const TYPE_ORDER = [
     "Sahasranāma", "Nāmāvali", "Aṣṭakam", "Pañcaratna", "Kavaca",
-    "Sūkta", "Tarpaṇa", "Daṇḍaka", "Dhyāna-śloka", "Vandanā", "Stotra", "Kṛti", "Tālam", "Nitya-pūjā", "Vidhi", "Gītā", "Upaniṣad",
+    "Sūkta", "Tarpaṇa", "Daṇḍaka", "Dhyāna-śloka", "Vandanā", "Stotra", "Kṛti", "Tālam", "Nitya-pūjā", "Nitya-pūjā-P", "Vidhi", "Vidhi-P", "Gītā", "Upaniṣad",
   ];
   const TYPE_LABELS = {
     "Sahasranāma":  { deva: "सहस्रनाम",        tel: "సహస్రనామ",          note: "The thousand names" },
@@ -39,7 +39,9 @@ export const STUTI_LIB = (function () {
     "Upaniṣad":     { deva: "उपनिषद्",         tel: "ఉపనిషత్",           note: "Esoteric teaching" },
     "Kṛti":         { deva: "कृति",            tel: "కృతి",              note: "Karnatic composition" },
     "Tālam":        { deva: "ताळम्",           tel: "తాళం",              note: "Sung to a rhythmic cycle" },
-    "Nitya-pūjā":   { deva: "नित्य पूजा विधान", tel: "నిత్య పూజా విధానం", note: "The daily worship of each deity" },
+    "Nitya-pūjā":   { deva: "नित्य पूजा विधान — वैदिक", tel: "నిత్య పూజా విధానం — వైదిక పద్ధతి", note: "The daily worship of each deity, with Vedic mantras" },
+    "Nitya-pūjā-P": { deva: "नित्य पूजा विधान — पौराणिक", tel: "నిత్య పూజా విధానం — పౌరాణిక పద్ధతి", note: "The daily worship of each deity, without Vedic mantras" },
+    "Vidhi-P":      { deva: "विधि — पौराणिक", tel: "విధానం — పౌరాణిక పద్ధతి", note: "The order of the rite, without Vedic mantras" },
     "Vidhi":        { deva: "विधि",            tel: "విధానం",            note: "The order of the rite" },
   };
   /* a chaptered work counts once (S129); the same rule as STUTI_L.works */

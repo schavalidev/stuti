@@ -133,14 +133,14 @@ function place(rows: Row[]) {
         verses: [], corpus: r.id, corpusHash: r.hash, lang: r.lang, corpusType: r.type,
       };
       /* everything in puja/ is an order of worship (pūjā, vrata kalpa, tarpaṇa), never a stotra (user, 1 Jan 2027) */
-      if (/^puja\//.test(r.id) && (!r.genre || r.genre === "Stotra")) h.type = "Vidhi";
+      if (/^puja\//.test(r.id) && (!r.genre || r.genre === "Stotra")) h.type = /^puja\/pauranika\//.test(r.id) ? "Vidhi-P" : "Vidhi";  // Vedic and Paurāṇika forms apart (user, 1 Jan 2027)
       /* the deity-wise nitya pūjās are their own group, listed by the deity's name alone (user, 1 Jan 2027) */
       { const m = /^(\S.*?)\s+Nitya Pūjā Vidhānam/.exec(r.title || "");
         if (/^puja\//.test(r.id) && m) {
-          h.type = "Nitya-pūjā";
           const pn = /pauranika\//.test(r.id);
+          h.type = pn ? "Nitya-pūjā-P" : "Nitya-pūjā";
           const tm = /^(.*?)\s+నిత్య పూజా విధానం/.exec(r.tel || ""), dm = /^(.*?)\s+नित्य/.exec(r.deva || "");
-          h.listName = { roman: m[1] + (pn ? " — Paurāṇika" : ""), telugu: (tm ? tm[1] : m[1]) + (pn ? " — పౌరాణిక పద్ధతి" : ""), deva: (dm ? dm[1] : m[1]) + (pn ? " — पौराणिक" : "") };
+          h.listName = { roman: m[1], telugu: tm ? tm[1] : m[1], deva: dm ? dm[1] : m[1] };
         } }
       h.form = r.form || X.assignForm(d, r.title);
       carry(h, r);
