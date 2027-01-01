@@ -1053,7 +1053,7 @@ export const STUTI_L = (function () {
     /* the bell beside a nomu or a vratam, and the Sādhana section it fills */
     keepBell:        { roman: "Keep this, and remind me", deva: "इसे रखें और स्मरण दें", telugu: "దీన్ని సాధనలో ఉంచి గుర్తు చేయి" },
     keepAdded:       { roman: "Reminder set. We will remind you on the day.", deva: "रिमाइंडर लगा दिया। उस दिन हम याद दिलाएँगे।", telugu: "రిమైండర్ పెట్టాం. ఆ రోజు మీకు గుర్తు చేస్తాం." },
-    keepRemoved:     { roman: "Removed from Sādhana", deva: "साधना से हटाया", telugu: "సాధన నుంచి తీసేశాం" },
+    keepRemoved:     { roman: "Reminder removed.", deva: "रिमाइंडर हटा दिया।", telugu: "రిమైండర్ తీసేశాం." },
     keepEyebrow:     { roman: "Nomu · vratālu", deva: "नोमु · व्रत", telugu: "నోములు · వ్రతాలు" },
     keepTitle:       { roman: "Keeping", deva: "पालन", telugu: "నోచుకుంటున్నవి" },
     keepEmpty:       { roman: "Ring the bell beside a nomu or a vratam in the library and it is kept here, with its reminder.", deva: "पुस्तकालय में किसी नोमु या व्रत के पास वाली घंटी छुएँ, वह अपने रिमाइंडर के साथ यहाँ आ जाएगा।", telugu: "గ్రంథాలయంలో ఏదైనా నోము లేదా వ్రతం పక్కన ఉన్న గంటను తాకండి. అది తన గుర్తుతో ఇక్కడికి వచ్చి చేరుతుంది." },
