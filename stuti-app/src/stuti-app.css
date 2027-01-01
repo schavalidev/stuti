@@ -121,7 +121,7 @@
    is real and the two would stack, and on an older one env() is 0 and the
    frame is all there is either way. */
 .topbar { padding-top: 8px; }
-.app-gearrow { top: 6px; }
+.app-gearrow { top: calc(6px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); } /* absolute in the frame, so the frame's padding does not move it: add the inset itself, level with the topbar's buttons */
 .brandbar { padding-top: 14px; }
 .rd-toppanel.is-pinned { padding-top: 8px; }
 .app > .rd-toppanel.is-pinned { position: relative; } /* the pin is absolute: without this it measured from the frame, under the status bar */
@@ -1593,3 +1593,7 @@ button.cp-prad-n:active { transform: scale(0.96); }
 
 /* deity shelf: the name on top, the count on its own line beneath (user, 1 Jan 2027) */
 .gs-head-medal .gs-name-count { display: block; font-size: 0.5em; line-height: 1.3; margin-top: 2px; }
+
+/* the phone's status bar is left alone: anything placed absolutely at the top of the frame adds the inset (user, 1 Jan 2027) */
+.app > .rd-toppanel.is-drop { padding-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px)); }
+.rd-toppanel.is-drop .rd-pin-btn { top: calc(10px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); }
