@@ -678,6 +678,9 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
                   <span className="gs-sec-name">{s.name}</span>
                   <span className="gs-sec-n">{L.works(g.rows)}</span>
                 </button>}
+                {!shut && (g.type === "Nitya-pūjā" || (g.type === "Vidhi" && deity.id === "itara" && sub === "puja")) && (
+                  <p className="gs-vedic-note">{lang === "telugu" ? "వైదిక పద్ధతిలో వేద మంత్రాలు ఉంటాయి. వేదం నేర్చుకున్నవారు మాత్రమే దీనిని చేయాలి." : lang === "deva" ? "वैदिक पद्धति में वेद मन्त्र हैं। केवल वेद पढ़े हुए लोग ही इसे करें।" : "The Vedic form uses Vedic mantras. Only those who have studied the Veda should perform it."}</p>
+                )}
                 {shut ? null : g.rows.map(entry)}
               </React.Fragment>
             );

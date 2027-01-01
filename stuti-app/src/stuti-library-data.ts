@@ -21,7 +21,7 @@ export const STUTI_LIB = (function () {
   /* canonical display order; anything unlisted sorts after */
   const TYPE_ORDER = [
     "Sahasranāma", "Nāmāvali", "Aṣṭakam", "Pañcaratna", "Kavaca",
-    "Sūkta", "Tarpaṇa", "Daṇḍaka", "Dhyāna-śloka", "Vandanā", "Stotra", "Kṛti", "Tālam", "Nitya-pūjā", "Nitya-pūjā-P", "Vidhi", "Vidhi-P", "Gītā", "Upaniṣad",
+    "Sūkta", "Tarpaṇa", "Daṇḍaka", "Dhyāna-śloka", "Vandanā", "Stotra", "Kṛti", "Tālam", "Nitya-pūjā-P", "Nitya-pūjā", "Vidhi-P", "Vidhi", "Gītā", "Upaniṣad",
   ];
   const TYPE_LABELS = {
     "Sahasranāma":  { deva: "सहस्रनाम",        tel: "సహస్రనామ",          note: "The thousand names" },
