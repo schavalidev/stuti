@@ -405,6 +405,18 @@ function FormSelector({ forms, value, onChange, lang, showCounts = true, variant
   );
 }
 
+const ITARA_SUBS = [
+  { id: "ayyappa", roman: "Ayyappa", deva: "अय्यप्प", tel: "అయ్యప్ప" },
+  { id: "brahma", roman: "Brahmā", deva: "ब्रह्मा", tel: "బ్రహ్మ" },
+  { id: "kubera", roman: "Kubera", deva: "कुबेर", tel: "కుబేర" },
+  { id: "veda", roman: "Vedic hymns", deva: "वैदिक", tel: "వైదిక మంత్రాలు" },
+  { id: "ashtavakragita", roman: "Aṣṭāvakra Gītā", deva: "अष्टावक्र गीता", tel: "అష్టావక్ర గీత" },
+  { id: "mahabharata", roman: "Mahābhārata", deva: "महाभारत", tel: "మహాభారతం" },
+  { id: "puja", roman: "Pūjā", deva: "पूजा", tel: "పూజ" },
+  { id: "vidhi", roman: "Vidhi", deva: "विधि", tel: "విధి" },
+  { id: "other", roman: "Others", deva: "अन्य", tel: "ఇతరాలు" },
+];
+
 /* ---------------- A single deity's hymns ---------------- */
 /* A deity page is opened from the library grid, a vrata or type list, a
    search result and the reader's back arrow. It goes back to whichever of
@@ -412,7 +424,14 @@ function FormSelector({ forms, value, onChange, lang, showCounts = true, variant
 function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultForm = "all", backView = "browse", retView }) {
   const S = STUTI, L = STUTI_L;
   // kṛtis and dhyāna-ślokas are not listed on a deity's page (user, 30 Dec 2026)
-  const allHymns = S.hymnsForDeity(deity.id).filter(h => h.type !== "Kṛti" && h.type !== "Dhyāna-śloka");
+  const shelfHymns = S.hymnsForDeity(deity.id).filter(h => h.type !== "Kṛti" && h.type !== "Dhyāna-śloka");
+  /* Itara Devatās is many shelves in one: shown as tiles, one per group, each
+     opening its own list (user, 1 Jan 2027) */
+  const [sub, setSub] = useState(null);
+  useEffect(() => { setSub(null); }, [deity.id]);
+  const subOf = (h) => { const top = String(h.corpus || "").split("/")[0]; return top === "misc_vedic" ? "veda" : (top || "other"); };
+  const subTiles = deity.id === "itara" ? ITARA_SUBS.filter(t => shelfHymns.some(h => subOf(h) === t.id)) : [];
+  const allHymns = subTiles.length && sub ? shelfHymns.filter(h => subOf(h) === sub) : shelfHymns;
   const forms = S.formsForDeity(deity.id);
   const hasForms = forms.length > 1;
   const principal = forms.length ? forms[0].id : "all";
@@ -613,11 +632,26 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
         {deity.id === "navagraha" && GrahaJanmaTable && <GrahaJanmaTable lang={lang} form="all" />}
       </div>
 
-      {GENRE_TABS.length > 0 && (
+      {subTiles.length > 0 && !sub && !q && (
+        <div className="itara-tiles">
+          {subTiles.map(t => (
+            <button key={t.id} className="itara-tile" onClick={() => setSub(t.id)}>
+              <span className="itara-tile-name display" style={{ fontFamily: indexFont }}>{lang === "telugu" ? t.tel : lang === "deva" ? t.deva : t.roman}</span>
+              <span className="itara-tile-n">{L.hymnsCount(L.works(shelfHymns.filter(h => subOf(h) === t.id)))}</span>
+            </button>
+          ))}
+        </div>
+      )}
+      {subTiles.length > 0 && sub && (
+        <button className="itara-back" onClick={() => setSub(null)}>
+          <Icon name="back" size={16} /> {(() => { const t = ITARA_SUBS.find(x => x.id === sub); return t ? (lang === "telugu" ? t.tel : lang === "deva" ? t.deva : t.roman) : ""; })()}
+        </button>
+      )}
+      {!(subTiles.length > 0 && !sub && !q) && GENRE_TABS.length > 0 && (
         <FormSelector forms={GENRE_TABS} value={genre} onChange={setGenre} lang={lang} showCounts={false} variant="printed" />
       )}
 
-      {shown.length === 0 ? (
+      {subTiles.length > 0 && !sub && !q ? null : shown.length === 0 ? (
         <div className="form-empty">
           <div className="form-empty-mark"><Icon name="lotus" size={28} /></div>
           <div className="form-empty-text">{nq ? L.t("noResults", lang) : L.t("noFormTexts", lang)}</div>
