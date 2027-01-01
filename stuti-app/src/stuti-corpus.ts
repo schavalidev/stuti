@@ -134,6 +134,14 @@ function place(rows: Row[]) {
       };
       /* everything in puja/ is an order of worship (pūjā, vrata kalpa, tarpaṇa), never a stotra (user, 1 Jan 2027) */
       if (/^puja\//.test(r.id) && (!r.genre || r.genre === "Stotra")) h.type = "Vidhi";
+      /* the deity-wise nitya pūjās are their own group, listed by the deity's name alone (user, 1 Jan 2027) */
+      { const m = /^(\S.*?)\s+Nitya Pūjā Vidhānam/.exec(r.title || "");
+        if (/^puja\//.test(r.id) && m) {
+          h.type = "Nitya-pūjā";
+          const pn = /pauranika\//.test(r.id);
+          const tm = /^(.*?)\s+నిత్య పూజా విధానం/.exec(r.tel || ""), dm = /^(.*?)\s+नित्य/.exec(r.deva || "");
+          h.listName = { roman: m[1] + (pn ? " — Paurāṇika" : ""), telugu: (tm ? tm[1] : m[1]) + (pn ? " — పౌరాణిక పద్ధతి" : ""), deva: (dm ? dm[1] : m[1]) + (pn ? " — पौराणिक" : "") };
+        } }
       h.form = r.form || X.assignForm(d, r.title);
       carry(h, r);
       hymns.push(h); byId.set(id, h); (byCorpusId[r.id] ||= []).push(h);

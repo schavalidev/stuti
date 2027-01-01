@@ -550,7 +550,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
           <button className="gs-main" onClick={() => PAR_TILE[h.title] ? go("browse", { libSub: { kind: "parayana", key: PAR_TILE[h.title], returnTo: { view: "deity", params: { deity: deity.id, from: "browse" } } } }) : go("reader", { hymn: h.id, deity: deity.id, from: "deity", ret: backView })}>
             {no ? <span className="gs-no" style={{ fontFamily: indexFont }}>{no}</span> : <span className="gs-no" aria-hidden="true" />}
             <span className="gs-ti">
-              <span className="gs-d" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[0]}</span>{titleParts(hymnTitle(h, lang))[1] && <span className="gs-sk" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[1]}</span>}
+              <span className="gs-d" style={{ fontFamily: indexFont }}>{h.listName ? (h.listName[lang] || h.listName.roman) : titleParts(hymnTitle(h, lang))[0]}</span>{!h.listName && titleParts(hymnTitle(h, lang))[1] && <span className="gs-sk" style={{ fontFamily: indexFont }}>{titleParts(hymnTitle(h, lang))[1]}</span>}
             </span>
             <span className="gs-dl" />
             {soon && <span className="gs-vc">{L.t("soon", lang)}</span>}
