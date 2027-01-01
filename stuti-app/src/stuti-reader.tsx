@@ -412,7 +412,7 @@ const ITARA_SUBS = [
   { id: "veda", roman: "Vedic hymns", deva: "वैदिक", tel: "వైదిక మంత్రాలు" },
   { id: "ashtavakragita", roman: "Aṣṭāvakra Gītā", deva: "अष्टावक्र गीता", tel: "అష్టావక్ర గీత" },
   { id: "mahabharata", roman: "Mahābhārata", deva: "महाभारत", tel: "మహాభారతం" },
-  { id: "puja", roman: "Pūjā", deva: "पूजा", tel: "పూజ" },
+  { id: "puja", roman: "Daily pūjā vidhānas", deva: "नित्य पूजा विधान", tel: "నిత్య పూజా విధానాలు" },
   { id: "vidhi", roman: "Vidhi", deva: "विधि", tel: "విధి" },
   { id: "other", roman: "Others", deva: "अन्य", tel: "ఇతరాలు" },
 ];
