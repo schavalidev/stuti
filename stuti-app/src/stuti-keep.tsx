@@ -62,7 +62,7 @@ function KeepBell({ kind, id, lang, size = 17 }) {
         <Icon name="bell" size={size} />
       </button>
       {ask && <OverlayPortal><KeepMonthSheet lang={lang} onClose={() => setAsk(false)}
-        onPick={(idx) => { K.add(kind, id, { masa: idx }); kpArmReminders(); setAsk(false); stutiToast(L.t("keepAdded", lang)); }} /></OverlayPortal>}
+        onPick={(idx) => { K.add(kind, id, { masa: idx }); kpArmReminders(); setAsk(false); stutiToast(L.t(idx === "any" ? "keepAddedAny" : "keepAddedMonth", lang)); }} /></OverlayPortal>}
     </React.Fragment>
   );
 }
