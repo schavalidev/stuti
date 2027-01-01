@@ -1392,6 +1392,15 @@ button.cp-prad-n:active { transform: scale(0.96); }
 .fb-shot img { width: 96px; flex: none; border-radius: 6px; border: 1px solid var(--line); }
 .fb-shot-text { font-size: .9rem; color: var(--ink); line-height: 1.45; }
 .ob-spot { margin: 0 22px 8px; font-size: .85rem; color: var(--ink-2, var(--ink)); text-align: center; }
+
+/* the band grows with the name when it wraps: it is drawn behind the title itself, not at a fixed height (S122) */
+.gs-head.gs-head-medal::before { content: none; }
+.gs-head-medal .gs-name { align-self: stretch; isolation: isolate; padding: 6px 0; }
+.gs-head-medal .gs-name::before { content: ""; position: absolute; z-index: -1; left: -24px; right: -82px; top: 0; bottom: 0;
+  border-radius: 999px; background: var(--surface); border: 1.5px solid color-mix(in oklab, var(--gold) 55%, var(--line));
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--gold) 12%, transparent); }
+.gs-head-medal:has(.gs-wm-vrata:empty) .gs-name::before { right: -6px; }
+.gs-head-medal .gs-name { overflow: visible; }
 /* @design:end */
 
 /* shelf header: name – count on one line (user, 30 Dec 2026) */
