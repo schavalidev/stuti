@@ -590,7 +590,7 @@ function DeityView({ deity, go, lang = "deva", showFormCounts = true, defaultFor
       </button>
       <header className="gs-head gs-head-nb gs-head-medal">
         <div className="gs-wm gs-wm-nomu gs-wm-vrata gs-wm-tile"><Portrait d={deity} lang={lang} /></div>
-        <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}<span className="gs-name-count"> – {L.hymnsCount(L.works(allHymns))}</span></h1>
+        <h1 className="gs-name display" style={{ fontFamily: indexFont }}>{L.name(deity, lang)}<span className="gs-name-count">{L.hymnsCount(L.works(allHymns))}</span></h1>
         {deity.id !== "navagraha" && DeityJanmaTable && STUTI_DEITY_JANMA && STUTI_DEITY_JANMA.forDeity(deity.id, "all").length > 0
           ? null
           : <div className="gs-rom">{L.epithet(deity, lang)}</div>}

@@ -1590,3 +1590,6 @@ button.cp-prad-n:active { transform: scale(0.96); }
 /* each rule is as long as its own word, not the column (user, 31 Dec 2026, S151) */
 .vr-medal-disc { min-width: 0 !important; }
 .vr-medal-m, .vr-medal-y { width: auto !important; }
+
+/* deity shelf: the name on top, the count on its own line beneath (user, 1 Jan 2027) */
+.gs-head-medal .gs-name-count { display: block; font-size: 0.5em; line-height: 1.3; margin-top: 2px; }
