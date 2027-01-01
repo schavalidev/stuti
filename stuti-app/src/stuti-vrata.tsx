@@ -854,6 +854,28 @@ function VrataDetail({ vrataId, go, lang, onBack }) {
                 </li>
               ))}
             </ol>
+            {v.slokas && (
+              <div className="vr-kriya">
+                <div className="vr-kriya-act">{vp3(v.slokasHead, lang)}</div>
+                {v.slokas.map((sl, i) => (
+                  <div key={i} className={"vr-kriya-verse " + (lang === "telugu" ? "tel" : "deva")}>
+                    {(lang === "telugu" ? sl.tel : sl.deva).split("\n").map((ln, j) => <div key={j}>{ln}</div>)}
+                  </div>
+                ))}
+                {v.slokasMeaning && <p className="vr-kriya-mean">{vp3(v.slokasMeaning, lang)}</p>}
+              </div>
+            )}
+            {v.prayer && (
+              <div className="vr-kriya">
+                <div className="vr-kriya-act">{vp3(v.prayerHead, lang)}</div>
+                {v.prayer.map((sl, i) => (
+                  <div key={i} className={"vr-kriya-verse " + (lang === "telugu" ? "tel" : "deva")}>
+                    {(lang === "telugu" ? sl.tel : sl.deva).split("\n").map((ln, j) => <div key={j}>{ln}</div>)}
+                  </div>
+                ))}
+                {v.prayerMeaning && <p className="vr-kriya-mean">{vp3(v.prayerMeaning, lang)}</p>}
+              </div>
+            )}
           </div>
         )}
 
