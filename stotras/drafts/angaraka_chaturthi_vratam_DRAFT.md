@@ -20,7 +20,7 @@
 >
 > అర్థం: ఈ అగ్ని ఆకాశానికి శిరస్సు. భూమికి అధిపతి. నీటిలోని బీజాలను పెంచేవాడు.
 
-5. ఆ రోజంతా మౌనంగా ఉండాలి. మాట్లాడకుండా ఉండాలి.
+5. ఆ రోజంతా మౌనంగా ఉండాలి. భోగాలకు దూరంగా ఉండాలి.
 6. ఆ రోజు ఒక్క పూట మాత్రమే భోజనం చేయాలి. మాంసం, మద్యం ముట్టకూడదు.
 7. రోజంతా కుజుడిని తలచుకుంటూ ఉండాలి. ఈ మంత్రం జపించాలి.
 
@@ -62,7 +62,7 @@
 
 ## ఎన్ని వారాలు
 
-ఎన్ని అంగారక చతుర్థులైనా చేయవచ్చు. నాలుగు, అయిదు, లేదా ఎనిమిది — ఇలా ఒక లెక్క పెట్టుకుని చేయడం మంచిది. ఎనిమిది మంగళవారాలు చేస్తే దానికి అంగారక అష్టమి అని పేరు. విడిచిపెట్టకుండా అయిదేళ్ళు చేసినవారు చక్రవర్తి అవుతారని చెబుతారు.
+ఎన్ని అంగారక చతుర్థులైనా చేయవచ్చు. నాలుగు, అయిదు, లేదా ఎనిమిది — ఇలా ఒక లెక్క పెట్టుకుని చేయడం మంచిది. ఎనిమిది అంగారక చతుర్థులు చేస్తే దానికి అంగారకాష్టకం అని పేరు. విడిచిపెట్టకుండా అయిదేళ్ళు చేసినవారు చక్రవర్తి అవుతారని చెబుతారు.
 
 ## ఫలం
 
@@ -85,5 +85,7 @@ The phala is stated twice. Śiva's boon: `ये च त्वां पूज�
 Carried here on the spoken tradition alone, and absent from the chapter: rising before 5.30; the ban on meat and liquor; the fruit, milk and jaggery allowance; the muggu; the lamp verse and the `धरणीगर्भ` dhyāna; `ओं अङ्गारकाय नमः`; the plate and the rule against a black towel; the āvāhana wording; the four named vegetables and the bar on tubers; the kandulu and the one-kilo measure; the five-year cakravartin; and icchā-mṛtyu. Nothing from the transcript has been dropped. Conversely, the draft does **not** yet carry several things the Purāṇa gives: the ruby ornament at the bath, the pair of cattle given with the same mantra, the bed with its furnishings for one who can afford it, the rule that whatever is dearest in the house should be given, the Sāma-knowing recipient, and the circumambulation and dismissal of the brāhmaṇa. Those are additions to the reader's text, so they wait on the user.
 
 **Verses corrected from received liturgy, not heard from speech.** The dīpa verse is the standard `साज्यं च वर्तिसंयुक्तं वह्निना योजितं मया । दीपं गृहाण देवेश त्रैलोक्यतिमिरापहम्` (the transcript's "సాధ్యం త్రివర్తి సంయుక్తం వందినా యోజితం ప్రియం … గృహాణ మంగళం దీపం త్రైలోక్యతి విరాపం" is that verse misheard). It is a general dīpa-dāna verse addressed to देवेश, not to Maṅgala, and it is not in the chapter; printed here because the speaker gives it, with the received wording restored. The dhyāna verse is the common Maṅgala dhyāna from the navagraha sequence. The bath mantra is Ṛgveda 8.44.16, `अग्निर्मूर्धा दिवः ककुत्पतिः पृथिव्या अयम्`; the chapter gives only the pratīka `मूर्धादिवो`, not the mantra in full. The line is printed here unaccented, because the reader has to know what to say; **the accented line must be lifted by machine from an accented source in the reciter's own śākhā before this ships.**
+
+**One reading corrected in the draft itself.** The transcript's "అంగారక అష్టము" was written here first as అంగారక అష్టమి, which is wrong: the Purāṇa's word is `अंगारकाष्टकम्`, the *set of eight* observances, not the eighth tithi. Now reads అంగారకాష్టకం.
 
 **Open for the user.** The frame story differs between witnesses. Deshpande's English has Bhārgava laughing at Virocana's *form*, and the vow given to mend it — which fits रूपार्थी and the beauty-phala. The transcript has Virocana asking how to win rulership of the earth, which fits the seven-dvīpa phala and the closing sentence written above. Both readings are in the chapter's own material; the draft keeps the transcript's framing. Whether the text should lead with form rather than land and debt is the user's call, and it decides the `ఈ వ్రతం ఎందుకు` section.
