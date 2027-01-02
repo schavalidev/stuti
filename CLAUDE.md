@@ -1,6 +1,7 @@
 # Akshara / Stuti — project notes (copy of the design project's CLAUDE.md)
 
 ## Working rules
+- **Read `WRITING_RULES.md` before writing or changing any on-screen text**, and give it to any agent that writes or checks text.
 - **Commit and push every change; publish in batches** (changed 12 Sep 2026, replacing "ships three ways, every time"). `git commit` + `git push origin main` still happen on every change — they cost nothing, the site is not linked to the repo so a push builds nothing, and the work should never sit only on this machine. Building locally and verifying in the browser also happen every time, because that is how a change is known to work at all.
   **Publishing is what batches**: the Netlify deploy and the APK. Twelve deploys in one day is what took the Netlify allowance to 75%, largely through bandwidth — every deploy invalidates the PWA precache and every device re-downloads the whole ~4.3 MB app.
   So: don't deploy or publish unasked. When enough has accumulated to be worth a tester's time — a user-visible fix, something that unblocks their testing, or several small things together — **say so in one line and ask; publish only on a yes.** A no is a perfectly good answer; keep working and ask again later. When the answer is yes, publish everything at once: `netlify deploy --prod --dir=stuti-app/dist --site 3f9cdccf-4d91-463c-ae77-7fa0489e48d9`, then `npx cap sync android` + Gradle, then `tools/publish-apk.sh`.
@@ -15,8 +16,6 @@
 - **Never show a source, edition, publisher, website, compiler, transcriber or reviewer's name to the reader — anywhere in the app.** Not in a title, author line (`by`), blurb, about/story, colophon, note, guide text, proof line or a "sources" list. Sourcing is apparatus: it lives in code comments, corpus headers that `stotras/bin/reader_view.py` withholds, and the repo's docs. A text may name its own scriptural origin (Garuḍa Purāṇa 89, Ṛgveda 10.15) and its traditional composer (Ādi Śaṅkarācārya); that identifies the text, it is not a source.
 - Corpus: `stotras/bin/build_corpus.py` gates on `reader_view.py --audit`; never pass `--no-audit` for a real publish. App bundled data (`stuti-app/src/*-data.ts`, `stuti-text-*.ts`, i18n): grep reader-visible strings for Press/GRETIL/stotranidhi/vignanam/edition/printed/consulted before shipping.
 - The one exception is `public/legal/attributions.html`, where a licence requires attribution.
-
-- **A term the reader does not know is not an explanation (rule, 31 Dec 2026).** A line may be correct and still say nothing. "ఉత్తరాయణం దేవయానం" sets two Sanskrit words side by side with no verb: a reader who does not already know దేవయానం learns nothing from it. Never explain a term with another term, and never leave a noun-equals-noun line standing. Name the thing in plain Telugu first, and keep the Sanskrit word only where it is the thing being taught, with its sense beside it. "ఉత్తరాయణం దేవతల దారి. ఈ ఆరు నెలలూ దేవతల కాలం." Half a sentence, a word that needs a glossary, or a line that only a scholar can unpack is a bug.
 
 ## Design preferences
 - **No italics, ever.** Always use regular (upright) font. This applies to IAST/transliteration, glosses, captions, notes — everything. Do not use `font-style: italic` or `fontStyle: "italic"`.
