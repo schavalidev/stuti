@@ -5,6 +5,12 @@ Read this before writing or changing any text a reader sees, in any language.
 ## The reader
 - An elder, not a scholar.
 
+## Only what the source says
+- Write no sentence about a rite, vrata, nōmu, text, deity or custom unless a source says it. Record the source in the code or the file header, never on screen.
+- No added notes, disclaimers, summaries or advice.
+- Where the source says nothing, show nothing: no line, and no tab.
+- The exception is the app's own working words: buttons, labels, headings, errors and other plain statements about what the app is doing.
+
 ## Voice
 - Short, plain, whole sentences. Formal, neither casual nor stiff.
 - Every person named in a rite gets the same dignity. A rite, the dead or a family relation is never a place for wit.
